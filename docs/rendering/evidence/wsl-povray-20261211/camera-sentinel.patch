@@ -1,0 +1,70 @@
+--- a/source/backend/parser/parse.cpp
++++ b/source/backend/parser/parse.cpp
+@@ -34,6 +34,7 @@
+ #include <cctype>
+ #include <cmath>
+ #include <cstdlib>
++#include <cstring>
+ #include <algorithm>
+ 
+ #include <boost/bind.hpp>
+@@ -1278,6 +1279,14 @@
+ *
+ ******************************************************************************/
+ 
++// The camera parser marks omitted fields with positive infinity. With finite-math
++// optimizations floating-point comparisons cannot reliably recognize this marker.
++static bool IsOmittedCameraField(const DBL& value)
++{
++	const DBL omitted = HUGE_VAL;
++	return std::memcmp(&value, &omitted, sizeof(value)) == 0;
++}
++
+ void Parser::Parse_Camera (Camera& Cam)
+ {
+ 	int i;
+@@ -1630,7 +1639,7 @@
+ 		}
+ 
+ 		// handle "up"
+-		if (New.Up[X] == HUGE_VAL)
++		if (IsOmittedCameraField(New.Up[X]))
+ 		{
+ 			Assign_Vector(New.Up, old_up); // restore default up
+ 		}
+@@ -1638,7 +1647,7 @@
+ 			had_up = true;
+ 
+ 		// handle "right"
+-		if (New.Right[X] == HUGE_VAL)
++		if (IsOmittedCameraField(New.Right[X]))
+ 		{
+ 			Assign_Vector(New.Right, old_right); // restore default right
+ 		}
+@@ -1646,7 +1655,7 @@
+ 			had_right = true;
+ 
+ 		// apply "angle"
+-		if (New.Angle != HUGE_VAL)
++		if (!IsOmittedCameraField(New.Angle))
+ 		{
+ 			if ((New.Type == PERSPECTIVE_CAMERA) || (New.Type == ORTHOGRAPHIC_CAMERA))
+ 			{
+@@ -1668,7 +1677,7 @@
+ 			New.Angle = old_angle; // restore default angle
+ 
+ 		// apply "look_at"
+-		if (New.Look_At[X] != HUGE_VAL)
++		if (!IsOmittedCameraField(New.Look_At[X]))
+ 		{
+ 			VLength (Direction_Length, New.Direction);
+ 			VLength (Up_Length,        New.Up);
+@@ -1742,7 +1751,7 @@
+ 		}
+ 
+ 		// apply "focal_point"
+-		if (New.Focal_Point[X] != HUGE_VAL)
++		if (!IsOmittedCameraField(New.Focal_Point[X]))
+ 		{
+ 			Assign_Vector(tempv, New.Focal_Point);
+ 			VSubEq(tempv, New.Location);

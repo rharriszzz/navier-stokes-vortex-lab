@@ -356,6 +356,8 @@ This project was intentionally modeled after the workflow used in the older `rha
 
 ## POV-Ray build notes for WSL2
 
+For the tested GCC flags, camera fix, and measured performance on Beads and vortex scenes, see the [December 2026 WSL profiling report](docs/rendering/POVRAY_WSL_PROFILING.md).
+
 If building POV-Ray from source, a typical Ubuntu setup requires development packages for Boost and image libraries.
 
 If `configure` reports:

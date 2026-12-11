@@ -1,5 +1,7 @@
 # Current session handoff
 
+**Rendering documentation · 11 December 2026 (request R296).** The [WSL POV-Ray profiling report](docs/rendering/POVRAY_WSL_PROFILING.md) records the camera fix, two compiler comparisons and per-run measurements. Consult it before another tuning pass. The active water investigation has its own [next task](#next-task).
+
 **R294 · 21 November 2026.** The staggered pressure-based water solver passed the two-phase transverse shear benchmark. At 128 cells the amplitude fell 2.114715% against 2.115135% predicted. The measured cross-strip and aligned pressure errors were zero, including at the historical failed SU2 step. Integrated stress work accounted for the resolved kinetic loss. Review the 12 ns curved-wall disk qualification next. [Report and measurements](docs/physics-first/VISCOUS_WATER_2D.md) · [Next task](#next-task)
 
 Scientific R294 is request R295. PC/WSL2 daisy retains ownership. The pilot, 17-case matrix, 6 alternating-mode histories, 19 targeted tests and reproduction checks are complete. Maximum viscosity bias across grids was 0.321%. Step halving and a genuinely tighter nonlinear solution changed viscosity by less than the 5% limit. The full matrix took 85.67 s and 122664 KiB peak RSS. Curved-wall pressure/curl and wall torque remain unqualified. The full historical suite, disk evolution, 3D and FEM were outside this round. Use `/new` after scientific review at this published task boundary. [Replay, raw evidence and checks](docs/physics-first/r294/REPLAY.md)
