@@ -11457,3 +11457,15 @@ Continue the R294 water flux comparison on the R300 inputs, including scoped sta
 User request “ok please continue/new”
 
 Started in the requested fresh chat on retained PC/WSL2 daisy as rharris. Previous session stopped. Sole local checkout, empty stashes and clean fast-forward synchronization at 587a96c on research/water-vortex-limits. Saved and checked the local notes separately for restoration. Continue the water investigation with scoped start and completion publication. Derive the local balances and the leading tilted shear error for the proposed R294 transfers. If incompatible, verify on an independent shear and stop for review. Only if compatible, proceed to the prescribed controls and static comparison. No vortex matrix, wall, release or time step.
+
+## R317 · 2026-12-17 · Continuation after the pause
+
+User request “please continue”
+
+Held research pending the direction choice required by PROJECT_DIRECTION.md. Asked whether to resume R314, pursue R272 or leave both inactive. R318 resolves the choice. R315–R316 are local coordination entries.
+
+## R318 · 2026-12-17 · Resume R314 for scientific R302
+
+User reply “1”
+
+Selected the first option, resume R314. Continue in this chat with scoped resumption and completion publication on research/water-vortex-limits. Owner rharris on PC/WSL2 daisy, sole worktree, empty stashes, Mac released. Saved the three local coordination files separately and verified clean fast-forward synchronization at 78c31f6. Independently derive the local balances and leading shear error. If the conditions conflict, verify on an independent shear and stop for review. Only if compatible, run the prescribed static comparison. No vortex matrix, wall, release or time step.

@@ -2209,3 +2209,7 @@ rharris on PC/WSL2 daisy retains research/water-vortex-limits. Synchronized 1699
 ## R314 STARTED · 2026-12-17T21:42:31Z · Scientific R302
 
 rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits tracking origin/research/water-vortex-limits. Mac released. Prior session stopped. Clean fast-forward synchronization at 587a96c, local notes preserved separately. Derive local conservation and check whether one constant two-interval weight cancels the leading shear acceleration and curl. Stop at an independently verified incompatibility, failed prerequisite or the static comparison.
+
+## R314 RESUMED · 2026-12-17T21:51:04Z · R317–R318 · Scientific R302
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits tracking origin/research/water-vortex-limits. Mac released. The interrupted session stopped without a verified result. The owner explicitly selected resumption here. Same-owner clean fast-forward synchronization at the existing start 78c31f6, earlier local notes preserved separately. Independently check the two-interval rule. Stop at a verified obstruction, a failed prerequisite or the prescribed static comparison.
