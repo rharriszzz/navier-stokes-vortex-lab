@@ -1,0 +1,1159 @@
+{
+  "prerequisites": {
+    "R301": {
+      "gates": {
+        "R297": true,
+        "axial": true,
+        "R294": true,
+        "periodic": true,
+        "linear": true,
+        "pressure": true,
+        "rigid": true
+      },
+      "stop": "static comparison complete"
+    },
+    "R302": {
+      "gates": {
+        "R297": true,
+        "axial": true,
+        "R294": true,
+        "periodic": true,
+        "linear": true,
+        "pressure": true,
+        "rigid": true
+      },
+      "stop": "static comparison complete"
+    }
+  },
+  "R304": "static comparison complete",
+  "R305": "static comparison complete",
+  "roundoff_limit": 1e-13,
+  "cases": [
+    {
+      "z": 0.028454647447646326,
+      "circulation": -1.7763568394002505e-19,
+      "circulation_advection": 2.2161091743859222e-20,
+      "circulation_viscous": -5.551115123125783e-21,
+      "advection": 7.106294719323137e-19,
+      "viscous": -0.008919061249071669,
+      "dissipation": -0.008919061249071667,
+      "scalar": {
+        "advection": 1.1739446274816547e-17,
+        "viscous": -0.008919061249071667,
+        "total": -0.008919061249071665
+      },
+      "h_m": 0.000625,
+      "angle_deg": 0.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.008919061249071669,
+      "scaled_errors": {
+        "circulation": 1.1940620160149965e-16,
+        "circulation_advection": 4.240593875102156e-19,
+        "circulation_viscous": 1.5748787619691514e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.0940597620969807e-17,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 3.4416949476119692e-18,
+        "symmetry": 7.04945167643049e-19
+      },
+      "relative_z_bias": -0.008422935869463855,
+      "rate_per_s": {
+        "advection": 2.497410917635863e-17,
+        "viscous": -0.31344831333727957,
+        "total": -0.31344831333727957
+      },
+      "relative_errors": {
+        "advection": 7.831395059792891e-17,
+        "viscous": 0.017087033921623637,
+        "total": 0.017087033921623637,
+        "fractional": 0.00873769509761401
+      }
+    },
+    {
+      "z": 0.028454647447646326,
+      "circulation": -1.7763568394002505e-19,
+      "circulation_advection": -8.873127189408069e-20,
+      "circulation_viscous": -5.551115123125783e-21,
+      "advection": -1.0734468803044019e-18,
+      "viscous": -0.008919061249071669,
+      "dissipation": -0.008919061249071667,
+      "scalar": {
+        "advection": -6.738716505085081e-18,
+        "viscous": -0.008919061249071667,
+        "total": -0.008919061249071669
+      },
+      "h_m": 0.000625,
+      "angle_deg": 0.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.00891906124907167,
+      "scaled_errors": {
+        "circulation": 1.1940620160149965e-16,
+        "circulation_advection": 1.697900502705725e-18,
+        "circulation_viscous": 1.5748787619691514e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 5.619953299325704e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.7208474738059846e-18,
+        "symmetry": 1.0648604102141306e-18
+      },
+      "relative_z_bias": -0.008422935869463855,
+      "rate_per_s": {
+        "advection": -3.7724835012608596e-17,
+        "viscous": -0.31344831333727957,
+        "total": -0.3134483133372796
+      },
+      "relative_errors": {
+        "advection": -1.1829774766457614e-16,
+        "viscous": 0.017087033921623637,
+        "total": 0.017087033921623446,
+        "fractional": 0.008737695097613836
+      }
+    },
+    {
+      "z": 0.028476655599739924,
+      "circulation": 3.344932843439942e-20,
+      "circulation_advection": -3.5523219191512056e-19,
+      "circulation_viscous": 1.6265785444361143e-21,
+      "advection": -0.0002677066819347054,
+      "viscous": -0.008936766619188503,
+      "dissipation": -0.008936766619188505,
+      "scalar": {
+        "advection": -0.0002677066819347146,
+        "viscous": -0.008936766619188501,
+        "total": -0.009204473301123228
+      },
+      "h_m": 0.000625,
+      "angle_deg": 22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.00920447330112321,
+      "scaled_errors": {
+        "circulation": 2.2484543453674436e-17,
+        "circulation_advection": 6.797478547923037e-18,
+        "circulation_viscous": 4.614683622098405e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 9.088225721037856e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.8929322211865832e-17
+      },
+      "relative_z_bias": -0.007656003898858343,
+      "rate_per_s": {
+        "advection": -0.009400917217861439,
+        "viscous": -0.31382781548512045,
+        "total": -0.3232287327029819
+      },
+      "relative_errors": {
+        "advection": -0.029502249332218643,
+        "viscous": 0.015135837784377167,
+        "total": -0.014366411547841552,
+        "fractional": -0.02219231993464419
+      }
+    },
+    {
+      "z": 0.028476655599739924,
+      "circulation": 3.344932843439942e-20,
+      "circulation_advection": 1.9558560564259586e-19,
+      "circulation_viscous": 1.6265785444361143e-21,
+      "advection": 6.43644825816919e-05,
+      "viscous": -0.008936766619188503,
+      "dissipation": -0.008936766619188505,
+      "scalar": {
+        "advection": 6.436448258167931e-05,
+        "viscous": -0.008936766619188501,
+        "total": -0.008872402136606805
+      },
+      "h_m": 0.000625,
+      "angle_deg": 22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.00887240213660681,
+      "scaled_errors": {
+        "circulation": 2.2484543453674436e-17,
+        "circulation_advection": 3.742591434268855e-18,
+        "circulation_viscous": 4.614683622098405e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.2489588305982497e-17,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 5.162542421417954e-18
+      },
+      "relative_z_bias": -0.007656003898858343,
+      "rate_per_s": {
+        "advection": 0.002260254275866571,
+        "viscous": -0.31382781548512045,
+        "total": -0.3115675612092539
+      },
+      "relative_errors": {
+        "advection": 0.007093199913954579,
+        "viscous": 0.015135837784377167,
+        "total": 0.022229037698331802,
+        "fractional": 0.014685465782762818
+      }
+    },
+    {
+      "z": 0.028476655599739924,
+      "circulation": 7.785824941940568e-20,
+      "circulation_advection": 3.5523219191512056e-19,
+      "circulation_viscous": 1.6265785444361143e-21,
+      "advection": 0.00026770668193470693,
+      "viscous": -0.008936766619188503,
+      "dissipation": -0.008936766619188501,
+      "scalar": {
+        "advection": 0.0002677066819346993,
+        "viscous": -0.008936766619188501,
+        "total": -0.0086690599372538
+      },
+      "h_m": 0.000625,
+      "angle_deg": -22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.008669059937253797,
+      "scaled_errors": {
+        "circulation": 5.2336093854049346e-17,
+        "circulation_advection": 6.797478547923037e-18,
+        "circulation_viscous": 4.614683622098405e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 7.58248418145762e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 3.4416949476119692e-18,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 1.5057415395802365e-18
+      },
+      "relative_z_bias": -0.007656003898858343,
+      "rate_per_s": {
+        "advection": 0.009400917217861493,
+        "viscous": -0.31382781548512045,
+        "total": -0.304426898267259
+      },
+      "relative_errors": {
+        "advection": 0.02950224933221881,
+        "viscous": 0.015135837784377167,
+        "total": 0.044638087116595886,
+        "fractional": 0.037267402597322995
+      }
+    },
+    {
+      "z": 0.028476655599739924,
+      "circulation": 7.785824941940568e-20,
+      "circulation_advection": -7.506971179551741e-19,
+      "circulation_viscous": 1.6265785444361143e-21,
+      "advection": -6.43644825816911e-05,
+      "viscous": -0.008936766619188503,
+      "dissipation": -0.008936766619188501,
+      "scalar": {
+        "advection": -6.436448258169121e-05,
+        "viscous": -0.008936766619188501,
+        "total": -0.009001131101770187
+      },
+      "h_m": 0.000625,
+      "angle_deg": -22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009001131101770194,
+      "scaled_errors": {
+        "circulation": 5.2336093854049346e-17,
+        "circulation_advection": 1.436482298458813e-17,
+        "circulation_viscous": 4.614683622098405e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.0755296711287404e-19,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 6.8833898952239385e-18,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 7.932031324574461e-19
+      },
+      "relative_z_bias": -0.007656003898858343,
+      "rate_per_s": {
+        "advection": -0.002260254275866543,
+        "viscous": -0.31382781548512045,
+        "total": -0.31608806976098697
+      },
+      "relative_errors": {
+        "advection": -0.007093199913954491,
+        "viscous": 0.015135837784377167,
+        "total": 0.008042637870422724,
+        "fractional": 0.0003896168799161659
+      }
+    },
+    {
+      "z": 0.028498671860332166,
+      "circulation": -1.1362438767648087e-19,
+      "circulation_advection": -1.4507878676617987e-19,
+      "circulation_viscous": -2.2551405187698495e-21,
+      "advection": 1.7582940206187303e-20,
+      "viscous": -0.00895449020419799,
+      "dissipation": -0.00895449020419799,
+      "scalar": {
+        "advection": -3.4016627420817457e-18,
+        "viscous": -0.008954490204197987,
+        "total": -0.008954490204197947
+      },
+      "h_m": 0.000625,
+      "angle_deg": 45.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.00895449020419799,
+      "scaled_errors": {
+        "circulation": 7.637799028220925e-17,
+        "circulation_advection": 2.7761277362988667e-18,
+        "circulation_viscous": 6.397944970499678e-17,
+        "dissipation": 0.0,
+        "scalar_advection": 3.3918952364289547e-18,
+        "scalar_viscous": 3.823456638501336e-16,
+        "scalar_total": 4.302118684514962e-17,
+        "symmetry": 1.7442294783531042e-20
+      },
+      "relative_z_bias": -0.006888789366281456,
+      "rate_per_s": {
+        "advection": 6.16974022240711e-19,
+        "viscous": -0.3142072812404256,
+        "total": -0.3142072812404256
+      },
+      "relative_errors": {
+        "advection": 1.937703916120223e-18,
+        "viscous": 0.013182634299758078,
+        "total": 0.013182634299758078,
+        "fractional": 0.006337502654370902
+      }
+    },
+    {
+      "z": 0.028498671860332166,
+      "circulation": -1.1362438767648087e-19,
+      "circulation_advection": -2.697544238933994e-19,
+      "circulation_viscous": -2.2551405187698495e-21,
+      "advection": -6.172940617960225e-19,
+      "viscous": -0.00895449020419799,
+      "dissipation": -0.00895449020419799,
+      "scalar": {
+        "advection": -9.244255633318219e-19,
+        "viscous": -0.008954490204197987,
+        "total": -0.008954490204197973
+      },
+      "h_m": 0.000625,
+      "angle_deg": 45.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.00895449020419799,
+      "scaled_errors": {
+        "circulation": 7.637799028220925e-17,
+        "circulation_advection": 5.161834854372809e-18,
+        "circulation_viscous": 6.397944970499678e-17,
+        "dissipation": 0.0,
+        "scalar_advection": 3.0467476566921465e-19,
+        "scalar_viscous": 3.823456638501336e-16,
+        "scalar_total": 1.7208474738059846e-17,
+        "symmetry": 6.12356344713077e-19
+      },
+      "relative_z_bias": -0.006888789366281456,
+      "rate_per_s": {
+        "advection": -2.166045017189891e-17,
+        "viscous": -0.3142072812404256,
+        "total": -0.3142072812404256
+      },
+      "relative_errors": {
+        "advection": -6.802804917228813e-17,
+        "viscous": 0.013182634299758078,
+        "total": 0.013182634299758078,
+        "fractional": 0.006337502654370902
+      }
+    },
+    {
+      "z": 0.02863567462756974,
+      "circulation": -8.881784197001253e-20,
+      "circulation_advection": 5.550847778354464e-20,
+      "circulation_viscous": -3.33066907387547e-20,
+      "advection": 8.402905689232641e-19,
+      "viscous": -0.00903503491353966,
+      "dissipation": -0.00903503491353966,
+      "scalar": {
+        "advection": -6.972819702419994e-18,
+        "viscous": -0.009035034913539658,
+        "total": -0.009035034913539658
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 0.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.00903503491353966,
+      "scaled_errors": {
+        "circulation": 5.970310080074983e-17,
+        "circulation_advection": 1.0621719977779035e-18,
+        "circulation_viscous": 9.44927257181491e-16,
+        "dissipation": 0.0,
+        "scalar_advection": 7.750613431594786e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.7208474738059846e-18,
+        "symmetry": 8.335691093246757e-19
+      },
+      "relative_z_bias": -0.00211456744119376,
+      "rate_per_s": {
+        "advection": 2.9344186224069345e-17,
+        "viscous": -0.31551674724090295,
+        "total": -0.31551674724090295
+      },
+      "relative_errors": {
+        "advection": 9.260307474107975e-17,
+        "viscous": 0.004306314589633809,
+        "total": 0.004306314589633809,
+        "fractional": 0.002196391566534862
+      },
+      "order": {
+        "z": 1.9939606078987586,
+        "viscous": 1.9883763645539474,
+        "total": 1.9883763645539474,
+        "fractional": 1.9921174868297442
+      }
+    },
+    {
+      "z": 0.02863567462756974,
+      "circulation": -8.881784197001253e-20,
+      "circulation_advection": 3.833201280682604e-20,
+      "circulation_viscous": -3.33066907387547e-20,
+      "advection": -1.9843610075800307e-19,
+      "viscous": -0.00903503491353966,
+      "dissipation": -0.00903503491353966,
+      "scalar": {
+        "advection": -1.1364597916279599e-18,
+        "viscous": -0.009035034913539658,
+        "total": -0.009035034913539665
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 0.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.00903503491353966,
+      "scaled_errors": {
+        "circulation": 5.970310080074983e-17,
+        "circulation_advection": 7.334949947761766e-19,
+        "circulation_viscous": 9.44927257181491e-16,
+        "dissipation": 0.0,
+        "scalar_advection": 9.305204668973491e-19,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 5.162542421417954e-18,
+        "symmetry": 1.9684881621206866e-19
+      },
+      "relative_z_bias": -0.00211456744119376,
+      "rate_per_s": {
+        "advection": -6.929681362106048e-18,
+        "viscous": -0.31551674724090295,
+        "total": -0.31551674724090295
+      },
+      "relative_errors": {
+        "advection": -2.1868379521822148e-17,
+        "viscous": 0.004306314589633809,
+        "total": 0.004306314589633809,
+        "fractional": 0.002196391566534862
+      },
+      "order": {
+        "z": 1.9939606078987586,
+        "viscous": 1.9883763645539474,
+        "total": 1.9883763645539314,
+        "fractional": 1.9921174868297151
+      }
+    },
+    {
+      "z": 0.028641226553190742,
+      "circulation": -1.0111488958705062e-19,
+      "circulation_advection": 1.9984014443827228e-19,
+      "circulation_viscous": -4.660940711644483e-20,
+      "advection": -6.829105913764195e-05,
+      "viscous": -0.00903953324447712,
+      "dissipation": -0.00903953324447712,
+      "scalar": {
+        "advection": -6.82910591376514e-05,
+        "viscous": -0.009039533244477118,
+        "total": -0.009107824303614755
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009107824303614762,
+      "scaled_errors": {
+        "circulation": 6.796914123978147e-17,
+        "circulation_advection": 3.824003358224855e-18,
+        "circulation_viscous": 1.3223318873331088e-15,
+        "dissipation": 0.0,
+        "scalar_advection": 9.370552259709151e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 6.8833898952239385e-18
+      },
+      "relative_z_bias": -0.0019210959839327524,
+      "rate_per_s": {
+        "advection": -0.002384362241289351,
+        "viscous": -0.3156126441613612,
+        "total": -0.3179970064026506
+      },
+      "relative_errors": {
+        "advection": -0.007525922921607923,
+        "viscous": 0.0038105821710901857,
+        "total": -0.0037153407505178013,
+        "fractional": -0.005647285712352674
+      },
+      "order": {
+        "z": 1.9946619621864774,
+        "advection": 1.970884534769481,
+        "viscous": 1.9898852010845856,
+        "total": 1.9511333114737748,
+        "fractional": 1.974430963125351
+      }
+    },
+    {
+      "z": 0.028641226553190742,
+      "circulation": -1.0111488958705062e-19,
+      "circulation_advection": 1.775098139280462e-19,
+      "circulation_viscous": -4.660940711644483e-20,
+      "advection": 1.7602552297305165e-05,
+      "viscous": -0.00903953324447712,
+      "dissipation": -0.00903953324447712,
+      "scalar": {
+        "advection": 1.7602552297311765e-05,
+        "viscous": -0.009039533244477118,
+        "total": -0.009021930692179807
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009021930692179814,
+      "scaled_errors": {
+        "circulation": 6.796914123978147e-17,
+        "circulation_advection": 3.3967055342495943e-18,
+        "circulation_viscous": 1.3223318873331088e-15,
+        "dissipation": 0.0,
+        "scalar_advection": 6.547286872996207e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 6.8833898952239385e-18
+      },
+      "relative_z_bias": -0.0019210959839327524,
+      "rate_per_s": {
+        "advection": 0.0006145879354927337,
+        "viscous": -0.3156126441613612,
+        "total": -0.31499805622586846
+      },
+      "relative_errors": {
+        "advection": 0.001939865239841782,
+        "viscous": 0.0038105821710901857,
+        "total": 0.005750447410931989,
+        "fractional": 0.0038367221384910614
+      },
+      "order": {
+        "z": 1.9946619621864774,
+        "advection": 1.8704801753571425,
+        "viscous": 1.9898852010845856,
+        "total": 1.9506993812536173,
+        "fractional": 1.9364428331536676
+      }
+    },
+    {
+      "z": 0.028641226553190742,
+      "circulation": -5.670596860204435e-20,
+      "circulation_advection": 3.55271367874306e-19,
+      "circulation_viscous": -4.1058292034678086e-20,
+      "advection": 6.829105913764346e-05,
+      "viscous": -0.00903953324447712,
+      "dissipation": -0.009039533244477118,
+      "scalar": {
+        "advection": 6.829105913763259e-05,
+        "viscous": -0.009039533244477118,
+        "total": -0.008971242185339484
+      },
+      "h_m": 0.0003125,
+      "angle_deg": -22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.008971242185339475,
+      "scaled_errors": {
+        "circulation": 3.811759083940655e-17,
+        "circulation_advection": 6.798228192094422e-18,
+        "circulation_viscous": 1.16484401230957e-15,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.0782184953065623e-17,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 8.604237369029923e-18,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 1.4922974186911274e-18
+      },
+      "relative_z_bias": -0.0019210959839327524,
+      "rate_per_s": {
+        "advection": 0.0023843622412894035,
+        "viscous": -0.3156126441613612,
+        "total": -0.3132282819200718
+      },
+      "relative_errors": {
+        "advection": 0.0075259229216080884,
+        "viscous": 0.0038105821710901857,
+        "total": 0.011336505092698365,
+        "fractional": 0.009433531828876395
+      },
+      "order": {
+        "z": 1.9946619621864774,
+        "advection": 1.9708845347694575,
+        "viscous": 1.9898852010845856,
+        "total": 1.9772992610347444,
+        "fractional": 1.982044362858168
+      }
+    },
+    {
+      "z": 0.028641226553190742,
+      "circulation": -5.670596860204435e-20,
+      "circulation_advection": -1.7750981392804619e-19,
+      "circulation_viscous": -4.1058292034678086e-20,
+      "advection": -1.7602552297306408e-05,
+      "viscous": -0.00903953324447712,
+      "dissipation": -0.009039533244477118,
+      "scalar": {
+        "advection": -1.7602552297300157e-05,
+        "viscous": -0.009039533244477118,
+        "total": -0.009057135796774427
+      },
+      "h_m": 0.0003125,
+      "angle_deg": -22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009057135796774427,
+      "scaled_errors": {
+        "circulation": 3.811759083940655e-17,
+        "circulation_advection": 3.396705534249594e-18,
+        "circulation_viscous": 1.16484401230957e-15,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 6.201100760101644e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 0.0,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 1.2334980915757741e-18
+      },
+      "relative_z_bias": -0.0019210959839327524,
+      "rate_per_s": {
+        "advection": -0.0006145879354927772,
+        "viscous": -0.3156126441613612,
+        "total": -0.316227232096854
+      },
+      "relative_errors": {
+        "advection": -0.0019398652398419191,
+        "viscous": 0.0038105821710901857,
+        "total": 0.0018707169312481915,
+        "fractional": -5.0476021967516235e-05
+      },
+      "order": {
+        "z": 1.9946619621864774,
+        "advection": 1.8704801753570226,
+        "viscous": 1.9898852010845856,
+        "total": 2.1040774896477523,
+        "fractional": 2.948386062040523
+      }
+    },
+    {
+      "z": 0.02864677899162973,
+      "circulation": 6.600622826091751e-20,
+      "circulation_advection": -4.3830382658955e-19,
+      "circulation_viscous": -4.1633363423443374e-21,
+      "advection": -3.710974482644519e-18,
+      "viscous": -0.009044032736880401,
+      "dissipation": -0.0090440327368804,
+      "scalar": {
+        "advection": -1.3092843403819972e-18,
+        "viscous": -0.0090440327368804,
+        "total": -0.009044032736880418
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 45.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009044032736880404,
+      "scaled_errors": {
+        "circulation": 4.436919893493224e-17,
+        "circulation_advection": 8.387080131034227e-18,
+        "circulation_viscous": 1.1811590714768637e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 2.382479093303314e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.3766779790447877e-17,
+        "symmetry": 3.6812905066736244e-18
+      },
+      "relative_z_bias": -0.0017276066561796588,
+      "rate_per_s": {
+        "advection": -1.295424691107096e-16,
+        "viscous": -0.31570853880371563,
+        "total": -0.31570853880371574
+      },
+      "relative_errors": {
+        "advection": -4.089628755668592e-16,
+        "viscous": 0.0033147217547917175,
+        "total": 0.0033147217547913354,
+        "fractional": 0.001589861754361108
+      },
+      "order": {
+        "z": 1.9954756862927385,
+        "viscous": 1.9916790169686167,
+        "total": 1.991679016968783,
+        "fractional": 1.9950131242349203
+      }
+    },
+    {
+      "z": 0.02864677899162973,
+      "circulation": 6.600622826091751e-20,
+      "circulation_advection": -1.8269799752511407e-19,
+      "circulation_viscous": -4.1633363423443374e-21,
+      "advection": 1.6456281886957937e-18,
+      "viscous": -0.009044032736880401,
+      "dissipation": -0.0090440327368804,
+      "scalar": {
+        "advection": 3.277870397428329e-18,
+        "viscous": -0.0090440327368804,
+        "total": -0.009044032736880401
+      },
+      "h_m": 0.0003125,
+      "angle_deg": 45.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.0090440327368804,
+      "scaled_errors": {
+        "circulation": 4.436919893493224e-17,
+        "circulation_advection": 3.495983042049849e-18,
+        "circulation_viscous": 1.1811590714768637e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.6191859512106112e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.7208474738059846e-18,
+        "symmetry": 1.6324648571130171e-18
+      },
+      "relative_z_bias": -0.0017276066561796588,
+      "rate_per_s": {
+        "advection": 5.744548764720207e-17,
+        "viscous": -0.31570853880371563,
+        "total": -0.3157085388037156
+      },
+      "relative_errors": {
+        "advection": 1.813542074488529e-16,
+        "viscous": 0.0033147217547917175,
+        "total": 0.0033147217547919087,
+        "fractional": 0.0015898617543616347
+      },
+      "order": {
+        "z": 1.9954756862927385,
+        "viscous": 1.9916790169686167,
+        "total": 1.9916790169685334,
+        "fractional": 1.9950131242344424
+      }
+    },
+    {
+      "z": 0.02868116900317424,
+      "circulation": 1.7763568394002505e-19,
+      "circulation_advection": -8.682571048566092e-20,
+      "circulation_viscous": 1.1102230246251566e-20,
+      "advection": 1.5714954790203505e-19,
+      "viscous": -0.009064322144463777,
+      "dissipation": -0.009064322144463776,
+      "scalar": {
+        "advection": 3.978774186948568e-18,
+        "viscous": -0.009064322144463774,
+        "total": -0.009064322144463769
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 0.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009064322144463777,
+      "scaled_errors": {
+        "circulation": 1.1940620160149965e-16,
+        "circulation_advection": 1.6614369921053727e-18,
+        "circulation_viscous": 3.149757523938303e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 3.791055575722121e-18,
+        "scalar_viscous": 3.823456638501336e-16,
+        "scalar_total": 8.604237369029923e-18,
+        "symmetry": 1.5589251328064992e-19
+      },
+      "relative_z_bias": -0.0005291962121400928,
+      "rate_per_s": {
+        "advection": 5.479189076450921e-18,
+        "viscous": -0.31603740222236404,
+        "total": -0.31603740222236404
+      },
+      "relative_errors": {
+        "advection": 1.7318451340643325e-17,
+        "viscous": 0.001078755297018439,
+        "total": 0.001078755297018439,
+        "fractional": 0.0005498500634492072
+      },
+      "order": {
+        "z": 1.9984879335563583,
+        "viscous": 1.9970860732057278,
+        "total": 1.9970860732057278,
+        "fractional": 1.9980251026219382
+      }
+    },
+    {
+      "z": 0.02868116900317424,
+      "circulation": 1.7763568394002505e-19,
+      "circulation_advection": 6.005347394217668e-20,
+      "circulation_viscous": 1.1102230246251566e-20,
+      "advection": -5.490614116519085e-19,
+      "viscous": -0.009064322144463777,
+      "dissipation": -0.009064322144463776,
+      "scalar": {
+        "advection": 5.005095993158908e-18,
+        "viscous": -0.009064322144463774,
+        "total": -0.009064322144463781
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 0.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009064322144463777,
+      "scaled_errors": {
+        "circulation": 1.1940620160149965e-16,
+        "circulation_advection": 1.1491419137704153e-18,
+        "circulation_viscous": 3.149757523938303e-16,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 5.509729862742276e-18,
+        "scalar_viscous": 3.823456638501336e-16,
+        "scalar_total": 3.4416949476119692e-18,
+        "symmetry": 5.446694855348618e-19
+      },
+      "relative_z_bias": -0.0005291962121400928,
+      "rate_per_s": {
+        "advection": -1.9143620386991272e-17,
+        "viscous": -0.31603740222236404,
+        "total": -0.31603740222236404
+      },
+      "relative_errors": {
+        "advection": -6.050856313405515e-17,
+        "viscous": 0.001078755297018439,
+        "total": 0.001078755297018439,
+        "fractional": 0.0005498500634492072
+      },
+      "order": {
+        "z": 1.9984879335563583,
+        "viscous": 1.9970860732057278,
+        "total": 1.9970860732057278,
+        "fractional": 1.9980251026219382
+      }
+    },
+    {
+      "z": 0.02868256012144367,
+      "circulation": -4.4408920985006264e-20,
+      "circulation_advection": -6.66133814775094e-20,
+      "circulation_viscous": -4.0751579354943464e-20,
+      "advection": -1.7159022675972048e-05,
+      "viscous": -0.009065451276575607,
+      "dissipation": -0.009065451276575607,
+      "scalar": {
+        "advection": -1.7159022675977564e-05,
+        "viscous": -0.009065451276575605,
+        "total": -0.00908261029925157
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009082610299251578,
+      "scaled_errors": {
+        "circulation": 2.985155040037491e-17,
+        "circulation_advection": 1.2746677860383133e-18,
+        "circulation_viscous": 1.1561424221853011e-15,
+        "dissipation": 0.0,
+        "scalar_advection": 5.471757201867467e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 8.604237369029923e-18
+      },
+      "relative_z_bias": -0.00048071903553836837,
+      "rate_per_s": {
+        "advection": -0.0005982388811640148,
+        "viscous": -0.31606144075675063,
+        "total": -0.31665967963791464
+      },
+      "relative_errors": {
+        "advection": -0.0018909866635573635,
+        "viscous": 0.0009543208344512183,
+        "total": -0.0009366658291060781,
+        "fractional": -0.0014180665562317158
+      },
+      "order": {
+        "z": 1.9986637647015173,
+        "advection": 1.9927293252843903,
+        "viscous": 1.9974651513026003,
+        "total": 1.9878881931698669,
+        "fractional": 1.9936323769146875
+      }
+    },
+    {
+      "z": 0.02868256012144367,
+      "circulation": -4.4408920985006264e-20,
+      "circulation_advection": -1.3322676313147238e-19,
+      "circulation_viscous": -4.0751579354943464e-20,
+      "advection": 4.497592244971039e-06,
+      "viscous": -0.009065451276575607,
+      "dissipation": -0.009065451276575607,
+      "scalar": {
+        "advection": 4.497592244975587e-06,
+        "viscous": -0.009065451276575605,
+        "total": -0.00906095368433064
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009060953684330636,
+      "scaled_errors": {
+        "circulation": 2.985155040037491e-17,
+        "circulation_advection": 2.5493355754531208e-18,
+        "circulation_viscous": 1.1561424221853011e-15,
+        "dissipation": 0.0,
+        "scalar_advection": 4.512183073407294e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 5.162542421417954e-18
+      },
+      "relative_z_bias": -0.00048071903553836837,
+      "rate_per_s": {
+        "advection": 0.0001568058160055436,
+        "viscous": -0.31606144075675063,
+        "total": -0.31590463494074505
+      },
+      "relative_errors": {
+        "advection": 0.0004956510119465449,
+        "viscous": 0.0009543208344512183,
+        "total": 0.001449971846397754,
+        "fractional": 0.0009697189732290632
+      },
+      "order": {
+        "z": 1.9986637647015173,
+        "advection": 1.9685598524846573,
+        "viscous": 1.9974651513026003,
+        "total": 1.9876493204509476,
+        "fractional": 1.9842356697895869
+      }
+    },
+    {
+      "z": 0.02868256012144367,
+      "circulation": -1.332267629550188e-19,
+      "circulation_advection": -1.332267629550188e-19,
+      "circulation_viscous": 1.4759571876314367e-20,
+      "advection": 1.7159022675970625e-05,
+      "viscous": -0.009065451276575607,
+      "dissipation": -0.009065451276575607,
+      "scalar": {
+        "advection": 1.7159022675981087e-05,
+        "viscous": -0.009065451276575605,
+        "total": -0.009048292253899623
+      },
+      "h_m": 0.00015625,
+      "angle_deg": -22.5,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009048292253899635,
+      "scaled_errors": {
+        "circulation": 8.955465120112474e-17,
+        "circulation_advection": 2.5493355720766266e-18,
+        "circulation_viscous": 4.1873633978385023e-16,
+        "dissipation": 0.0,
+        "scalar_advection": 1.0378861326392344e-17,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.2045932316641892e-17,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 1.4116326933564718e-18
+      },
+      "relative_z_bias": -0.00048071903553836837,
+      "rate_per_s": {
+        "advection": 0.0005982388811639651,
+        "viscous": -0.31606144075675063,
+        "total": -0.31546320187558663
+      },
+      "relative_errors": {
+        "advection": 0.0018909866635572065,
+        "viscous": 0.0009543208344512183,
+        "total": 0.002845307498008515,
+        "fractional": 0.002365725711852733
+      },
+      "order": {
+        "z": 1.9986637647015173,
+        "advection": 1.9927293252845417,
+        "viscous": 1.9974651513026003,
+        "total": 1.9943194624289777,
+        "fractional": 1.995515190284851
+      }
+    },
+    {
+      "z": 0.02868256012144367,
+      "circulation": -1.332267629550188e-19,
+      "circulation_advection": 6.661338149515474e-19,
+      "circulation_viscous": 1.4759571876314367e-20,
+      "advection": -4.497592244968018e-06,
+      "viscous": -0.009065451276575607,
+      "dissipation": -0.009065451276575607,
+      "scalar": {
+        "advection": -4.4975922449683875e-06,
+        "viscous": -0.009065451276575605,
+        "total": -0.00906994886882057
+      },
+      "h_m": 0.00015625,
+      "angle_deg": -22.5,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009069948868820574,
+      "scaled_errors": {
+        "circulation": 8.955465120112474e-17,
+        "circulation_advection": 1.2746677863759623e-17,
+        "circulation_viscous": 4.1873633978385023e-16,
+        "dissipation": 0.0,
+        "scalar_advection": 3.663522942282272e-19,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 3.4416949476119692e-18,
+        "reflection_z": 0.0,
+        "reflection_viscous": 0.0,
+        "reflection_advection": 2.996358443160225e-18
+      },
+      "relative_z_bias": -0.00048071903553836837,
+      "rate_per_s": {
+        "advection": -0.0001568058160054383,
+        "viscous": -0.31606144075675063,
+        "total": -0.31621824657275605
+      },
+      "relative_errors": {
+        "advection": -0.000495651011946212,
+        "viscous": 0.0009543208344512183,
+        "total": 0.00045866982250506507,
+        "fractional": -2.2059817607519336e-05
+      },
+      "order": {
+        "z": 1.9986637647015173,
+        "advection": 1.9685598524857284,
+        "viscous": 1.9974651513026003,
+        "total": 2.0280633770602625,
+        "fractional": 1.1941773528618185
+      }
+    },
+    {
+      "z": 0.028683951271859243,
+      "circulation": 5.048045315092509e-20,
+      "circulation_advection": -5.6183787506210755e-19,
+      "circulation_viscous": 2.2551405187698495e-21,
+      "advection": -5.000706685152217e-19,
+      "viscous": -0.009066580481643853,
+      "dissipation": -0.009066580481643854,
+      "scalar": {
+        "advection": -7.843523675098392e-18,
+        "viscous": -0.009066580481643851,
+        "total": -0.00906658048164383
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 45.0,
+      "method": "R301",
+      "weight": "0",
+      "total": -0.009066580481643853,
+      "scaled_errors": {
+        "circulation": 3.3932817056676166e-17,
+        "circulation_advection": 1.075094259491514e-17,
+        "circulation_viscous": 6.397944970499678e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 7.28471294151124e-18,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 2.2371017159477802e-17,
+        "symmetry": 4.9607061791466445e-19
+      },
+      "relative_z_bias": -0.0004322407387197247,
+      "rate_per_s": {
+        "advection": -1.7433813904356424e-17,
+        "viscous": -0.3160854791487091,
+        "total": -0.3160854791487091
+      },
+      "relative_errors": {
+        "advection": -5.510960518297294e-17,
+        "viscous": 0.0008298783318216891,
+        "total": 0.0008298783318216891,
+        "fractional": 0.0003978095425925821
+      },
+      "order": {
+        "z": 1.9988678223047964,
+        "viscous": 1.9979160283007364,
+        "total": 1.9979160283005701,
+        "fractional": 1.998751533292503
+      }
+    },
+    {
+      "z": 0.028683951271859243,
+      "circulation": 5.048045315092509e-20,
+      "circulation_advection": 1.2424221036810954e-19,
+      "circulation_viscous": 2.2551405187698495e-21,
+      "advection": -1.9063681643714574e-18,
+      "viscous": -0.009066580481643853,
+      "dissipation": -0.009066580481643854,
+      "scalar": {
+        "advection": -1.798930288166847e-18,
+        "viscous": -0.009066580481643851,
+        "total": -0.009066580481643856
+      },
+      "h_m": 0.00015625,
+      "angle_deg": 45.0,
+      "method": "R302",
+      "weight": "-1/6",
+      "total": -0.009066580481643854,
+      "scaled_errors": {
+        "circulation": 3.3932817056676166e-17,
+        "circulation_advection": 2.3774133621469737e-18,
+        "circulation_viscous": 6.397944970499678e-17,
+        "dissipation": 1.911728319250668e-16,
+        "scalar_advection": 1.0657848378611305e-19,
+        "scalar_viscous": 1.911728319250668e-16,
+        "scalar_total": 1.7208474738059846e-18,
+        "symmetry": 1.8911191813758764e-18
+      },
+      "relative_z_bias": -0.0004322407387197247,
+      "rate_per_s": {
+        "advection": -6.646114220120449e-17,
+        "viscous": -0.3160854791487091,
+        "total": -0.31608547914870916
+      },
+      "relative_errors": {
+        "advection": -2.1008870043075115e-16,
+        "viscous": 0.0008298783318216891,
+        "total": 0.0008298783318214978,
+        "fractional": 0.00039780954259240655
+      },
+      "order": {
+        "z": 1.9988678223047964,
+        "viscous": 1.9979160283007364,
+        "total": 1.9979160283011521,
+        "fractional": 1.9987515332936177
+      }
+    }
+  ],
+  "density_kg_m3": 998.2071504679284,
+  "nu_m2_s": 1.0033950795193939e-06,
+  "pressure_Pa": 101325.0,
+  "temperature_K": 293.15,
+  "continuum": {
+    "z": 0.028696355005545404,
+    "viscous": -0.009074110889651722,
+    "rate_per_s": -0.3162112710097921,
+    "scales": {
+      "z": 0.028696355005545404,
+      "advection": 1.008063470111115,
+      "viscous": 0.009074110889651722,
+      "circulation": 0.0014876587778318048,
+      "circulation_advection": 0.05225940610340895,
+      "circulation_viscous": 3.524788864499601e-05
+    },
+    "quadrature": {
+      "z": 0.028696355005545373,
+      "circulation": -6.152847328855238e-18,
+      "advection": -3.469976347545482e-18,
+      "viscous": -0.009074110889651713,
+      "dissipation": -0.009074110889651711
+    },
+    "scaled_errors": {
+      "z": 1.1102230246251565e-15,
+      "circulation": 4.1359264775910065e-15,
+      "advection": 3.442220108584035e-18,
+      "viscous": 9.992007221626409e-16,
+      "dissipation": 1.1102230246251565e-15
+    }
+  },
+  "stop": "static comparison complete"
+}

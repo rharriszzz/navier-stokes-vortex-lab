@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R305 · R322 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_TORQUE.md) · [Signed rates and replay](docs/physics-first/r305/REPLAY.md) · [Next task](#next-task). On an isolated counterclockwise ellipse, tilting the major axis to +22.5° gave R302 a false torque per depth of −2.39466 × 10⁻⁸ N at the original 0.3125 mm. Tilting it to −22.5° reversed the torque. The fractional rate magnitude was 0.000229971 s⁻¹, 1.824% of the Gaussian diffusion rate scale. This is an instantaneous comparison. Torque decreased at second order. Axis and diagonal orientations and every R301 case gave zero within roundoff. Stopped for review.
+**Scientific R306 · R323 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_ENSTROPHY.md) · [Signed rates and replay](docs/physics-first/r306/REPLAY.md) · [Next task](#next-task). Viscosity reduced the ellipse's enstrophy at an exact instantaneous rate of −0.3162113 s⁻¹ per unit Z. All 24 grid cases also gave decay. At +22.5° and 0.3125 mm the one-interval rule removed another 0.753% of the exact loss through advection and the two-interval rule added 0.194% back. Both signs reversed at −22.5°. The measured viscous loss alone was 0.381% too small at both tilts. Combined errors were roughly second order. Stopped for review. Local intensification, the R303 circular sign errors, R302 torque defect, stability and thermal energy transport remain open.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R323 start 5568a87 published from 427a13d. Added the enstrophy budget, driver, plotter, eight tests, report and r306 evidence. Updated both READMEs, status, direction and coordination records. All 115 targeted tests passed. Replayed R301, R302 and R304–R306 measurements and all three figures byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the integrated result is saved and the next comparison needs a separate local circulation reference.
+
+### Previous smooth torque measurement
+
+**Scientific R305 · R322 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_TORQUE.md) · [Signed rates and replay](docs/physics-first/r305/REPLAY.md) · [Next task](#next-task). On an isolated counterclockwise ellipse, tilting the major axis to +22.5° gave R302 a false torque per depth of −2.39466 × 10⁻⁸ N at the original 0.3125 mm. Tilting it to −22.5° reversed the torque. The fractional rate magnitude was 0.000229971 s⁻¹, 1.824% of the Gaussian diffusion rate scale. This is an instantaneous comparison. Torque decreased at second order. Axis and diagonal orientations and every R301 case gave zero within roundoff. Stopped for review.
 
 PC/WSL2 daisy retains ownership. R322 start 50a9f60 published from 9524872. Extended the R304 budget to floating arrays. Added the ellipse sampler, driver, plotter, seven tests, report and r305 evidence. Updated both READMEs, status, direction and coordination records. All 107 targeted tests passed. The R301, R302, R304 and R305 measurements and both torque figures replayed byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the torque result is saved and the next check needs a separate vorticity budget.
 
@@ -1880,13 +1886,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R322 completed for scientific R305 |
+| Field | R323 completed for scientific R306 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R322 start 50a9f60 from 9524872. Completion prepared for scoped publication. |
-| Runtime | [R305 replay](docs/physics-first/r305/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
-| Next decision | [How much does the grid change the integral of squared vorticity compared with viscous diffusion](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R323 start 5568a87 from 427a13d. Completion prepared for scoped publication. |
+| Runtime | [R306 replay](docs/physics-first/r306/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
+| Next decision | [Does the grid predict false strengthening in a small patch moving with the water](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -2071,6 +2077,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would a small patch of water in the tilted vortex appear to spin up when it should weaken?** The [R306 integral](docs/physics-first/ELLIPTIC_ENSTROPHY.md) falls in every case, but opposite local errors can cancel. Measure the instantaneous change of circulation following the water in the positive core of the same ellipse. A stationary loop can see a real change simply because the water moves through it.
+
+1. Read the [R306 controls and replay](docs/physics-first/r306/REPLAY.md), [R305 sampler](physics_first/elliptic_torque.py), [R303 loop bias](docs/physics-first/CIRCULAR_TRANSFER.md#how-much-circulation-do-the-samples-represent) and [R306 budget](physics_first/elliptic_enstrophy.py). For a square initially coinciding with a corner curl cell, derive the exact fixed-area advective and viscous circulation rates. Show how the outward flux of ω **u** converts the fixed-area derivative into that for a material patch at this instant. Independently integrate the vorticity and both rates over each square and by boundary integrals. Fix quadrature, sign resolution and roundoff checks before measuring.
+2. Keep all R306 prerequisites, rules, angles, spacings and water properties. At each spacing select squares wholly inside q < 1 whose exact area-mean ω is at least 10% of its central value, using the same cells for both rules. Preserve the measured initial loop and its bias separately. Compare h² times the unfiltered curls of transport and stress acceleration with the exact integrated terms. Add the **exact** outward advective flux to each numerical fixed-area rate as a diagnostic. This isolates the transport error against a known material reference without introducing a second approximation for the moving boundary. Normalize by true initial circulation. Check reflection of the separate contributions at opposite tilts and retain the original margin and density-rate checks.
+3. Report false growth and decay counts, fractions, worst locations, signed contributions, and convergence of the errors across the core. Separate unresolved near-zero signs. Explain whether any reversal remains where physical diffusion is strong. Distinguish this diagnostic from following a numerical trajectory. Stop on a failed control or after this static comparison for review. No fitted repair, wall, compressible release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the moving-area balance and interpretation. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed check or scientific decision.
+
+### Historical R305 enstrophy proposal completed by scientific R306
 
 **Can the grid imitate viscous spreading or intensification in the tilted vortex?** Measure the instantaneous change of enstrophy, Z = ½ ∫ ω² dA, on the [R305 ellipse](docs/physics-first/ELLIPTIC_TORQUE.md). With no boundary flux and zero divergence at this instant, 2D advection can rearrange vorticity but should leave this integral unchanged. Compare the grid error to the physical viscous loss of this same field. Enstrophy alone cannot establish a shrinking core.
 
