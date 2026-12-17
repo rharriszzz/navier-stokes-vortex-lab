@@ -1,0 +1,4 @@
+{'shear': True, 'R297': True, 'work': True, 'linear': True, 'pressure_loop': True, 'pressure_acceleration': True, 'rigid': True}
+128 x 128 periodic inverse, median of 11 calls: 0.2186 ms
+256 x 256 periodic inverse, median of 11 calls: 0.7448 ms
+512 x 512 periodic inverse, median of 11 calls: 3.3376 ms

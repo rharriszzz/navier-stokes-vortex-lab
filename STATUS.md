@@ -1,5 +1,9 @@
 # Project status
 
+**R298 · 17 December 2026.** The corrected force cancels exactly for parallel layers aligned with the grid. Tilt the layers and the false acceleration at 512² is 5.14 times R297’s, even though its curl is 266 times smaller. The leading error acts like a pressure gradient. Stopped after the static comparison. [Report and figure](docs/physics-first/DISK_KINETIC.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Literature review · 17 December 2026.** The proposed filter gives a false sideways force in parallel flow even when circulation and work close. The next test pairs the rotational force with a consistent kinetic-energy calculation. [Review and example](docs/physics-first/CIRCULATION_REVIEW.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **R297 · 17 December 2026.** The Cartesian pressure loop closed exactly on the alternating wave. Radial acceleration RMS was 0.000261 m/s². Wrong signs of vorticity change fell from 820 to 476 of 3,560 cells. A formula for the advection error predicted every remaining reversal. Stopped at the smooth interior comparison before the wall, water release or any time step. [Report and figure](docs/physics-first/DISK_CIRCULATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **R296 · 17 December 2026.** Constraining the spokes reduced smooth radial acceleration RMS from 0.005518 to 0.000405 m/s². Pressure produced spurious circulation around square cells, and the smooth calculation predicted the wrong sign of vorticity change in 820 of 3,560 strong cells. Advection dominated the rate error. Stopped at the failed control before the archived water release or any time step. [Report and map](docs/physics-first/DISK_SPOKES.md) · [Next task](SESSION_HANDOFF.md#next-task)

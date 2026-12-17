@@ -1,5 +1,17 @@
 # Current session handoff
 
+**R298 · Requests R302–R303 · 17 December 2026.** [Results and derivation](docs/physics-first/DISK_KINETIC.md) · [Replay](docs/physics-first/r298/REPLAY.md) · [Next task](#next-task). The force and kinetic energy pair passed the exact axial shear, pressure, work and rigid controls. At 512² the tilted shear still has 5.14 times the false acceleration of R297 and 1/266 of its curl. A gradient predicts the signed vector to 0.222% relative RMS. The summed energy converges at fourth order on the axis and second order off it. Local K can be negative.
+
+PC/WSL2 daisy retains ownership. The R299 notes, R301 review and R298 experiment are local. Added the operator, static driver, plotter, ten tests, report, measurements, figure and replay. Updated both READMEs, direction, status and coordination logs. All 60 targeted tests passed. Reproduced JSON and figure byte for byte. No new vortex matrix, wall, water release, physical time advance, 3D, FEM, full historical suite, commit or push. Continue in this chat for the compatibility review because the derivation and unpublished evidence are here.
+
+### Previous literature review
+
+**Literature review after R297 · request R301 · 17 December 2026.** [Review and exact example](docs/physics-first/CIRCULATION_REVIEW.md) · [Revised next task](#next-task). The proposed filtered rotation with the original kinetic potential creates a false sideways force in parallel flow. The published R297 operator passes this shear check. Keep the failed proposal as a control. Test force cancellation together with the energy definition before another vortex comparison.
+
+PC/WSL2 daisy retains ownership. Reviewed ai-works at 2cf1545 and the underlying papers. Added the review and updated both READMEs, status, direction, request log and handoff. Verified the identities with rational arithmetic. The proposed two-dimensional correction remains untested. No solver change, simulation, regression run, commit or push in this review. R299 metadata and R301 review changes remain local. Use `/new` on this checkout before the next experiment because the evidence and independent stopping criteria are recorded. Discuss the papers here if desired.
+
+### Published R297 result
+
 **R297 · 17 December 2026.** The Cartesian pressure loop closed exactly on the alternating wave. Radial acceleration RMS was 0.000261 m/s². Wrong signs of vorticity change fell from 820 to 476 of 3,560 cells. A formula for the advection error predicted every remaining reversal. Stopped at the smooth interior comparison before the wall, water release or any time step. [Report and figure](docs/physics-first/DISK_CIRCULATION.md) · [Next task](#next-task)
 
 Scientific R297 is request R300. PC/WSL2 daisy retains ownership. Added the Cartesian operators, static driver, eight tests, plot, report and evidence. Updated both READMEs, status, direction, handoff, request and work logs. All 50 targeted tests passed. Replayed the measurements, fields and plot byte for byte. The largest instantaneous error was 0.021065 s⁻¹. The 0.02 s⁻¹ time comparison remains open. No wall, R292 water release, time steps, 3D, FEM or full historical suite. Use `/new` before the next task because the sign prediction, measurements and stop are saved. [Replay and costs](docs/physics-first/r297/REPLAY.md)
@@ -1810,13 +1822,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R297 value |
+| Field | After scientific R298 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. R299 notes remain local. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R297 began at synchronized 0774d29. Static checks passed, 476 sign errors remain. |
-| Runtime | Water Python 3.12.16, CoolProp 7.2.0, NumPy 2.5.5, cached SciPy 1.17.1. R297 measured 0.91 s and 168836 KiB. [Replay](docs/physics-first/r297/REPLAY.md) |
-| Next decision | Review the grid error and test advection with dual-face averages on the smooth Cartesian interior. [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. R299 metadata, R301 review and R302–R305 work and notes remain local. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. Local and live tips matched 033c476 at start. No publication requested. |
+| Runtime | Water Python 3.12.16, NumPy 2.5.5, cached SciPy 1.17.1. R298 measured 1.12 s and 187,572 KiB. [Replay](docs/physics-first/r298/REPLAY.md) |
+| Next decision | Can the same local potential balance general tilted shear and retain the prescribed kinetic sum? [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -1997,6 +2009,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Review compatibility for general tilted shear.** Read [R298 and the proposed calculation](docs/physics-first/DISK_KINETIC.md#one-next-experiment) and the [R301 construction](docs/physics-first/CIRCULATION_REVIEW.md#revised-next-experiment). Hold M, the filtered rotation and exact face averages fixed. For parallel layers with a general periodic speed profile, derive the order-h² force potential required for cancellation at constant pressure. Compare its allowed spatial constant with the kinetic sum of M. Distinguish a local, translation-invariant quadratic expression from a global adjustment.
+
+Check the single sine and the mixture sin ξ + ⅓ sin 2ξ independently. Preserve R298 as measured, including the axial tests and the oblique error. Stop for review with an explicit incompatibility under stated assumptions or a construction that passes the two checks and the sum identity. No tuning on the vortex, wall extension, archived release or time step. The 476 R297 false signs and conservative compressible water formulation remain open.
+
+Continue in this chat on daisy with GPT-6.3 Astra/high for the analysis because the local derivation and comparison are still relevant. Reconcile unpublished work within the user’s authorization before a machine transfer or publication. Recommend GPT-6.2 Sol/medium only for routine replay or packaging. State the next recommendation after the result.
+
+### Historical R301 proposal tested in scientific R298
+
+**Test the compatibility of the filtered rotational force and kinetic energy on a Cartesian grid.** Read the [literature review and derivation](docs/physics-first/CIRCULATION_REVIEW.md) and [specific test](docs/physics-first/CIRCULATION_REVIEW.md#revised-next-experiment). Retain R295–R297 and use the old proposal as a negative control. Reproduce the exact zero and −1/3 shear results with identical input arrays. Derive and independently test the proposed local K and mass M, including pressure circulation, both work identities, rigid balance and energy accuracy for axial and oblique waves. Use matched physical data and compare the force before projection. Keep R297 thresholds. A failure of the negative control to reproduce the known defect is a test error.
+
+Stop at a failed prerequisite for the candidate or after this static compatibility comparison for review. Defer the vortex matrix, wall, archived release and time steps. The [later comparison](docs/physics-first/CIRCULATION_REVIEW.md#what-a-later-vortex-comparison-would-need) separates the effects of input averaging and discretization. It still requires a separate time-integrator test. Conservative momentum, mass and total energy in compressible water remain open.
+
+Use `/new` on daisy with GPT-6.3 Astra/high for this method review and independent test. The R301 notes are local. Reconcile local work within the user's authorization before any handoff or publication. Recommend GPT-6.2 Sol/medium only when the remaining work is routine replay or packaging. State the next recommendation after the result.
+
+### Historical R297 proposal revised by the R301 literature review
 
 **Review R297 and test the filtered rotational term with dual-face velocity averages in the smooth Cartesian interior only.** The zero-work centered coupling fixed the pressure loop but produced an advection error proportional at leading order to sin(4θ). That term plus the viscous reference predicts the signs in all 3,560 cells. Retain R295–R297 unchanged. Derive the [proposed filters and skew return](docs/physics-first/DISK_CIRCULATION.md#one-next-experiment) first. Verify the transverse face averages, discrete circulation denominator, centered product divergence and power identity independently. [Static data and replay](docs/physics-first/r297/REPLAY.md)
 
