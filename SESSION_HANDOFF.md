@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R303 · R319–R320 · 17 December 2026.** [Result and figure](docs/physics-first/CIRCULAR_TRANSFER.md) · [Fields and replay](docs/physics-first/r303/REPLAY.md) · [Next task](#next-task). On the same 3,560 cells, R302 with face averages corrected 400 of 476 wrong signs and introduced none. The remaining 76 are near the viscous transition at 8.92 mm. Midpoints left 72 but gave a nonzero mass residual. Radial RMS with face means was 0.000148 m/s². Tripling resolution cut the false advective curl by 9.17 at matched locations. The leading error is second order. Stopped for review.
+**Scientific R304 · R321 · 17 December 2026.** [Result and figure](docs/physics-first/ISOLATED_TORQUE.md) · [Exact budgets and replay](docs/physics-first/r304/REPLAY.md) · [Next task](#next-task). The R302 transfers can change the angular momentum of an isolated flow. A compact divergence-free pair gave dimensionless torque −1/12 and its reflection +1/12. The general input gave −1/24. The conservative rates, independent cut totals and corner formula agreed exactly. Zero weight cancels pointwise at uniform density. All examples balanced linear momentum and kinetic work. Stopped at the counterexample for review.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R321 start 09fcee7 published from 99d4675. Added the torque budget, driver, plotter, seven tests, report and r304 evidence. Updated both READMEs, status, direction and coordination records. All 100 targeted tests passed. The R301, R302 and R304 measurements and R304 figure replayed byte for byte. No repair, curved wall, release, time step, 3D, FEM, full historical suite or merge. Magnitude on resolved flows, stability and thermal energy transport remain open. Use `/new` after delivery because the exact decision is saved and the next task needs a separate physical scaling argument.
+
+### Previous circular-vortex comparison
+
+**Scientific R303 · R319–R320 · 17 December 2026.** [Result and figure](docs/physics-first/CIRCULAR_TRANSFER.md) · [Fields and replay](docs/physics-first/r303/REPLAY.md) · [Next task](#next-task). On the same 3,560 cells, R302 with face averages corrected 400 of 476 wrong signs and introduced none. The remaining 76 are near the viscous transition at 8.92 mm. Midpoints left 72 but gave a nonzero mass residual. Radial RMS with face means was 0.000148 m/s². Tripling resolution cut the false advective curl by 9.17 at matched locations. The leading error is second order. Stopped for review.
 
 PC/WSL2 daisy retains ownership. R319 start 166097c published from c1702db. Added the circular transfer diagnostic, comparison driver, plotter, seven tests, report and r303 evidence. Updated both READMEs, status, direction, AGENTS.md, session protocol and coordination records. All 93 targeted tests passed. Reproduced R297 measurements and fields, R301–R302 measurements, and R303 measurements, fields and figure byte for byte. No wall, compressible release, time integration, 3D, FEM, full historical suite or main merge. Stability, torque and thermal energy transport remain open. Use `/new` after delivery because the circular comparison is saved and angular momentum needs a separate derivation.
 
@@ -1868,13 +1874,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R319–R320 completed for scientific R303 |
+| Field | R321 completed for scientific R304 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R319 start 166097c from c1702db. Completion prepared for scoped publication. |
-| Runtime | [R303 replay](docs/physics-first/r303/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
-| Next decision | Can [R302 change angular momentum without applied torque](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R321 start 09fcee7 from 99d4675. Completion prepared for scoped publication. |
+| Runtime | [R304 replay](docs/physics-first/r304/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
+| Next decision | [How large is the false torque on a smooth tilted water vortex](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1892,7 +1898,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[Scientific R302](docs/physics-first/TWO_INTERVAL.md) passed the static shear and work comparison. The [circular-vortex check](#next-task), angular momentum balance and stability of a compressible step remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [size of this interior error on a resolved vortex](#next-task), the 76 remaining sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2059,6 +2065,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Measure how quickly the grid alone would change the angular momentum of a smooth tilted water vortex.** The [R304 counterexample](docs/physics-first/ISOLATED_TORQUE.md) proves an exact defect on a few cells. Quantify its physical scale with an isolated, resolved ellipse. This is one instantaneous transport comparison. A prescribed ellipse need not be a steady flow.
+
+1. Read the [corner identity](docs/physics-first/ISOLATED_TORQUE.md#when-the-two-contributions-cancel), [checks](docs/physics-first/r304/REPLAY.md), [R303 face sampling](physics_first/circular_transfer.py) and [original h](physics_first/disk_circulation_check.py). Use the same uniform water density, constant pressure and zero applied stress. On a centered ±35 mm square use ψ = −C max(1−q,0)⁸, q = (X/24 mm)² + (Y/16 mm)² with X along the major axis and Y perpendicular. Choose C analytically to match the R303 central vorticity. Before measuring, derive the leading signed torque as a function of angle and h from R304. Independently integrate the continuum angular momentum. State the scales and roundoff checks before comparison.
+2. Use stream-function endpoint differences for exact normal face means. Hold the physical profile fixed at 0°, +22.5°, −22.5° and 45° to the grid. Compare λ = 0 and −1/6 at h = 0.625, 0.3125 and 0.15625 mm. Retain R304 and its earlier gates. Verify the zero margins, divergence, mass, linear momentum, dual continuity, kinetic work and torque agreement by moments of rates, cut sums and corner differences. Check reflection and symmetry zeros. Preserve the sign relative to positive counterclockwise angular momentum.
+3. Report torque per depth in N, angular momentum per depth and their ratio in s⁻¹, including convergence against the independent leading coefficient at the tilted angles. Compare the rate scale with ν divided by the squared R303 Gaussian width. Use this only as a reference for diffusion. Stop on a failed control or after this static comparison for review. No fitted repair, wall, compressible release, time advance, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the signed asymptotics and physical interpretation. Use GPT-6.2 Sol/medium if only routine replay and packaging remain. Return to high reasoning for a failed check or scientific decision.
+
+### Historical R303 torque proposal completed by scientific R304
 
 **Check whether R302 can change the angular momentum of an isolated flow without an applied torque.** [R303](docs/physics-first/CIRCULAR_TRANSFER.md) improved local rates on a symmetric vortex. A rotating-water calculation also needs the correct integral torque. Use a bounded static interior check before designing a curved wall.
 

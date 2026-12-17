@@ -1,5 +1,7 @@
 # Project status
 
+**Scientific R304 · 17 December 2026.** R302 changes angular momentum without applied torque. Two unequal loops with zero divergence gave an exact dimensionless torque of −1/12. Reflection gave +1/12. Linear momentum and kinetic energy balanced exactly. The one-interval rule gave zero torque. Stopped at the counterexample. [Derivation and figure](docs/physics-first/ISOLATED_TORQUE.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R303 · 17 December 2026.** On the circular vortex, R302 with face averages corrected 400 of the original 476 wrong signs of vorticity change and introduced none. All 76 remaining errors lie near the transition from viscous decay to growth. Radial acceleration RMS was 0.000148 m/s². The curl error decreased at second order. Stopped at the static comparison. [Derivation and figure](docs/physics-first/CIRCULAR_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R302 · 17 December 2026.** Moving a signed share of momentum across two intervals reduced false acceleration 187-fold and false vorticity change 170-fold on the 512² mixed shear relative to R301. Net kinetic power balanced to roundoff on all 72 inputs. Stopped before the circular vortex. [Derivation and figure](docs/physics-first/TWO_INTERVAL.md) · [Next task](SESSION_HANDOFF.md#next-task)

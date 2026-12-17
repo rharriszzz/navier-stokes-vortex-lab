@@ -1,0 +1,725 @@
+{
+  "shape_yx": [
+    13,
+    15
+  ],
+  "h": "1",
+  "rho": "1",
+  "prerequisites": {
+    "R301": {
+      "gates": {
+        "R297": true,
+        "axial": true,
+        "R294": true,
+        "periodic": true,
+        "linear": true,
+        "pressure": true,
+        "rigid": true
+      },
+      "stop": "static comparison complete"
+    },
+    "R302": {
+      "gates": {
+        "R297": true,
+        "axial": true,
+        "R294": true,
+        "periodic": true,
+        "linear": true,
+        "pressure": true,
+        "rigid": true
+      },
+      "stop": "static comparison complete"
+    }
+  },
+  "cases": {
+    "stream": {
+      "original": {
+        "u": [
+          [
+            5,
+            5,
+            "-1"
+          ],
+          [
+            5,
+            6,
+            "1"
+          ],
+          [
+            7,
+            6,
+            "-2"
+          ],
+          [
+            7,
+            7,
+            "2"
+          ]
+        ],
+        "v": [
+          [
+            5,
+            5,
+            "1"
+          ],
+          [
+            6,
+            5,
+            "-1"
+          ],
+          [
+            7,
+            6,
+            "2"
+          ],
+          [
+            8,
+            6,
+            "-2"
+          ]
+        ],
+        "R301": {
+          "mass_rate": "0",
+          "divergence": "0",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "0",
+            "density": "0",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            },
+            "yx": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            }
+          },
+          "torque_by_corner": [],
+          "torque_rates": "0",
+          "torque_shifted": "0",
+          "torque_cuts": "0",
+          "prediction": {
+            "common": "0",
+            "xx": "1",
+            "yy": "0",
+            "torque": "0"
+          },
+          "weight": "0",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true
+          }
+        },
+        "R302": {
+          "mass_rate": "0",
+          "divergence": "0",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "0",
+            "density": "0",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            },
+            "yx": {
+              "short": "1/12",
+              "long_once": "-1/12",
+              "total": "-1/12"
+            }
+          },
+          "torque_by_corner": [
+            [
+              7,
+              5,
+              "-1/24"
+            ],
+            [
+              5,
+              6,
+              "-1/24"
+            ]
+          ],
+          "torque_rates": "-1/12",
+          "torque_shifted": "-1/12",
+          "torque_cuts": "-1/12",
+          "prediction": {
+            "common": "0",
+            "xx": "1",
+            "yy": "0",
+            "torque": "-1/12"
+          },
+          "weight": "-1/6",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true
+          }
+        }
+      },
+      "reflected": {
+        "u": [
+          [
+            8,
+            5,
+            "1"
+          ],
+          [
+            6,
+            6,
+            "2"
+          ],
+          [
+            8,
+            6,
+            "-1"
+          ],
+          [
+            6,
+            7,
+            "-2"
+          ]
+        ],
+        "v": [
+          [
+            8,
+            5,
+            "-1"
+          ],
+          [
+            9,
+            5,
+            "1"
+          ],
+          [
+            6,
+            6,
+            "-2"
+          ],
+          [
+            7,
+            6,
+            "2"
+          ]
+        ],
+        "R301": {
+          "mass_rate": "0",
+          "divergence": "0",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "0",
+            "density": "0",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            },
+            "yx": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            }
+          },
+          "torque_by_corner": [],
+          "torque_rates": "0",
+          "torque_shifted": "0",
+          "torque_cuts": "0",
+          "prediction": {
+            "common": "0",
+            "xx": "-1",
+            "yy": "0",
+            "torque": "0"
+          },
+          "weight": "0",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true,
+            "reflection": true
+          }
+        },
+        "R302": {
+          "mass_rate": "0",
+          "divergence": "0",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "0",
+            "density": "0",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "0",
+              "long_once": "0",
+              "total": "0"
+            },
+            "yx": {
+              "short": "-1/12",
+              "long_once": "1/12",
+              "total": "1/12"
+            }
+          },
+          "torque_by_corner": [
+            [
+              6,
+              5,
+              "1/24"
+            ],
+            [
+              8,
+              6,
+              "1/24"
+            ]
+          ],
+          "torque_rates": "1/12",
+          "torque_shifted": "1/12",
+          "torque_cuts": "1/12",
+          "prediction": {
+            "common": "0",
+            "xx": "-1",
+            "yy": "0",
+            "torque": "1/12"
+          },
+          "weight": "-1/6",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true,
+            "reflection": true
+          }
+        }
+      }
+    },
+    "general": {
+      "original": {
+        "u": [
+          [
+            5,
+            5,
+            "1"
+          ]
+        ],
+        "v": [
+          [
+            5,
+            5,
+            "1"
+          ],
+          [
+            7,
+            5,
+            "2"
+          ]
+        ],
+        "R301": {
+          "mass_rate": "0",
+          "divergence": "2",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "-1/2",
+            "density": "1/2",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "1/4",
+              "long_once": "0",
+              "total": "1/4"
+            },
+            "yx": {
+              "short": "1/4",
+              "long_once": "0",
+              "total": "1/4"
+            }
+          },
+          "torque_by_corner": [],
+          "torque_rates": "0",
+          "torque_shifted": "0",
+          "torque_cuts": "0",
+          "prediction": {
+            "common": "1/4",
+            "xx": "1/4",
+            "yy": "-1/4",
+            "torque": "0"
+          },
+          "weight": "0",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true
+          }
+        },
+        "R302": {
+          "mass_rate": "0",
+          "divergence": "2",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "-1/2",
+            "density": "1/2",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "5/16",
+              "long_once": "-1/48",
+              "total": "13/48"
+            },
+            "yx": {
+              "short": "17/48",
+              "long_once": "-1/16",
+              "total": "11/48"
+            }
+          },
+          "torque_by_corner": [
+            [
+              5,
+              4,
+              "-1/48"
+            ],
+            [
+              4,
+              5,
+              "1/48"
+            ],
+            [
+              5,
+              5,
+              "-1/24"
+            ],
+            [
+              6,
+              5,
+              "-1/48"
+            ],
+            [
+              5,
+              6,
+              "1/48"
+            ]
+          ],
+          "torque_rates": "-1/24",
+          "torque_shifted": "-1/24",
+          "torque_cuts": "-1/24",
+          "prediction": {
+            "common": "1/4",
+            "xx": "1/4",
+            "yy": "-1/4",
+            "torque": "-1/24"
+          },
+          "weight": "-1/6",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true
+          }
+        }
+      },
+      "reflected": {
+        "u": [
+          [
+            8,
+            5,
+            "-1"
+          ]
+        ],
+        "v": [
+          [
+            7,
+            5,
+            "2"
+          ],
+          [
+            9,
+            5,
+            "1"
+          ]
+        ],
+        "R301": {
+          "mass_rate": "0",
+          "divergence": "2",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "-1/2",
+            "density": "1/2",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "-1/4",
+              "long_once": "0",
+              "total": "-1/4"
+            },
+            "yx": {
+              "short": "-1/4",
+              "long_once": "0",
+              "total": "-1/4"
+            }
+          },
+          "torque_by_corner": [],
+          "torque_rates": "0",
+          "torque_shifted": "0",
+          "torque_cuts": "0",
+          "prediction": {
+            "common": "-1/4",
+            "xx": "-1/4",
+            "yy": "1/4",
+            "torque": "0"
+          },
+          "weight": "0",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true,
+            "reflection": true
+          }
+        },
+        "R302": {
+          "mass_rate": "0",
+          "divergence": "2",
+          "momentum_rate": [
+            "0",
+            "0"
+          ],
+          "power": {
+            "momentum": "-1/2",
+            "density": "1/2",
+            "net": "0"
+          },
+          "local_errors": {
+            "mass_00": "0",
+            "mass_01": "0",
+            "continuity_0": "0",
+            "momentum_0": "0",
+            "work_0": "0",
+            "mass_10": "0",
+            "mass_11": "0",
+            "continuity_1": "0",
+            "momentum_1": "0",
+            "work_1": "0"
+          },
+          "cuts": {
+            "xy": {
+              "short": "-5/16",
+              "long_once": "1/48",
+              "total": "-13/48"
+            },
+            "yx": {
+              "short": "-17/48",
+              "long_once": "1/16",
+              "total": "-11/48"
+            }
+          },
+          "torque_by_corner": [
+            [
+              8,
+              4,
+              "1/48"
+            ],
+            [
+              7,
+              5,
+              "1/48"
+            ],
+            [
+              8,
+              5,
+              "1/24"
+            ],
+            [
+              9,
+              5,
+              "-1/48"
+            ],
+            [
+              8,
+              6,
+              "-1/48"
+            ]
+          ],
+          "torque_rates": "1/24",
+          "torque_shifted": "1/24",
+          "torque_cuts": "1/24",
+          "prediction": {
+            "common": "-1/4",
+            "xx": "-1/4",
+            "yy": "1/4",
+            "torque": "1/24"
+          },
+          "weight": "-1/6",
+          "gates": {
+            "divergence": true,
+            "linear": true,
+            "power": true,
+            "local": true,
+            "origin": true,
+            "links": true,
+            "components": true,
+            "moment": true,
+            "baseline": true,
+            "reflection": true
+          }
+        }
+      }
+    }
+  },
+  "stop": "static comparison complete"
+}
