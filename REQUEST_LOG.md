@@ -11431,3 +11431,9 @@ Started on retained PC/WSL2 daisy as rharris. Publish the R307 review, R308 hand
 **R309 outcome · 17 December 2026.** Prepared the R307 literature review, both READMEs, PROJECT_DIRECTION.md, STATUS.md, SESSION_HANDOFF.md and this request log for the authorized commit and push. The [review](docs/physics-first/FORCE_ENERGY_REVIEW.md) matches the R308 checksum. Checked staged references and anchors, whitespace and the seven-file scope. The earlier local status and continuity entries are preserved outside the commit. No solver or test-suite run. Report the delivery commit and remote verification separately.
 
 Use `/new` on daisy for the [static force and work comparison](SESSION_HANDOFF.md#next-task). The derivation, untested prediction, matched control and stopping point are together in this change. Compressible energy closure and the R297 sign errors remain unresolved.
+
+## R311 · 2026-12-17 · Scientific R300 — Static force and work comparison
+
+User request “ok. please continue. thanks!”
+
+Continue the water research comparison just discussed, including scoped start and completion publication. PC/WSL2 daisy retains ownership as rharris. Sole worktree, empty stashes, fetched tip, HEAD and upstream at d06718d on research/water-vortex-limits. Saved the local notes separately, verified a clean fast-forward pull and restored both files byte for byte. Derive the mixed force coefficient first. Retain the R298 controls and R299 profiles, then test the R307 signed energy prediction, matched control and independent derivative. Stop at a failed prerequisite, insensitive probe or the static result for review. No new vortex matrix, wall, release or time advance.

@@ -2189,3 +2189,7 @@ rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-
 ## R306 COMPLETED · 2026-12-17T20:38:04Z · Scientific R299
 
 rharris on PC/WSL2 daisy retains research/water-vortex-limits. R298 evidence b35dbce and R306 start 8018d04 published. A local potential cannot meet the fixed kinetic sum and cancel general tilted shear through order h². The two-sine check reproduced the predicted residual harmonics. Added the derivation, diagnostic driver, five tests, plotter and r299 evidence. Updated both READMEs, direction, status, request and handoff. All 65 targeted tests passed and JSON and plot replayed byte for byte. No new vortex matrix, wall, release, time advance, full historical suite, 3D, FEM or main merge. Use `/new` with GPT-6.3 Astra/high to test separate force and energy formulas because the proof and replay are saved. [Report](docs/physics-first/TILTED_SHEAR.md) · [Next task](SESSION_HANDOFF.md#next-task). Completion prepared for publication. Released: no.
+
+## R311 STARTED · 2026-12-17T21:16:20Z · Scientific R300
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits tracking origin/research/water-vortex-limits. Mac released. Clean fast-forward synchronization at d06718d, earlier local notes preserved. Test the separate force and energy formulas against the original controls and the R307 signed work prediction. Stop at a failed prerequisite or after the static comparison for review.
