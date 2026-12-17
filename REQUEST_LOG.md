@@ -11475,3 +11475,15 @@ Selected the first option, resume R314. Continue in this chat with scoped resump
 **Changes and checks.** Extended flux_work.py and flux_work_check.py with the optional signed transfer, keeping zero weight as the default. Added plot_two_interval.py, test_two_interval.py, TWO_INTERVAL.md and r302 measurements, timing, replay and plot. Updated both READMEs, direction, status, handoff and coordination logs. All 86 targeted tests passed, including exact rational endpoint and cut balances and an independent signed wave prediction. R300–R302 JSON and the R302 plot replayed byte for byte. Checked the tables, local links and whitespace. No new vortex matrix, wall, release, time advance, 3D, FEM, full historical suite or merge. Stability, angular momentum and compressible energy transport remain open.
 
 Initial start 78c31f6, resumption 9ca3ce3 published. Prepared completion for scoped publication on research/water-vortex-limits. PC/WSL2 daisy retains ownership and the earlier local notes. Stop for review. Use `/new` after delivery with GPT-6.3 Astra/high for the [static circular-vortex check](SESSION_HANDOFF.md#next-task) because curved streamlines require a separate derivation. Compare midpoint and face data to isolate whether R302 corrects the original 476 wrong signs.
+
+## R319 · 2026-12-17 · Continue
+
+User request “continue”
+
+Held for direction under the previous rule. R320 selects the newest task and changes the default for future continuations.
+
+## R320 · 2026-12-17 · R302 circular-vortex check and continuation preference
+
+User reply “r302;  I think I always want the newest.  If that ever changes, I will let you know.”
+
+Continue with R302 on the R297 circular vortex (scientific R303). Record a bare continuation as choosing the newest active handoff until the owner directs otherwise. Preserve stop conditions and the same-owner workflow. PC/WSL2 daisy, rharris, sole local worktree, Mac released, empty stashes and clean fast-forward synchronization at c1702db after separately preserving the local coordination notes. Scoped start and completion publication on research/water-vortex-limits. Derive the leading curl, verify prerequisites and compare both weights on midpoint and integrated data. Stop at a failed prerequisite or radial limit, or after the static comparison for review. No wall, water release or time step.
