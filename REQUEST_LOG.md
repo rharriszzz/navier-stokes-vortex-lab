@@ -11507,3 +11507,9 @@ Started as rharris on retained PC/WSL2 daisy. Mac released, sole local worktree,
 **Changes and checks.** Added isolated_torque.py, isolated_torque_check.py, plot_isolated_torque.py, test_isolated_torque.py, ISOLATED_TORQUE.md and r304 measurements, timing, figure and replay. Updated both READMEs, status, direction, handoff and coordination logs. All 100 targeted tests passed. The R301, R302 and R304 measurements and R304 plot reproduced byte for byte. Checked the signed table values as fractions, local links, whitespace and figure. No fitted repair, wall, water release, time step, 3D, FEM, historical full suite or main merge. Stopped for review. The magnitude on resolved flows, stability and compressible energy transport remain open.
 
 PC/WSL2 daisy retains ownership and the earlier local notes. Start 09fcee7 published from synchronized 99d4675. Completion prepared for scoped publication on research/water-vortex-limits. Use `/new` after delivery with GPT-6.3 Astra/high because the exact decision is saved and the [smooth tilted vortex check](SESSION_HANDOFF.md#next-task) needs a physical scaling argument. Prompt **Continue**.
+
+## R322 · 2026-12-17 · Scientific R305 — Torque on a smooth tilted vortex
+
+User request “please continue”
+
+Started as rharris on retained PC/WSL2 daisy, Mac released. Sole local worktree, empty stashes, earlier local notes saved separately. Clean fast-forward synchronization at 9524872 on research/water-vortex-limits. Continue the latest water investigation with scoped start and completion publication. Derive the signed torque and continuum angular momentum before comparing both transfers on the prescribed ellipse at four angles and three spacings. Retain R304 and earlier checks. Stop at a failed control or after the static comparison for review. No fitted repair, wall, release, time step, 3D or FEM.
