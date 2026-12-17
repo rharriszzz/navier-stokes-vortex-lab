@@ -1,5 +1,11 @@
 # Current session handoff
 
+**R295 · 17 December 2026.** The rotating disk failed at release. Radial RMS was 0.000472 m/s² after nodal averaging and 0.005537 m/s² at the momentum points against a 0.001 m/s² limit. Spokes from cell centers to corners contributed 99.59% of the squared error. Solid rotation reproduces the imbalance analytically. No time step ran. [Report and figure](docs/physics-first/DISK_STAGGERED_RELEASE.md) · [Next task](#next-task)
+
+Scientific R295 is request R297. PC/WSL2 daisy retains ownership. Added the spatial operator, release driver, plot, seven tests, report and core archive. Updated the two READMEs, status, direction, request and work records. All 34 targeted tests passed. Release JSON, fields and figure replayed byte for byte with scientific exit 1. The full historical suite, time integration, 3D and FEM were skipped. The spoke error and excess local advective curl remain unresolved. Use `/new` before the next research task because the failing fields, analytic control and proposed reconstruction are saved. [Replay and costs](docs/physics-first/r295/REPLAY.md)
+
+### Previous rendering and R294 results
+
 **Rendering documentation · 11 December 2026 (request R296).** The [WSL POV-Ray profiling report](docs/rendering/POVRAY_WSL_PROFILING.md) records the camera fix, two compiler comparisons and per-run measurements. Consult it before another tuning pass. The active water investigation has its own [next task](#next-task).
 
 **R294 · 21 November 2026.** The staggered pressure-based water solver passed the two-phase transverse shear benchmark. At 128 cells the amplitude fell 2.114715% against 2.115135% predicted. The measured cross-strip and aligned pressure errors were zero, including at the historical failed SU2 step. Integrated stress work accounted for the resolved kinetic loss. Review the 12 ns curved-wall disk qualification next. [Report and measurements](docs/physics-first/VISCOUS_WATER_2D.md) · [Next task](#next-task)
@@ -1792,13 +1798,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R294 value |
+| Field | R295 value |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes at start. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R294 started at reviewed and synchronized bdeb6db. The periodic 2D shear qualification is complete for review. |
-| Runtime | Existing water Python 3.12.14, CoolProp 7.2.0, NumPy 2.5.5. R294 measured 1.02 s and 122236 KiB for the pilot, then 85.67 s and 122664 KiB for the matrix. [Replay](docs/physics-first/r294/REPLAY.md) |
-| Next decision | Review the shear pass and the geometry, release and local-rate gates for the 12 ns disk. [Next task](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R295 began at synchronized 741c468. The disk stopped at the failed release gate. |
+| Runtime | Water Python 3.12.16, CoolProp 7.2.0, NumPy 2.5.5, cached SciPy 1.17.1. R295 measured 8.89 s and 1336900 KiB. [Replay](docs/physics-first/r295/REPLAY.md) |
+| Next decision | Review the failed release and the constrained spoke reconstruction. [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -1979,6 +1985,10 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Review R295 and test the constrained spoke reconstruction at release only.** Use `/new` at the saved decision point. Preserve this failed control. Derive the induced kinetic mass and adjoint projection after interpolating each spoke from the two adjacent perimeter midpoints. Check uniform rotation, smooth swirl, pressure circulation, linear fields, wall torque and the R292 release screens at both the independent and reconstructed locations. Require radial RMS below 0.001 m/s², pressure within 0.05 Pa, and stress and kinetic rates within 5%. Report the strong-cell advection and viscous rate errors separately. Stop at a failure or after the static comparison for review. No 12 ns or longer evolution is selected. [Derivation and proposed test](docs/physics-first/DISK_STAGGERED_RELEASE.md#one-next-experiment) · [Evidence](docs/physics-first/r295/REPLAY.md)
+
+### Historical R294 proposal stopped at release in R295
 
 **Review scientific R294.** After review, use `/new` for one matched 12 ns test of the staggered pressure method on the archived junction-relocated water disk. Rebuild conservative primal and dual flux geometry, no-slip stationary wall traction and compatible normal pressure correction. Check the actual release balance before advancing. Compare acoustic-resolving, full, half and tighter steps with archived pressure, radial acceleration and cell-circulation vorticity gates, plus integrated wall torque, angular momentum, circulation and energy closure. Stop at a failed gate. The periodic experiment gives no bound on curved-wall curl errors. [Design and decision](docs/physics-first/VISCOUS_WATER_2D.md#method-decision-and-one-next-experiment) · [Archived disk gate](docs/physics-first/DISK_MASS_BALANCE.md)
 

@@ -1,0 +1,174 @@
+{
+  "geometry": {
+    "nodes": 165313,
+    "midpoints": 989632,
+    "quads": 164864,
+    "area_m2": 0.03141563714467859,
+    "wall_arc_m": 0.6283185307179588,
+    "area_shortfall_m2": 2.8939121934218326e-07,
+    "min_area_m2": 8.943087818573478e-09,
+    "closed_normal_m": 3.63083881070623e-16,
+    "linear_grad_max": 9.214851104388799e-14,
+    "linear_div_max": 4.547473508864641e-13,
+    "gradient_loop_max": 1.1102230246251565e-15,
+    "volume_error_m2": 1.3877787807814457e-17
+  },
+  "release": {
+    "remap_defect_per_m": [
+      -1.2986735617082534e-22,
+      6.978484633057804e-17,
+      -2.273642631047615e-18,
+      2.4936649967166602e-18
+    ],
+    "boundary_momentum_removed_per_m": [
+      -3.767407109307381e-17,
+      -2.30794747348935e-18
+    ],
+    "core_mass_rms_kg_m3_s": [
+      0.7410661143098043,
+      2.614409439173945e-11
+    ],
+    "disk_mass_rms_kg_m3_s": [
+      0.2637020123565946,
+      1.158992400457167e-11
+    ],
+    "max_projection_m_s": 5.513630945440865e-06,
+    "max_nodal_change_m_s": 9.759895770988115e-05,
+    "angular_momentum_relative_change": 7.71685096534469e-06,
+    "kinetic_J_m": [
+      0.012071023984441626,
+      0.012069485506135576
+    ],
+    "projection_kinetic_change_J_m": -1.5480916366208428e-11,
+    "projected_net_momentum_change_kg_s": [
+      -1.4271815651264435e-17,
+      -1.743587543097808e-17
+    ],
+    "max_density_change_kg_m3": 6.396179567398851e-12,
+    "loop_relative_changes": [
+      -1.9828583219805296e-13,
+      -1.7774670624248756e-13,
+      -2.4202861936828413e-14,
+      -4.884981308350689e-15
+    ],
+    "loop_m2_s": [
+      0.0028735059260179578,
+      0.006911570154045422,
+      0.00875675631753249,
+      0.008783505091862799
+    ],
+    "pressure_change_Pa": 1.3971116499034153e-05,
+    "pressure_rise_Pa": 15.905409676560069,
+    "max_temperature_offset_K": 2.308053244846802e-11,
+    "wall_speed_m_s": 0.0,
+    "stress_power_W_m": 0.00016694210404648424,
+    "kinetic_loss_W_m": 0.00016694210404648405,
+    "torque_N": -2.4611199580040766e-14,
+    "wall_torque_N": -2.4611632384101542e-14,
+    "torque_defect_N": 4.3280406077606983e-19,
+    "wall_force_N_m": [
+      3.788716877359821e-19,
+      4.335864928561883e-19
+    ],
+    "impulse_defect_N_m": [
+      4.391177953286027e-18,
+      4.608147583055051e-18
+    ],
+    "mass_rate_kg_m_s": 5.526522752040448e-16,
+    "energy_rate_W_m": 9.411132169901687e-15,
+    "radial_rms_m_s2": 0.0004720013540126489,
+    "midpoint_radial_rms_m_s2": 0.005536664545366639,
+    "gates": {
+      "velocity": true,
+      "circulation": true,
+      "mass_reduction": true,
+      "wall": true,
+      "pressure": true,
+      "temperature": true,
+      "midpoint_radial": false,
+      "radial": true,
+      "viscous_power": true,
+      "kinetic_rate": true
+    },
+    "balance": {
+      "regions": {
+        "all": {
+          "count": 173712,
+          "area_m2": 0.00282734375,
+          "radial_rms_m_s2": {
+            "pressure": 0.4930020722846641,
+            "advection": 0.49259785247509563,
+            "stress": 1.0244596409018545e-05,
+            "compression": 6.946187077983396e-20,
+            "total": 0.005536664545366639,
+            "inviscid": 0.005536655067472105,
+            "pressure_error": 0.0033819633871884215,
+            "advection_error": 0.004131722540178938,
+            "smooth_control": 0.0055181015934415946,
+            "total_minus_control": 0.0005048306302585099
+          },
+          "squared_error_fraction": 1.0
+        },
+        "edges": {
+          "count": 57896,
+          "area_m2": 0.0009423177083333334,
+          "radial_rms_m_s2": {
+            "pressure": 0.49300684305277326,
+            "advection": 0.4925972975859922,
+            "stress": 3.156670680826931e-07,
+            "compression": 9.948576548757736e-20,
+            "total": 0.000615781080611293,
+            "inviscid": 0.0006157809997012826,
+            "pressure_error": 0.00029885348415170085,
+            "advection_error": 0.0007123059120209194,
+            "smooth_control": 0.00035749730502368873,
+            "total_minus_control": 0.0005017003525247156
+          },
+          "squared_error_fraction": 0.0041226360756638795
+        },
+        "spokes": {
+          "count": 115816,
+          "area_m2": 0.0018850260416666668,
+          "radial_rms_m_s2": {
+            "pressure": 0.4929996873776135,
+            "advection": 0.49259812986191953,
+            "stress": 1.25445983006246e-05,
+            "compression": 4.784604521335648e-20,
+            "total": 0.006766775549809155,
+            "inviscid": 0.006766763921886789,
+            "pressure_error": 0.004136506012594856,
+            "advection_error": 0.0050350065197163315,
+            "smooth_control": 0.006753304667116752,
+            "total_minus_control": 0.000506388190575729
+          },
+          "squared_error_fraction": 0.9958773639243366
+        }
+      },
+      "peak_xy_m": [
+        0.001640625,
+        -0.001640625
+      ],
+      "radial_peak_m_s2": 0.035471481407609556,
+      "max_vector_closure_m_s2": 2.037741283262009e-14,
+      "strong_cells": 3560,
+      "strong_fractional_rate_max_abs_s": {
+        "pressure": 2.6891265232748864e-12,
+        "advection": 0.04375524856064627,
+        "stress": 0.050268429276215866,
+        "compression": 4.445223219336705e-12,
+        "total": 0.06279287976809195
+      },
+      "max_strong_reference_difference_s": 0.043867253206739024,
+      "rigid_control": {
+        "omega_s": 10.0,
+        "spacing_m": 0.0003125000000000003,
+        "predicted_spoke_norm_m_s2": 0.011048543456039814,
+        "max_spoke_vector_error_m_s2": 2.2847553878954666e-13,
+        "max_edge_norm_m_s2": 9.311164569271249e-14,
+        "radial_rms_m_s2": 5.5675607940466994e-15,
+        "midpoint_radial_rms_m_s2": 0.006379554792630343
+      }
+    }
+  },
+  "passed": false
+}
