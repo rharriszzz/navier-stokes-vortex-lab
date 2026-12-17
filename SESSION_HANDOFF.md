@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R299 · Request R306 · 17 December 2026.** [Proof and measurements](docs/physics-first/TILTED_SHEAR.md) · [Replay](docs/physics-first/r299/REPLAY.md) · [Next task](#next-task). With R298 face means, rotation and mass fixed, force balance in tilted shear needs a spatial constant set by the mean squared slope. A local quadratic stencil in a motionless region cannot supply it. The single sine hides the conflict. The mixture recovers both predicted force harmonics. Stopped at the demonstrated incompatibility.
+
+PC/WSL2 daisy retains ownership. The review and R298 evidence were published at b35dbce and R306 started at 8018d04. Status snapshots remain local. Added the tilted shear driver, five tests, plotter, report, measurements, timing, figure and replay. Updated both READMEs, direction, status, handoff and coordination logs. All 65 targeted tests passed. JSON and figure reproduced byte for byte. No modifications to R298, new vortex matrix, wall, release, time advance, 3D, FEM or full historical suite. Use `/new` for the next design because this compatibility question is settled under the stated assumptions and the next test changes the meaning of K.
+
+### Previous R298 comparison
+
 **R298 · Requests R302–R303 · 17 December 2026.** [Results and derivation](docs/physics-first/DISK_KINETIC.md) · [Replay](docs/physics-first/r298/REPLAY.md) · [Next task](#next-task). The force and kinetic energy pair passed the exact axial shear, pressure, work and rigid controls. At 512² the tilted shear still has 5.14 times the false acceleration of R297 and 1/266 of its curl. A gradient predicts the signed vector to 0.222% relative RMS. The summed energy converges at fourth order on the axis and second order off it. Local K can be negative.
 
 PC/WSL2 daisy retains ownership. The R299 notes, R301 review and R298 experiment are local. Added the operator, static driver, plotter, ten tests, report, measurements, figure and replay. Updated both READMEs, direction, status and coordination logs. All 60 targeted tests passed. Reproduced JSON and figure byte for byte. No new vortex matrix, wall, water release, physical time advance, 3D, FEM, full historical suite, commit or push. Continue in this chat for the compatibility review because the derivation and unpublished evidence are here.
@@ -1822,13 +1828,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | After scientific R298 |
+| Field | After scientific R299 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. R299 metadata, R301 review and R302–R305 work and notes remain local. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. Local and live tips matched 033c476 at start. No publication requested. |
-| Runtime | Water Python 3.12.16, NumPy 2.5.5, cached SciPy 1.17.1. R298 measured 1.12 s and 187,572 KiB. [Replay](docs/physics-first/r298/REPLAY.md) |
-| Next decision | Can the same local potential balance general tilted shear and retain the prescribed kinetic sum? [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. The redacted status and continuity notes remain local. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R298 evidence b35dbce and R306 start 8018d04 published. Completion delivery reported separately. |
+| Runtime | Water Python 3.12.16 and NumPy 2.5.5. R299 measured 0.28 s and 108,472 KiB. [Replay](docs/physics-first/r299/REPLAY.md) |
+| Next decision | Can separate force and energy formulas preserve the shear controls, and how much work remains for nonzero divergence? [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2009,6 +2015,14 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Test separate force and energy formulas on the Cartesian grid.** Read the [R299 proof and proposed test](docs/physics-first/TILTED_SHEAR.md#one-next-test) and the [R298 mass and work identities](docs/physics-first/DISK_KINETIC.md#why-the-sums-agree). Retain exact face means, M and the filtered rotational load. Derive a local force potential from shared transverse triples and a mixed difference of the cell velocity product. Determine its coefficient from the general tilted profile before measuring errors. Build a separate nonnegative energy density by distributing the three positive terms of the mass norm locally.
+
+Verify the sum and sign independently. Keep the original linear, pressure, work and rigid thresholds, exact shear controls, both axes and R299 single and mixed profiles. Compare the full pre-projection acceleration and curl under refinement. If the controls pass, measure the signed work difference ρh² Σ (K_F − K_E) D e for a prescribed field with nonzero divergence, including an independent energy derivative check. Stop at a failed prerequisite or after that static budget for review. No vortex matrix, wall, archived release or time advance. Conservative compressible energy closure and the 476 R297 sign errors remain unresolved.
+
+Use `/new` on daisy with GPT-6.3 Astra/high for the new formulation because R299 has an independent proof and replay. Preserve local status notes. Recommend GPT-6.2 Sol/medium for routine packaging or replay only. Reassess the next model and chat boundary after the result.
+
+### Historical R298 compatibility question resolved by scientific R299
 
 **Review compatibility for general tilted shear.** Read [R298 and the proposed calculation](docs/physics-first/DISK_KINETIC.md#one-next-experiment) and the [R301 construction](docs/physics-first/CIRCULATION_REVIEW.md#revised-next-experiment). Hold M, the filtered rotation and exact face averages fixed. For parallel layers with a general periodic speed profile, derive the order-h² force potential required for cancellation at constant pressure. Compare its allowed spatial constant with the kinetic sum of M. Distinguish a local, translation-invariant quadratic expression from a global adjustment.
 
