@@ -110,6 +110,9 @@ owner; it does not mean the old agent should continue running.
 
 When the user says **Continue** as a task instruction in this repository
 (ignoring capitalization and trailing punctuation), apply this full workflow.
+R320 selects the newest active [handoff task](../../SESSION_HANDOFF.md#next-task)
+by default until the owner directs otherwise. A bare continuation no longer
+requires choosing between research directions.
 This shorthand replaces the long prompt at the user's request, R003 in
 `REQUEST_LOG.md`; it includes authorization to commit and push the scoped work.
 

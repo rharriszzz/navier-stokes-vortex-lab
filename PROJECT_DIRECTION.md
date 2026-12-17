@@ -1,5 +1,7 @@
 # Project direction — physics and engineering first
 
+**Scientific R303 · 17 December 2026.** On the circular vortex, R302 with face averages corrected 400 of the original 476 wrong signs of vorticity change and introduced none. All 76 remaining errors lie near the transition from viscous decay to growth. Radial acceleration RMS was 0.000148 m/s². The curl error decreased at second order. Stopped at the static comparison. [Derivation and figure](docs/physics-first/CIRCULAR_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R302 · 17 December 2026.** Moving a signed share of momentum across two intervals reduced false acceleration 187-fold and false vorticity change 170-fold on the 512² mixed shear relative to R301. Net kinetic power balanced to roundoff on all 72 inputs. Stopped before the circular vortex. [Derivation and figure](docs/physics-first/TWO_INTERVAL.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R301 · 17 December 2026.** R294 balanced kinetic energy to roundoff on all 72 inputs. At uniform density it gives exactly the R297 acceleration on identical interior velocities. The 512² mixed shear had 104 times the false vorticity rate of the R300 split. Stopped at the static comparison. [Derivation and figure](docs/physics-first/FLUX_WORK.md) · [Next task](SESSION_HANDOFF.md#next-task)
@@ -48,18 +50,20 @@ R277 completed the [finite-cylinder spreading reference](docs/physics-first/SPRE
 
 R272 is historical and requires an explicit choice to resume. [Next task](SESSION_HANDOFF.md#next-task)
 
+## Continuation preference · 17 December 2026
+
+**R320 supersedes the November direction question.** When the owner says
+`Continue`, resume the newest active work in the [handoff](SESSION_HANDOFF.md#next-task)
+unless the owner specifies a different direction. Keep the normal session checks,
+publication scope, unfinished work and scientific stop conditions. The older
+R272 investigation remains available if selected explicitly.
+
 ## Earlier direction decision · November 1
 
 **Owner's preference: 2026-11-01; clarified in a follow-up.** This document
 records an interest in physics- and engineering-based questions. It is **not a
 standing priority override** of earlier research plans or an instruction to
 abandon them. Preserve the old plans, calculations, and evidence.
-
-**When a new request leaves the direction unclear (especially `Continue`),
-ask the owner whether to pursue the prior numerical plan, a physics/engineering
-investigation, or neither. Wait for an answer before selecting a research task,
-implementing it, or launching any related computation.** A sufficiently
-specific new request supplies that choice and can proceed within its scope.
 
 ## Why the direction changed
 
@@ -75,10 +79,6 @@ the previous research was false or that it could not succeed.
 
 - The older singularity-oriented work, including the R272 n=4 handoff,
   is **available as an option**, not automatically canceled or chosen.
-  If a request such as `Continue` does not identify which direction to take,
-  explicitly ask, and wait.
-- Likewise, do not automatically switch to an engineering/physics project.
-  Neither project needs to be active until the owner selects the next goal.
 - If fluid mechanics becomes interesting again, begin with an intelligible
   physical phenomenon, a realistic apparatus, and quantities that could be
   observed or measured.
@@ -120,8 +120,4 @@ with the mathematical singularity construction and is not a current priority.
 
 This preference is recorded here; **the other repository is unchanged**.
 Preserve old plans, negative results, resource gates, and experimental
-evidence. The `SESSION_HANDOFF.md#next-task` remains a viable *candidate*
-for future work, but it is not to be selected solely on an ambiguous
-`Continue`. Ask which direction the owner wants, and **stop until the
-owner answers**. Do not treat this preference as vetoing an explicit request
-to resume the prior mathematical/numerical work.
+evidence. The [latest handoff](SESSION_HANDOFF.md#next-task) governs continuation here.

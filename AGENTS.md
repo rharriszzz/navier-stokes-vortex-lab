@@ -1,16 +1,11 @@
 # Repository agent instructions
 
-**R275 direction decision (2026-11-21).** The owner selected the water investigation and requested review before round two. Follow the [current handoff](SESSION_HANDOFF.md#next-task). The earlier ambiguity rule still applies to an unspecified request.
-
-**Earlier direction check (2026-11-01):** Read
-[PROJECT_DIRECTION.md](PROJECT_DIRECTION.md) before choosing research work.
-The owner's physics/engineering preference does **not** automatically
-supersede the R272 mathematical/numerical handoff. If a request is ambiguous
-about the direction—especially a bare `Continue`—ask the owner whether
-to proceed with R272, shift to an engineering/physics question, or leave both
-inactive. **Stop and wait for the owner's answer**; no technical task,
-numerical launch, or implicit choice may occur first. Follow a new explicit,
-specific instruction within its authorized scope.
+**R320 direction decision (2026-12-17).** The owner wants the newest work
+unless they say otherwise. Read [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md)
+and follow the [current handoff](SESSION_HANDOFF.md#next-task) for a bare
+`Continue`. This supersedes the November direction question. Honor a more
+specific request, any unfinished same-owner session and the recorded stop
+conditions. Ask for direction only if the current task is genuinely unclear.
 
 ## Every session
 
@@ -31,7 +26,6 @@ specific instruction within its authorized scope.
 
 ## Current task
 
-The former [R272 task](SESSION_HANDOFF.md#historical-r272-implementation-task) is retained as
-a possible next task, but it is **not selected by default** when `Continue`
-is ambiguous. Ask which direction to follow and wait for an answer,
-as explained in [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md). Historical full instructions and handoff are preserved byte-for-byte in [`docs/history/AGENTS_BEFORE_R092_IMPLEMENTATION.md`](docs/history/AGENTS_BEFORE_R092_IMPLEMENTATION.md) and [`docs/history/SESSION_HANDOFF_BEFORE_R092_IMPLEMENTATION.md`](docs/history/SESSION_HANDOFF_BEFORE_R092_IMPLEMENTATION.md). See [the archive index](docs/history/R092_ARCHIVE_INDEX.md) for original link context and heading locations.
+Resume the [latest task](SESSION_HANDOFF.md#next-task) by default. The
+[historical R272 proposal](SESSION_HANDOFF.md#historical-r272-implementation-task)
+remains available by explicit choice. Historical full instructions and handoff are preserved byte-for-byte in [`docs/history/AGENTS_BEFORE_R092_IMPLEMENTATION.md`](docs/history/AGENTS_BEFORE_R092_IMPLEMENTATION.md) and [`docs/history/SESSION_HANDOFF_BEFORE_R092_IMPLEMENTATION.md`](docs/history/SESSION_HANDOFF_BEFORE_R092_IMPLEMENTATION.md). See [the archive index](docs/history/R092_ARCHIVE_INDEX.md) for original link context and heading locations.

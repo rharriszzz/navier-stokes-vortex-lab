@@ -1,5 +1,13 @@
 # Current session handoff
 
+**Scientific R303 · R319–R320 · 17 December 2026.** [Result and figure](docs/physics-first/CIRCULAR_TRANSFER.md) · [Fields and replay](docs/physics-first/r303/REPLAY.md) · [Next task](#next-task). On the same 3,560 cells, R302 with face averages corrected 400 of 476 wrong signs and introduced none. The remaining 76 are near the viscous transition at 8.92 mm. Midpoints left 72 but gave a nonzero mass residual. Radial RMS with face means was 0.000148 m/s². Tripling resolution cut the false advective curl by 9.17 at matched locations. The leading error is second order. Stopped for review.
+
+**R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R319 start 166097c published from c1702db. Added the circular transfer diagnostic, comparison driver, plotter, seven tests, report and r303 evidence. Updated both READMEs, status, direction, AGENTS.md, session protocol and coordination records. All 93 targeted tests passed. Reproduced R297 measurements and fields, R301–R302 measurements, and R303 measurements, fields and figure byte for byte. No wall, compressible release, time integration, 3D, FEM, full historical suite or main merge. Stability, torque and thermal energy transport remain open. Use `/new` after delivery because the circular comparison is saved and angular momentum needs a separate derivation.
+
+### Previous two-interval shear comparison
+
 **Scientific R302 · R314 completed after R317–R318 · 17 December 2026.** [Result and figure](docs/physics-first/TWO_INTERVAL.md) · [Measurements and replay](docs/physics-first/r302/REPLAY.md) · [Next task](#next-task). The two independent shear error coefficients both require λ = −1/6. Counting each longer transfer at both cuts preserves the dual mass and kinetic balances. At 512² on the mixed profile, acceleration RMS fell from 0.00760274 to 0.0000406669 and curl RMS from 0.713852 to 0.00421004. Net kinetic power stayed below 1.98 × 10⁻¹⁶ in magnitude over 72 inputs. Stopped at the static comparison for review.
 
 PC/WSL2 daisy retains ownership. Start 78c31f6 and same-owner resumption 9ca3ce3 published. The interruption is resolved. Extended the static flux and control driver, added seven tests, a plotter, a report and r302 evidence, and updated both READMEs, direction, status and coordination records. All 86 targeted tests passed. The R300, R301 and R302 measurements and the R302 figure reproduced byte for byte. No new vortex matrix, curved wall, release, time evolution, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the comparison is saved and the next analysis concerns curved streamlines.
@@ -1860,13 +1868,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R314 completed on R317–R318 |
+| Field | R319–R320 completed for scientific R303 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R314 start 78c31f6, resumption 9ca3ce3. Completion prepared for scoped publication. |
-| Runtime | [R302 replay](docs/physics-first/r302/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
-| Next decision | Does the improved shear transport also reduce the [476 sign errors in a circular vortex](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R319 start 166097c from c1702db. Completion prepared for scoped publication. |
+| Runtime | [R303 replay](docs/physics-first/r303/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
+| Next decision | Can [R302 change angular momentum without applied torque](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -2052,13 +2060,23 @@ agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
 
+**Check whether R302 can change the angular momentum of an isolated flow without an applied torque.** [R303](docs/physics-first/CIRCULAR_TRANSFER.md) improved local rates on a symmetric vortex. A rotating-water calculation also needs the correct integral torque. Use a bounded static interior check before designing a curved wall.
+
+1. Read the [two-cut balances](docs/physics-first/TWO_INTERVAL.md#what-crosses-each-interface), [flux code](physics_first/flux_work.py), [R302 controls](docs/physics-first/r302/REPLAY.md) and [earlier wall torque distinction](docs/physics-first/DISK_SPOKES.md#outer-mesh-and-wall-torque). At uniform density use staggered momenta, no stress and constant pressure. Take the moment per depth h² [Σ x mᵧ − Σ y mₓ] at actual face positions. Derive its instantaneous change directly from the conservative momentum rates and independently from momentum crossing the cuts. Count each two-interval transfer at both cuts. Keep all activity clear of the outer boundary so the moment has no periodic seam term.
+2. Compare zero weight with −1/6 on compact asymmetric data. Include an exactly divergence-free example from a discrete stream function and a general field. Use small rational data to test whether torque vanishes identically. Check reflection, origin shifts, linear momentum, dual continuity and kinetic work. A centered circular flow alone cannot exclude cancellation by symmetry. Preserve the R302 prerequisite limits and stop on a failed control.
+3. If there is a defect, verify an explicit counterexample and its signed moment by both calculations. If it vanishes, give the cancellation identity and verify it independently. Distinguish any restriction to divergence-free inputs. Stop for review at this decision. No fitted repair, curved wall, water release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for this derivation. Use GPT-6.2 Sol/medium if only routine replay and evidence packaging remain. Return to high reasoning for a failed control or scientific decision.
+
+### Historical R302 circular-vortex proposal completed by scientific R303
+
 **Test R302 on the smooth, constant-density R297 circular vortex at one instant.** The [two-interval result](docs/physics-first/TWO_INTERVAL.md) cancels the order-two acceleration and curl on straight layers. Curved streamlines require an inward force. The question is whether the static calculation now predicts the correct local change in vorticity without spoiling the radial balance.
 
 1. Read the [R297 reference and error prediction](docs/physics-first/DISK_CIRCULATION.md), [fields and masks](docs/physics-first/r297/REPLAY.md), [new flux](physics_first/flux_work.py) and [R302 checks](docs/physics-first/r302/REPLAY.md). Derive the leading advective curl for circular flow before measuring. Retain the R297 pressure, stress and circulation diagnostic. Account for the face density rate in acceleration even on midpoint data. For transverse face means distinguish the measured circulation from a true line integral. Check the means and initial circulation bias independently.
 2. Keep the original R297 and R302 prerequisites and limits. Reproduce the R297 midpoint result with λ = 0, including the 476 wrong signs on the same 3,560 cells. Compare λ = 0 and −1/6 on both the midpoint and integrated face data, keeping the 225² lattice, 30 mm interior and original cell and edge identities. Keep all stencils clear of the outer boundary. No coefficient fitting or projection.
 3. Report the signed pressure, advection, viscous and total rates against the original integrated diffusion reference, new and corrected sign errors and the worst locations. Keep the radial RMS ceiling of 0.001 m/s² and report native components separately. Treat 0.02 s⁻¹ as a diagnostic scale here. Check the order of the advective error with a finer grid at matched physical locations. Stop at a failed prerequisite or radial gate, or after this static comparison for review. No wall, compressible release or time step. Stability, torque and thermal energy transport require separate checks.
 
-Use `/new` on daisy after delivery with GPT-6.3 Astra/high for this derivation and comparison. A specific prompt is `Continue with the water investigation and the R302 circular-vortex check.` Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Reassess after any failed check or scientific decision. A bare continuation still needs the direction choice.
+Use `/new` on daisy after delivery with GPT-6.3 Astra/high for this derivation and comparison. A specific prompt is `Continue with the water investigation and the R302 circular-vortex check.` Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Reassess after any failed check or scientific decision. R320 subsequently made the newest handoff the default.
 
 ### Historical R314 proposal completed by scientific R302
 
@@ -2216,8 +2234,7 @@ Use the [initial/boundary conditions and quantitative checks](docs/physics-first
 
 **Conditional task.** The R272 proposal below is preserved and may be
 resumed if the owner selects it. The physics/engineering preference is
-not an automatic veto. A bare or ambiguous `Continue` requires asking
-the owner which direction to take and **waiting for an answer**.
+not an automatic veto. R320 makes the newest active handoff the default for `Continue`.
 See [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md).
 
 

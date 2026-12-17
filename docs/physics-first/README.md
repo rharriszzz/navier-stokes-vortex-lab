@@ -1,5 +1,7 @@
 # How tightly can a vortex in water concentrate?
 
+**Scientific R303 · 17 December 2026.** On the circular vortex, R302 with face averages corrected 400 of the original 476 wrong signs of vorticity change and introduced none. All 76 remaining errors lie near the transition from viscous decay to growth. Radial acceleration RMS was 0.000148 m/s². The curl error decreased at second order. Stopped at the static comparison. [Derivation and figure](CIRCULAR_TRANSFER.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R302 · 17 December 2026.** Moving a signed share of momentum across two intervals reduced false acceleration 187-fold and false vorticity change 170-fold on the 512² mixed shear relative to R301. Net kinetic power balanced to roundoff on all 72 inputs. Stopped before the circular vortex. [Derivation and figure](TWO_INTERVAL.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R301 · 17 December 2026.** R294 balanced kinetic energy to roundoff on all 72 inputs. At uniform density it gives exactly the R297 acceleration on identical interior velocities. The 512² mixed shear had 104 times the false vorticity rate of the R300 split. Stopped at the static comparison. [Derivation and figure](FLUX_WORK.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
