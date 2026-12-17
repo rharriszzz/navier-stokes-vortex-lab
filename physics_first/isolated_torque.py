@@ -1,4 +1,4 @@
-"""Exact R304 angular momentum budgets on compact staggered velocities.
+"""R304 exact and R305 floating-point budgets on compact staggered velocities.
 
 Cell (x,y) has its center at h*(x,y). Use arrays indexed by [y,x], with
 u on the right face and v on the top face. The reference link calculation
@@ -13,10 +13,10 @@ from .disk_circulation import Edges
 from .flux_work import power, rates
 
 
-def stream(psi: np.ndarray, h: F) -> Edges:
+def stream(psi: np.ndarray, h: F | float) -> Edges:
     """Backward differences of a compact stream function on upper-right corners."""
-    return Edges(-np.diff(psi, axis=0, prepend=F(0))/h,
-                 np.diff(psi, axis=1, prepend=F(0))/h)
+    return Edges(-np.diff(psi, axis=0, prepend=0)/h,
+                 np.diff(psi, axis=1, prepend=0)/h)
 
 
 def reflect_x(e: Edges) -> Edges:
@@ -31,13 +31,13 @@ def require_margin(a: np.ndarray, width: int) -> None:
         raise ValueError('insufficient zero margin for isolated torque')
 
 
-def moment(dm: Edges, h: F, origin=(0, 0)) -> F:
+def moment(dm: Edges, h: F | float, origin=(0, 0)) -> F | float:
     """Sum x times vertical load minus y times horizontal load per unit depth.
 
     The positive half-cell offsets of the two faces are parallel to their
     respective momentum components and drop out of the cross product.
     """
-    y, x = np.indices(dm.x.shape)
+    y, x = np.ogrid[:dm.x.shape[0], :dm.x.shape[1]]
     return h**2 * (((x*h-origin[0])*dm.y).sum() - ((y*h-origin[1])*dm.x).sum())
 
 
@@ -45,18 +45,18 @@ class Cuts(NamedTuple):
     mass: np.ndarray
     momentum: np.ndarray
     kinetic: np.ndarray
-    short_sum: F
-    long_sum_once: F
+    short_sum: F | float
+    long_sum_once: F | float
 
 
-def tally(f: np.ndarray, u: np.ndarray, axis: int, weight: F) -> Cuts:
+def tally(f: np.ndarray, u: np.ndarray, axis: int, weight: F | float) -> Cuts:
     """Send each link to every crossed interface without any periodic indexing."""
     f, u = (np.moveaxis(a, axis, -1) for a in (f, u))
     long = weight*(f[..., :-2]+f[..., 1:-1])/2
     short = f[..., :-1].copy()
     short[..., :-1] -= long
     short[..., 1:] -= long
-    cuts = np.full((3, *f.shape), F(0))
+    cuts = np.zeros((3, *f.shape), dtype=f.dtype)
     sums = []
     for distance, mass in ((1, short), (2, long)):
         left, right = u[..., :-distance], u[..., distance:]
@@ -68,7 +68,7 @@ def tally(f: np.ndarray, u: np.ndarray, axis: int, weight: F) -> Cuts:
     return Cuts(*(np.moveaxis(a, -1, axis) for a in cuts), *sums)
 
 
-def corner_prediction(e: Edges, rho: F, h: F, weight: F) -> dict:
+def corner_prediction(e: Edges, rho: F | float, h: F | float, weight: F | float) -> dict:
     """Summed flux change using second differences of corner means."""
     u = (e.x[:-1, :-1]+e.x[1:, :-1])/2
     v = (e.y[:-1, :-1]+e.y[:-1, 1:])/2
@@ -83,11 +83,12 @@ def sparse(a: np.ndarray) -> list:
     return [[int(x), int(y), a[y, x]] for y, x in zip(*np.nonzero(a))]
 
 
-def budget(e: Edges, rho: F, h: F, weight: F) -> dict:
-    """Compare R301/R302 rates, finite cut totals and the corner identity exactly."""
+def transport_budget(e: Edges, rho: F | float, h: F | float, weight: F | float,
+                     *, pressure, origin, shifted) -> dict:
+    """Compare the conservative rates, finite cut totals and corner identity."""
     for u in e:
         require_margin(u, 4)
-    state = rates(e, rho, h, pressure=np.full_like(e.x, F(3)), weight=weight)
+    state = rates(e, rho, h, pressure=np.full_like(e.x, pressure), weight=weight)
     for a in (state.density, *state.momentum, *state.face_density):
         require_margin(a, 1)
 
@@ -96,7 +97,7 @@ def budget(e: Edges, rho: F, h: F, weight: F) -> dict:
     errors = {}
     for i, u in enumerate(e):
         # Independent dual mass flux by averaging in the component direction.
-        change = np.full((3, *u.shape), F(0))
+        change = np.zeros((3, *u.shape), dtype=u.dtype)
         for j, v in enumerate(e):
             axis = 1-j
             f = np.full_like(v, F(0))
@@ -108,7 +109,7 @@ def budget(e: Edges, rho: F, h: F, weight: F) -> dict:
             errors[f'mass_{i}{j}'] = abs(cut.mass-f).max()
             for k, a in enumerate((cut.mass, cut.momentum, cut.kinetic)):
                 require_margin(a, 1)
-                change[k] -= np.diff(a, axis=axis, prepend=F(0))/h
+                change[k] -= np.diff(a, axis=axis, prepend=0)/h
             if i != j:
                 torque_map += (1 if i else -1)*h**2*cut.momentum
                 cross['yx' if i else 'xy'] = dict(
@@ -122,8 +123,16 @@ def budget(e: Edges, rho: F, h: F, weight: F) -> dict:
     return dict(mass_rate=h**2*state.density.sum(), divergence=abs(state.density).max()/rho,
                 momentum_rate=[h**2*m.sum() for m in state.momentum],
                 power=power(e, state, h), local_errors=errors, cuts=cross,
-                torque_by_corner=sparse(torque_map),
-                torque_rates=moment(state.momentum, h),
-                torque_shifted=moment(state.momentum, h, (F(7, 3), F(-5, 4))),
+                torque_by_corner=torque_map,
+                torque_rates=moment(state.momentum, h, origin),
+                torque_shifted=moment(state.momentum, h, shifted),
                 torque_cuts=cross['yx']['total']-cross['xy']['total'],
                 prediction=corner_prediction(e, rho, h, weight))
+
+
+def budget(e: Edges, rho: F, h: F, weight: F) -> dict:
+    """R304 exact examples with a sparse list of nonzero corner contributions."""
+    row = transport_budget(e, rho, h, weight, pressure=F(3), origin=(0, 0),
+                           shifted=(F(7, 3), F(-5, 4)))
+    row['torque_by_corner'] = sparse(row['torque_by_corner'])
+    return row

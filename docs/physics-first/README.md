@@ -1,5 +1,7 @@
 # How tightly can a vortex in water concentrate?
 
+**Scientific R305 · 17 December 2026.** The grid added angular momentum to a smooth water vortex at −22.5° and removed it at +22.5°. At 0.3125 mm the two-interval rule gave a false fractional rate of magnitude 0.000230 s⁻¹, or 1.82% of the Gaussian diffusion scale. Halving the spacing cut the error nearly fourfold. The one-interval rule gave zero torque within roundoff. Stopped at the static comparison. [Derivation and figure](ELLIPTIC_TORQUE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R304 · 17 December 2026.** R302 changes angular momentum without applied torque. Two unequal loops with zero divergence gave an exact dimensionless torque of −1/12. Reflection gave +1/12. Linear momentum and kinetic energy balanced exactly. The one-interval rule gave zero torque. Stopped at the counterexample. [Derivation and figure](ISOLATED_TORQUE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R303 · 17 December 2026.** On the circular vortex, R302 with face averages corrected 400 of the original 476 wrong signs of vorticity change and introduced none. All 76 remaining errors lie near the transition from viscous decay to growth. Radial acceleration RMS was 0.000148 m/s². The curl error decreased at second order. Stopped at the static comparison. [Derivation and figure](CIRCULAR_TRANSFER.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

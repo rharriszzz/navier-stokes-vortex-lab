@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R304 · R321 · 17 December 2026.** [Result and figure](docs/physics-first/ISOLATED_TORQUE.md) · [Exact budgets and replay](docs/physics-first/r304/REPLAY.md) · [Next task](#next-task). The R302 transfers can change the angular momentum of an isolated flow. A compact divergence-free pair gave dimensionless torque −1/12 and its reflection +1/12. The general input gave −1/24. The conservative rates, independent cut totals and corner formula agreed exactly. Zero weight cancels pointwise at uniform density. All examples balanced linear momentum and kinetic work. Stopped at the counterexample for review.
+**Scientific R305 · R322 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_TORQUE.md) · [Signed rates and replay](docs/physics-first/r305/REPLAY.md) · [Next task](#next-task). On an isolated counterclockwise ellipse, tilting the major axis to +22.5° gave R302 a false torque per depth of −2.39466 × 10⁻⁸ N at the original 0.3125 mm. Tilting it to −22.5° reversed the torque. The fractional rate magnitude was 0.000229971 s⁻¹, 1.824% of the Gaussian diffusion rate scale. This is an instantaneous comparison. Torque decreased at second order. Axis and diagonal orientations and every R301 case gave zero within roundoff. Stopped for review.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R322 start 50a9f60 published from 9524872. Extended the R304 budget to floating arrays. Added the ellipse sampler, driver, plotter, seven tests, report and r305 evidence. Updated both READMEs, status, direction and coordination records. All 107 targeted tests passed. The R301, R302, R304 and R305 measurements and both torque figures replayed byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the torque result is saved and the next check needs a separate vorticity budget.
+
+### Previous exact torque decision
+
+**Scientific R304 · R321 · 17 December 2026.** [Result and figure](docs/physics-first/ISOLATED_TORQUE.md) · [Exact budgets and replay](docs/physics-first/r304/REPLAY.md) · [Next task](#next-task). The R302 transfers can change the angular momentum of an isolated flow. A compact divergence-free pair gave dimensionless torque −1/12 and its reflection +1/12. The general input gave −1/24. The conservative rates, independent cut totals and corner formula agreed exactly. Zero weight cancels pointwise at uniform density. All examples balanced linear momentum and kinetic work. Stopped at the counterexample for review.
 
 PC/WSL2 daisy retains ownership. R321 start 09fcee7 published from 99d4675. Added the torque budget, driver, plotter, seven tests, report and r304 evidence. Updated both READMEs, status, direction and coordination records. All 100 targeted tests passed. The R301, R302 and R304 measurements and R304 figure replayed byte for byte. No repair, curved wall, release, time step, 3D, FEM, full historical suite or merge. Magnitude on resolved flows, stability and thermal energy transport remain open. Use `/new` after delivery because the exact decision is saved and the next task needs a separate physical scaling argument.
 
@@ -1874,13 +1880,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R321 completed for scientific R304 |
+| Field | R322 completed for scientific R305 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R321 start 09fcee7 from 99d4675. Completion prepared for scoped publication. |
-| Runtime | [R304 replay](docs/physics-first/r304/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
-| Next decision | [How large is the false torque on a smooth tilted water vortex](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R322 start 50a9f60 from 9524872. Completion prepared for scoped publication. |
+| Runtime | [R305 replay](docs/physics-first/r305/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
+| Next decision | [How much does the grid change the integral of squared vorticity compared with viscous diffusion](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1898,7 +1904,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [size of this interior error on a resolved vortex](#next-task), the 76 remaining sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [effect on squared vorticity](#next-task), the 76 remaining sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2065,6 +2071,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can the grid imitate viscous spreading or intensification in the tilted vortex?** Measure the instantaneous change of enstrophy, Z = ½ ∫ ω² dA, on the [R305 ellipse](docs/physics-first/ELLIPTIC_TORQUE.md). With no boundary flux and zero divergence at this instant, 2D advection can rearrange vorticity but should leave this integral unchanged. Compare the grid error to the physical viscous loss of this same field. Enstrophy alone cannot establish a shrinking core.
+
+1. Read the [R305 checks and sampler](docs/physics-first/r305/REPLAY.md), [R303 circulation distinction](docs/physics-first/CIRCULAR_TRANSFER.md#how-much-circulation-do-the-samples-represent), [transport rates](physics_first/flux_work.py) and [Cartesian stress and curl](physics_first/disk_circulation.py). Before measuring, derive ω, the continuum Z, zero integrated advective contribution and the instantaneous viscous contribution −ν ∫ |∇ω|² dA. Independently check the integrals, units and signs. Use the R305 water viscosity and density. Separate the true viscous signal from the Gaussian scale used in R305. Fix roundoff scales and reflection checks first.
+2. Keep both R305 rules, four angles, three spacings, face means, constant pressure, physical size and all R305 prerequisites. Use the same unfiltered corner curl on velocity and its instantaneous rate. The R297 finite grid expects u[:, :-1] and v[:-1, :] from the R305 arrays. Verify the discarded faces are empty. Account for the face density rate. Separate advection from the R297 stress contribution. Keep every active stencil clear of the boundary. Check zero circulation over the whole patch, the discrete viscous dissipation identity by summation by parts, and the derivative of the discrete scalar Z by an independent calculation. Under opposite tilts at the same positive spin, check which terms change sign. Stop on a failed control.
+3. Report the bias in Z, signed rates per Z and convergence with h. Compare the advective error, viscous discretization error and combined error with the exact viscous loss, including any false growth. Distinguish a changing integral from a local sign reversal. Stop for review after this static comparison. No fitted repair, wall, compressible release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the vorticity budget and physical interpretation. Use GPT-6.2 Sol/medium if only routine replay and packaging remain. Return to high reasoning for a failed check or scientific decision.
+
+### Historical R304 smooth vortex proposal completed by scientific R305
 
 **Measure how quickly the grid alone would change the angular momentum of a smooth tilted water vortex.** The [R304 counterexample](docs/physics-first/ISOLATED_TORQUE.md) proves an exact defect on a few cells. Quantify its physical scale with an isolated, resolved ellipse. This is one instantaneous transport comparison. A prescribed ellipse need not be a steady flow.
 
