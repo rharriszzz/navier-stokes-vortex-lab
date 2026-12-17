@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R300 · Request R311 · 17 December 2026.** [Result and figure](docs/physics-first/SPLIT_WORK.md) · [Measurements and replay](docs/physics-first/r300/REPLAY.md) · [Next task](#next-task). The +1/6 correction reduced the 512² mixed-shear acceleration RMS from 0.0373141 to 0.00008257. A small disturbance gave either sign of kinetic power. The measured slope +0.05694874 agrees with +0.05694876 predicted. The matched control balanced power within 3.63 × 10⁻¹⁶ but gave acceleration RMS 0.0569011. Stop for review. Neither choice qualifies the rotating water calculation.
+
+PC/WSL2 daisy retains ownership. Start record 6cf2fa9 published from synchronized d06718d. Added the split operators, comparison driver, plotter, seven tests, report and r300 evidence. Exposed the R298 cell velocity and parameterized the controls with unchanged thresholds. Updated both READMEs, direction, status and coordination logs. All 72 targeted tests passed. Replayed the R298, R299 and R300 JSON and the new plot byte for byte. No new vortex matrix, wall, release, time step, 3D, FEM or full historical suite. Use `/new` after delivery because the evidence and stopping point are saved and the next comparison changes the momentum formulation.
+
+### Previous review and discussion
+
 **R309 · Save the review and handoff · 17 December 2026.** This change includes the [R307 literature review](docs/physics-first/FORCE_ENERGY_REVIEW.md), the [next experiment](#next-task), both READMEs, direction, status and the R307–R309 coordination entries. The review's SHA-256 matches the R308 record. The static test remains unrun. Its signed prediction, matched control and stopping point are saved together. Use `/new` on daisy to begin that comparison.
 
 PC/WSL2 daisy retains ownership. The publication target is `origin/research/water-vortex-limits`. Earlier status and continuity notes stay local. Checks cover local references, document integrity, staged scope and whitespace. No solver or test-suite run. Delivery is verified separately against the live branch.
@@ -1842,13 +1848,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R309 review publication |
+| Field | R311 static comparison |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Keep the earlier redacted status and continuity notes local. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. The R309 change carries the R307 review and R308 handoff forward from scientific R299 at b0eca0c. |
-| Runtime | No numerical run for R307–R309. [R299 replay](docs/physics-first/r299/REPLAY.md) used water Python 3.12.16 and NumPy 2.5.5. |
-| Next decision | Can the split pass the force controls, and does its work change with the predicted slope? [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve earlier local notes. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R311 start 6cf2fa9. Completion prepared for scoped publication. |
+| Runtime | [R300 replay](docs/physics-first/r300/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. No running task. |
+| Next decision | How well does the R294 momentum flux preserve tilted layers and kinetic energy on the same inputs? [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2029,6 +2035,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Compare the existing R294 momentum flux on the R300 static shear and disturbance inputs.** The [R300 split](docs/physics-first/SPLIT_WORK.md#decision-and-next-comparison) fails the energy test. The [wider review](docs/physics-first/FORCE_ENERGY_REVIEW.md#if-the-separated-formulas-fail-the-work-test) identifies [R294](docs/physics-first/VISCOUS_WATER_2D.md#from-a-pressure-step-on-a-line-to-two-momentum-equations) as a fallback. Its periodic viscous shear result leaves tilted advection open. This comparison tests the spatial flux. No solver selection or water evolution is implied.
+
+1. Read [the R294 implementation](physics_first/liquid_imex_2d.py) and [the R300 measurements and replay](docs/physics-first/r300/REPLAY.md). Map R300 vertices to R294 cell centers and preserve exact face means. At uniform density and pressure isolate the inviscid advective mass and momentum fluxes. Derive the face density rate from adjacent cell rates. Include it when converting the momentum rate to acceleration and when differentiating R294's own kinetic sum. Establish what should cancel before measuring it. Keep the R300 mass norm distinct.
+2. Check dual and primal mass consistency, component momentum sums, kinetic work, affine and axial controls and the signed pressure and rigid balances. Check the extracted fluxes against the R294 implementation on nonsymmetric data. Preserve the R298 thresholds for comparable tests and document new error scales before measurement. Stop on a failed prerequisite.
+3. Compare the two tilted profiles at 64² through 512² with the archived R300 fields specified by the sampler. Measure signed acceleration and curl before projection. Reuse R300's fixed w on the same mixed profiles, both flow directions and ±ε pairs. Independently differentiate the scalar R294 kinetic energy. Report the tradeoff between force error and net work on identical inputs. Stop after this static comparison for review. The 476 R297 sign errors and conservative compressible water evolution remain open. No new vortex matrix, curved wall, archived release or time advance.
+
+Use `/new` on daisy with GPT-6.3 Astra/high after delivery. The R300 decision is saved and the next task needs a separate derivation for conserved momentum. Use GPT-6.2 Sol/medium only for routine replay or packaging after the numerical decisions are settled. Reassess the next model and chat boundary at the stop.
+
+### Historical R307 test completed by scientific R300
 
 **Test separate force and energy formulas on the Cartesian grid with the R307 signed work check.** Read [the static test and its derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md#one-static-test-with-a-predicted-sign), [R299’s proposed stencil](docs/physics-first/TILTED_SHEAR.md#one-next-test) and [R298’s identities](docs/physics-first/DISK_KINETIC.md#why-the-sums-agree). Keep exact face means, M and filtered rotation. Derive the coefficient of the mixed difference of U V in the force potential K_F before testing. Distribute the three positive terms of the mass norm locally to form K_E. Use T(r,e) = h² Σ rᵢ K_E,i(e) at fixed velocity so K_ρ = K_E.
 

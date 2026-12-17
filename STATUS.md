@@ -1,6 +1,8 @@
 # Project status
 
-**R307 literature review · 17 December 2026.** A perfectly parallel shear can hide an energy error. The next test adds a small disturbance in both directions and predicts the sign and size of the work it exposes. This prediction awaits a numerical check. [Evidence and derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md) · [Next task](SESSION_HANDOFF.md#next-task)
+**Scientific R300 · 17 December 2026.** The new force reduced false acceleration 452-fold on the 512² mixed shear. A small disturbance exposed an energy error of either sign, as predicted. The matched control balanced energy but produced larger false acceleration than R298. Stopped at the static comparison. [Report and figure](docs/physics-first/SPLIT_WORK.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**R307 literature review · 17 December 2026.** A perfectly parallel shear can hide an energy error. The review proposed opposite disturbances and predicted the resulting work. Scientific R300 confirmed the prediction. [Evidence and derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R299 · 17 December 2026.** With the R298 mass and rotation fixed, a single local potential cannot cancel the leading sideways force for every tilted shear and also sum to the required energy. A motionless region proves the conflict. A second sine exposes two predicted force harmonics. [Proof and figure](docs/physics-first/TILTED_SHEAR.md) · [Next task](SESSION_HANDOFF.md#next-task)
 

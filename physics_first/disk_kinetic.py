@@ -88,18 +88,22 @@ def kinetic(e):
     return result
 
 
+def cell_velocity(e, *, filtered=True):
+    """Opposing-face means B e at cell centers, shared by R298 and R300."""
+    u, v = (a - _second(a, axis)/6 if filtered else a for axis, a in enumerate(e))
+    return (u + np.roll(u, -1, 0))/2, (v + np.roll(v, -1, 1))/2
+
+
 def rotational(e, h, *, filtered=True):
     """Bᵀ(q V, −q U). Disabling both filters recovers the R297 load."""
     def apply(a, axis, divisor):
         return a - _second(a, axis)/divisor if filtered else a
 
     q = curl(Edges(apply(e.x, 0, 12), apply(e.y, 1, 12)), h)
-    u, v = (apply(a, axis, 6) for axis, a in enumerate(e))
-    U = (u + np.roll(u, -1, 0))/2
-    V = (v + np.roll(v, -1, 1))/2
+    U, V = cell_velocity(e, filtered=filtered)
     return Edges(apply(_share(q*V, 0), 0, 6), -apply(_share(q*U, 1), 1, 6))
 
 
-def advection(e, h):
+def advection(e, h, *, potential=kinetic):
     """Candidate load before mass inversion. No pressure projection."""
-    return rotational(e, h) + gradient(-kinetic(e), h)
+    return rotational(e, h) + gradient(-potential(e), h)
