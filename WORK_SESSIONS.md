@@ -2181,3 +2181,7 @@ rharris on PC/WSL2 daisy retains research/water-vortex-limits from synchronized 
 ## R302–R303 COMPLETED · 2026-12-17 · Scientific R298
 
 rharris on PC/WSL2 daisy retains research/water-vortex-limits, starting at local and live 033c476 with R299 metadata and R301 review preserved. The corrected pair cancels aligned shear exactly. For tilted shear the acceleration at 512² is 5.14 times R297’s despite a 266-fold drop in its curl. Added the Cartesian force and energy operator, static controls, independent tests, plotter, report and evidence. Updated navigation, status, direction, handoff and request log. All 60 targeted tests passed and the measurements and plot replayed byte for byte. No new vortex matrix, wall, release, time advance, full historical suite, 3D, FEM or publication. Continue in this chat for the local compatibility review while the derivation is current. [Result](docs/physics-first/DISK_KINETIC.md) · [Next task](SESSION_HANDOFF.md#next-task). Released: no.
+
+## R306 STARTED · 2026-12-17T20:32:41Z · Scientific R299
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits tracking origin/research/water-vortex-limits. Mac released. Same-owner clean synchronization at b35dbce after publishing the review and R298 comparison. Redacted status entries remain local. Derive and independently check compatibility of tilted shear cancellation with the R298 kinetic sum, then stop for review.
