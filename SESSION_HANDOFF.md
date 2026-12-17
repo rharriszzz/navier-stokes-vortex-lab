@@ -1,5 +1,19 @@
 # Current session handoff
 
+**R309 · Save the review and handoff · 17 December 2026.** This change includes the [R307 literature review](docs/physics-first/FORCE_ENERGY_REVIEW.md), the [next experiment](#next-task), both READMEs, direction, status and the R307–R309 coordination entries. The review's SHA-256 matches the R308 record. The static test remains unrun. Its signed prediction, matched control and stopping point are saved together. Use `/new` on daisy to begin that comparison.
+
+PC/WSL2 daisy retains ownership. The publication target is `origin/research/water-vortex-limits`. Earlier status and continuity notes stay local. Checks cover local references, document integrity, staged scope and whitespace. No solver or test-suite run. Delivery is verified separately against the live branch.
+
+### Earlier handoff checks and literature review
+
+**R308 · Handoff verified · 17 December 2026.** Use `/new` in `~/git/navier-stokes-vortex-lab` on daisy. The [R307 review](docs/physics-first/FORCE_ENERGY_REVIEW.md) and [next task](#next-task) are saved here. At the R308 check the review was untracked and the coordination edits were local. Verified the log sequence, links from all four status pages, test prediction and control, unchanged R298–R299 evidence, whitespace and live branch at b0eca0c. R308 updated only this handoff and REQUEST_LOG.md. No simulation, commit or push. The force and energy comparison remains unrun.
+
+**R307 · Wider literature review · 17 December 2026.** [Review and derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md) · [Next task](#next-task). The closest compressible theorem assumes a diagonal mass matrix. R298 couples neighboring velocities. For our own matrix, differentiating the kinetic energy along uniform changes in density recovers the R299 sum. A shear with zero divergence can conceal a mismatch between the force and this derivative. A prescribed disturbance predicts the size and sign of the missing work. That prediction is untested.
+
+PC/WSL2 daisy retains ownership. Scientific R299 is published at b0eca0c. Added the review and revised both READMEs, direction, status, request log and handoff locally. Checked selected primary passages, R298 and R299 assumptions and local documentation links. No solver or test-suite run, code or model change, commit or push for R307. At the end of R307 the review and status notes were still local. Use `/new` on this checkout because the evidence, control and stop point are saved for the next design.
+
+### Previous scientific R299 result
+
 **Scientific R299 · Request R306 · 17 December 2026.** [Proof and measurements](docs/physics-first/TILTED_SHEAR.md) · [Replay](docs/physics-first/r299/REPLAY.md) · [Next task](#next-task). With R298 face means, rotation and mass fixed, force balance in tilted shear needs a spatial constant set by the mean squared slope. A local quadratic stencil in a motionless region cannot supply it. The single sine hides the conflict. The mixture recovers both predicted force harmonics. Stopped at the demonstrated incompatibility.
 
 PC/WSL2 daisy retains ownership. The review and R298 evidence were published at b35dbce and R306 started at 8018d04. Status snapshots remain local. Added the tilted shear driver, five tests, plotter, report, measurements, timing, figure and replay. Updated both READMEs, direction, status, handoff and coordination logs. All 65 targeted tests passed. JSON and figure reproduced byte for byte. No modifications to R298, new vortex matrix, wall, release, time advance, 3D, FEM or full historical suite. Use `/new` for the next design because this compatibility question is settled under the stated assumptions and the next test changes the meaning of K.
@@ -1828,13 +1842,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | After scientific R299 |
+| Field | R309 review publication |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. The redacted status and continuity notes remain local. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R298 evidence b35dbce and R306 start 8018d04 published. Completion delivery reported separately. |
-| Runtime | Water Python 3.12.16 and NumPy 2.5.5. R299 measured 0.28 s and 108,472 KiB. [Replay](docs/physics-first/r299/REPLAY.md) |
-| Next decision | Can separate force and energy formulas preserve the shear controls, and how much work remains for nonzero divergence? [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Keep the earlier redacted status and continuity notes local. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. The R309 change carries the R307 review and R308 handoff forward from scientific R299 at b0eca0c. |
+| Runtime | No numerical run for R307–R309. [R299 replay](docs/physics-first/r299/REPLAY.md) used water Python 3.12.16 and NumPy 2.5.5. |
+| Next decision | Can the split pass the force controls, and does its work change with the predicted slope? [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2015,6 +2029,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Test separate force and energy formulas on the Cartesian grid with the R307 signed work check.** Read [the static test and its derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md#one-static-test-with-a-predicted-sign), [R299’s proposed stencil](docs/physics-first/TILTED_SHEAR.md#one-next-test) and [R298’s identities](docs/physics-first/DISK_KINETIC.md#why-the-sums-agree). Keep exact face means, M and filtered rotation. Derive the coefficient of the mixed difference of U V in the force potential K_F before testing. Distribute the three positive terms of the mass norm locally to form K_E. Use T(r,e) = h² Σ rᵢ K_E,i(e) at fixed velocity so K_ρ = K_E.
+
+1. Check the sign and sum of K_E, the original affine, pressure, rotational and full work, mass and rigid controls with unchanged thresholds, exact axial controls and both R299 profiles. Compare signed pre-projection acceleration and curl under refinement. Stop at a failed prerequisite.
+2. On the divergence-free mixed profile e₀, use g = G(K_F − K_ρ) evaluated at e₀ and η = √(h² gᵀg). If η is indistinguishable from zero, report an insensitive test and stop. Otherwise hold w = −g/η fixed. At uniform density and pressure recompute both loads for e₀ ± εw. Check the centered slope of the work against +ρη under amplitude halving. Independently differentiate T using continuity and the actual acceleration from the mass solve.
+3. Use the same perturbed fields for a matched K_F = K_ρ control, which should give zero integrated work. Also report its shear error. Stop after the static comparison for review. Compressible energy closure and the 476 R297 sign errors remain open. No new vortex matrix, wall, archived release or time advance.
+
+Use `/new` on daisy with GPT-6.3 Astra/high. The evidence and derivation are saved, and the new task begins with an independent coefficient calculation. Use the review included in this checkout and preserve local notes. GPT-6.2 Sol/medium is suitable for routine replay or packaging.
+
+### Historical R299 proposal refined by the R307 review
 
 **Test separate force and energy formulas on the Cartesian grid.** Read the [R299 proof and proposed test](docs/physics-first/TILTED_SHEAR.md#one-next-test) and the [R298 mass and work identities](docs/physics-first/DISK_KINETIC.md#why-the-sums-agree). Retain exact face means, M and the filtered rotational load. Derive a local force potential from shared transverse triples and a mixed difference of the cell velocity product. Determine its coefficient from the general tilted profile before measuring errors. Build a separate nonnegative energy density by distributing the three positive terms of the mass norm locally.
 

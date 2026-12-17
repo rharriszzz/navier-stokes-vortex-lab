@@ -1,5 +1,7 @@
 # navier-stokes-vortex-lab
 
+**R307 literature review · 17 December 2026.** A perfectly parallel shear can hide an energy error. The next test adds a small disturbance in both directions and predicts the sign and size of the work it exposes. This prediction awaits a numerical check. [Evidence and derivation](docs/physics-first/FORCE_ENERGY_REVIEW.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R299 · 17 December 2026.** With the R298 mass and rotation fixed, a single local potential cannot cancel the leading sideways force for every tilted shear and also sum to the required energy. A motionless region proves the conflict. A second sine exposes two predicted force harmonics. [Proof and figure](docs/physics-first/TILTED_SHEAR.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **R298 · 17 December 2026.** The corrected force cancels exactly for parallel layers aligned with the grid. Tilt the layers and the false acceleration at 512² is 5.14 times R297’s, even though its curl is 266 times smaller. The leading error acts like a pressure gradient. Stopped after the static comparison. [Report and figure](docs/physics-first/DISK_KINETIC.md) · [Next task](SESSION_HANDOFF.md#next-task)

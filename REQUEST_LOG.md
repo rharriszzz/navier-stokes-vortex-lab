@@ -11401,3 +11401,33 @@ Continue the general tilted shear review from R298 on the retained PC/WSL2 daisy
 **R306 outcome · scientific R299, 2026-12-17.** With R298 face means, mass and filtered rotation, cancellation through order h² requires a spatial constant fixed by the period mean of the squared profile slope. A motionless half-period gives an explicit positive lower bound on acceleration RMS divided by (κh)² for any local zero-preserving rule with the required sum. The local expression that works on a sine leaves first and third harmonics for the specified mixture. Their predicted scaled coefficients +0.0144 and −0.0048 agree with the extrapolated +0.0143998 and −0.0048068. Stopped at this incompatibility. [Proof and figure](docs/physics-first/TILTED_SHEAR.md) · [Checks and replay](docs/physics-first/r299/REPLAY.md)
 
 **Changes and checks.** Added tilted_shear_check.py, plot_tilted_shear.py, test_tilted_shear.py, TILTED_SHEAR.md and the r299 measurements, timing, figure and replay. Updated both READMEs, project direction, status, handoff and coordination logs. All 65 targeted tests passed and JSON and figure replayed byte for byte. No new vortex matrix, wall, archived release, time advance, 3D, FEM or full historical suite. The R298 evidence at b35dbce remains unchanged. R306 start 8018d04 published. PC/WSL2 daisy retains ownership. Use `/new` for [separate force and energy formulas](SESSION_HANDOFF.md#next-task) because the incompatibility and its assumptions are saved and the next design needs a fresh work budget.
+
+## R307 · 2026-12-17 · Wider literature search after scientific R299
+
+User request “OK, before I do /new, please do a wider literature search.  Arxive, and any other sources.  Just in case.  Because we do not want to miss anything that could hlep this research.  thanks!”
+
+Started on retained PC/WSL2 daisy as rharris. Local and live research/water-vortex-limits match b0eca0c, sole worktree, empty stashes. Preserve local status and continuity notes. Search arXiv, journals and other primary sources for results that bear on R299 and the next experiment. Record the evidence, limits and implications for the handoff. Literature review only, with no new simulation or publication requested.
+
+**R307 outcome · 17 December 2026.** The [wider review](docs/physics-first/FORCE_ENERGY_REVIEW.md) cites 25 distinct arXiv papers alongside journal articles, technical references and experiments. Korn’s diagonal-matrix theorem does not cover R298. In this project the derivative along uniform density changes still enforces the R299 kinetic sum. The Gassmann–Herzog comparison also shows why both the velocity field and integrated work need testing. Added a [static disturbance with a predicted sign](docs/physics-first/FORCE_ENERGY_REVIEW.md#one-static-test-with-a-predicted-sign), a matched control and an independent derivative check. These are proposed checks, with no numerical result yet. Also recorded leads on water thermodynamics, vortex preservation, ring breakup and cavitation.
+
+**Changes and checks.** Added FORCE_ENERGY_REVIEW.md and updated both READMEs, STATUS.md, PROJECT_DIRECTION.md, SESSION_HANDOFF.md and this log. Checked selected primary passages against the R298 and R299 assumptions, local links and heading targets, distinct arXiv IDs and whitespace. No solver or test suite run, proof replication, model change, commit or push. Scientific R299 is published at b0eca0c. PC/WSL2 daisy retains the unpublished R307 work and earlier local notes. Use `/new` on daisy for the [static force and work comparison](SESSION_HANDOFF.md#next-task) because the review, predictions and stopping point are saved. Compressible energy closure and the R297 sign errors remain unresolved.
+
+## R308 · 2026-12-17 · Verify the local handoff before /new
+
+User request “I trust that everything is recorded.  If you want to double check, do it now.  than I will do /new.”
+
+Started on PC/WSL2 daisy as rharris. Verify the saved review, log, status links, publication state and next task for a fresh chat in this checkout. Preserve unpublished notes. No research run or publication requested.
+
+**R308 outcome · 17 December 2026.** Verified the [R307 review](docs/physics-first/FORCE_ENERGY_REVIEW.md), 25 distinct arXiv IDs, sequential recent log entries, local references and anchors, all four status page links and the [next task](SESSION_HANDOFF.md#next-task). The R298 and R299 reports and nine evidence files match b0eca0c. HEAD, upstream and live branch agreed at that commit. The checkout is the sole local worktree and the stash list is empty. Whitespace checks passed and nothing is staged. The review remains untracked, with the earlier notes and documentation edits on disk. Review SHA-256 is `583400cf32a62490bc4949e78fb24a5b4f03df129e8ae85875a246a60ddab6ac`.
+
+Updated only REQUEST_LOG.md and SESSION_HANDOFF.md for this check. No solver run, external citation recheck, commit or push. Use `/new` in this checkout on daisy because the untested prediction, matched control and stopping point for the static force and work comparison are saved together.
+
+## R309 · 2026-12-17 · Commit and push the review and handoff
+
+User request “can you please add commit push?  sometimes I worry that work will get lost.”
+
+Started on retained PC/WSL2 daisy as rharris. Publish the R307 review, R308 handoff checks and associated documentation on research/water-vortex-limits, then verify delivery. Local HEAD, upstream and live branch agree at b0eca0c. Sole local worktree, empty stash list. Keep earlier status snapshots and continuity notes local.
+
+**R309 outcome · 17 December 2026.** Prepared the R307 literature review, both READMEs, PROJECT_DIRECTION.md, STATUS.md, SESSION_HANDOFF.md and this request log for the authorized commit and push. The [review](docs/physics-first/FORCE_ENERGY_REVIEW.md) matches the R308 checksum. Checked staged references and anchors, whitespace and the seven-file scope. The earlier local status and continuity entries are preserved outside the commit. No solver or test-suite run. Report the delivery commit and remote verification separately.
+
+Use `/new` on daisy for the [static force and work comparison](SESSION_HANDOFF.md#next-task). The derivation, untested prediction, matched control and stopping point are together in this change. Compressible energy closure and the R297 sign errors remain unresolved.
