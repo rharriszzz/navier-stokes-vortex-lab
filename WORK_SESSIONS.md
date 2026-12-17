@@ -2169,3 +2169,11 @@ rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-
 ## R298 COMPLETED · 2026-12-17T19:15:48Z · Scientific R296
 
 rharris on PC/WSL2 daisy retains research/water-vortex-limits from synchronized 5d74c46. Reported the radial improvement and failed pressure circulation before staging. Both smooth controls gave 820 wrong signs of vorticity change. Added the constraint, projection, diagnostics, figure generator, tests, measured fields and report. Exposed the R295 spoke indices and updated navigation, status, direction, request log and handoff. All 42 targeted tests passed. The failed control, fields and plot replayed byte for byte. No constrained archived release, time advance, full historical suite, 3D, FEM or merge. Stop for review. Use `/new` with GPT-6.3 Astra/high for one Cartesian staggered circulation control because this decision and its evidence are saved. [Results](docs/physics-first/DISK_SPOKES.md) · [Next task](SESSION_HANDOFF.md#next-task). Released: no.
+
+## R300 STARTED · 2026-12-17T19:19:41Z · Scientific R297
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits at origin/research/water-vortex-limits 0774d29. Sole worktree, empty stashes, fetched tip matches. Mac released. R299 metadata stays local. Test Cartesian circulation in the smooth interior only. Include this start record in the scoped delivery after reporting.
+
+## R300 COMPLETED · 2026-12-17T19:27:59Z · Scientific R297
+
+rharris on PC/WSL2 daisy retains research/water-vortex-limits from synchronized 0774d29. Reported before staging. The Cartesian pressure loops and work checks passed and the leading advection error predicted all 476 remaining false signs. Added the edge operators, diagnostic driver, plotter, tests, report and R297 archive. Updated both READMEs, status, direction, request and handoff. All 50 targeted tests passed. Measurements, fields and figure replayed byte for byte. No new water release, wall, time steps, full historical suite, 3D, FEM or merge. Stop for review. Use `/new` with GPT-6.3 Astra/high for one static test with dual-face averages and a filtered rotational force because the derivation and controls are saved. [Report](docs/physics-first/DISK_CIRCULATION.md) · [Next task](SESSION_HANDOFF.md#next-task). Released: no.

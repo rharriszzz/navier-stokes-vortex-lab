@@ -1,0 +1,122 @@
+{
+  "core_cells": 28968,
+  "linear_errors": {
+    "gradient": 1.1368683772161603e-13,
+    "divergence": 3.268496584496461e-13,
+    "curl": 2.0605739337042905e-13
+  },
+  "loop_max": {
+    "wave": 0.0,
+    "rotated": 0.0,
+    "irregular": 5.684341886080802e-16
+  },
+  "relative_work_defects": {
+    "kinetic": 2.220446049250313e-16,
+    "adjoint": 7.980499867485854e-19,
+    "rotation": 1.586490242930826e-18,
+    "advection": 1.2359562410542106e-18,
+    "full_power": 0.0
+  },
+  "rigid_max_component_m_s2": {
+    "10.0": 7.489120434911455e-14,
+    "-10.0": 7.489120434911455e-14
+  },
+  "gates": {
+    "linear": true,
+    "pressure_loop": true,
+    "work": true,
+    "rigid": true,
+    "radial": true
+  },
+  "spacing_m": 0.0003125,
+  "density_kg_m3": 998.2071504679284,
+  "viscosity_Pa_s": 0.0010015961431205946,
+  "smooth": {
+    "strong_cells": 3560,
+    "radial": {
+      "edges": 57896,
+      "inviscid": {
+        "radial_rms_m_s2": 0.00026055426894078834,
+        "max_radial_m_s2": 0.001033418122907026,
+        "above_0001_m_s2": 236,
+        "native_component_rms_m_s2": 0.0001880895022082948,
+        "max_native_component_m_s2": 0.001033418122907026
+      },
+      "total": {
+        "radial_rms_m_s2": 0.0002605544730638677,
+        "max_radial_m_s2": 0.001033418122907026,
+        "above_0001_m_s2": 236,
+        "native_component_rms_m_s2": 0.0008516462853760236,
+        "max_native_component_m_s2": 0.0033981826389464695
+      }
+    },
+    "previous": {
+      "max_error_s": 0.06563183097588766,
+      "rms_error_s": 0.024493129307413628,
+      "above_002_s": 1284,
+      "opposite_sign": 820,
+      "false_growth": 384,
+      "false_decay": 436,
+      "zero_rate": 0
+    },
+    "current": {
+      "max_error_s": 0.021064516841725528,
+      "rms_error_s": 0.007784636662725697,
+      "above_002_s": 24,
+      "opposite_sign": 476,
+      "false_growth": 176,
+      "false_decay": 300,
+      "zero_rate": 0
+    },
+    "worst": {
+      "cell_id": 18043,
+      "xy_mm": [
+        3.5937499999999996,
+        -9.84375
+      ],
+      "reference_s": 0.019131496592758486,
+      "previous_s": -0.04650033438198725,
+      "pressure_s": 0.0,
+      "advection_s": -0.021046689039726316,
+      "stress_s": 0.019113668790759274,
+      "total_s": -0.0019330202489670435,
+      "kinetic_s": 0.0,
+      "rotation_s": -0.021046689039726316
+    },
+    "previous_worst": {
+      "cell_id": 27695,
+      "xy_mm": [
+        9.84375,
+        3.5937499999999996
+      ],
+      "reference_s": 0.019131496592758486,
+      "previous_s": -0.04650033438312918,
+      "pressure_s": 0.0,
+      "advection_s": -0.021046689039726316,
+      "stress_s": 0.019113668790759274,
+      "total_s": -0.0019330202489670435,
+      "kinetic_s": 0.0,
+      "rotation_s": -0.021046689039726316
+    },
+    "max_abs_rate_s": {
+      "pressure": 2.795021687108625e-14,
+      "advection": 0.021046689039726316,
+      "stress": 0.05035833797156711,
+      "total": 0.05035833797156711,
+      "kinetic": 1.3289576801876411e-14,
+      "rotation": 0.021046689039726316
+    },
+    "max_stress_error_s": 3.482385700102897e-05,
+    "leading_max_error_s": 3.958527295131603e-05,
+    "leading_relative_l2": 0.0020884895190969254,
+    "leading_sign_mismatches": 0,
+    "stress_sign_errors": 0,
+    "wrong_radius_range_m": [
+      0.008043461047646094,
+      0.01047923914819201
+    ],
+    "corrected_signs": 344,
+    "new_sign_errors": 0
+  },
+  "controls_passed": true
+}
