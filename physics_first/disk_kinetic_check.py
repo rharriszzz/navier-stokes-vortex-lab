@@ -18,19 +18,24 @@ def maximum(e):
     return max(abs(a).max() for a in e)
 
 
-def shear(potential=pair.kinetic):
-    """Test exact identities on 13 distinct rows, then solve in float64."""
+def shear_profiles():
+    """Rational input rows shared by the axial controls."""
     w = np.array([Fraction(j*j) + Fraction(1, 12) for j in range(-6, 7)])
     profiles = dict(square=w, reversed=-w, offset=w+3,
                     periodic=np.array([Fraction(x, 7) for x in
                                        (3, 1, -7, 8, 5, 0, 6, -2, 3, -1, 2, 4, -5)]))
     profiles['reflected'] = profiles['periodic'][::-1]
+    return profiles
+
+
+def shear(potential=pair.kinetic):
+    """Test exact identities on 13 distinct rows, then solve in float64."""
     reference_ok = True
     corrected_ok = True
     worst = 0.
     examples = {}
     rejected_max = {}
-    for name, values in profiles.items():
+    for name, values in shear_profiles().items():
         u = np.tile(values[:, None], (1, 9))
         for axis, e in enumerate((Edges(u, 0*u), Edges(0*u.T, u.T))):
             old = pair.gradient(-pair.original_kinetic(e), 1)

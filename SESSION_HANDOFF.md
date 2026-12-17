@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R301 · Request R313 · 17 December 2026.** [Result and figure](docs/physics-first/FLUX_WORK.md) · [Measurements and replay](docs/physics-first/r301/REPLAY.md) · [Next task](#next-task). R294's kinetic power balanced within 1.28 × 10⁻¹⁶ on 72 inputs. At uniform density its spatial acceleration is exactly R297's on identical interior samples, even with nonzero divergence. For the 512² mixture the acceleration and curl RMS were 0.00760274 and 0.713852, respectively 92 and 104 times the R300 split values. The leading error acts along the layers. Switching to R294 alone cannot cure the R297 vortex sign errors. Stop for review.
+
+PC/WSL2 daisy retains ownership. Start 815d6ab published from 1699c78. Added the flux diagnostic, comparison driver, plotter, seven tests, report and r301 evidence. Shared the axial profiles from the R298 controls. Updated both READMEs, direction, status and coordination records. All 79 targeted tests passed. The R298, R300 and R301 measurements and R301 figure replayed byte for byte. No new vortex matrix, wall, release, time advance, 3D, FEM or full historical suite. Use `/new` after delivery because the identity and comparison are saved and the proposed longer transfers need a fresh derivation.
+
+### Previous discussion and static test
+
 **Scientific R300 · Request R311 · 17 December 2026.** [Result and figure](docs/physics-first/SPLIT_WORK.md) · [Measurements and replay](docs/physics-first/r300/REPLAY.md) · [Next task](#next-task). The +1/6 correction reduced the 512² mixed-shear acceleration RMS from 0.0373141 to 0.00008257. A small disturbance gave either sign of kinetic power. The measured slope +0.05694874 agrees with +0.05694876 predicted. The matched control balanced power within 3.63 × 10⁻¹⁶ but gave acceleration RMS 0.0569011. Stop for review. Neither choice qualifies the rotating water calculation.
 
 PC/WSL2 daisy retains ownership. Start record 6cf2fa9 published from synchronized d06718d. Added the split operators, comparison driver, plotter, seven tests, report and r300 evidence. Exposed the R298 cell velocity and parameterized the controls with unchanged thresholds. Updated both READMEs, direction, status and coordination logs. All 72 targeted tests passed. Replayed the R298, R299 and R300 JSON and the new plot byte for byte. No new vortex matrix, wall, release, time step, 3D, FEM or full historical suite. Use `/new` after delivery because the evidence and stopping point are saved and the next comparison changes the momentum formulation.
@@ -1848,13 +1854,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R311 static comparison |
+| Field | R313 static momentum comparison |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve earlier local notes. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R311 start 6cf2fa9. Completion prepared for scoped publication. |
-| Runtime | [R300 replay](docs/physics-first/r300/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. No running task. |
-| Next decision | How well does the R294 momentum flux preserve tilted layers and kinetic energy on the same inputs? [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve prior local notes and the local redacted status excerpt. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R313 start 815d6ab. Completion prepared for scoped publication. |
+| Runtime | [R301 replay](docs/physics-first/r301/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. No running task. |
+| Next decision | Can longer momentum transfers cancel the leading error while keeping R294's mass and kinetic balances? [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2035,6 +2041,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Derive and test one two-interval extension of R294 momentum transport.** The [uniform-density identity](docs/physics-first/FLUX_WORK.md#an-unexpected-identity-with-r297) explains why changing representations alone cannot fix R297. Read [the leading error and the controls](docs/physics-first/FLUX_WORK.md#direction-of-the-leading-error), [the measured flux](physics_first/flux_work.py) and [the work comparison](docs/physics-first/r301/REPLAY.md). Keep the exact face means, R294 mass flux, face density and kinetic sum. Use static periodic data only.
+
+1. In each coordinate direction, write Fₖ for the current dual mass flux from momentum volume k to k+1. Try a signed transfer Jₖ = λ(Fₖ + Fₖ₊₁)/2 from k to k+2 and a residual transfer Fₖ − Jₖ₋₁ − Jₖ from k to k+1. On each transfer use the arithmetic mean of the two endpoint velocities for momentum. Derive dual continuity, momentum and kinetic work before computing. Check conservation locally across both interfaces. This is a proposed centered formula. Negative coefficients leave stability and positive density open.
+2. Derive the order-h² acceleration for general smooth parallel layers. Can one constant λ remove the signed leading vector and curl for every tilt and profile? Compare independent profile terms. If incompatible, verify the obstruction on an independent shear example and stop for review. Do not fit a coefficient to the vortex.
+3. Only for a compatible construction, check the original limits on comparable R301 controls and the unmodified λ = 0 case. Compare signed acceleration and curl on both R300 profiles at 64² through 512², repeat the frozen disturbances and independently differentiate the kinetic sum. Stop at a failed prerequisite or after this static comparison. No vortex matrix, curved wall, archived release or time advance. Conservative compressible evolution and the 476 R297 sign errors remain unresolved.
+
+Use `/new` on daisy with GPT-6.3 Astra/high after delivery. The evidence is saved and the new transfer rule needs its own derivation. Use GPT-6.2 Sol/medium for routine replay or packaging only. Reconsider chat and model at the next decision.
+
+### Historical R300 proposal completed by scientific R301
 
 **Compare the existing R294 momentum flux on the R300 static shear and disturbance inputs.** The [R300 split](docs/physics-first/SPLIT_WORK.md#decision-and-next-comparison) fails the energy test. The [wider review](docs/physics-first/FORCE_ENERGY_REVIEW.md#if-the-separated-formulas-fail-the-work-test) identifies [R294](docs/physics-first/VISCOUS_WATER_2D.md#from-a-pressure-step-on-a-line-to-two-momentum-equations) as a fallback. Its periodic viscous shear result leaves tilted advection open. This comparison tests the spatial flux. No solver selection or water evolution is implied.
 
