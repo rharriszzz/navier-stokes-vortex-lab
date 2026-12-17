@@ -11495,3 +11495,9 @@ On the R297 circular vortex, the R302 weight with face averages corrected 400 of
 **Changes and checks.** Added circular_transfer.py, circular_transfer_check.py, plot_circular_transfer.py, test_circular_transfer.py, CIRCULAR_TRANSFER.md and r303 measurements, fields, timing, figure and replay. Updated both READMEs, STATUS.md and coordination logs in addition to the direction changes. All 93 targeted tests passed. R297 measurements and fields, R301 and R302 measurements, and R303 measurements, fields and plot reproduced byte for byte. Checked local links, table values and whitespace. No wall, compressible release, time step, 3D, FEM, full historical suite or main merge. Stability, torque and thermal energy transport remain open. Stop at the static comparison for review.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 166097c published from c1702db. Completion prepared for scoped publication on research/water-vortex-limits. Use `/new` after delivery with GPT-6.3 Astra/high because the comparison is saved and the [angular momentum test](SESSION_HANDOFF.md#next-task) needs a separate derivation. Prompt **Continue**.
+
+## R321 · 2026-12-17 · Scientific R304 — Angular momentum of an isolated flow
+
+User request “continue”
+
+Started as rharris on retained PC/WSL2 daisy. Mac released, sole local worktree, empty stashes, earlier local notes saved separately. Clean fast-forward synchronization at 99d4675 on research/water-vortex-limits. Continue the latest water investigation with scoped start and completion publication. Check the instantaneous torque for zero weight and −1/6 on compact asymmetric data by the staggered momentum rates and by the fluxes crossing each cut. Include exact divergence-free and general fields. Preserve the R302 controls. Stop at a failed control or a verified angular momentum decision for review. No fitted repair, wall, release, time step, 3D or FEM.
