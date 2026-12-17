@@ -2161,3 +2161,11 @@ rharris on PC/WSL2 daisy retains research/water-vortex-limits. Started from revi
 ## R297 COMPLETED · 2026-12-17 · Scientific R295
 
 rharris on PC/WSL2 daisy retains research/water-vortex-limits. Clean sole checkout, empty stashes and synchronized 741c468 at start. The staggered disk release missed the native radial gate by a factor of 5.54. Uniform rotation isolates the spoke error. Added the release code, checks, test and plot sources, field archive and report. Updated navigation, status, direction, request and handoff. All 34 targeted tests passed. Replay reproduced the expected failed release, core archive and figure. No full historical suite, time steps, 3D, FEM or merge. Use `/new` at this documented stop before testing a constrained spoke reconstruction. [Results](docs/physics-first/DISK_STAGGERED_RELEASE.md) · [Next task](SESSION_HANDOFF.md#next-task). Released: no.
+
+## R298 STARTED · 2026-12-17T19:06:19Z · Scientific R296
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits at origin/research/water-vortex-limits 5d74c46. Clean fast-forward check, sole worktree and empty stashes. Mac released. Test the R295 constrained spokes at release only. Per user sequence, report first, then stage, commit and push including this record.
+
+## R298 COMPLETED · 2026-12-17T19:15:48Z · Scientific R296
+
+rharris on PC/WSL2 daisy retains research/water-vortex-limits from synchronized 5d74c46. Reported the radial improvement and failed pressure circulation before staging. Both smooth controls gave 820 wrong signs of vorticity change. Added the constraint, projection, diagnostics, figure generator, tests, measured fields and report. Exposed the R295 spoke indices and updated navigation, status, direction, request log and handoff. All 42 targeted tests passed. The failed control, fields and plot replayed byte for byte. No constrained archived release, time advance, full historical suite, 3D, FEM or merge. Stop for review. Use `/new` with GPT-6.3 Astra/high for one Cartesian staggered circulation control because this decision and its evidence are saved. [Results](docs/physics-first/DISK_SPOKES.md) · [Next task](SESSION_HANDOFF.md#next-task). Released: no.

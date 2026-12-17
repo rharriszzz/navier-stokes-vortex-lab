@@ -48,6 +48,8 @@ class Grid:
             raise ValueError('expected a single ordered outer wall')
         self.normal = rotate(xy[np.roll(wall, -1)] - xy[wall])
         self.sides = inverse.reshape(-1, 3)[:, 0].reshape(-1, 4)
+        # Side i starts at corner i. Triangle edge 2 returns there from the center.
+        self.corner_spokes = inverse.reshape(-1, 3)[:, 2].reshape(-1, 4)
         # Integrated triangle gradients of barycentric coordinates.
         g0 = rotate(points[k]-points[j]) * -.5
         g1 = rotate(points[i]-points[k]) * -.5

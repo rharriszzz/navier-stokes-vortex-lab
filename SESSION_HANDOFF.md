@@ -1,5 +1,11 @@
 # Current session handoff
 
+**R296 · 17 December 2026.** Constraining the spokes reduced smooth radial acceleration RMS from 0.005518 to 0.000405 m/s². Pressure produced spurious circulation around square cells, and the smooth calculation predicted the wrong sign of vorticity change in 820 of 3,560 strong cells. Advection dominated the rate error. Stopped at the failed control before the archived water release or any time step. [Report and map](docs/physics-first/DISK_SPOKES.md) · [Next task](#next-task)
+
+Scientific R296 is request R298. PC/WSL2 daisy retains ownership. Added the constrained mass and projection, control driver, eight tests, plot, report and evidence. Exposed the R295 corner-to-spoke indices. Updated both READMEs, status, direction, handoff, request and work logs. All 42 targeted tests passed. A fresh run reproduced the JSON, fields and plot byte for byte with scientific exit 1. The failed pressure loop, large advective rate error and outer-mesh torque defect remain open. No new R292 release, time steps, full historical suite, 3D or FEM. Use `/new` before the next task because the counterexample, sign map and stop are saved. [Replay and costs](docs/physics-first/r296/REPLAY.md)
+
+### Previous R295 result
+
 **R295 · 17 December 2026.** The rotating disk failed at release. Radial RMS was 0.000472 m/s² after nodal averaging and 0.005537 m/s² at the momentum points against a 0.001 m/s² limit. Spokes from cell centers to corners contributed 99.59% of the squared error. Solid rotation reproduces the imbalance analytically. No time step ran. [Report and figure](docs/physics-first/DISK_STAGGERED_RELEASE.md) · [Next task](#next-task)
 
 Scientific R295 is request R297. PC/WSL2 daisy retains ownership. Added the spatial operator, release driver, plot, seven tests, report and core archive. Updated the two READMEs, status, direction, request and work records. All 34 targeted tests passed. Release JSON, fields and figure replayed byte for byte with scientific exit 1. The full historical suite, time integration, 3D and FEM were skipped. The spoke error and excess local advective curl remain unresolved. Use `/new` before the next research task because the failing fields, analytic control and proposed reconstruction are saved. [Replay and costs](docs/physics-first/r295/REPLAY.md)
@@ -1798,13 +1804,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R295 value |
+| Field | R296 value |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes at start. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R295 began at synchronized 741c468. The disk stopped at the failed release gate. |
-| Runtime | Water Python 3.12.16, CoolProp 7.2.0, NumPy 2.5.5, cached SciPy 1.17.1. R295 measured 8.89 s and 1336900 KiB. [Replay](docs/physics-first/r295/REPLAY.md) |
-| Next decision | Review the failed release and the constrained spoke reconstruction. [Next task](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R296 began at synchronized 5d74c46. The constrained pressure-circulation control failed. |
+| Runtime | Water Python 3.12.16, CoolProp 7.2.0, NumPy 2.5.5, cached SciPy 1.17.1. R296 measured 3.51 s and 691900 KiB. [Replay](docs/physics-first/r296/REPLAY.md) |
+| Next decision | Review the sign errors and test Cartesian staggered circulation on smooth data. [Next task](#next-task) |
 
 ### Historical R272 checkout
 
@@ -1985,6 +1991,14 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Review R296 and test Cartesian staggered circulation on the smooth interior only.** The constrained spoke method passed smooth radial balance but failed pressure circulation. In cell 27695 advection contributed −0.07219 s⁻¹ while viscosity gave +0.01907 s⁻¹. Keep both R295 and R296 failures. Use one component along each original Cartesian edge, endpoint pressure and kinetic-potential differences, oriented cell vorticity and a skew-symmetric rotational coupling. Derive the velocity inner product, gradient/divergence adjoint and work identity first. Use the same 0.3125 mm spacing, 30 mm radial mask, quarter-peak strong cells and manufactured pressure wave. [Derivation, measurements and proposed test](docs/physics-first/DISK_SPOKES.md#one-next-experiment) · [Fields and checks](docs/physics-first/r296/REPLAY.md)
+
+Require a closed constant-density pressure loop within 10⁻⁹, linear consistency, zero rotational work to roundoff and solid-rotation balance. Report the smooth radial RMS against 0.001 m/s², compare signed pressure, advection, viscous and total rates against the R296 cell integrals and count sign errors. Show the 0.02 s⁻¹ scale separately from the still unmeasured time-integrator comparison. Stop at failure or after that static comparison for review. Defer curved-wall extension, the archived water release and all time steps. A future water method still requires conservative mass, momentum and total energy, wall torque and the R292 release screens.
+
+Use `/new` at this saved boundary with GPT-6.3 Astra/high for the operator design. Recommend GPT-6.2 Sol/medium only if the remaining work is routine replay or packaging. State the current model recommendation again after the next result.
+
+### Historical R295 proposal stopped at the R296 controls
 
 **Review R295 and test the constrained spoke reconstruction at release only.** Use `/new` at the saved decision point. Preserve this failed control. Derive the induced kinetic mass and adjoint projection after interpolating each spoke from the two adjacent perimeter midpoints. Check uniform rotation, smooth swirl, pressure circulation, linear fields, wall torque and the R292 release screens at both the independent and reconstructed locations. Require radial RMS below 0.001 m/s², pressure within 0.05 Pa, and stress and kinetic rates within 5%. Report the strong-cell advection and viscous rate errors separately. Stop at a failure or after the static comparison for review. No 12 ns or longer evolution is selected. [Derivation and proposed test](docs/physics-first/DISK_STAGGERED_RELEASE.md#one-next-experiment) · [Evidence](docs/physics-first/r295/REPLAY.md)
 
