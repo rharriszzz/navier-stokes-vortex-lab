@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R302 · R314 completed after R317–R318 · 17 December 2026.** [Result and figure](docs/physics-first/TWO_INTERVAL.md) · [Measurements and replay](docs/physics-first/r302/REPLAY.md) · [Next task](#next-task). The two independent shear error coefficients both require λ = −1/6. Counting each longer transfer at both cuts preserves the dual mass and kinetic balances. At 512² on the mixed profile, acceleration RMS fell from 0.00760274 to 0.0000406669 and curl RMS from 0.713852 to 0.00421004. Net kinetic power stayed below 1.98 × 10⁻¹⁶ in magnitude over 72 inputs. Stopped at the static comparison for review.
+
+PC/WSL2 daisy retains ownership. Start 78c31f6 and same-owner resumption 9ca3ce3 published. The interruption is resolved. Extended the static flux and control driver, added seven tests, a plotter, a report and r302 evidence, and updated both READMEs, direction, status and coordination records. All 86 targeted tests passed. The R300, R301 and R302 measurements and the R302 figure reproduced byte for byte. No new vortex matrix, curved wall, release, time evolution, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the comparison is saved and the next analysis concerns curved streamlines.
+
+### Previous static comparison
+
 **Scientific R301 · Request R313 · 17 December 2026.** [Result and figure](docs/physics-first/FLUX_WORK.md) · [Measurements and replay](docs/physics-first/r301/REPLAY.md) · [Next task](#next-task). R294's kinetic power balanced within 1.28 × 10⁻¹⁶ on 72 inputs. At uniform density its spatial acceleration is exactly R297's on identical interior samples, even with nonzero divergence. For the 512² mixture the acceleration and curl RMS were 0.00760274 and 0.713852, respectively 92 and 104 times the R300 split values. The leading error acts along the layers. Switching to R294 alone cannot cure the R297 vortex sign errors. Stop for review.
 
 PC/WSL2 daisy retains ownership. Start 815d6ab published from 1699c78. Added the flux diagnostic, comparison driver, plotter, seven tests, report and r301 evidence. Shared the axial profiles from the R298 controls. Updated both READMEs, direction, status and coordination records. All 79 targeted tests passed. The R298, R300 and R301 measurements and R301 figure replayed byte for byte. No new vortex matrix, wall, release, time advance, 3D, FEM or full historical suite. Use `/new` after delivery because the identity and comparison are saved and the proposed longer transfers need a fresh derivation.
@@ -1854,13 +1860,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R313 static momentum comparison |
+| Field | R314 completed on R317–R318 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve prior local notes and the local redacted status excerpt. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R313 start 815d6ab. Completion prepared for scoped publication. |
-| Runtime | [R301 replay](docs/physics-first/r301/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. No running task. |
-| Next decision | Can longer momentum transfers cancel the leading error while keeping R294's mass and kinetic balances? [Next task](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R314 start 78c31f6, resumption 9ca3ce3. Completion prepared for scoped publication. |
+| Runtime | [R302 replay](docs/physics-first/r302/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
+| Next decision | Does the improved shear transport also reduce the [476 sign errors in a circular vortex](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1877,6 +1883,10 @@ and physical-work limits remain unchanged.
 | Delivery state | R271 delivery 83fb7c9 verified by clean pull; R272 STARTED 2e18140 published. Design completion prepared for publication; delivery in Git/final response. PC retains ownership. |
 
 ## Current result and limits
+
+[Scientific R302](docs/physics-first/TWO_INTERVAL.md) passed the static shear and work comparison. The [circular-vortex check](#next-task), angular momentum balance and stability of a compressible step remain open.
+
+### Previous SU2 result
 
 **R292 · 21 November 2026.** Balancing the initial SU2 mass flux reduced the core residual 34,674-fold. All four 12 ns runs passed radial acceleration. The full and half-step local vorticity-rate discrepancies of 0.0942 and 0.0725 s⁻¹ both exceeded 0.02 s⁻¹. Recovered pressure differences dominate the discrepancy between endpoint spatial forces at the worst cell. Slow-time rotating water remains unqualified. [Report](docs/physics-first/DISK_MASS_BALANCE.md) · [Next task](#next-task)
 
@@ -2041,6 +2051,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Test R302 on the smooth, constant-density R297 circular vortex at one instant.** The [two-interval result](docs/physics-first/TWO_INTERVAL.md) cancels the order-two acceleration and curl on straight layers. Curved streamlines require an inward force. The question is whether the static calculation now predicts the correct local change in vorticity without spoiling the radial balance.
+
+1. Read the [R297 reference and error prediction](docs/physics-first/DISK_CIRCULATION.md), [fields and masks](docs/physics-first/r297/REPLAY.md), [new flux](physics_first/flux_work.py) and [R302 checks](docs/physics-first/r302/REPLAY.md). Derive the leading advective curl for circular flow before measuring. Retain the R297 pressure, stress and circulation diagnostic. Account for the face density rate in acceleration even on midpoint data. For transverse face means distinguish the measured circulation from a true line integral. Check the means and initial circulation bias independently.
+2. Keep the original R297 and R302 prerequisites and limits. Reproduce the R297 midpoint result with λ = 0, including the 476 wrong signs on the same 3,560 cells. Compare λ = 0 and −1/6 on both the midpoint and integrated face data, keeping the 225² lattice, 30 mm interior and original cell and edge identities. Keep all stencils clear of the outer boundary. No coefficient fitting or projection.
+3. Report the signed pressure, advection, viscous and total rates against the original integrated diffusion reference, new and corrected sign errors and the worst locations. Keep the radial RMS ceiling of 0.001 m/s² and report native components separately. Treat 0.02 s⁻¹ as a diagnostic scale here. Check the order of the advective error with a finer grid at matched physical locations. Stop at a failed prerequisite or radial gate, or after this static comparison for review. No wall, compressible release or time step. Stability, torque and thermal energy transport require separate checks.
+
+Use `/new` on daisy after delivery with GPT-6.3 Astra/high for this derivation and comparison. A specific prompt is `Continue with the water investigation and the R302 circular-vortex check.` Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Reassess after any failed check or scientific decision. A bare continuation still needs the direction choice.
+
+### Historical R314 proposal completed by scientific R302
 
 **Derive and test one two-interval extension of R294 momentum transport.** The [uniform-density identity](docs/physics-first/FLUX_WORK.md#an-unexpected-identity-with-r297) explains why changing representations alone cannot fix R297. Read [the leading error and the controls](docs/physics-first/FLUX_WORK.md#direction-of-the-leading-error), [the measured flux](physics_first/flux_work.py) and [the work comparison](docs/physics-first/r301/REPLAY.md). Keep the exact face means, R294 mass flux, face density and kinetic sum. Use static periodic data only.
 

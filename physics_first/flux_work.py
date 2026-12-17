@@ -1,14 +1,17 @@
-"""R294 inviscid transport at one instant of uniform density on a periodic square.
+"""R294 and R302 inviscid transport at one instant of uniform density.
 
 Each momentum volume is centered on a positive cell face. Fields are indexed
 by (y, x). No EOS evaluation, pressure solve or time integration is needed.
 """
+from fractions import Fraction
 from typing import NamedTuple
 
 import numpy as np
 
 from .disk_circulation import Edges
-from .liquid_imex_2d import divergence, next_cell
+from .liquid_imex_2d import divergence, next_cell, prev_cell
+
+TWO_INTERVAL = Fraction(-1, 6)
 
 
 class Rates(NamedTuple):
@@ -23,21 +26,43 @@ def face_means(a: np.ndarray) -> Edges:
     return Edges(*((a + next_cell(a, axis))/2 for axis in (1, 0)))
 
 
-def fluxes(e: Edges, rho: float):
+class Crossing(NamedTuple):
+    mass: np.ndarray
+    momentum: np.ndarray
+    kinetic: np.ndarray
+
+
+def crossing(f: np.ndarray, u: np.ndarray, axis: int, weight=0) -> Crossing:
+    """Fluxes through cut k from short links and both long links crossing it."""
+    right = next_cell(u, axis)
+    if not weight:
+        return Crossing(f, f*((u+right)/2), f*u*right/2)
+    if f.dtype != object:
+        weight = float(weight)
+    long = weight*(f+next_cell(f, axis))/2
+    incoming = prev_cell(long, axis)
+    short = f-incoming-long
+    left, far = prev_cell(u, axis), next_cell(right, axis)
+    return Crossing(short+incoming+long,
+                    (short*(u+right) + incoming*(left+right) + long*(u+far))/2,
+                    (short*u*right + incoming*left*right + long*u*far)/2)
+
+
+def fluxes(e: Edges, rho: float, *, weight=0):
     """Return primal mass and, per momentum component, dual mass and momentum."""
     mass = Edges(*(rho*u for u in e))
     dual = []
     for i, u in enumerate(e):
         axis = 1-i
-        transport = Edges(*((m + next_cell(m, axis))/2 for m in mass))
-        momentum = Edges(*(f*v for f, v in zip(transport, face_means(u))))
-        dual.append((transport, momentum))
+        cuts = [crossing((m + next_cell(m, axis))/2, u, j, weight)
+                for m, j in zip(mass, (1, 0))]
+        dual.append((Edges(*(c.mass for c in cuts)), Edges(*(c.momentum for c in cuts))))
     return mass, dual
 
 
-def rates(e: Edges, rho: float, h: float, pressure=None) -> Rates:
+def rates(e: Edges, rho: float, h: float, pressure=None, *, weight=0) -> Rates:
     """Differentiate m_i = r_i e_i using the interpolated primal mass rate."""
-    mass, dual = fluxes(e, rho)
+    mass, dual = fluxes(e, rho, weight=weight)
     dr = -divergence(*mass, h, h)
     face_dr = face_means(dr)
     dm = Edges(*(-divergence(*flux, h, h) for _, flux in dual))
