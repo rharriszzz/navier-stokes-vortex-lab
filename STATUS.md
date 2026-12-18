@@ -1,5 +1,7 @@
 # Project status
 
+**Scientific R316 · 18 December 2026.** At 0.3125 mm the fixed momentum correction reduced wrong signs of reconstructed circulation change from 22 to 10 among 5,212 moving water patches. RMS acceleration error fell 6%, peak error rose 13% and three of 10,778 face components reversed. Torque balanced to roundoff on the complete stationary vortex. Stopped at the instantaneous comparison. [Result and figure](docs/physics-first/ELLIPTIC_GRADIENT.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R315 · 18 December 2026.** A compact momentum correction preserves force, torque and kinetic work exactly at uniform initial density. On smooth waves each halving of the spacing cut curl error about sixteenfold and acceleration error fourfold. On one curved flow every solution in this family gives a face acceleration of −h²/8 where the true mean is +h²/24. Stopped at feasibility. [Proof and figure](docs/physics-first/GRADIENT_MOMENTUM.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R314 · 18 December 2026.** No square-symmetric quadratic correction within two spacings of each face can preserve the exact force, torque and kinetic work balances on arbitrary inputs and give fourth-order acceleration on smooth divergence-free flows. Conservation requires a weighted sum of six responses to equal zero. Accuracy requires one. Stopped at the exact contradiction. [Proof and six responses](docs/physics-first/COMPACT_MOMENTUM.md) · [Next task](SESSION_HANDOFF.md#next-task)

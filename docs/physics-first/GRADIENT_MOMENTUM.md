@@ -8,7 +8,7 @@
 
 **Decision.** Keep the correction for a static comparison on the existing water vortex. Check local acceleration alongside circulation before considering a transfer design. The force reversal below is unavoidable for every solution in this family. For the flow and face shown, the true signal and its error both shrink with h², so refinement never fixes the sign.
 
-[Plan](r315/PLAN.md) · [Exact coefficients](r315/witness.json) · [Independent evidence](r315/controls.json) · [Replay](r315/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+[Water comparison in R316](ELLIPTIC_GRADIENT.md) · [Plan](r315/PLAN.md) · [Exact coefficients](r315/witness.json) · [Independent evidence](r315/controls.json) · [Replay](r315/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## What a gradient can change
 
