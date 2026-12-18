@@ -11567,3 +11567,19 @@ Started as rharris on retained PC/WSL2 daisy, Mac released. Sole local worktree,
 **Changes and checks.** Exposed the common R307 baseline in elliptic_translation_check.py. Added elliptic_face_rates.py, elliptic_face_rates_check.py, plot_elliptic_face_rates.py, test_elliptic_face_rates.py, ELLIPTIC_FACE_RATES.md and the r309 controls, arrays, plot, timing and replay. Updated both READMEs, direction, status, handoff and coordination logs. True edge and area rates, transverse faces, scalar derivatives, precision, symmetry and signed sums passed. All 145 targeted tests passed. R301, R302 and R304–R309 measurements, three field archives and six figures reproduced byte for byte. Independently checked paired counts, signed examples, cancellations and norms from area terms, the 19 table rows, figure, local links and whitespace. Used ignored checkout space because /tmp was nearly full. No fitted repair, new transport rule, wall, release, time step, 3D, FEM, full historical suite or merge.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 2078799 published from synchronized 511a164. Completion prepared for scoped publication on research/water-vortex-limits. Use `/new` after delivery with GPT-6.3 Astra/high for the [pressure compatibility check](SESSION_HANDOFF.md#next-task) because the attribution is saved and the new question needs a separate derivation. Stop at a failed control or a verified compatibility decision. Prompt **Continue**.
+
+## R327 · 2026-12-18 · A longer goal for the next continuation
+
+User request “Can you rewrite the goal to give you a longer project, or do two goals in sequence, or some thing?  thanks”
+
+Started on retained PC/WSL2 daisy as rharris. Rewrite the next handoff as one project with two related goals that can proceed in sequence on a single Continue. Keep independent scientific checks, resource limits and a clear review point. Planning only. Local HEAD, tracking ref and live research/water-vortex-limits agree at dd3c776. Sole checkout, empty stashes and prior local notes preserved.
+
+**R327 outcome · 18 December 2026.** Rewrote the [next task](SESSION_HANDOFF.md#next-task) in SESSION_HANDOFF.md and updated this log. One future Continue covers the proof and independent checks of pressure cancellation, followed by a test of weak rotation under strong pressure forces. A verified incompatibility leads directly to testing a diagnostic that uses the known pressure contribution separately. Give a progress update between goals and one combined evidence-based recommendation at the end. Earlier stops for failed controls and existing safety and resource limits still apply. Both scientific results remain open. The solver and previous results are unchanged.
+
+Checked the owner, live branch, original local notes, request prefix and sequence, handoff links, task consistency and whitespace. Planning only, with no numerical workload, runtime tests, commit or push. PC/WSL2 daisy retains ownership. Continue in this chat because the new plan is saved locally and the R309 evidence is in context. Prompt **Continue**.
+
+## R329 · 2026-12-18 · Scientific R310 — Pressure and weak circulation
+
+User request “continue”
+
+Started on retained PC/WSL2 daisy as rharris. Mac released. Sole worktree, empty stashes and clean fast-forward synchronization at dd3c776 on research/water-vortex-limits. Preserved and verified the R327 plan and earlier local records, keeping unrelated notes and R328 local. Carry out both [R327 goals](SESSION_HANDOFF.md#next-task) with scoped start and completion publication. Derive and check pressure compatibility, then test the supported diagnostic on weak rotation with a known pressure force. Stop at a failed prerequisite, independent control or unresolved contradiction, or after one combined static decision. No new vortex comparison, fitted repair, solver change, wall, release, time step, 3D or FEM.

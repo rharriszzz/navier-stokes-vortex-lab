@@ -1,10 +1,16 @@
 # Current session handoff
 
+**R327 · 18 December 2026 · [One project with two goals](#next-task).** On the next **Continue**, determine whether a more accurate circulation measurement can cancel pressure exactly, then test the practical consequence on a weak circulation signal in a strong pressure field. A verified answer either way completes the first milestone. Proceed directly to the second in the same session. Give one recommendation after both, subject to the control and safety stops below.
+
+PC/WSL2 daisy retains ownership. R326 was delivered at dd3c776. R327 changes only this handoff and REQUEST_LOG.md locally. Checked the published branch, owner, earlier notes, request sequence, links and whitespace. No scientific work, tests, commit or push for this planning request. Both scientific questions remain open.
+
+### Last completed experiment
+
 **Scientific R309 · R326 · 18 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_FACE_RATES.md) · [Fields and replay](docs/physics-first/r309/REPLAY.md) · [Next task](#next-task). With exact rates for the stored face means, 63 of 5,212 moving patches at 0.3125 mm still had the wrong sign of circulation change. Two intervals retained 58 of those errors, corrected five and introduced 15. The marked R308 patch recovered the right sign with exact rates. Its diagonal neighbor still showed false decay. For the effect of travel alone, the measurement error fell at second order and two-interval evolution error at fourth order. Stopped for review. Pressure cancellation under a more accurate measurement, torque, circular sign errors, stability and compressible energy transport remain open.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
 
-PC/WSL2 daisy retains ownership and earlier local notes. R326 start 2078799 published from 511a164. Shared the R307 baseline through the R308 driver and added the face reference, driver, 11 tests, plotter, report and r309 evidence. Updated both READMEs, status, direction and coordination logs. All 145 targeted tests passed. R301, R302 and R304–R309 measurements, three field archives and six figures replayed byte for byte. Verified the area-based reconstruction and 19 table rows. No fitted repair, new transport rule, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the error attribution is saved and the pressure compatibility question needs a separate derivation.
+PC/WSL2 daisy retains ownership and earlier local notes. R326 start 2078799 published from 511a164. Shared the R307 baseline through the R308 driver and added the face reference, driver, 11 tests, plotter, report and r309 evidence. Updated both READMEs, status, direction and coordination logs. All 145 targeted tests passed. R301, R302 and R304–R309 measurements, three field archives and six figures replayed byte for byte. Verified the area-based reconstruction and 19 table rows. No fitted repair, new transport rule, wall, release, time step, 3D, FEM, full historical suite or merge. R327 expands the planned pressure check into the first part of the [next project](#next-task).
 
 ### Previous uniform translation comparison
 
@@ -1904,13 +1910,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R326 completed for scientific R309 |
+| Field | R327 planned the next project after scientific R309 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R326 start 2078799 from 511a164. Completion prepared for scoped publication. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R326 delivered at dd3c776. R329 is underway on the R327 plan. |
 | Runtime | [R309 replay](docs/physics-first/r309/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [Can a more accurate circulation measurement preserve pressure cancellation](#next-task)? |
+| Next decision | [Which circulation measurement, if any, preserves pressure cancellation and resolves weak rotation](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1928,7 +1934,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. [Compatibility with pressure cancellation](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. [Pressure cancellation and recovery of weak circulation](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2096,13 +2102,29 @@ agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
 
+**Decide how to measure weak circulation reliably when pressure forces are much larger.** R309 found that even exact face rates left 63 wrong signs in 5,212 moving patches at 0.3125 mm. That experiment had uniform pressure. A proposed improvement also needs to handle a pressure gradient without inventing rotation.
+
+Run both goals below on **one Continue** with one session start, one combined report and one completion under the [session protocol](docs/workflow/SESSION_PROTOCOL.md). Record the evidence and give a brief progress update at the first milestone, then proceed without waiting for another prompt. This replaces the previous review pause after the compatibility decision.
+
+### Goal 1 — Establish what the stored velocities can tell us
+
 **Can a more accurate circulation measurement still give exactly zero around a pressure gradient?** The [R309 separation](docs/physics-first/ELLIPTIC_FACE_RATES.md#two-ways-to-integrate-one-acceleration) makes the orientation of the averages important. The [R297 pressure loop](docs/physics-first/DISK_CIRCULATION.md#operator-and-checks-chosen-before-the-smooth-comparison) cancels because endpoint differences telescope. Preserve this property as an explicit test.
 
 1. Read those derivations, the [R309 checks](docs/physics-first/r309/REPLAY.md), [finite gradient and curl](physics_first/disk_circulation.py) and [face reference](physics_first/elliptic_face_rates.py). Keep the current Cartesian grid at uniform density. For a translation-invariant linear interior stencil of fixed finite extent using only the stored face means, derive the moment conditions to recover true square circulation per area through order h², leaving O(h⁴) error for arbitrary smooth vector fields. Ask independently whether that same measurement annihilates every unchanged discrete pressure gradient. Distinguish exact averages of a continuum gradient from a difference of two pressure samples.
 2. Before numerical checks, derive a compatibility proof or counterexample. Test the required moments on exact low-degree polynomials including mixed terms. Use a second independent check on a smooth oblique wave with refinement, retaining both the original pressure loop and exact perimeter as controls. Set tolerances, interior margins and wave choices first. Keep the R309 findings and the unmodified pressure and transport operators as references. Do not fit a stencil to the ellipse.
-3. Stop at a failed control or a verified compatibility decision for review. State which assumptions the decision depends on and what it permits next. No new vortex comparison, change to the momentum rule or pressure operator, wall, water release, time step, 3D or FEM.
+3. Save the derivation, its assumptions, executable checks and signed errors. A proven incompatibility supported by the checks is a valid result. Use it to select the second test immediately.
 
-Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the moment and pressure identities. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed control or scientific decision.
+### Goal 2 — Test whether weak rotation can be recovered
+
+1. **If compatible**, implement the simplest supported measurement as a separate diagnostic. **If incompatible**, test a diagnostic with one extra input. Keep the known discrete pressure acceleration separate, apply the original telescoping loop to it, and reconstruct the circulation of the remaining face means using the geometric moments from Goal 1. Also show what happens if the reconstruction is applied to the combined field. Explain when that extra input is available and why the split cannot establish accuracy from velocities alone. Keep the solver unchanged in either case.
+2. Use a new manufactured field with an independently integrable rotational component and a discrete pressure gradient at uniform density. Test pure pressure, pure rotation, and mixtures with weak rotation of both signs. Include an oblique mode and phase outside the first checks. Before measuring, specify pressure-to-rotation acceleration ratios including a large one, grid refinements, exact segment averages, independent perimeter reference, sign resolution, margins and precision tolerances. Give all methods identical inputs except for the explicitly separated pressure term.
+3. Compare against the original loop on the same squares. Report pressure leakage, RMS and maximum errors, observed orders, wrong and unresolved signs, and a signed example where the distinction matters most. Check whether increasing pressure at fixed rotation changes the estimate beyond roundoff. Explain what the result implies for the [R309 measurement error](docs/physics-first/ELLIPTIC_FACE_RATES.md#what-refinement-separates) and which claims still require a vortex test.
+
+### Completion and limits
+
+Deliver a reproducible comparison with tests, measurements, a figure and one recommendation about which diagnostic merits a later water-vortex test, including the option that neither does. Keep each milestone recoverable if interrupted. Stop for review after the combined decision. Stop earlier for a failed prerequisite or independent control, an unresolved contradiction, or an existing ownership, publication, safety or resource limit. A measured shortcoming of a candidate is evidence to report. Preserve all controls. No new vortex comparison, fitted repair, change to the momentum rule or pressure operator, wall, water release, time step, 3D or FEM.
+
+Use `/new` in this same daisy checkout, then send **Continue** as a separate message for both goals. Recommended GPT-6.3 Astra/high for both goals. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed control or scientific decision.
 
 ### Historical R308 exact face-rate proposal completed by scientific R309
 
