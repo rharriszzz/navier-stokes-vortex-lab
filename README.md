@@ -1,5 +1,7 @@
 # navier-stokes-vortex-lab
 
+**Scientific R307 · 18 December 2026.** At 0.3125 mm, two intervals of momentum transfer reduced wrong signs of circulation change from 394 to 62 among 5,212 patches of water. All 4,168 strong diffusion signals had the correct sign with two intervals. On the coarse grid 14 strong signals still reversed. Stopped at the instantaneous comparison using exact boundary fluxes. [Derivation and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R306 · 17 December 2026.** Enstrophy decreased in all 24 tilted vortex cases. At ±22.5° and 0.3125 mm, the false change from transport was 0.753% of the true viscous loss with one interval and 0.194% with two. Reversing the tilt reversed the error. The grid underestimated the viscous loss by 0.381% at either tilt. Stopped at the static comparison. [Derivation and figure](docs/physics-first/ELLIPTIC_ENSTROPHY.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R305 · 17 December 2026.** The grid added angular momentum to a smooth water vortex at −22.5° and removed it at +22.5°. At 0.3125 mm the two-interval rule gave a false fractional rate of magnitude 0.000230 s⁻¹, or 1.82% of the Gaussian diffusion scale. Halving the spacing cut the error nearly fourfold. The one-interval rule gave zero torque within roundoff. Stopped at the static comparison. [Derivation and figure](docs/physics-first/ELLIPTIC_TORQUE.md) · [Next task](SESSION_HANDOFF.md#next-task)

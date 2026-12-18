@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R306 · R323 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_ENSTROPHY.md) · [Signed rates and replay](docs/physics-first/r306/REPLAY.md) · [Next task](#next-task). Viscosity reduced the ellipse's enstrophy at an exact instantaneous rate of −0.3162113 s⁻¹ per unit Z. All 24 grid cases also gave decay. At +22.5° and 0.3125 mm the one-interval rule removed another 0.753% of the exact loss through advection and the two-interval rule added 0.194% back. Both signs reversed at −22.5°. The measured viscous loss alone was 0.381% too small at both tilts. Combined errors were roughly second order. Stopped for review. Local intensification, the R303 circular sign errors, R302 torque defect, stability and thermal energy transport remain open.
+**Scientific R307 · R324 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Local fields and replay](docs/physics-first/r307/REPLAY.md) · [Next task](#next-task). At 0.3125 mm, one interval of momentum transfer reversed 394 signs of circulation change among 5,212 patches of water. Two intervals corrected 336, retained 58 and introduced four, giving 28 false increases and 34 false decreases. All 4,168 strong diffusion signs were right with two intervals at this spacing, but 14 reversed on the coarse grid. Used the exact outward flux at one instant. Stopped for review. Uniform translation, the earlier torque defect, 76 circular sign errors, stability and thermal energy transport remain open.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R324 start 813e1f0 published from d7d1b78. Shared R306 finite fields and added the local reference, driver, plotter, nine tests, report and r307 evidence. Updated both READMEs, direction, status and coordination records. All 124 targeted tests passed. R301, R302 and R304–R307 measurements, R307 arrays and four figures reproduced byte for byte. No fitted repair, curved wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the zero-background comparison is saved and the next task needs a separate derivation for a translating vortex.
+
+### Previous enstrophy comparison
+
+**Scientific R306 · R323 · 17 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_ENSTROPHY.md) · [Signed rates and replay](docs/physics-first/r306/REPLAY.md) · [Next task](#next-task). Viscosity reduced the ellipse's enstrophy at an exact instantaneous rate of −0.3162113 s⁻¹ per unit Z. All 24 grid cases also gave decay. At +22.5° and 0.3125 mm the one-interval rule removed another 0.753% of the exact loss through advection and the two-interval rule added 0.194% back. Both signs reversed at −22.5°. The measured viscous loss alone was 0.381% too small at both tilts. Combined errors were roughly second order. Stopped for review. Local intensification, the R303 circular sign errors, R302 torque defect, stability and thermal energy transport remain open.
 
 PC/WSL2 daisy retains ownership. R323 start 5568a87 published from 427a13d. Added the enstrophy budget, driver, plotter, eight tests, report and r306 evidence. Updated both READMEs, status, direction and coordination records. All 115 targeted tests passed. Replayed R301, R302 and R304–R306 measurements and all three figures byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the integrated result is saved and the next comparison needs a separate local circulation reference.
 
@@ -1886,13 +1892,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R323 completed for scientific R306 |
+| Field | R324 completed for scientific R307 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R323 start 5568a87 from 427a13d. Completion prepared for scoped publication. |
-| Runtime | [R306 replay](docs/physics-first/r306/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. Task processes finished. |
-| Next decision | [Does the grid predict false strengthening in a small patch moving with the water](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R324 start 813e1f0 from d7d1b78. Completion prepared for scoped publication. |
+| Runtime | [R307 replay](docs/physics-first/r307/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [Does uniform translation change which patches appear to strengthen](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1910,7 +1916,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [effect on squared vorticity](#next-task), the 76 remaining sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [effect of translation](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2077,6 +2083,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**If the entire vortex travels across the grid, do the same patches still appear to strengthen?** Uniform translation leaves the true material rate unchanged. A grid error proportional to travel speed could hide or imitate local strengthening in a moving vortex. Use a static Galilean invariance check.
+
+1. Read the [R307 balance](docs/physics-first/ELLIPTIC_CIRCULATION.md#a-patch-carried-by-the-water), [fields and controls](docs/physics-first/r307/REPLAY.md), [transport](physics_first/flux_work.py) and [R290 speed context](docs/physics-first/RING_EVOLUTION.md). Add a uniform velocity (U,0) to the same instantaneous ellipse. Use U = 0 and ±0.08 m/s, a rounded speed scale from 1.631 mm of ridge travel in 20 ms. This is a frame test on the ellipse, independent of any ring dynamics. Derive the change in exact fixed circulation rate and outward flux, and independently derive the discrete translation term from each transfer rule before measuring. Predict its leading error and parity under U reversal. Set integration and roundoff checks first.
+2. Keep R307 and its prerequisites, both rules, four angles, three spacings, water properties, face means, exact masks, true Γ denominator, strong threshold and sign resolution. Reproduce U = 0 first. Use constant background plus the same compact perturbation. Verify empty margins on the perturbation and zero rates on the uniform background. Never truncate a uniform velocity to zero at the seam. Use the full velocity for transport and retain the face density rate. Check that every sampled stress and curl stencil is interior, constant velocity adds zero stress and loop circulation, and the translated exact area and boundary terms cancel separately. Check the predicted discrete change and opposite speeds on the same cells.
+3. Compare the change in diagnosed material rate with U = 0. Report RMS, maxima, convergence, new and corrected reversals, strong diffusion signs and a signed worst example. Distinguish a frame-dependent error from the existing error at U = 0 and from true vortex stretching. Stop at a failed control or after the static comparison for review. No fitted repair, wall, compressible release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the translation identity and interpretation. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed check or scientific decision.
+
+### Historical R306 local circulation proposal completed by scientific R307
 
 **Would a small patch of water in the tilted vortex appear to spin up when it should weaken?** The [R306 integral](docs/physics-first/ELLIPTIC_ENSTROPHY.md) falls in every case, but opposite local errors can cancel. Measure the instantaneous change of circulation following the water in the positive core of the same ellipse. A stationary loop can see a real change simply because the water moves through it.
 

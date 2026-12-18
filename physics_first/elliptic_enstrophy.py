@@ -1,5 +1,6 @@
 """R306 instantaneous enstrophy on the isolated R305 patch. SI units throughout."""
 from math import pi
+from typing import NamedTuple
 
 import numpy as np
 
@@ -64,8 +65,18 @@ def scalar_derivative(e: Edges, rho: float, dm: Edges, dr: Edges) -> float:
     return np.sum(loop**2).imag/(2*delta.imag)
 
 
-def measure(psi: np.ndarray, rho: float, nu: float, h: float, weight: float) -> dict:
-    """Compare changes of the unfiltered corner sum from transport and stress."""
+class CurlFields(NamedTuple):
+    omega: np.ndarray
+    advection: np.ndarray
+    viscous: np.ndarray
+    velocity: Edges
+    momentum_rate: Edges
+    density_rate: Edges
+    stress: Edges
+
+
+def fields(psi: np.ndarray, rho: float, nu: float, h: float, weight: float) -> CurlFields:
+    """Checked finite arrays shared by the integral and local comparisons."""
     faces = stream(psi, h)
     for field in faces:
         require_margin(field, 4)
@@ -81,6 +92,12 @@ def measure(psi: np.ndarray, rho: float, nu: float, h: float, weight: float) -> 
     da, dv = finite.curl(adv, h), finite.curl(visc, h)
     for field in (omega, da, dv):
         require_margin(field, 1)
+    return CurlFields(omega, da, dv, e, dm, dr, visc)
+
+
+def measure(psi: np.ndarray, rho: float, nu: float, h: float, weight: float) -> dict:
+    """Compare changes of the unfiltered corner sum from transport and stress."""
+    omega, da, dv, e, dm, dr, visc = fields(psi, rho, nu, h, weight)
     # Finite first differences include every nonzero jump. The h factors cancel.
     dissipation = -nu*sum(np.sum(np.diff(omega, axis=i)**2) for i in (0, 1))
     stress_dm = Edges(*(rho*a for a in visc))
