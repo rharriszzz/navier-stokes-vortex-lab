@@ -1,5 +1,7 @@
 # Project status
 
+**Scientific R319 · 18 December 2026.** A column twice as dense as its neighbors moved at uniform pressure and velocity. The original enthalpy flux carried 12.5% too much pressure energy across both density jumps. One neighbor lost exactly what the other gained. With the same internal energy advection, face speed times mean pressure gave the correct compression work in every cell. Stopped at one instant with manufactured inputs. [Result and figure](docs/physics-first/PRESSURE_WORK.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R318 · 18 December 2026.** The energy flux falsely cooled one side of a moving column and heated the other. The errors canceled over the grid. On 256² smooth waves the momentum correction alone raised the RMS error by 52%. Matching kinetic energy transport to momentum removed the error to roundoff for both rules. Stopped at one instant with uniform initial density and pressure. [Result and figure](docs/physics-first/CELL_ENERGY.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R317 · 18 December 2026.** Local transfers reproduce the fixed correction exactly. Horizontal and vertical motion exchange kinetic energy. Summing both components gives the correct change on every patch. The two turning effects cancel at each corner. Momentum flux reaches 1½ grid spacings and kinetic flux reaches two at uniform initial density. Stopped at the local construction. [Proof and four-cell example](docs/physics-first/LOCAL_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)
