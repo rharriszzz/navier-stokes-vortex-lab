@@ -143,7 +143,11 @@ def compare(report: dict, zero: dict, archive: dict) -> None:
 
 
 def run() -> tuple[dict, dict]:
-    prior, zero = previous.run()
+    return run_from_baseline(*previous.run())
+
+
+def run_from_baseline(prior: dict, zero: dict) -> tuple[dict, dict]:
+    """Let a later comparison retain the identical R307 squares and rates."""
     report = dict(R307=prior['stop'], cases=[], pooled=[])
     if prior['stop'] != COMPLETE:
         report['stop'] = 'R307 prerequisite failed'

@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R308 · R325 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_TRANSLATION.md) · [Signed fields and replay](docs/physics-first/r308/REPLAY.md) · [Next task](#next-task). Reversing the travel speed from +0.08 to −0.08 m/s changed 106 signs of circulation change among 5,212 water patches with two intervals at 0.3125 mm. Either speed introduced 32 wrong signs and corrected 21 relative to zero, bringing 62 errors to 73. All 4,168 strong signals retained the correct sign. The translation error decreased at second order as predicted from the loop sampling bias. Stopped for review. The separate contributions of face evolution and circulation measurement, torque, circular sign errors, stability and compressible energy transport remain open.
+**Scientific R309 · R326 · 18 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_FACE_RATES.md) · [Fields and replay](docs/physics-first/r309/REPLAY.md) · [Next task](#next-task). With exact rates for the stored face means, 63 of 5,212 moving patches at 0.3125 mm still had the wrong sign of circulation change. Two intervals retained 58 of those errors, corrected five and introduced 15. The marked R308 patch recovered the right sign with exact rates. Its diagonal neighbor still showed false decay. For the effect of travel alone, the measurement error fell at second order and two-interval evolution error at fourth order. Stopped for review. Pressure cancellation under a more accurate measurement, torque, circular sign errors, stability and compressible energy transport remain open.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership and earlier local notes. R326 start 2078799 published from 511a164. Shared the R307 baseline through the R308 driver and added the face reference, driver, 11 tests, plotter, report and r309 evidence. Updated both READMEs, status, direction and coordination logs. All 145 targeted tests passed. R301, R302 and R304–R309 measurements, three field archives and six figures replayed byte for byte. Verified the area-based reconstruction and 19 table rows. No fitted repair, new transport rule, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the error attribution is saved and the pressure compatibility question needs a separate derivation.
+
+### Previous uniform translation comparison
+
+**Scientific R308 · R325 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_TRANSLATION.md) · [Signed fields and replay](docs/physics-first/r308/REPLAY.md) · [Next task](#next-task). Reversing the travel speed from +0.08 to −0.08 m/s changed 106 signs of circulation change among 5,212 water patches with two intervals at 0.3125 mm. Either speed introduced 32 wrong signs and corrected 21 relative to zero, bringing 62 errors to 73. All 4,168 strong signals retained the correct sign. The translation error decreased at second order as predicted from the loop sampling bias. Stopped for review. The separate contributions of face evolution and circulation measurement, torque, circular sign errors, stability and compressible energy transport remain open.
 
 PC/WSL2 daisy retains ownership. R325 start 34ae653 published from ce9c701. Added the translation reference, driver, ten tests, plotter, report and r308 evidence. Updated both READMEs, status, direction and coordination logs. All 134 targeted tests passed. R301, R302 and R304–R308 measurements, both patch archives and five figures replayed byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the translation result is saved and the next comparison needs an independent reference for the face velocities.
 
@@ -1898,13 +1904,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R325 completed for scientific R308 |
+| Field | R326 completed for scientific R309 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R325 start 34ae653 from ce9c701. Completion prepared for scoped publication. |
-| Runtime | [R308 replay](docs/physics-first/r308/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [How much of the error comes from measuring circulation with face means](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R326 start 2078799 from 511a164. Completion prepared for scoped publication. |
+| Runtime | [R309 replay](docs/physics-first/r309/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [Can a more accurate circulation measurement preserve pressure cancellation](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1922,7 +1928,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [separate errors in the face rates and the loop measurement](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. [Compatibility with pressure cancellation](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2089,6 +2095,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can a more accurate circulation measurement still give exactly zero around a pressure gradient?** The [R309 separation](docs/physics-first/ELLIPTIC_FACE_RATES.md#two-ways-to-integrate-one-acceleration) makes the orientation of the averages important. The [R297 pressure loop](docs/physics-first/DISK_CIRCULATION.md#operator-and-checks-chosen-before-the-smooth-comparison) cancels because endpoint differences telescope. Preserve this property as an explicit test.
+
+1. Read those derivations, the [R309 checks](docs/physics-first/r309/REPLAY.md), [finite gradient and curl](physics_first/disk_circulation.py) and [face reference](physics_first/elliptic_face_rates.py). Keep the current Cartesian grid at uniform density. For a translation-invariant linear interior stencil of fixed finite extent using only the stored face means, derive the moment conditions to recover true square circulation per area through order h², leaving O(h⁴) error for arbitrary smooth vector fields. Ask independently whether that same measurement annihilates every unchanged discrete pressure gradient. Distinguish exact averages of a continuum gradient from a difference of two pressure samples.
+2. Before numerical checks, derive a compatibility proof or counterexample. Test the required moments on exact low-degree polynomials including mixed terms. Use a second independent check on a smooth oblique wave with refinement, retaining both the original pressure loop and exact perimeter as controls. Set tolerances, interior margins and wave choices first. Keep the R309 findings and the unmodified pressure and transport operators as references. Do not fit a stencil to the ellipse.
+3. Stop at a failed control or a verified compatibility decision for review. State which assumptions the decision depends on and what it permits next. No new vortex comparison, change to the momentum rule or pressure operator, wall, water release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for the moment and pressure identities. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed control or scientific decision.
+
+### Historical R308 exact face-rate proposal completed by scientific R309
 
 **Would exact changes in the stored face velocities still give false growth or decay?** The [translation result](docs/physics-first/ELLIPTIC_TRANSLATION.md#two-sources-of-error) points to a measurement error. Separate it from error in the momentum calculation before considering a change to either one.
 

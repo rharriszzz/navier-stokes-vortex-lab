@@ -1,5 +1,7 @@
 # Project status
 
+**Scientific R309 · 18 December 2026.** Even with exact rates of change for the stored face velocities, the grid gave 63 wrong signs of circulation change among 5,212 moving water patches at 0.3125 mm. Reversing travel changed 94 signs. With two intervals, the RMS error in measuring the effect of travel was 44 times the error in evolving the face means. Stopped at the instantaneous comparison. [Derivation and figure](docs/physics-first/ELLIPTIC_FACE_RATES.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R308 · 18 December 2026.** Reversing the travel of the water vortex changed the predicted sign of circulation change on 106 of 5,212 patches at 0.3125 mm with two intervals of momentum transfer. At either speed the grid reversed 73 signs, up from 62 without translation. All 4,168 strong signs were correct. The error due to travel fell about fourfold on halving the spacing. Stopped at the instantaneous comparison. [Derivation and map](docs/physics-first/ELLIPTIC_TRANSLATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R307 · 18 December 2026.** At 0.3125 mm, two intervals of momentum transfer reduced wrong signs of circulation change from 394 to 62 among 5,212 patches of water. All 4,168 strong diffusion signals had the correct sign with two intervals. On the coarse grid 14 strong signals still reversed. Stopped at the instantaneous comparison using exact boundary fluxes. [Derivation and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
