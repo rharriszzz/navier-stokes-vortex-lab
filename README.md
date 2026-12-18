@@ -1,5 +1,7 @@
 # navier-stokes-vortex-lab
 
+**Scientific R313 · 18 December 2026.** At +22.5° and 0.3125 mm, curvature contributed −48.16 nN and covariance +24.08 nN of torque per depth. Removing curvature alone would reverse the leading torque. Removing both errors is compatible with kinetic work and angular momentum through order h². Exact sampled wave rates changed stored energy at order h⁴. Stopped before transfer design. [Derivation and figure](docs/physics-first/TRANSPORT_BALANCES.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R312 · 18 December 2026.** At 0.3125 mm the leading momentum error identified all 20 wrong signs of circulation change on 5,212 stationary vortex patches, with six false alarms. At 0.15625 mm it found all 14 with no false alarms. At 0.625 mm it missed 12 of 26. Curvature was the larger contribution on 14 of the original 20 reversals. Stopped at the instantaneous attribution. [Derivation and figure](docs/physics-first/ELLIPTIC_TRANSPORT.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R311 · 18 December 2026.** Reconstructing circulation corrected all 63 wrong signs on 5,212 moving water patches at 0.3125 mm with exact face rates. With two intervals of momentum transfer, wrong signs fell from 73 to 22. Reversing travel changed eight signs, down from 106. The largest remaining errors came from momentum transfer. Stopped at the instantaneous comparison. [Results and figure](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) · [Next task](SESSION_HANDOFF.md#next-task)

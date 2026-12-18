@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R312 · R331 · 18 December 2026.** [Attribution and figure](docs/physics-first/ELLIPTIC_TRANSPORT.md) · [Signed fields and replay](docs/physics-first/r312/REPLAY.md) · [Next task](#next-task). At 0.3125 mm the leading two-interval transport error located all 20 stationary reversals in 5,212 patches with six false alarms. It missed 12 of 26 on the coarse grid and identified all 14 on the fine grid with no false alarms. The residual fell at fourth order. Curvature was larger on 14 of 20 reversals, but covariance dominated the strongest one. Stop at this instantaneous attribution.
+**Scientific R313 · R333 · 18 December 2026.** [Work and torque](docs/physics-first/TRANSPORT_BALANCES.md) · [Signed budgets and replay](docs/physics-first/r313/REPLAY.md) · [Next task](#next-task). Target both order-two errors. On the complete +22.5° water vortex at 0.3125 mm, curvature contributed −48.16 nN and covariance +24.08 nN of torque per depth. Removing curvature alone would reverse the leading torque. Removing both is compatible with integrated work and torque through order h². The exact sampled wave power is nonzero at order h⁴. A discrete construction remains open. Stop at this compatibility decision.
+
+PC/WSL2 daisy retains ownership and earlier local notes. Start e30c811 published from synchronized fb2110b. Added the diagnostic, driver, plotter, 16 tests, report, signed data, initial failed check, figure, timing and replay. Updated both READMEs, status, direction and coordination logs. A mistaken zero for the two intermediate work terms was corrected using an independent radial integral with unchanged tolerances. All 201 targeted tests passed. R301, R302 and R304–R313 measurements, six array archives and ten figures replayed byte for byte. Checked 42 signed budgets, 24 finite torques and six table rows. No new transfer, solver change, fit, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the joint decision is saved and the discrete constraints need a separate derivation.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+### Previous stationary error attribution
+
+**Scientific R312 · R331 · 18 December 2026.** [Attribution and figure](docs/physics-first/ELLIPTIC_TRANSPORT.md) · [Signed fields and replay](docs/physics-first/r312/REPLAY.md) · [Next task](#next-task). At 0.3125 mm the leading two-interval transport error located all 20 stationary reversals in 5,212 patches with six false alarms. It missed 12 of 26 on the coarse grid and identified all 14 on the fine grid with no false alarms. The residual fell at fourth order. Curvature was larger on 14 of 20 reversals, but covariance dominated the strongest one. Stop at this instantaneous attribution.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 2e461c0 published from synchronized 239b5a2. Added the prediction, independent controls, driver, plotter, 15 tests, report and r312 evidence. Updated both READMEs, status, direction and coordination records. All 185 targeted tests passed. R301, R302 and R304–R312 measurement files, six array archives and nine plots replayed byte for byte. Verified the signed budgets from area integrals, precision, sign resolution, 21 table rows and links. No solver change, fitted repair, new transfer or vortex family, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the local attribution is saved and the work and torque constraints need a separate derivation.
 
@@ -1928,13 +1934,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R331 completed for scientific R312 |
+| Field | R333 completed for scientific R313 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R331 start 2e461c0 from 239b5a2. Completion prepared for scoped publication. |
-| Runtime | [R312 replay](docs/physics-first/r312/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [Which leading errors can be removed consistently with work and torque](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R333 start e30c811 from fb2110b. Completion prepared for scoped publication. |
+| Runtime | [R313 replay](docs/physics-first/r313/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [Can a compact correction preserve exact grid balances and remove both errors](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1952,7 +1958,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. On the [moving vortex](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) it sharply reduces travel sensitivity but leaves persistent wrong signs even at rest. The [stationary transport error](#next-task), variable-density pressure effects, 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. On the [moving vortex](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) it sharply reduces travel sensitivity but leaves persistent wrong signs even at rest. The [stationary error](docs/physics-first/ELLIPTIC_TRANSPORT.md) has two leading terms. [Integrated work and torque](docs/physics-first/TRANSPORT_BALANCES.md) support targeting both together. [Discrete feasibility](#next-task), variable-density pressure effects, 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2119,6 +2125,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can a compact momentum correction satisfy the exact grid balances and remove both leading errors?** [R313](docs/physics-first/TRANSPORT_BALANCES.md) permits this through order h² on smooth solenoidal data. It also shows why simply subtracting the leading fields at finite h can violate the kinetic identity. Decide feasibility for one explicitly bounded stencil family before any new water comparison.
+
+1. Replay [R313](docs/physics-first/r313/REPLAY.md). Read the [R301 work identity](docs/physics-first/FLUX_WORK.md), [R302 link accounting](docs/physics-first/TWO_INTERVAL.md#what-crosses-each-interface), [R304 torque counterexample](docs/physics-first/ISOLATED_TORQUE.md) and [R312 face expansion](docs/physics-first/ELLIPTIC_TRANSPORT.md#which-errors-survive-the-longer-transfer). Keep uniform initial density and pressure, exact transverse velocity means, face momentum locations, mass derivative and kinetic sum. Work at one instant.
+2. Use the one-interval rule as the reference with zero torque. Test a translation-invariant quadratic addition to its momentum rate, scaled by ρ/h, using only face velocities within two spacings in each coordinate of the output face. Require square-grid rotations and reflections. Derive exact linear constraints on coefficients for zero summed force and torque on arbitrary compact inputs and zero added kinetic work on arbitrary compact or periodic inputs, including divergent velocities. Treat torque on finite supports only. On smooth solenoidal data require agreement with the exact transverse acceleration through order h², leaving O(h⁴) error. Include mixed terms. Do not demand exact sampled power at finite h.
+3. Fix the basis, finite bounds, resources and independent checks before solving. Use exact identities or rational elimination. Verify any incompatibility by an explicit contradiction that a separate calculation can check. If feasible, verify a witness against the identities and independent polynomial and compact controls. Distinguish global identities from a local conservative flux construction. Save the derivation, evidence and tests, with one decision on whether this family merits a transfer design.
+
+Stop at that feasibility decision, a failed prerequisite or independent control, unresolved contradiction or resource limit. No widening the family, fitted repair, production solver or pressure or stress change, new vortex comparison, wall, water release, time step, 3D or FEM. Use `/new` on daisy after delivery because the work and torque evidence is saved and the discrete constraints need a separate derivation. Send **Continue** separately. Recommended GPT-6.3 Astra/high. GPT-6.2 Sol/medium for routine replay or packaging alone. Return to high reasoning for failed checks or scientific decisions.
+
+### Historical R312 work and torque proposal completed by scientific R313
 
 **Which parts of the stationary error can be removed while preserving kinetic energy and angular momentum?** R312 identified two leading terms in the face acceleration. Curvature was larger on 14 of the 20 wrong signs at 0.3125 mm, yet covariance dominated the strongest reversal. Determine what each contributes to global work and torque before designing a change. Do both checks together on one Continue.
 
