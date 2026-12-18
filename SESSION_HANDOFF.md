@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R310 · R329 · 18 December 2026.** [Combined result and figure](docs/physics-first/PRESSURE_CIRCULATION.md) · [Measurements and replay](docs/physics-first/r310/REPLAY.md) · [Next task](#next-task). Both R327 goals are complete. A linear measurement using only stored means cannot achieve fourth-order square circulation for arbitrary smooth fields and annihilate every unchanged pressure gradient. On 64² waves at a pressure-to-rotation acceleration ratio of 10,000, the original loop reversed six signs and reconstructing the total reversed 2,010. With the known pressure term separate, all 4,096 signs were correct. Two errors remained on 32². Stop for review before the moving vortex.
+**Scientific R311 · R330 · 18 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) · [Signed fields and replay](docs/physics-first/r311/REPLAY.md) · [Next task](#next-task). Retain the reconstructed diagnostic alongside the original. On 5,212 moving squares at 0.3125 mm exact face rates gave zero wrong signs after reconstruction, down from 63. Two intervals gave 22, down from 73. Reversing travel changed eight signs, down from 106. Transport error alone sufficed to reverse 20 of the 22. On the fine grid even exact faces left one wrong sign and one unresolved at either nonzero speed. Stop at this instantaneous comparison.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership and the earlier local notes. Start 4df6231 published from synchronized 37eea04. Shared the R308 face fields and R309 baseline, added the diagnostic checks, driver, plotter, 13 tests, report and r311 evidence, and updated both READMEs, status, direction and coordination records. All 170 targeted tests passed. R301, R302 and R304–R311 measurements, five array archives and eight figures replayed byte for byte. Verified signs, paired errors and cancellation from area integrals. No fitted repair, change to the solver, new vortex family, wall, water release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the evidence is saved and the stationary transport error needs a separate derivation.
+
+### Previous pressure and weak circulation comparison
+
+**Scientific R310 · R329 · 18 December 2026.** [Combined result and figure](docs/physics-first/PRESSURE_CIRCULATION.md) · [Measurements and replay](docs/physics-first/r310/REPLAY.md) · [Next task](#next-task). Both R327 goals are complete. A linear measurement using only stored means cannot achieve fourth-order square circulation for arbitrary smooth fields and annihilate every unchanged pressure gradient. On 64² waves at a pressure-to-rotation acceleration ratio of 10,000, the original loop reversed six signs and reconstructing the total reversed 2,010. With the known pressure term separate, all 4,096 signs were correct. Two errors remained on 32². Stop for review before the moving vortex.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 1ae5b8d published from synchronized dd3c776. Added the diagnostic, driver, 12 tests, plotter, report and r310 evidence. Updated both READMEs, status, direction and coordination records. All 157 targeted tests passed. R301, R302 and R304–R310 measurements, four array archives and seven figures replayed byte for byte. The corrected endpoint calculation passed the original tolerance after direct subtraction lost precision. Independent stream and area calculations confirmed all 44 cases. No new vortex comparison, fitted repair, solver change, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the two results are saved and applying the diagnostic to water requires a separate comparison.
 
@@ -1916,13 +1922,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R329 completed for scientific R310 |
+| Field | R330 completed for scientific R311 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R329 start 1ae5b8d from dd3c776. Completion prepared for scoped publication. |
-| Runtime | [R310 replay](docs/physics-first/r310/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [Does separating pressure and reconstructing circulation reduce false growth or decay on the moving ellipse](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R330 start 4df6231 from 37eea04. Completion prepared for scoped publication. |
+| Runtime | [R311 replay](docs/physics-first/r311/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [What causes the dominant stationary momentum transfer error on the ellipse](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1940,7 +1946,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. [Its effect on the moving vortex](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. On the [moving vortex](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) it sharply reduces travel sensitivity but leaves persistent wrong signs even at rest. The [stationary transport error](#next-task), variable-density pressure effects, 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2107,6 +2113,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Explain the stationary error in two-interval momentum transfer.** At 0.3125 mm with the reconstructed loop, 20 patches already had the wrong sign at rest. At +0.08 m/s, 19 of those still did. The travel contribution converges at fourth order, yet the full RMS error approaches second order. Can the leading error in the stationary numerical face accelerations predict where the grid gives false growth or decay?
+
+1. Reproduce the [R311 checks](docs/physics-first/r311/REPLAY.md). Read the [signed attribution](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md#two-recovered-signs-and-a-new-error), [transfer rule](docs/physics-first/TWO_INTERVAL.md#what-crosses-each-interface), [flux implementation](physics_first/flux_work.py) and [exact accelerations](physics_first/elliptic_face_rates.py). Keep the stationary R309 ellipse at uniform pressure and density, the same core, Γ, outward flux, velocities, stress and both weights. Work at a single instant.
+2. Before comparing, expand the actual staggered transfers through the leading error against **transverse means of the continuum acceleration**. Include the density-rate term. Identify the contributions from face averaging, interpolation and link transfers. Derive the resulting signed error in the reconstructed transport loop per Γ. Keep stress separate. Check the coefficients independently on low-degree polynomial fields with mixed terms and a smooth divergence-free control. Fix tolerances, margins and symmetry tests first. Preserve the R311 precision, sign and strong thresholds.
+3. Compare the signed leading prediction to transport evolution error on the same four angles and three spacings at rest. Report RMS, maxima, refinement orders and residuals. Account separately for measurement and stress in the reversal budget. Explain the strongest reversal and any failure of the prediction on weak signals. Save the derivation, tests, measurements, a figure and one decision on which term merits attention. Stop after that static attribution or earlier at a failed prerequisite or independent control, unresolved contradiction or resource limit. No fitted repair, new transfer, changed pressure or stress, new vortex family, wall, release, time step, 3D or FEM.
+
+Use `/new` in this daisy checkout after delivery, then send **Continue** separately. Recommended GPT-6.3 Astra/high for the numerical derivation and interpretation. Use GPT-6.2 Sol/medium for routine replay or packaging alone. Return to high reasoning for any failed control or scientific decision.
+
+### Historical R310 moving vortex proposal completed by scientific R311
 
 **Test the R310 circulation diagnostic on the moving R309 water vortex.** At uniform pressure the known pressure term is zero. Does changing the direction of averaging restore the correct material signs with exact face rates, and does the benefit survive numerical momentum transfer? Keep these two comparisons together in one static study.
 

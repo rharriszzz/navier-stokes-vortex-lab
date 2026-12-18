@@ -105,7 +105,7 @@ def predict(psi, core, h, weight, speed):
     return -speed*difference(loop, j, i, h, weight)
 
 
-def fields(psi, rho, nu, h, weight, speed):
+def face_fields(psi, rho, nu, h, weight, speed):
     """Keep the background at the periodic cut and outside the finite stress grid."""
     perturbation = stream(psi, h)
     for field in perturbation:
@@ -130,14 +130,23 @@ def fields(psi, rho, nu, h, weight, speed):
     if not scaled_stress < ROUNDOFF:
         raise ValueError(f'stress acceleration changed: {scaled_stress}')
     adv = interior(state.acceleration)
-    curls = dict(loop=finite.curl(e, h), transport=finite.curl(adv, h),
-                 stress=finite.curl(stress, h))
-    for field in (*stress, *curls.values()):
+    for field in stress:
         require_margin(field, 1)
     if not np.any(psi) and any(np.any(a) for a in (
-            state.density, *state.face_density, *state.momentum, *adv, *stress, *curls.values())):
+            state.density, *state.face_density, *state.momentum, *adv, *stress)):
         raise ValueError('uniform flow has nonzero rate or circulation')
-    return curls, dict(density=scaled, stress=scaled_stress)
+    return dict(loop=e, transport=adv, stress=stress), dict(density=scaled, stress=scaled_stress)
+
+
+def fields(psi, rho, nu, h, weight, speed):
+    """Check the original finite loops, retaining access to faces for R311."""
+    faces, errors = face_fields(psi, rho, nu, h, weight, speed)
+    curls = {key: finite.curl(value, h) for key, value in faces.items()}
+    for field in curls.values():
+        require_margin(field, 1)
+    if not np.any(psi) and any(np.any(a) for a in curls.values()):
+        raise ValueError('uniform flow has nonzero circulation')
+    return curls, errors
 
 
 def sample(psi, rho, nu, h, weight, speed, core):

@@ -144,6 +144,11 @@ def marked(position, frames, example):
 def run() -> tuple[dict, dict]:
     initial, zero = baseline.run()
     prior, moving = previous.run_from_baseline(initial, zero)
+    return run_from_translation(prior, zero, moving)
+
+
+def run_from_translation(prior, zero, moving) -> tuple[dict, dict]:
+    """Share the checked R307 and R308 fields with later diagnostics."""
     report = dict(R308=prior['stop'], cases=[], pooled=[])
     if prior['stop'] != COMPLETE:
         report['stop'] = 'R308 prerequisite failed'
