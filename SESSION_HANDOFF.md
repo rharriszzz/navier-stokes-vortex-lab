@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R307 · R324 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Local fields and replay](docs/physics-first/r307/REPLAY.md) · [Next task](#next-task). At 0.3125 mm, one interval of momentum transfer reversed 394 signs of circulation change among 5,212 patches of water. Two intervals corrected 336, retained 58 and introduced four, giving 28 false increases and 34 false decreases. All 4,168 strong diffusion signs were right with two intervals at this spacing, but 14 reversed on the coarse grid. Used the exact outward flux at one instant. Stopped for review. Uniform translation, the earlier torque defect, 76 circular sign errors, stability and thermal energy transport remain open.
+**Scientific R308 · R325 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_TRANSLATION.md) · [Signed fields and replay](docs/physics-first/r308/REPLAY.md) · [Next task](#next-task). Reversing the travel speed from +0.08 to −0.08 m/s changed 106 signs of circulation change among 5,212 water patches with two intervals at 0.3125 mm. Either speed introduced 32 wrong signs and corrected 21 relative to zero, bringing 62 errors to 73. All 4,168 strong signals retained the correct sign. The translation error decreased at second order as predicted from the loop sampling bias. Stopped for review. The separate contributions of face evolution and circulation measurement, torque, circular sign errors, stability and compressible energy transport remain open.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership. R325 start 34ae653 published from ce9c701. Added the translation reference, driver, ten tests, plotter, report and r308 evidence. Updated both READMEs, status, direction and coordination logs. All 134 targeted tests passed. R301, R302 and R304–R308 measurements, both patch archives and five figures replayed byte for byte. No fitted repair, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the translation result is saved and the next comparison needs an independent reference for the face velocities.
+
+### Previous local circulation comparison
+
+**Scientific R307 · R324 · 18 December 2026.** [Result and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Local fields and replay](docs/physics-first/r307/REPLAY.md) · [Next task](#next-task). At 0.3125 mm, one interval of momentum transfer reversed 394 signs of circulation change among 5,212 patches of water. Two intervals corrected 336, retained 58 and introduced four, giving 28 false increases and 34 false decreases. All 4,168 strong diffusion signs were right with two intervals at this spacing, but 14 reversed on the coarse grid. Used the exact outward flux at one instant. Stopped for review. Uniform translation, the earlier torque defect, 76 circular sign errors, stability and thermal energy transport remain open.
 
 PC/WSL2 daisy retains ownership. R324 start 813e1f0 published from d7d1b78. Shared R306 finite fields and added the local reference, driver, plotter, nine tests, report and r307 evidence. Updated both READMEs, direction, status and coordination records. All 124 targeted tests passed. R301, R302 and R304–R307 measurements, R307 arrays and four figures reproduced byte for byte. No fitted repair, curved wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the zero-background comparison is saved and the next task needs a separate derivation for a translating vortex.
 
@@ -1892,13 +1898,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R324 completed for scientific R307 |
+| Field | R325 completed for scientific R308 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R324 start 813e1f0 from d7d1b78. Completion prepared for scoped publication. |
-| Runtime | [R307 replay](docs/physics-first/r307/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [Does uniform translation change which patches appear to strengthen](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R325 start 34ae653 from ce9c701. Completion prepared for scoped publication. |
+| Runtime | [R308 replay](docs/physics-first/r308/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [How much of the error comes from measuring circulation with face means](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1916,7 +1922,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [effect of translation](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [separate errors in the face rates and the loop measurement](#next-task), the 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2083,6 +2089,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would exact changes in the stored face velocities still give false growth or decay?** The [translation result](docs/physics-first/ELLIPTIC_TRANSLATION.md#two-sources-of-error) points to a measurement error. Separate it from error in the momentum calculation before considering a change to either one.
+
+1. Read the [R307 balance](docs/physics-first/ELLIPTIC_CIRCULATION.md#a-patch-carried-by-the-water), [R308 controls and fields](docs/physics-first/r308/REPLAY.md), [face sampling](physics_first/elliptic_torque.py) and [finite curl](physics_first/disk_circulation.py). At uniform density, constant pressure and zero divergence derive the exact instantaneous fixed-face means of −(**u**·∇)**u** and ν Δ**u** for the ellipse plus (U, 0). Use the transverse faces represented by the stored velocities. Derive how taking the grid loop of those means differs from integrating along the four actual loop edges. Fix quadrature orders, interior checks, symmetry and roundoff limits before measuring.
+2. Reproduce R308 and its prerequisites. Keep the same three speeds, spacings, four angles, water properties, both rules, exact masks, Γ denominator, outward flux, strong threshold and sign resolution. Independently integrate the tangential acceleration on the true edges and verify the exact R307/R308 area rates term by term. Check the translated increment of the sampled loop against −U ∂ₓΓₕ by differentiating the stream function samples independently. Preserve the density derivative in the numerical rates. Stop at a failed prerequisite or control.
+3. Split the signed error for each term into grid minus exactly sampled and exactly sampled minus physical. Verify their sum on each square, including the changes from zero speed. Compare RMS, maxima, convergence and sign reversals including strong and unresolved cases. Identify whether the marked R308 reversal persists with exact face rates and where cancellation hides either contribution. Stop after this static attribution for review. No fitted repair, new transport rule, wall, compressible release, time step, 3D or FEM.
+
+Use `/new` on daisy, then **Continue**. Recommended GPT-6.3 Astra/high for deriving and interpreting the independent face reference. Use GPT-6.2 Sol/medium if only routine replay or packaging remains. Return to high reasoning for a failed control or scientific decision.
+
+### Historical R307 uniform translation proposal completed by scientific R308
 
 **If the entire vortex travels across the grid, do the same patches still appear to strengthen?** Uniform translation leaves the true material rate unchanged. A grid error proportional to travel speed could hide or imitate local strengthening in a moving vortex. Use a static Galilean invariance check.
 

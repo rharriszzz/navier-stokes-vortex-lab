@@ -1,5 +1,7 @@
 # Project direction — physics and engineering first
 
+**Scientific R308 · 18 December 2026.** Reversing the travel of the water vortex changed the predicted sign of circulation change on 106 of 5,212 patches at 0.3125 mm with two intervals of momentum transfer. At either speed the grid reversed 73 signs, up from 62 without translation. All 4,168 strong signs were correct. The error due to travel fell about fourfold on halving the spacing. Stopped at the instantaneous comparison. [Derivation and map](docs/physics-first/ELLIPTIC_TRANSLATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R307 · 18 December 2026.** At 0.3125 mm, two intervals of momentum transfer reduced wrong signs of circulation change from 394 to 62 among 5,212 patches of water. All 4,168 strong diffusion signals had the correct sign with two intervals. On the coarse grid 14 strong signals still reversed. Stopped at the instantaneous comparison using exact boundary fluxes. [Derivation and map](docs/physics-first/ELLIPTIC_CIRCULATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R306 · 17 December 2026.** Enstrophy decreased in all 24 tilted vortex cases. At ±22.5° and 0.3125 mm, the false change from transport was 0.753% of the true viscous loss with one interval and 0.194% with two. Reversing the tilt reversed the error. The grid underestimated the viscous loss by 0.381% at either tilt. Stopped at the static comparison. [Derivation and figure](docs/physics-first/ELLIPTIC_ENSTROPHY.md) · [Next task](SESSION_HANDOFF.md#next-task)
