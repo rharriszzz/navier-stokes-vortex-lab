@@ -1,8 +1,14 @@
 # Current session handoff
 
-**Scientific R311 · R330 · 18 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) · [Signed fields and replay](docs/physics-first/r311/REPLAY.md) · [Next task](#next-task). Retain the reconstructed diagnostic alongside the original. On 5,212 moving squares at 0.3125 mm exact face rates gave zero wrong signs after reconstruction, down from 63. Two intervals gave 22, down from 73. Reversing travel changed eight signs, down from 106. Transport error alone sufficed to reverse 20 of the 22. On the fine grid even exact faces left one wrong sign and one unresolved at either nonzero speed. Stop at this instantaneous comparison.
+**Scientific R312 · R331 · 18 December 2026.** [Attribution and figure](docs/physics-first/ELLIPTIC_TRANSPORT.md) · [Signed fields and replay](docs/physics-first/r312/REPLAY.md) · [Next task](#next-task). At 0.3125 mm the leading two-interval transport error located all 20 stationary reversals in 5,212 patches with six false alarms. It missed 12 of 26 on the coarse grid and identified all 14 on the fine grid with no false alarms. The residual fell at fourth order. Curvature was larger on 14 of 20 reversals, but covariance dominated the strongest one. Stop at this instantaneous attribution.
 
 **R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+PC/WSL2 daisy retains ownership and earlier local notes. Start 2e461c0 published from synchronized 239b5a2. Added the prediction, independent controls, driver, plotter, 15 tests, report and r312 evidence. Updated both READMEs, status, direction and coordination records. All 185 targeted tests passed. R301, R302 and R304–R312 measurement files, six array archives and nine plots replayed byte for byte. Verified the signed budgets from area integrals, precision, sign resolution, 21 table rows and links. No solver change, fitted repair, new transfer or vortex family, wall, release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the local attribution is saved and the work and torque constraints need a separate derivation.
+
+### Previous moving vortex comparison
+
+**Scientific R311 · R330 · 18 December 2026.** [Result and figure](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) · [Signed fields and replay](docs/physics-first/r311/REPLAY.md) · [Next task](#next-task). Retain the reconstructed diagnostic alongside the original. On 5,212 moving squares at 0.3125 mm exact face rates gave zero wrong signs after reconstruction, down from 63. Two intervals gave 22, down from 73. Reversing travel changed eight signs, down from 106. Transport error alone sufficed to reverse 20 of the 22. On the fine grid even exact faces left one wrong sign and one unresolved at either nonzero speed. Stop at this instantaneous comparison.
 
 PC/WSL2 daisy retains ownership and the earlier local notes. Start 4df6231 published from synchronized 37eea04. Shared the R308 face fields and R309 baseline, added the diagnostic checks, driver, plotter, 13 tests, report and r311 evidence, and updated both READMEs, status, direction and coordination records. All 170 targeted tests passed. R301, R302 and R304–R311 measurements, five array archives and eight figures replayed byte for byte. Verified signs, paired errors and cancellation from area integrals. No fitted repair, change to the solver, new vortex family, wall, water release, time step, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the evidence is saved and the stationary transport error needs a separate derivation.
 
@@ -1922,13 +1928,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R330 completed for scientific R311 |
+| Field | R331 completed for scientific R312 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R330 start 4df6231 from 37eea04. Completion prepared for scoped publication. |
-| Runtime | [R311 replay](docs/physics-first/r311/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
-| Next decision | [What causes the dominant stationary momentum transfer error on the ellipse](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R331 start 2e461c0 from 239b5a2. Completion prepared for scoped publication. |
+| Runtime | [R312 replay](docs/physics-first/r312/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and extended precision with 64 significant bits. Task processes finished. |
+| Next decision | [Which leading errors can be removed consistently with work and torque](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -2113,6 +2119,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Which parts of the stationary error can be removed while preserving kinetic energy and angular momentum?** R312 identified two leading terms in the face acceleration. Curvature was larger on 14 of the 20 wrong signs at 0.3125 mm, yet covariance dominated the strongest reversal. Determine what each contributes to global work and torque before designing a change. Do both checks together on one Continue.
+
+1. Reproduce the [R312 checks and signed fields](docs/physics-first/r312/REPLAY.md). Read the [leading errors](docs/physics-first/ELLIPTIC_TRANSPORT.md#which-errors-survive-the-longer-transfer), [link work](docs/physics-first/TWO_INTERVAL.md#what-crosses-each-interface), [finite torque](docs/physics-first/ISOLATED_TORQUE.md#two-ways-to-measure-the-turning-effect) and [smooth torque prediction](docs/physics-first/ELLIPTIC_TORQUE.md#signed-prediction-before-measurement). Keep uniform density and pressure, exact transverse means, the existing mass derivative, kinetic sum and momentum locations. Use smooth divergence-free velocities at one instant. Separate the effects of sampling the exact acceleration from errors in the numerical force.
+2. Before measuring, derive the leading integrated linear momentum, work and angular momentum contributions from each R312 term and their sum. Distinguish kinetic work on stored velocities from work in the continuum. Check whether eliminating curvature alone or both terms could preserve the current kinetic identity and zero applied torque through order h². Include any effect of a gradient on the integrated constraints. A necessary condition is not a discrete construction.
+3. Verify the work result independently on a smooth periodic field with a nondegenerate interacting Fourier triad, its velocity reversal and a parallel shear control. Check torque on the complete compact R305 ellipse at the four tilts and three spacings, including reflections, with both unchanged weights. Use no periodic lever arms or core truncation. Reconcile with the R305 signed torque coefficient. Fix margins, quadrature, precision and signed closure tests before comparisons. Keep the earlier gates. Report signed budgets, orders, a figure, reproducible checks and a decision about the admissible target for a later transfer design.
+
+Stop at the combined compatibility decision or earlier for a failed prerequisite or independent control, unresolved contradiction or resource limit. No new transfer, fitted repair, pressure or stress change, wall, water release, time step, 3D or FEM. Use `/new` after delivery on daisy because the attribution is saved and the integrated constraints need a separate derivation. Send **Continue** separately. Recommended GPT-6.3 Astra/high for the derivation and interpretation. Use GPT-6.2 Sol/medium for routine replay or packaging alone. Return to high reasoning for a failed check or scientific decision.
+
+### Historical R311 stationary momentum proposal completed by scientific R312
 
 **Explain the stationary error in two-interval momentum transfer.** At 0.3125 mm with the reconstructed loop, 20 patches already had the wrong sign at rest. At +0.08 m/s, 19 of those still did. The travel contribution converges at fourth order, yet the full RMS error approaches second order. Can the leading error in the stationary numerical face accelerations predict where the grid gives false growth or decay?
 
