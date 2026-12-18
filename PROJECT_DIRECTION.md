@@ -1,5 +1,7 @@
 # Project direction — physics and engineering first
 
+**Scientific R315 · 18 December 2026.** A compact momentum correction preserves force, torque and kinetic work exactly at uniform initial density. On smooth waves each halving of the spacing cut curl error about sixteenfold and acceleration error fourfold. On one curved flow every solution in this family gives a face acceleration of −h²/8 where the true mean is +h²/24. Stopped at feasibility. [Proof and figure](docs/physics-first/GRADIENT_MOMENTUM.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R314 · 18 December 2026.** No square-symmetric quadratic correction within two spacings of each face can preserve the exact force, torque and kinetic work balances on arbitrary inputs and give fourth-order acceleration on smooth divergence-free flows. Conservation requires a weighted sum of six responses to equal zero. Accuracy requires one. Stopped at the exact contradiction. [Proof and six responses](docs/physics-first/COMPACT_MOMENTUM.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R313 · 18 December 2026.** At +22.5° and 0.3125 mm, curvature contributed −48.16 nN and covariance +24.08 nN of torque per depth. Removing curvature alone would reverse the leading torque. Removing both errors is compatible with kinetic work and angular momentum through order h². Exact sampled wave rates changed stored energy at order h⁴. Stopped before transfer design. [Derivation and figure](docs/physics-first/TRANSPORT_BALANCES.md) · [Next task](SESSION_HANDOFF.md#next-task)

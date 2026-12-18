@@ -1,10 +1,16 @@
 # Current session handoff
 
+**Scientific R315 · R335 · 18 December 2026.** [Proof and figure](docs/physics-first/GRADIENT_MOMENTUM.md) · [Exact witness](docs/physics-first/r315/witness.json) · [Checks and replay](docs/physics-first/r315/REPLAY.md) · [Next task](#next-task). The compact family can preserve exact force, torque and kinetic work with a leading acceleration error of h² ∇det(∇U)/6. On smooth waves curl of the error fell at fourth order and vector error at second order. For u = (1−x)y and v = (x²+y²)/2 every admissible solution gives −h²/8 instead of +h²/24 on the central x face. Keep the verified coefficients for a static water comparison. Stopped at feasibility before local transfer design.
+
+PC/WSL2 daisy retains ownership and prior local notes. Start f7b65d4 published from synchronized 803fccf. Added the rational solver, independent checker, plotter, 15 tests, proof, plan, exact coefficients, controls, figure, timings and replay. Updated R314’s follow-up link, both READMEs, status, direction and coordination logs. Corrected an omitted scalar derivative in the first example before solving and kept both checks. All 229 targeted tests passed. R301, R302 and R304–R313 measurements, six archives, ten figures, both R314 JSON files and the R315 witness, controls and figure replayed byte for byte. Verified all 1,272 equations, 164 polynomial cases and both curls. No wider stencil, fitting, solver or pressure or stress change, new vortex comparison, wall, release, time advance, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the exact feasibility decision is saved and the water comparison needs a separate error budget.
+
+**R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+### Previous compact acceleration decision
+
 **Scientific R314 · R334 · 18 December 2026.** [Proof and six responses](docs/physics-first/COMPACT_MOMENTUM.md) · [Certificate and replay](docs/physics-first/r314/REPLAY.md) · [Next task](#next-task). No square-symmetric quadratic correction within two spacings of each face can meet the exact global force, torque and kinetic work requirements on arbitrary inputs and give fourth-order transverse acceleration on smooth solenoidal flows. The same weighted sum must equal zero by conservation and one by accuracy. Stop before transfer design. Whether a pure gradient can carry the remaining error is open.
 
 PC/WSL2 daisy retains ownership and prior local notes. Start 4cf90af published from synchronized 46aca16. Added rational elimination, an independent verifier, 13 tests, the report, plan, certificate, controls, timings and replay. Updated both READMEs, status, direction and coordination logs. All 214 targeted tests passed. R301, R302 and R304–R313 measurements, six archives, ten figures and both R314 JSON files replayed byte for byte. Verified all 28 targets and the contradiction on all 210 coefficient directions. The short proof matched 861 products. The witness-only checks did not apply. No new transfer, fit, solver change, water comparison, time advance, wall, 3D, FEM, historical full suite or merge. Use `/new` after delivery because the contradiction and checks are saved and the circulation question needs a separate derivation.
-
-**R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
 
 ### Previous integrated work and torque comparison
 
@@ -1940,13 +1946,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R334 completed for scientific R314 |
+| Field | R335 completed for scientific R315 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R334 start 4cf90af from 46aca16. Completion prepared for scoped publication. |
-| Runtime | [R314 replay](docs/physics-first/r314/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and exact rational arithmetic. Task processes finished. |
-| Next decision | [Can a gradient carry the remaining acceleration error while the grid balances exactly](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R335 start f7b65d4 from 803fccf. Completion prepared for scoped publication. |
+| Runtime | [R315 replay](docs/physics-first/r315/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 and exact rational arithmetic. Task processes finished. |
+| Next decision | [Does the correction improve moving vortex circulation signs at an acceptable acceleration cost](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -1964,7 +1970,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. On the [moving vortex](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) it sharply reduces travel sensitivity but leaves persistent wrong signs even at rest. The [stationary error](docs/physics-first/ELLIPTIC_TRANSPORT.md) has two leading terms. [Integrated work and torque](docs/physics-first/TRANSPORT_BALANCES.md) support targeting both together. The [exact grid identities](docs/physics-first/COMPACT_MOMENTUM.md) exclude a fourth-order full acceleration for the specified compact family. [Accuracy up to a gradient](#next-task), variable-density pressure effects, 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
+[R302](docs/physics-first/TWO_INTERVAL.md) balanced kinetic work and [improved the circular vortex rates](docs/physics-first/CIRCULAR_TRANSFER.md). It [fails exact angular momentum conservation](docs/physics-first/ISOLATED_TORQUE.md) even at uniform density and zero divergence. The [torque on a resolved ellipse](docs/physics-first/ELLIPTIC_TORQUE.md) changes sign with tilt and falls nearly fourfold on halving h. The [integrated enstrophy](docs/physics-first/ELLIPTIC_ENSTROPHY.md) decays in all 24 cases, yet [local circulation signs](docs/physics-first/ELLIPTIC_CIRCULATION.md) can reverse. The [translation test](docs/physics-first/ELLIPTIC_TRANSLATION.md) shows that a constant velocity changes the diagnosed material rate. Its leading error with two intervals comes from differentiating the initial loop bias. The [face-rate comparison](docs/physics-first/ELLIPTIC_FACE_RATES.md) confirms a second-order measurement error even with exact face rates. The [new diagnostic](docs/physics-first/PRESSURE_CIRCULATION.md) resolves weak signals on manufactured waves with a separate pressure input. On the [moving vortex](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md) it sharply reduces travel sensitivity but leaves persistent wrong signs even at rest. The [stationary error](docs/physics-first/ELLIPTIC_TRANSPORT.md) has two leading terms. [Integrated work and torque](docs/physics-first/TRANSPORT_BALANCES.md) support targeting both together. The [exact grid identities](docs/physics-first/COMPACT_MOMENTUM.md) exclude a fourth-order full acceleration for the specified compact family. [R315](docs/physics-first/GRADIENT_MOMENTUM.md) achieves accuracy up to a gradient and exhibits an unavoidable force reversal. [Its benefit and force cost on water](#next-task), local energy transport, variable-density pressure effects, 76 circular sign reversals, stability, the curved wall and compressible total energy remain open.
 
 ### Previous SU2 result
 
@@ -2131,6 +2137,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Does the R315 correction improve the signs of circulation change on moving water patches, and how large is its force error there?** [R315](docs/physics-first/GRADIENT_MOMENTUM.md) gives fourth-order curl of the transport error, yet reverses a face acceleration on a simple curved flow. Decide whether this fixed correction merits a local transfer design. Work at one instant.
+
+1. Repeat [R315 and its prerequisites](docs/physics-first/r315/REPLAY.md). Use the [saved coefficients](docs/physics-first/r315/witness.json) exactly, with R301 as the reference. Read the [R311 checks](docs/physics-first/ELLIPTIC_RECONSTRUCTION.md#checks-fixed-before-measurement), [exact face rates](docs/physics-first/ELLIPTIC_FACE_RATES.md), [stationary prediction](docs/physics-first/ELLIPTIC_TRANSPORT.md) and [force reversal](docs/physics-first/GRADIENT_MOMENTUM.md#a-force-error-that-every-solution-must-have). Derive the signed h² ∇det(∇U)/6 prediction at each face and the change of Q under uniform translation. Check those independently on smooth data before comparing water. Fix error norms, spatial masks, precision, resource limits and all independent checks first.
+2. On the same R311 squares compare exact transverse rates, R301, R302 and R301 + Q/h for all four tilts, three spacings and U = 0, ±0.08 m/s. Recover the archived baselines first. Keep both loops, pressure separate, identical stress, face mass derivative, exact outward flux, true Γ, core mask, sign resolution and strong threshold. Check margins for every input, finite precision and symmetry, signed error sums, the translation increment and zero force on a uniform background. Keep the original controls. For the compact stationary fields verify total force, work and torque on the complete support, never a periodic lever arm or truncated core.
+3. Report acceleration RMS and maximum errors in m/s² against exact means, the signed gradient prediction and residual, transport curl and full material errors per Γ, refinement and speed sensitivity. Count corrected, new, strong and unresolved sign errors. Explain the largest remaining reversal if any, the strongest force error and the contribution of stress. Keep signed evidence, tests, a figure and one decision on whether the benefit warrants a later transfer design.
+
+Stop at a failed prerequisite or independent control, unresolved contradiction, resource limit or the static comparison. No fitting or retuning, new vortex family, local transfer design, pressure or stress change, production solver, wall, water release, time advance, 3D or FEM. Use `/new` on daisy after delivery because the exact coefficients and verification are saved and the water comparison is a separate task. Send **Continue** separately. Recommended GPT-6.3 Astra/high for scientific decisions. Use GPT-6.2 Sol/medium for routine replay or packaging alone and return to high reasoning on a failed check.
+
+### Historical R314 gradient proposal completed by scientific R315
 
 **Can the same compact family preserve the exact balances and give fourth-order accuracy for the rotational part of acceleration?** [R314](docs/physics-first/COMPACT_MOMENTUM.md) rules out the full acceleration target. A smooth gradient gives no continuum circulation around a closed loop. It can still produce spurious acceleration at uniform pressure. Decide if the leading error can be confined to such a gradient without changing the pressure equation.
 
