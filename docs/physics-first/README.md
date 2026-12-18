@@ -1,5 +1,7 @@
 # How tightly can a vortex in water concentrate?
 
+**Scientific R317 · 18 December 2026.** Local transfers reproduce the fixed correction exactly. Horizontal and vertical motion exchange kinetic energy. Summing both components gives the correct change on every patch. The two turning effects cancel at each corner. Momentum flux reaches 1½ grid spacings and kinetic flux reaches two at uniform initial density. Stopped at the local construction. [Proof and four-cell example](LOCAL_TRANSFER.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R316 · 18 December 2026.** At 0.3125 mm the fixed momentum correction reduced wrong signs of reconstructed circulation change from 22 to 10 among 5,212 moving water patches. RMS acceleration error fell 6%, peak error rose 13% and three of 10,778 face components reversed. Torque balanced to roundoff on the complete stationary vortex. Stopped at the instantaneous comparison. [Result and figure](ELLIPTIC_GRADIENT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R315 · 18 December 2026.** A compact momentum correction preserves force, torque and kinetic work exactly at uniform initial density. On smooth waves each halving of the spacing cut curl error about sixteenfold and acceleration error fourfold. On one curved flow every solution in this family gives a face acceleration of −h²/8 where the true mean is +h²/24. Stopped at feasibility. [Proof and figure](GRADIENT_MOMENTUM.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
