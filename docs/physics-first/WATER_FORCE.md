@@ -114,4 +114,4 @@ On 256² the combined acceleration gap was **0.0611%**. The relative gaps in for
 
 **Keep this as the mechanical reference for full pressure inversion on cell averages.** A closed pressure loop and a correct total force can both miss a local acceleration error. Check the acceleration itself and its circulation. The [volume baseline](WATER_ENERGY.md) and [R323 rejection](ISOBAR_MOMENTS.md) stand.
 
-These are initial velocity and circulation rates. The calculation stopped before any time step and cannot say how long the force would persist. The production solver is unchanged. The extra force from its midpoint pressure approximation, pressure feedback and stability remain open. [Next task](../../SESSION_HANDOFF.md#next-task)
+These are initial velocity and circulation rates. The calculation stopped before any time step and cannot say how long the force would persist. The production solver is unchanged. The [midpoint pressure comparison](WATER_MIDPOINT.md) reached the coarse grid and stopped at the 128² precision check. Fine-grid pressure recovery, feedback and stability remain open. [Next task](../../SESSION_HANDOFF.md#next-task)

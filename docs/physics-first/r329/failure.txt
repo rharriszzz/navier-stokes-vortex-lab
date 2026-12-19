@@ -1,0 +1,42 @@
+test_bad_phase_or_compressibility_refused (tests.test_water_midpoint.MidpointTests.test_bad_phase_or_compressibility_refused) ... ok
+test_binary64_is_preserved_exactly (tests.test_water_midpoint.MidpointTests.test_binary64_is_preserved_exactly) ... ok
+test_column_transform_at_fixed_energy (tests.test_water_midpoint.MidpointTests.test_column_transform_at_fixed_energy) ... ok
+test_corrupt_r328_seam_refused (tests.test_water_midpoint.MidpointTests.test_corrupt_r328_seam_refused) ... ok
+test_derivative_refusal (tests.test_water_midpoint.MidpointTests.test_derivative_refusal) ... ok
+test_digests (tests.test_water_midpoint.MidpointTests.test_digests) ... ok
+test_invalid_means (tests.test_water_midpoint.MidpointTests.test_invalid_means) ... ok
+test_limiting_force_and_zero_curl_at_fixed_density (tests.test_water_midpoint.MidpointTests.test_limiting_force_and_zero_curl_at_fixed_density) ... ok
+test_limiting_loop_has_two_fewer_powers_than_r328 (tests.test_water_midpoint.MidpointTests.test_limiting_loop_has_two_fewer_powers_than_r328) ... ok
+test_negative_thermal_slope_is_only_a_polynomial_control (tests.test_water_midpoint.MidpointTests.test_negative_thermal_slope_is_only_a_polynomial_control) ... ok
+test_opposition_and_reversal_are_different (tests.test_water_midpoint.MidpointTests.test_opposition_and_reversal_are_different) ... ok
+test_rms_and_unresolved_order (tests.test_water_midpoint.MidpointTests.test_rms_and_unresolved_order) ... ok
+test_sign_floor (tests.test_water_midpoint.MidpointTests.test_sign_floor) ... ok
+test_signed_cubic_and_exact_quadratic (tests.test_water_midpoint.MidpointTests.test_signed_cubic_and_exact_quadratic) ... ok
+test_tangent_temperature_not_endpoint_average (tests.test_water_midpoint.MidpointTests.test_tangent_temperature_not_endpoint_average) ... ok
+test_three_fields_use_the_same_face_mass (tests.test_water_midpoint.MidpointTests.test_three_fields_use_the_same_face_mass) ... ok
+test_total_energy_and_datum (tests.test_water_midpoint.MidpointTests.test_total_energy_and_datum) ... ok
+test_uniform_liquid_and_independent_path (tests.test_water_midpoint.MidpointTests.test_uniform_liquid_and_independent_path) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.616s
+
+OK
+64 {'full': 18.553789573631708, 'added': 5.61184681503268, 'midpoint': 19.259293055676004, 'limit': 5.6843346390635965, 'added_gap': 0.08071756027450207, 'midpoint_gap': 18.5563859337245}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "physics_first/water_midpoint_check.py", line 338, in <module>
+    data, phases = generate()
+                   ^^^^^^^^^^
+  File "physics_first/water_midpoint_check.py", line 320, in generate
+    mid, repeat, extra, checks = recover(*args, ref)
+                                 ^^^^^^^^^^^^^^^^^^^
+  File "physics_first/water_midpoint_check.py", line 189, in recover
+    checks['repacking'] = gap(packed, actual, 1.e-5)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "physics_first/water_averages_check.py", line 37, in gap
+    return array_gap(a, b, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "physics_first/cell_energy_check.py", line 44, in gap
+    raise ValueError(f'independent check {error} exceeds {limit}')
+ValueError: independent check 1.2390082702040672e-05 exceeds 1e-05

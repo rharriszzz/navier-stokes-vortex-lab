@@ -1,0 +1,109 @@
+R352 on PC/WSL2 daisy. GNU time -v. One numerical thread.
+R325–R329 had a 1,536 MiB address space and 420 s per measured command.
+Elapsed in minutes and seconds. Peak RSS in KiB.
+
+Stage                           Elapsed    Peak RSS   Exit
+R308–R324                       5:55.27      438100      0
+R326 wrapper tests              0:00.14       16228      0
+R325 tests                      0:01.88      142028      0
+R325 driver                     2:25.12      139732      0
+R325 plot                       0:00.55       83104      0
+R326 tests                      0:01.34      141220      0
+R326 driver                     1:24.95      139184      0
+R326 plot                       0:00.50       84940      0
+R327 tests                      0:00.91      144688      0
+R327 driver                     0:16.97      143652      0
+R327 plot                       0:00.44       86984      0
+R328 tests                      0:00.84      140252      0
+R328 driver                     0:09.12      150468      0
+R328 plot                       0:00.43       86220      0
+R329 first preflight            0:01.38      142356      1
+R329 fixed preflight            0:01.38      142852      0
+R329 driver                     0:15.69      139212      1
+R325 verified 0
+R326 verified 0
+R327 verified 0
+R328 verified 0
+R308–R324 compared 59 files. The R324 reference was compared uncompressed.
+R325–R328 compared 12 more files. 480 earlier tests passed.
+R329 first preflight ran 17 tests, with one failure and one error.
+R329 fixed preflight passed 18 tests. Its driver completed the 64² summary
+and stopped in the 128² pressure check. No 256² calculation, final data
+files, plot or R329 repeat. Neither failed service retained a main process.
+
+[first/preflight.txt]
+Command exited with non-zero status 1
+	Command being timed: "timeout 420 $HOME/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_midpoint.MidpointTests"
+	User time (seconds): 1.31
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 142356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35659
+	Voluntary context switches: 7
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 48
+	File system outputs: 144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+
+[measurement/preflight.txt]
+	Command being timed: "timeout 420 $HOME/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_midpoint.MidpointTests"
+	User time (seconds): 1.32
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 142852
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35704
+	Voluntary context switches: 4
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[measurement/driver.txt]
+Command exited with non-zero status 1
+	Command being timed: "timeout 420 $HOME/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_midpoint_check SCRATCH/measurement/r329"
+	User time (seconds): 15.65
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 139212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34592
+	Voluntary context switches: 4
+	Involuntary context switches: 82
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
