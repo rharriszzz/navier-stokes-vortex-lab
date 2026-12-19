@@ -1,0 +1,48 @@
+R354 · Scientific R331 · PC/WSL2 daisy · Linux x86_64
+One numerical thread, disk scratch, 1,536 MiB address space, 420 s per command.
+Foreground processes timed by GNU time -v. Maximum RSS in KiB.
+
+Stage                                      Elapsed    Peak RSS   Exit
+Versions and R330 input chain              0:01.43      136136      0
+Plot environment                           0:00.25       50960      0
+R329 tests (18)                            0:01.40      141736      0
+R330 tests (12)                            0:00.77      140748      0
+R330 diagnostic                            0:22.94      138936      0
+R330 archive (6)                           0:00.04       16928      0
+R330 figure                                0:00.72       87208      0
+R331 first tests (12)                      0:02.23      141020      0
+R331 first driver, see first-driver.txt    0:42.31      138952      1
+Check R325 references and saved pressures  0:02.60      137464      0
+R331 tests including regression (13)       0:01.54      140900      0
+R331 corrected driver                      0:42.58      138888      0
+R331 archive (6)                           0:00.04       17284      0
+R331 figure draft                          0:00.76       91168      0
+R331 final figure                          0:00.51       91372      0
+R331 figure repeat                         0:00.49       91140      0
+Original reflection check on archive        0:01.61      135108      0
+
+[R330 replay]
+Max |packed - direct| (Pa) 1.2390082702040672e-05
+Violations [(62, -1.2390082702040672e-05), (66, -1.2390082702040672e-05)]
+Checked 65 distinct means and 128 signed phases
+verified 0
+
+[R331 driver]
+Original pressures and temperatures verified, including 62 and 66
+Signed maxima (Pa) {'change': {'phases': [0], 'signed': [-2.4063047021627426e-07]}, 'direct_error': {'phases': [64], 'signed': [2.2773197209744243e-07]}, 'direct_raw_error': {'phases': [64], 'signed': [2.2773760874885048e-07]}, 'packed_error': {'phases': [64], 'signed': [2.2729503715388018e-07]}, 'packed_raw_error': {'phases': [0], 'signed': [-4.618672042365864e-07]}}
+All 128 phases passed the offline pressure checks. Production still fails.
+completed 0
+
+[SHA-256 before corrected driver]
+c1aec2dde4a8221544663197fdd7fdcd8f24aeff47ddf01f8bbb0a5e60bb2048  docs/physics-first/r331/PLAN.md
+defaabf4c5a59b6b639f113e81a9772cc73b7feb07d51a9e25425cfa13837f74  physics_first/water_derivatives.py
+5b9c6f2f7879a77e4d148b08dc99b6e9133e291eee9837921857bb3d8ada0132  physics_first/water_derivatives_check.py
+80f0f38ed3b75865e691c7d6c4159a04b959b97ec0f91ff55716782684b92633  tests/test_water_derivatives.py
+
+[SHA-256 outputs and archive checks]
+0ce98718e54a6bf93aa441c41114b8c3be8b58866e9f92b3754d6f1a73af9a4f  docs/physics-first/r331/phases.csv
+d1f0eb30a3cf28f6d651930c2568e07de5af578db76379ba848ac6d00113d38b  docs/physics-first/r331/controls.json
+9fcd507c9ac2c12542ec8e47182d5f14ecd99f39a754702776cab61b87d596ad  docs/physics-first/r331/pressure.png
+b971ccfe342fd305141062ac56265131c07c799dbf40b0a5bda5091c0e4ec674  docs/physics-first/r331/first-driver.txt
+37dbf039342ecf76bd1fb59d45b19edb7e1b672eda0f727bb0bb9b9690e42cc7  physics_first/plot_water_derivatives.py
+88af8cf6977bd2a323ab756645915ca9411649dfbc99c58d2d6a06424ed9f72f  tests/test_water_derivatives_archive.py

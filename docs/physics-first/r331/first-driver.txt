@@ -1,0 +1,35 @@
+First R331 driver. Exit 1 before the pressure decision. No output directory.
+Local checkout prefix omitted.
+
+Original pressures and temperatures verified, including 62 and 66
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "physics_first/water_derivatives_check.py", line 236, in <module>
+    generate(target)
+  File "physics_first/water_derivatives_check.py", line 210, in generate
+    identical(list(row.values())[1:], list(rows[-k].values())[1:])
+  File "physics_first/water_repacking.py", line 52, in identical
+    raise ValueError('nonfinite or different binary64 readings')
+ValueError: nonfinite or different binary64 readings
+
+c1aec2dde4a8221544663197fdd7fdcd8f24aeff47ddf01f8bbb0a5e60bb2048  docs/physics-first/r331/PLAN.md
+defaabf4c5a59b6b639f113e81a9772cc73b7feb07d51a9e25425cfa13837f74  physics_first/water_derivatives.py
+a89bfe2b3eb81e49ff5af33aa6204ea08cec7579b38bb7fea59638deb3bda046  physics_first/water_derivatives_check.py
+e03051e7c96ed531063660678661a036a1a0e92289c867849b240cf04b23ae90  tests/test_water_derivatives.py
+
+Independent check with the original R330 pressure, no alternate derivatives.
+Phase k, 128-k, gap in decimal reference (Pa). Next line uses the
+same original pressure on each side and subtracts each reference separately.
+38 90 2.729225050991892281691954979E-23
+same reading -44.77406128856819 5.29926623806515e-09 5.299266238065177e-09 difference -2.7296960214249913e-23
+
+The fourth line of the original loop below is the offending comparison.
+Excerpt of the first driver, with source line numbers.
+   207	            controls['exchanges'][k] = exchanges(a, b, crossed[k], args, evaluate, checks)
+   208	        rows.append(row)
+   209	    for k, row in enumerate(rows):
+   210	        identical(list(row.values())[1:], list(rows[-k].values())[1:])
+   211	    controls.update(decision(rows), locations_including_ambient=evaluate.cache_info().currsize)
+   212	    controls['derivative_peaks'] = {
+   213	        key: peak(rows, key) for key in rows[0]
