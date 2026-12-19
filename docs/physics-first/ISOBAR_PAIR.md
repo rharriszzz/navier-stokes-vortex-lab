@@ -4,7 +4,7 @@
 
 **Yes, at the initial instant of uniform translation.** At the face between 18 and 22 °C water, increasing the mass flux from **62.38663 to 62.38962 kg/m²/s** makes it possible for one energy transfer to satisfy both cells. In the [three-column example](ISOBAR_BUDGET.md), the middle column now supplies exactly what the two outer ones need. The **952.15 W per metre of depth** shortfall disappears. The initial pressure rate is zero in every cell.
 
-**Decision.** Carry this pair forward to a [separate momentum study](../../SESSION_HANDOFF.md#next-task). Mass crossing a face differs from the momentum stored there. Using the old mass transfers for momentum alone would produce a false acceleration of **2.12 × 10⁻⁶ m/s²** in this example. The production solver is unchanged.
+**Decision.** Carry this pair forward to a [separate momentum study](ISOBAR_MOMENTS.md). Mass crossing a face differs from the momentum stored there. Using the old mass transfers for momentum alone would produce a false acceleration of **2.12 × 10⁻⁶ m/s²** in this example. The production solver is unchanged.
 
 ![The two constant-pressure tangents intersect at 998.2339 kg per cubic metre, to the right of the arithmetic mean. The two outer columns gain exactly what the middle column loses.](r322/pair.png)
 
@@ -104,4 +104,4 @@ Share each kinetic transfer equally between adjacent cells and sum the two compo
 
 Using the old mass only on dual cuts would give ẇᵢ = wᵢ Bᵢ(ṙold − ṙ)/(Bᵢr). The peak spurious acceleration is 2.12009 × 10⁻⁶ m/s² on the three columns and 3.16848 × 10⁻⁶ m/s² on the two-dimensional seam test. The [unchanged solver routines](../../physics_first/liquid_imex_2d.py) independently reproduced these values when paired with the new density rates.
 
-All 28 periodic cases passed the matched checks on 280 cells, repeated after shifting the datum. This establishes a thermodynamic identity at one inviscid instant. It leaves angular momentum, mass displacement, general velocity fields, pressure recovery, stability and time accuracy open. [Next task](../../SESSION_HANDOFF.md#next-task)
+All 28 periodic cases passed the matched checks on 280 cells, repeated after shifting the datum. This establishes a thermodynamic identity at one inviscid instant. The [subsequent momentum study](ISOBAR_MOMENTS.md) finds a false torque and incorrect motion of the excess mass. General velocity fields, pressure recovery, stability and time accuracy remain open. [Next task](../../SESSION_HANDOFF.md#next-task)

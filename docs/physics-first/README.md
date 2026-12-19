@@ -1,5 +1,7 @@
 # How tightly can a vortex in water concentrate?
 
+**Scientific R323 · 18 December 2026.** Two cooler cells in translating water kept constant pressure and velocity, but the excess mass moved 5.71% too fast horizontally and 9.48% too fast vertically. The false clockwise torque per unit depth was 9.28 nN. Reject the R322 pair with R294 storage for general transport. Stopped at the static compatibility decision. [Proof and figure](ISOBAR_MOMENTS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R322 · 18 December 2026.** Moving mass and energy together kept pressure and velocity fixed at one instant in translating water. In the three-column example the 952.15 W/m energy shortfall vanished. The new mass flux differs from the stored momentum. Using the old mass for momentum alone gave a false acceleration of 2.12 × 10⁻⁶ m/s². Stopped at feasibility. [Derivation and figure](ISOBAR_PAIR.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R321 · 18 December 2026.** With centered mass transport, no conservative energy flux can keep pressure fixed for every translating water state. Three columns at 18, 20 and 22 °C would need an extra 952.15 W per metre of depth. Conserving energy forces an initial pressure drop of at least 10.245 kPa/s somewhere in this example. Retain the mass flux as a baseline only. Stopped at the compatibility decision. [Proof and figure](ISOBAR_BUDGET.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
