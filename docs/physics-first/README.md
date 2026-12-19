@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R333 · 19 December 2026.** Sampling the pressure slope once at the correct midpoint added 7.011 m/s² RMS on 256² cells. Estimating the temperature partly canceled that force on all 510 resolved faces, leaving 5.680 m/s² RMS. Using the correct temperature alone would increase the error by 23.44%. Production still fails at two 128² phases. [Result and figure](WATER_ATTRIBUTION.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R332 · 19 December 2026.** Refinement alone cannot remove the extra pressure force in translating water. On 256² cells the midpoint formula added 5.680 m/s² RMS, close to the 5.684 m/s² prediction. Halving the spacing cut the added curl about fourfold. Offline pressure checks passed. Production still fails at two 128² phases. [Result and figure](WATER_MIDPOINT_FORCE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R331 · 19 December 2026.** On 128² water cells, rounding before subtraction changed pressure by up to 12.390 µPa. Computing four derivatives independently cut that maximum to 0.241 µPa. All 128 phases met the 10 µPa limit offline. The unchanged production routine still fails at two phases. [Result and figure](WATER_DERIVATIVES.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

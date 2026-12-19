@@ -1,0 +1,21 @@
+# R333 · Where the extra pressure force comes from
+
+[Assignment](../../../SESSION_HANDOFF.md#r333-assignment) · [R332 result](../WATER_MIDPOINT_FORCE.md) · [R329 limits](../r329/PLAN.md) · [R328 mechanics](../r328/PLAN.md)
+
+Verify [R332](../r332/REPLAY.md) once in order including R330 and R331. Require all exits, tests, nine byte comparisons and the same signed production violations at phases 62 and 66, −1.2390082702040672 × 10⁻⁵ Pa. Keep the full R329 driver stopped, the production failure, R328 reference, volume baseline and [R323 rejection](../ISOBAR_MOMENTS.md). Use disk scratch, one numerical thread, 1,536 MiB address space, 420 s per command. Bind the plan, sources and inputs before the new measurement.
+
+## Signed pressures
+
+Use precisely R332's R325 means in the periodic 10 cm square at n = 64, 128, 256 and θ = 2π(i+2j)/n. Physical pressure is 101325 Pa, temperature 293.15 + 2 cos θ K. Remove R|w|²/2 with w = (1/16, 1/32) m/s and check the compensated 65536 J/kg shift. Use unrounded a = R − ρ₀ and b = J/R. Keep ambient density and specific energy at 293.15 K, 101325 Pa.
+
+Let T(s) solve e(ρ₀+sa,T(s)) = e₀+sb. Write P(s) for pressure there. At any (ρ,T) write g = p_ρ a + p_T (b − e_ρ a)/cᵥ. F = P(1) − P(0) is the saved full pressure increment. M is the saved tangent midpoint formula. Evaluate H = P′(1/2) = g at the **true** midpoint using the **full** a,b. Measure A = M − H (temperature estimate), B = H − F (one-point quadrature). Require A + B = M − F. Record temperatures, actual midpoint pressure and H separately.
+
+Scaling a,b by ε gives leading errors −ε³ T″(0) g_T(0)/8 and −ε³ P‴(0)/24 respectively, with derivatives on the original segment and g_T taken at fixed density. Compute both from ambient Helmholtz derivatives. Verify cubic homogeneity and signs on manufactured states with linear and curved energy, including cancellation and reversal of the increment. Check the shrinking-excursion prediction on both R320 endpoint directions at ε = 1, 1/2, 1/4, 1/8. Report discrepancies without a fit. Spatial refinement holds the excursion fixed.
+
+## Checks and decision
+
+* Use 56 decimal digits and centered steps 10⁻¹⁰, then 72 digits and 10⁻¹². Require pressure agreement to 10⁻¹² Pa, liquid energy errors below 10⁻¹⁸ J/kg, the two forms of g to 10⁻¹⁸ Pa, the four slopes and two transformed derivatives against independent analytic Helmholtz derivatives to 10⁻¹² relative. Check the ambient state and uniform inputs. Require a stable single liquid phase. Compare independent HEOS slopes to 10⁻⁸ relative and their contraction to 10⁻⁵ Pa. Verify the true midpoint and full pressure by eight-node HEOS integration on each respective path, with 0.003 Pa integral and endpoint limits and 10⁻⁷ K temperature limit. Keep binary values out of the measured fields.
+* Apply the same R294 face and loop operators separately to A, B and their sum at fixed R. Verify signed addition against R332, the mean square with twice the mean product, both seams of the independent R294 square, work split, periodic force and power, reflection, pressure offsets, force loops and recentered acceleration loops. Require 10⁻¹⁸ in SI for balances and addition. Reuse the R329 precision, sign, square and order floors of 10⁻⁷ Pa, 10⁻⁸ N/m³, 10⁻¹¹ m/s², 10⁻¹⁸ m²/s² and 10⁻¹¹ s⁻². Compare individual x and y faces, combining only mean squares. Report extrema, RMS, base-two orders, reinforcement, opposition and unresolved signs.
+* Separately evaluate the R320 point states at fixed amplitude. Recover R332's point errors and split them. Use each pressure span between hot and cold to bound the limiting acceleration RMS below by 2√5 times its magnitude divided by 998.7 L. A resolved nonzero span for B rules out removal of the persistent force by solving for the midpoint temperature alone. A zero span would leave this test inconclusive. Compare each field with its own R332 cosine prediction for acceleration, circulation and curl. Report signed gaps before RMS. The 1% criterion on finest acceleration and curl describes the approximation only.
+
+Stop at that attribution, a changed or missing failure, failed prerequisite or independent control, unresolved contradiction or resource limit. No correction, production edit, flux or storage redesign, fit, Q, new vortex, stress, wall, release, time evolution, 3D or FEM.
