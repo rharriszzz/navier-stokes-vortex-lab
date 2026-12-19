@@ -1,5 +1,7 @@
 # Project status
 
+**Scientific R320 · 18 December 2026.** Water moving uniformly at 18–22 °C should keep constant pressure. On 256² cells all three energy fluxes gave false initial pressure rates of about 195–196 Pa/s RMS. The main error came from the curved relation between density and energy at constant pressure. Halving the spacing cut it about fourfold. Stopped at one instant. [Result and figure](docs/physics-first/WATER_TRANSLATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R319 · 18 December 2026.** A column twice as dense as its neighbors moved at uniform pressure and velocity. The original enthalpy flux carried 12.5% too much pressure energy across both density jumps. One neighbor lost exactly what the other gained. With the same internal energy advection, face speed times mean pressure gave the correct compression work in every cell. Stopped at one instant with manufactured inputs. [Result and figure](docs/physics-first/PRESSURE_WORK.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R318 · 18 December 2026.** The energy flux falsely cooled one side of a moving column and heated the other. The errors canceled over the grid. On 256² smooth waves the momentum correction alone raised the RMS error by 52%. Matching kinetic energy transport to momentum removed the error to roundoff for both rules. Stopped at one instant with uniform initial density and pressure. [Result and figure](docs/physics-first/CELL_ENERGY.md) · [Next task](SESSION_HANDOFF.md#next-task)
