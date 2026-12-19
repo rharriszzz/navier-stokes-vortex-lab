@@ -1,0 +1,146 @@
+R359 · Scientific R336 · PC/WSL2 daisy · Linux x86_64
+One numerical thread, disk scratch, 1,536 MiB address space, 420 s per command.
+GNU time -v on foreground commands. Peak resident memory in KiB.
+
+Stage                        Elapsed   Peak RSS  Exit  Tests
+versions                     0:00.79     121856     0
+plot_env                     0:00.28      50972     0
+inputs                       0:01.05     135956     0
+r329_preflight               0:01.39     141560     0     18
+r330_preflight               0:00.76     140452     0     12
+r330_diagnostic              0:22.99     138924     0
+r330_archive                 0:00.04      16904     0      6
+r330_plot                    0:00.67      87224     0
+r331_preflight               0:01.52     139716     0     13
+r331_driver                  0:43.21     138988     0
+r331_archive                 0:00.04      17180     0      6
+r331_plot                    0:00.49      91476     0
+r332_preflight               0:00.76     136976     0      9
+r332_driver                  2:53.41     157280     0
+r332_archive                 0:00.09      22212     0      6
+r332_plot                    0:00.43      86016     0
+r328_tests                   0:00.90     140120     0     21
+r333_preflight               0:01.97     140032     0     13
+r333_driver                  2:30.10     157084     0
+r333_archive                 0:00.10      25284     0      7
+r333_plot                    0:00.43      86284     0
+r334_preflight               0:03.15     140076     0     15
+r334_driver                  4:45.11     158268     0
+r334_archive                 0:00.21      27664     0      8
+r334_plot                    0:00.47      86816     0
+r335_preflight               0:03.35     139632     0     15
+r335_driver                  3:32.34     155860     0
+r335_archive                 0:00.11      23212     0      8
+r335_plot                    0:00.52      86304     0
+r336_preflight               0:01.75     139680     0     15
+r336_64                      0:38.44     141732     0
+r336_128                     1:15.48     154332     0
+r336_256                     2:34.07     208180     0
+r336_archive                 0:00.13      32776     0      7
+r336_plot                    0:00.47      86548     0
+r336_plot_final              0:00.37      86648     0
+r336_plot_repeat             0:00.36      86620     0
+
+179 targeted tests passed.
+
+[versions]
+/home/rharris/.local/opt/water-acoustics/tools/bin/python 3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ] 2.5.5 1.17.1 7.2.0
+
+[plot_env]
+/usr/bin/python3 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] 3.10.7+dfsg1
+
+[r330_diagnostic]
+Max |packed - direct| (Pa) 1.2390082702040672e-05
+Violations [(62, -1.2390082702040672e-05), (66, -1.2390082702040672e-05)]
+Checked 65 distinct means and 128 signed phases
+verified 0
+
+[r331_driver]
+Original pressures and temperatures verified, including 62 and 66
+Signed maxima (Pa) {'change': {'phases': [0], 'signed': [-2.4063047021627426e-07]}, 'direct_error': {'phases': [64], 'signed': [2.2773197209744243e-07]}, 'direct_raw_error': {'phases': [64], 'signed': [2.2773760874885048e-07]}, 'packed_error': {'phases': [64], 'signed': [2.2729503715388018e-07]}, 'packed_raw_error': {'phases': [0], 'signed': [-4.618672042365864e-07]}}
+All 128 phases passed the offline pressure checks. Production still fails.
+verified 0
+
+[r332_driver]
+64 pressure passed {'change': {'phases': [6, 58], 'signed': [-2.2852327674627304e-07, -2.2852327674627304e-07]}, 'direct_error': {'phases': [32], 'signed': [2.257411760577245e-07]}, 'direct_raw_error': {'phases': [32], 'signed': [2.2573275709106175e-07]}, 'packed_error': {'phases': [32], 'signed': [2.2746503916271496e-07]}, 'packed_raw_error': {'phases': [3, 61], 'signed': [-4.129071686691592e-07, -4.129071686691592e-07]}}
+64 mechanics passed {'full': 18.553789573631708, 'added': 5.61184681503268, 'midpoint': 19.259293055676004, 'limit': 5.6843346390635965, 'added_gap': 0.08071756027450207, 'midpoint_gap': 18.5563859337245}
+128 pressure passed {'change': {'phases': [0], 'signed': [-2.4063047021627426e-07]}, 'direct_error': {'phases': [64], 'signed': [2.2773197209744243e-07]}, 'direct_raw_error': {'phases': [64], 'signed': [2.2773760874885048e-07]}, 'packed_error': {'phases': [64], 'signed': [2.2729503715388018e-07]}, 'packed_raw_error': {'phases': [0], 'signed': [-4.618672042365864e-07]}}
+128 mechanics passed {'full': 4.671911509202521, 'added': 5.6661034339829355, 'midpoint': 7.259003117578741, 'limit': 5.6843346390635965, 'added_gap': 0.02029042448385673, 'midpoint_gap': 4.672568706101972}
+256 pressure passed {'change': {'phases': [28, 228], 'signed': [-2.434244379401207e-07, -2.434244379401207e-07]}, 'direct_error': {'phases': [125, 131], 'signed': [2.2734276997429015e-07, 2.2734276997429015e-07]}, 'direct_raw_error': {'phases': [125, 131], 'signed': [2.2738386461760055e-07, 2.2738386461760055e-07]}, 'packed_error': {'phases': [126, 130], 'signed': [2.2881304553954792e-07, 2.2881304553954792e-07]}, 'packed_raw_error': {'phases': [8, 248], 'signed': [-4.406298634032035e-07, -4.406298634032035e-07]}}
+256 mechanics passed {'full': 1.1700779638058187, 'added': 5.67976997731897, 'midpoint': 5.772095782677388, 'limit': 5.6843346390635965, 'added_gap': 0.005079576017938299, 'midpoint_gap': 1.1702427736561876}
+verified 0
+
+[r333_driver]
+Point limits {'temperature': {'hot': -11.728053847712681, 'cold': 13.483775153745245, 'span': -25.211829001457925, 'lower_bound': 1.1289749371054485, 'resolved': True}, 'quadrature': {'hot': 64.84991119512433, 'cold': -68.04583934064479, 'span': 132.89575053576914, 'lower_bound': 5.9510149618270525, 'resolved': True}}
+64 pressure passed {'H72': 1.2211374633904576e-18, 'native_H': 5.808438061194465e-06, 'signed': 0.0}
+64 acceleration RMS {'temperature': 1.3172920374318415, 'quadrature': 6.927289592346783, 'added': 5.61184681503268}
+128 pressure passed {'H72': 1.2230290682221123e-18, 'native_H': 6.3382154564806115e-06, 'signed': 0.0}
+128 acceleration RMS {'temperature': 1.3300645258430526, 'quadrature': 6.994286686875084, 'added': 5.6661034339829355}
+256 pressure passed {'H72': 1.2234800134662936e-18, 'native_H': 6.895743624113493e-06, 'signed': 0.0}
+256 acceleration RMS {'temperature': 1.333281893741185, 'quadrature': 7.011162470845372, 'added': 5.67976997731897}
+verified 0
+
+[r334_driver]
+Point limits {'hot': 0.00018164438416433417, 'cold': -0.00035443330300966524, 'span': 0.0005360776871739994, 'lower_bound': 2.400532992373946e-05, 'resolved': True}
+64 pressure passed {'G72': 1.2211435702190698e-18, 'H72': 1.2211374633904576e-18, 'reflection': 9.419564974011998e-23}
+64 acceleration RMS {'full': 18.553789573631708, 'H': 19.588334714788783, 'G': 18.553781214749552, 'one': 6.927289592346783, 'two': 3.222896288301905e-05, 'change': 6.92726045433478, 'limit': 3.2922300545837215e-05, 'gap': 7.629635909766115e-07} {'one': {'ratio': 0.37336251792958325, 'below': True}, 'two': {'ratio': 1.737055535480592e-06, 'below': True}}
+128 pressure passed {'G72': 1.222966200440396e-18, 'H72': 1.2230290682221123e-18, 'reflection': 7.601076861200258e-23}
+128 acceleration RMS {'full': 4.671911509202521, 'H': 8.28016174170858, 'G': 4.671903031596919, 'one': 6.994286686875084, 'two': 3.2747272488723544e-05, 'change': 6.994257125807674, 'limit': 3.2922300545837215e-05, 'gap': 1.925490222859551e-07} {'one': {'ratio': 1.4970931433735535, 'below': False}, 'two': {'ratio': 7.009394853523968e-06, 'below': True}}
+256 pressure passed {'G72': 1.223400201425163e-18, 'H72': 1.2234800134662936e-18, 'reflection': 6.738933932353013e-23}
+256 acceleration RMS {'full': 1.1700779638058187, 'H': 7.06934470366897, 'G': 1.170069456557879, 'one': 7.011162470845372, 'two': 3.2878436718534395e-05, 'change': 7.011132802977245, 'limit': 3.2922300545837215e-05, 'gap': 4.8251222161415506e-08} {'one': {'ratio': 5.9920472718251405, 'below': False}, 'two': {'ratio': 2.8099355543448866e-05, 'below': True}}
+verified 0
+
+[r335_driver]
+64 pressure passed {'distinct': 46, 'rr_direct': 1.1055310324755491e-15, 'rj_direct': 3.803805913131365e-16, 'jj_direct': 1.1742474209711156e-16, 'estimate72': 1.83879251595205e-39}
+64 acceleration RMS {'full': 18.553789573631708, 'estimate': 18.353844941943915, 'sum': 0.19998796846807765, 'prediction': 18.732460114783272, 'gap': 0.3804220000099065} remaining fractions {'pressure': 0.012398524483843898, 'force': 0.010778858474688433, 'accel': 0.010778820557084292, 'circulation': 0.010772141461307871, 'curl': 0.01077214146130787}
+128 pressure passed {'distinct': 96, 'rr_direct': 1.1056019431788052e-15, 'rj_direct': 3.8041803012384434e-16, 'jj_direct': 1.1744280993068102e-16, 'estimate72': 4.76710076913836e-40}
+128 acceleration RMS {'full': 4.671911509202521, 'estimate': 4.659278744727149, 'sum': 0.012635566978460902, 'prediction': 4.683115028695818, 'gap': 0.023949740606763758} remaining fractions {'pressure': 0.003112587055891172, 'force': 0.002704591680216764, 'accel': 0.002704581829851, 'circulation': 0.002702846572486358, 'curl': 0.0027028465724863574}
+256 pressure passed {'distinct': 192, 'rr_direct': 1.1056196830466124e-15, 'rj_direct': 3.804273985378461e-16, 'jj_direct': 1.1744734000775315e-16, 'estimate72': 1.49421164664525e-40}
+256 acceleration RMS {'full': 1.1700779638058187, 'estimate': 1.1692862734141365, 'sum': 0.0007918670481335935, 'prediction': 1.1707787571739545, 'gap': 0.0014995831094341953} remaining fractions {'pressure': 0.0007789588728891781, 'force': 0.0006767668323621807, 'accel': 0.0006767643461619866, 'circulation': 0.0006763263249797097, 'curl': 0.0006763263249797096}
+{'pressure': {'predicted_order': 4, 'prediction_close': True, 'supported': True}, 'force': {'predicted_order': 4, 'prediction_close': True, 'supported': True}, 'accel': {'predicted_order': 4, 'prediction_close': True, 'supported': True}, 'circulation': {'predicted_order': 8, 'prediction_close': True, 'supported': True}, 'curl': {'predicted_order': 6, 'prediction_close': True, 'supported': True}}
+verified 0
+
+[r336_64]
+64 32 phases checked
+64 64 phases checked
+64 adjusted RMS {'exact': 11.220891361266624, 'centered': 3096.62758159959, 'transport': 3085.4098913934604}
+
+[r336_128]
+128 32 phases checked
+128 64 phases checked
+128 96 phases checked
+128 128 phases checked
+128 adjusted RMS {'exact': 0.7060485286029995, 'centered': 781.526864922088, 'transport': 780.8210193465659}
+
+[r336_256]
+256 32 phases checked
+256 64 phases checked
+256 96 phases checked
+256 128 phases checked
+256 160 phases checked
+256 192 phases checked
+256 224 phases checked
+256 256 phases checked
+256 adjusted RMS {'exact': 0.04420245356098739, 'centered': 195.84484132396102, 'transport': 195.8006516006423}
+{'orders': {'exact_adjusted': True, 'transport_estimate': True, 'centered_adjusted': True, 'transport_adjusted': True}, 'close': {'exact_hessian': True, 'exact_gradient': True, 'exact_estimate': True, 'centered_hessian': True, 'centered_gradient': True, 'centered_estimate': True, 'transport_adjusted': True, 'centered_adjusted': True}, 'transport_survives': True, 'averaging_canceled': True}
+verified 0
+
+R330 through R335 replayed once in order. All 18 files matched byte for byte.
+R336 measured once per grid. Both measurement files matched the archive.
+The figure reproduced byte for byte.
+
+[Fixed before measurement]
+6c7f2895adbe7a41156963df7d1376b5f5fa36bbe7cd457d7b0bcef44e30868f  docs/physics-first/r336/PLAN.md
+f4280fa6cbc6846a1c82bfe2d8320994b20d039b63b1a716365eea2c5e75bc75  docs/physics-first/r325/phases.csv
+5fa8e166c69b97ced486681fcd8f34393283dae57582d729c65c39099678bc2b  docs/physics-first/r326/phases.csv
+004d9c478936d1060e14f62166880a4b517c85f9076a47313e665f8153825f00  docs/physics-first/r335/phases.csv
+7b51f0321f0d9ec4fc0e96a180f03d216fc2555753d65c887e13354b67b831d3  physics_first/water_covariance_rate.py
+e35892aea04662cb76ced38eede1c9aa9dd315dff66b84280ed7c2ce9be4728d  physics_first/water_covariance_rate_check.py
+3eb5db05a5fb2b287e48849f27da185656972a62fd2d09977ad39937737df8bf  tests/test_water_covariance_rate.py
+
+[Archive checks, plot and results]
+6fdbe9b66c7b02a86a5dc54c8a48d71b281691d3dc6fc4b009b17c45957d8d78  tests/test_water_covariance_rate_archive.py
+3f042a0eb3ea12c0ba5951c1b0c98a7efce4d2040915eba942433c4c66fecc57  physics_first/plot_water_covariance_rate.py
+7d9d48bccff47595eb9cc208cefc40d4c1b18ffe206f0cefc2bf39c73b1c663e  docs/physics-first/r336/controls.json
+36613542ef8eff3ce8faa746df6997a5f83c826e6c72f959b4294117e9d2ac6a  docs/physics-first/r336/phases.csv
+4177f6dd827f0c192ab691c48c3831cc8be696fb665b60613132929fe7d46c0e  docs/physics-first/r336/pressure.png

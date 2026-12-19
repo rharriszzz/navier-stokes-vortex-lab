@@ -1,0 +1,3473 @@
+{
+  "digits": [
+    56,
+    72
+  ],
+  "step": "1E-10",
+  "rate_floor": 1e-05,
+  "pressure_floor": 1e-07,
+  "grids": [
+    {
+      "n": 64,
+      "distinct": 46,
+      "checks": {
+        "faces": {
+          "reversal": 0.0,
+          "receipts_1": 6e-48,
+          "kinetic_1": 6e-48,
+          "inventory_1": 1.52e-47,
+          "receipts_2": 3e-48,
+          "kinetic_2": 7.4e-48,
+          "inventory_2": 2.6e-48,
+          "direct_1": 2e-47,
+          "direct_2": 1e-47,
+          "datum": 2.098e-46
+        },
+        "harmonic": {
+          "rho": 3.119467982110816e-19,
+          "rho_x": 1.3955969226628614e-18,
+          "rho_y": 1.3955969226628614e-18,
+          "rho_sum": 2.7911938453257228e-18,
+          "I": 5.745832896692431e-12,
+          "I_x": 2.664506066513296e-11,
+          "I_y": 2.664506066513296e-11,
+          "I_sum": 5.329012133026592e-11
+        },
+        "rates_x": 0.0,
+        "rates_y": 0.0,
+        "symmetry": {
+          "symmetry": 5e-49,
+          "temperature_symmetry": 0.0,
+          "bias_symmetry": 0.0,
+          "exact_reflection": 0.0,
+          "centered_reflection": 2e-47
+        },
+        "square": {
+          "x": 2.4e-47,
+          "y": 7e-48
+        },
+        "kinetic_mean": 0.0,
+        "kinetic_exact": 0.0,
+        "inventory_exact": 1.8e-47,
+        "kinetic_centered": 0.0,
+        "inventory_centered": 3.98e-47,
+        "leading": {
+          "reference": 0.0,
+          "transport_x": 3.2453123355855096e-12,
+          "transport_y": 1.2981249342342039e-11,
+          "transport": 1.622656167792755e-11,
+          "centered": 1.622656167792755e-11,
+          "opposite": 7.645266052482921e-12
+        },
+        "liquid": {
+          "pressure72": 8.224202271992955e-33,
+          "energy": 4.5222899874736137e-26,
+          "energy72": 4.5222899875975084e-26,
+          "rr_repeat": 1.2525616956432446e-41,
+          "rj_repeat": 1.1653408999623618e-41,
+          "jj_repeat": 1.2435253155028944e-41,
+          "rrr_repeat": 3.025876194167396e-42,
+          "rrj_repeat": 1.231714835506719e-41,
+          "rjj_repeat": 2.789661427037939e-41,
+          "jjj_repeat": 1.6306124539518252e-41,
+          "pressure": 4.902797521057697e-24,
+          "temperature": 1.087956721158963e-29,
+          "estimate": 0.0,
+          "adjusted": 4.902797521057697e-24,
+          "matrix": 0.0,
+          "secant_energy": 4.5222903665865195e-26,
+          "HEOS_temperature": 1.9610979506978765e-11,
+          "HEOS_pressure": 0.00011923882993869483,
+          "HEOS_pr": 7.23643367450677e-13,
+          "HEOS_pe": 1.0193401678293412e-11,
+          "HEOS_rate": 4.487262992824981e-05,
+          "reversal": 0.0,
+          "datum": 4.002e-49,
+          "rate72": 4.365115483237305e-34,
+          "exact_secant_full": 1.0780018251331394e-15,
+          "exact_secant_hessian": 1.5614075558841041e-21,
+          "exact_secant_gradient": 1.5818372597164943e-38,
+          "exact_secant_estimate": 5.135428384665712e-18,
+          "exact_secant_adjusted": 1.0780115583740532e-15,
+          "centered_secant_full": 1.0650962392208651e-15,
+          "centered_secant_hessian": 1.5425416447955793e-21,
+          "centered_secant_gradient": 1.5755022990002209e-38,
+          "centered_secant_estimate": 5.071778239070152e-18,
+          "centered_secant_adjusted": 1.0651057774354237e-15,
+          "transport_secant_full": 1.2905585912274235e-17,
+          "transport_secant_hessian": 1.8976037264278606e-23,
+          "transport_secant_gradient": 6.334960716264848e-41,
+          "transport_secant_estimate": 6.365014559555955e-20,
+          "transport_secant_adjusted": 1.2905780938629687e-17
+        },
+        "baseline": {
+          "reference": 4.256015436740248e-24,
+          "centered": 4.2389570247598246e-24,
+          "transport": 1.705841198042371e-26,
+          "reference_x": 2.128007718370124e-24,
+          "reference_y": 2.128007718370124e-24,
+          "centered_x": 2.1245920997435286e-24,
+          "centered_y": 2.114364925016296e-24,
+          "transport_x": 3.415618626595495e-27,
+          "transport_y": 1.3642793353828214e-26,
+          "density": 1.5973735092445456e-27,
+          "energy": 1.8655785489668254e-26,
+          "p_R": 1.225959880836602e-25,
+          "p_J": 7.106358168447672e-32,
+          "scalar_split": 2e-51,
+          "closure": 2.136e-49,
+          "closure_x": 1.99e-49,
+          "closure_y": 2.11e-49,
+          "directions_reference": 3e-49,
+          "datum_reference": 2e-49,
+          "reverse_reference": 0.0,
+          "datum_reference_x": 2e-49,
+          "reverse_reference_x": 0.0,
+          "datum_reference_y": 2e-49,
+          "reverse_reference_y": 0.0,
+          "directions_centered": 2e-49,
+          "datum_centered": 2.57e-47,
+          "reverse_centered": 0.0,
+          "datum_centered_x": 2.52e-47,
+          "reverse_centered_x": 0.0,
+          "datum_centered_y": 1.2e-47,
+          "reverse_centered_y": 0.0,
+          "directions_transport": 2.1e-51,
+          "datum_transport": 2.5832e-47,
+          "reverse_transport": 0.0,
+          "datum_transport_x": 2.51811e-47,
+          "reverse_transport_x": 0.0,
+          "datum_transport_y": 1.2016e-47,
+          "reverse_transport_y": 0.0,
+          "exact_full": 3e-49,
+          "centered_full": 4e-49,
+          "transport_full": 1.1e-49
+        },
+        "odd": 4.291390658287387e-34
+      },
+      "stats": {
+        "exact_full": {
+          "rms": 1041.0016054234902,
+          "order": null,
+          "minimum": -1488.4439625231926,
+          "maximum": 1488.4439625231926,
+          "mean": 2.6645352591003757e-15,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_hessian_x": {
+          "rms": 2.3484383279617433,
+          "order": null,
+          "minimum": -4.197717932690246,
+          "maximum": 4.197717932690246,
+          "mean": 1.4921332398831755e-17,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_hessian_y": {
+          "rms": 9.303470686405722,
+          "order": null,
+          "minimum": -16.62967286896475,
+          "maximum": 16.62967286896475,
+          "mean": 3.6131037398079435e-17,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_gradient_x": {
+          "rms": 207.5821214894461,
+          "order": null,
+          "minimum": -298.3254827186725,
+          "maximum": 298.3254827186725,
+          "mean": 1.2212453270876722e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_gradient_y": {
+          "rms": 822.3483657876616,
+          "order": null,
+          "minimum": -1181.73196701978,
+          "maximum": 1181.73196701978,
+          "mean": -1.3322676295501878e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_hessian": {
+          "rms": 11.651908972546778,
+          "order": null,
+          "minimum": -20.827390801654996,
+          "maximum": 20.827390801654996,
+          "mean": -7.426784881525705e-17,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "rms": 1029.9304838037558,
+          "order": null,
+          "minimum": -1480.0574497384528,
+          "maximum": 1480.0574497384528,
+          "mean": 2.6645352591003757e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "rms": 1029.783167495618,
+          "order": null,
+          "minimum": -1472.314796666688,
+          "maximum": 1472.314796666688,
+          "mean": -1.3322676295501878e-14,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "exact_adjusted": {
+          "rms": 11.220891361266624,
+          "order": null,
+          "minimum": -16.129165856504596,
+          "maximum": 16.129165856504596,
+          "mean": 0.0,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_full": {
+          "rms": 4122.277740732077,
+          "order": null,
+          "minimum": -5900.646631464077,
+          "maximum": 5900.646631464077,
+          "mean": 0.0,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_hessian_x": {
+          "rms": 2.339019048739925,
+          "order": null,
+          "minimum": -4.180900006149281,
+          "maximum": 4.180900006149281,
+          "mean": 2.307317748320714e-17,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_hessian_y": {
+          "rms": 9.266155800438794,
+          "order": null,
+          "minimum": -16.56304699660406,
+          "maximum": 16.56304699660406,
+          "mean": 3.222790957713162e-17,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_gradient_x": {
+          "rms": 206.75008310352777,
+          "order": null,
+          "minimum": -297.1303805897381,
+          "maximum": 297.1303805897381,
+          "mean": -1.3322676295501878e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_gradient_y": {
+          "rms": 819.0521470821651,
+          "order": null,
+          "minimum": -1176.9977473544661,
+          "maximum": 1176.9977473544661,
+          "mean": 1.7763568394002505e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "rms": 11.605174807525389,
+          "order": null,
+          "minimum": -20.743947002753345,
+          "maximum": 20.743947002753345,
+          "mean": -2.3879552848993235e-16,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "rms": 1025.8022267922292,
+          "order": null,
+          "minimum": -1474.1281279442042,
+          "maximum": 1474.1281279442042,
+          "mean": 0.0,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "rms": 1025.6548572617785,
+          "order": null,
+          "minimum": -1466.4178548546301,
+          "maximum": 1466.4178548546301,
+          "mean": -9.769962616701378e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "rms": 3096.62758159959,
+          "order": null,
+          "minimum": -4434.228776609447,
+          "maximum": 4434.228776609447,
+          "mean": 2.1316282072803006e-14,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_full": {
+          "rms": 3081.28212260619,
+          "order": null,
+          "minimum": -4412.202668940884,
+          "maximum": 4412.202668940884,
+          "mean": -3.552713678800501e-15,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_hessian_x": {
+          "rms": 0.009421536281048176,
+          "order": null,
+          "minimum": -0.016817926540963955,
+          "maximum": 0.016817926540963955,
+          "mean": 1.1194069793557613e-19,
+          "argmin": 48,
+          "argmax": 16,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_hessian_y": {
+          "rms": 0.03732382765786429,
+          "order": null,
+          "minimum": -0.06662587236068784,
+          "maximum": 0.06662587236068784,
+          "mean": 2.0508785235394747e-19,
+          "argmin": 48,
+          "argmax": 16,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_gradient_x": {
+          "rms": 0.8326322416193703,
+          "order": null,
+          "minimum": -1.1951021289343984,
+          "maximum": 1.1951021289343984,
+          "mean": -8.673617379884035e-19,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_gradient_y": {
+          "rms": 3.298503675403499,
+          "order": null,
+          "minimum": -4.734219665314014,
+          "maximum": 4.734219665314014,
+          "mean": 5.204170427930421e-18,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_hessian": {
+          "rms": 0.04674536377161344,
+          "order": null,
+          "minimum": -0.0834437989016518,
+          "maximum": 0.0834437989016518,
+          "mean": 1.0162277784683468e-18,
+          "argmin": 48,
+          "argmax": 16,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_gradient": {
+          "rms": 4.131135737547943,
+          "order": null,
+          "minimum": -5.929321794248413,
+          "maximum": 5.929321794248413,
+          "mean": 6.938893903907228e-18,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_estimate": {
+          "rms": 4.131189830101648,
+          "order": null,
+          "minimum": -5.896941812057833,
+          "maximum": 5.896941812057833,
+          "mean": -4.85722573273506e-17,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "rms": 3085.4098913934604,
+          "order": null,
+          "minimum": -4418.099610752942,
+          "maximum": 4418.099610752942,
+          "mean": -5.329070518200751e-15,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_exact_hessian": {
+          "rms": 11.851222628133359,
+          "order": null,
+          "minimum": -21.183230029334702,
+          "maximum": 21.183230029334702,
+          "mean": -2.6573795247619714e-16,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_exact_hessian": {
+          "rms": 0.19936327368453804,
+          "order": null,
+          "minimum": -0.35583922767970755,
+          "maximum": 0.35583922767970755,
+          "mean": 1.9058241313221758e-19,
+          "argmin": 48,
+          "argmax": 16,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_exact_gradient": {
+          "rms": 1045.4463105017428,
+          "order": null,
+          "minimum": -1502.584059048141,
+          "maximum": 1502.584059048141,
+          "mean": 5.329070518200751e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_exact_gradient": {
+          "rms": 15.51954984117289,
+          "order": null,
+          "minimum": -22.526609309688332,
+          "maximum": 22.526609309688332,
+          "mean": -1.6653345369377348e-16,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_exact_estimate": {
+          "rms": 1045.2947504146512,
+          "order": null,
+          "minimum": -1494.7031185653343,
+          "maximum": 1494.7031185653343,
+          "mean": 7.993605777301127e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_exact_estimate": {
+          "rms": 15.515612742095906,
+          "order": null,
+          "minimum": -22.388321898646385,
+          "maximum": 22.388321898646385,
+          "mean": -4.163336342344337e-17,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_centered_hessian": {
+          "rms": 11.851222628133359,
+          "order": null,
+          "minimum": -21.183230029334702,
+          "maximum": 21.183230029334702,
+          "mean": -2.6573795247619714e-16,
+          "argmin": 16,
+          "argmax": 48,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_centered_hessian": {
+          "rms": 0.2461086292283827,
+          "order": null,
+          "minimum": -0.4392830265813593,
+          "maximum": 0.4392830265813593,
+          "mean": 4.2944570425793027e-19,
+          "argmin": 48,
+          "argmax": 16,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_centered_gradient": {
+          "rms": 1045.4463105017428,
+          "order": null,
+          "minimum": -1502.584059048141,
+          "maximum": 1502.584059048141,
+          "mean": 5.329070518200751e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_centered_gradient": {
+          "rms": 19.6499555748058,
+          "order": null,
+          "minimum": -28.455931103936745,
+          "maximum": 28.455931103936745,
+          "mean": -1.5265566588595902e-16,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_centered_estimate": {
+          "rms": 1045.2947504146512,
+          "order": null,
+          "minimum": -1494.7031185653343,
+          "maximum": 1494.7031185653343,
+          "mean": 7.993605777301127e-15,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_centered_estimate": {
+          "rms": 19.646174009057372,
+          "order": null,
+          "minimum": -28.285263710704218,
+          "maximum": 28.285263710704218,
+          "mean": -2.7755575615628914e-17,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_transport_adjusted": {
+          "rms": 3135.991032024186,
+          "order": null,
+          "minimum": -4491.990296178808,
+          "maximum": 4491.990296178808,
+          "mean": -7.105427357601002e-15,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_transport_adjusted": {
+          "rms": 50.60116749753258,
+          "order": null,
+          "minimum": -73.89068542586627,
+          "maximum": 73.89068542586627,
+          "mean": -5.551115123125783e-17,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "leading_centered_adjusted": {
+          "rms": 3135.991032024186,
+          "order": null,
+          "minimum": -4491.990296178808,
+          "maximum": 4491.990296178808,
+          "mean": -7.105427357601002e-15,
+          "argmin": 24,
+          "argmax": 40,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        },
+        "gap_centered_adjusted": {
+          "rms": 39.38236802816668,
+          "order": null,
+          "minimum": -57.761519569361674,
+          "maximum": 57.761519569361674,
+          "mean": -5.551115123125783e-17,
+          "argmin": 40,
+          "argmax": 24,
+          "positive": 31,
+          "negative": 31,
+          "unresolved": 2
+        }
+      },
+      "ratios": {
+        "exact": 0.010778937614319863,
+        "centered": 0.7511933393041242,
+        "transport": 1.0013396270198651
+      },
+      "relative": {
+        "exact_hessian": 0.017109923717586583,
+        "exact_gradient": 0.01506854111537299,
+        "exact_estimate": 0.015066873524286779,
+        "centered_hessian": 0.021206800699701076,
+        "centered_gradient": 0.019155695963200315,
+        "centered_estimate": 0.01915476134097132,
+        "transport_adjusted": 0.01640014431751226,
+        "centered_adjusted": 0.01271782511470862
+      },
+      "budgets": {
+        "exact_estimate": {
+          "addition": 0.0,
+          "cross": -439.19639363501574,
+          "square_residual": 5.22e-51,
+          "contributions": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_adjusted": {
+          "addition": 0.0,
+          "cross": -2144011.8061486506,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "exact_gradient": {
+          "addition": 0.0,
+          "cross": 341409.62959254166,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_hessian": {
+          "addition": 0.0,
+          "cross": 43.697253311465786,
+          "square_residual": 4e-54,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_estimate": {
+          "addition": 0.0,
+          "cross": -437.00234952975376,
+          "square_residual": 5.59e-51,
+          "contributions": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_adjusted": {
+          "addition": 0.0,
+          "cross": -8456039.278836513,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_gradient": {
+          "addition": 0.0,
+          "cross": 338678.19198867574,
+          "square_residual": 4e-50,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_hessian": {
+          "addition": 0.0,
+          "cross": 43.34742888484823,
+          "square_residual": 5e-54,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_estimate": {
+          "addition": 0.0,
+          "cross": -0.0017381987446357717,
+          "square_residual": 2.2e-56,
+          "contributions": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 32,
+            "opposite": 30,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_adjusted": {
+          "addition": 0.0,
+          "cross": 25437.612086683628,
+          "square_residual": 1.4e-50,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_gradient": {
+          "addition": 0.0,
+          "cross": 5.492879535611293,
+          "square_residual": 2e-55,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_hessian": {
+          "addition": 0.0,
+          "cross": 0.0007032955772114072,
+          "square_residual": 9e-59,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_from_full": {
+          "addition": 1.322e-49,
+          "cross": 6415189.910148367,
+          "square_residual": 1.25e-46,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian_x": {
+          "addition": 4e-55,
+          "cross": -0.044241235217421855,
+          "square_residual": 1.58e-55,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian_y": {
+          "addition": 2e-54,
+          "cross": -0.6943165629160912,
+          "square_residual": 5.3e-55,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_gradient_x": {
+          "addition": 3e-53,
+          "cross": -345.4335751933071,
+          "square_residual": 2.14e-51,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_gradient_y": {
+          "addition": 2e-52,
+          "cross": -5421.295200229594,
+          "square_residual": 9.2e-51,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian": {
+          "addition": 3e-54,
+          "cross": -1.089085520328285,
+          "square_residual": 7e-55,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_gradient": {
+          "addition": 2e-52,
+          "cross": -8503.659258824418,
+          "square_residual": 1.91e-50,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_estimate": {
+          "addition": 2e-52,
+          "cross": -8502.55256204074,
+          "square_residual": 1.63e-50,
+          "contributions": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 62,
+            "unresolved": 2
+          }
+        },
+        "centered_from_adjusted": {
+          "addition": 1.322e-49,
+          "cross": 69222.27281178125,
+          "square_residual": 9.428e-47,
+          "contributions": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 62,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        }
+      },
+      "prediction_signs": {
+        "exact_hessian": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "same": 62,
+          "opposite": 0,
+          "unresolved": 2
+        }
+      }
+    },
+    {
+      "n": 128,
+      "distinct": 96,
+      "checks": {
+        "faces": {
+          "reversal": 0.0,
+          "receipts_1": 2e-47,
+          "kinetic_1": 1.3e-47,
+          "inventory_1": 2.548e-46,
+          "receipts_2": 1.8e-47,
+          "kinetic_2": 1.2e-47,
+          "inventory_2": 8.38e-47,
+          "direct_1": 4.1e-47,
+          "direct_2": 2e-47,
+          "datum": 5.16e-46
+        },
+        "harmonic": {
+          "rho": 8.232706755883648e-20,
+          "rho_x": 1.2805616677527578e-18,
+          "rho_y": 1.2805616677527578e-18,
+          "rho_sum": 2.5611233355055156e-18,
+          "I": 1.5160832408797428e-12,
+          "I_x": 2.5378512432447466e-11,
+          "I_y": 2.5378512432447466e-11,
+          "I_sum": 5.075702486489493e-11
+        },
+        "rates_x": 0.0,
+        "rates_y": 0.0,
+        "symmetry": {
+          "symmetry": 5e-49,
+          "temperature_symmetry": 0.0,
+          "bias_symmetry": 0.0,
+          "exact_reflection": 0.0,
+          "centered_reflection": 8.1e-47
+        },
+        "square": {
+          "x": 5.61e-47,
+          "y": 1.8e-47
+        },
+        "kinetic_mean": 0.0,
+        "kinetic_exact": 0.0,
+        "inventory_exact": 7.8e-48,
+        "kinetic_centered": 0.0,
+        "inventory_centered": 1.8e-46,
+        "leading": {
+          "reference": 0.0,
+          "transport_x": 8.317961809478866e-13,
+          "transport_y": 3.3271847237915463e-12,
+          "transport": 4.158980904739433e-12,
+          "centered": 4.158980904739433e-12,
+          "opposite": 1.9571308359401218e-12
+        },
+        "liquid": {
+          "pressure72": 8.167483735964025e-33,
+          "energy": 4.5235977999604746e-26,
+          "energy72": 4.523597799956393e-26,
+          "rr_repeat": 1.7707514639189718e-41,
+          "rj_repeat": 1.6647129376439153e-41,
+          "jj_repeat": 1.6905956525247386e-41,
+          "rrr_repeat": 4.479696415587073e-42,
+          "rrj_repeat": 1.373418167527472e-41,
+          "rjj_repeat": 3.815865051278882e-41,
+          "jjj_repeat": 2.3297094501760794e-41,
+          "pressure": 9.328794713927516e-24,
+          "temperature": 1.9450981408183703e-29,
+          "estimate": 0.0,
+          "adjusted": 9.328794713927516e-24,
+          "matrix": 0.0,
+          "secant_energy": 4.5235981796126326e-26,
+          "HEOS_temperature": 2.091837814077735e-11,
+          "HEOS_pressure": 0.00012951588723808527,
+          "HEOS_pr": 8.162359677044151e-13,
+          "HEOS_pe": 1.01108010852613e-11,
+          "HEOS_rate": 5.662401440531539e-05,
+          "reversal": 0.0,
+          "datum": 4.0001e-49,
+          "rate72": 4.469380902014895e-34,
+          "exact_secant_full": 1.082880134827307e-15,
+          "exact_secant_hessian": 3.9878541080432406e-22,
+          "exact_secant_gradient": 4.220394231705208e-39,
+          "exact_secant_estimate": 1.3007900216260778e-18,
+          "exact_secant_adjusted": 1.0828826325621905e-15,
+          "centered_secant_full": 1.079625439357391e-15,
+          "centered_secant_hessian": 3.9757015349700297e-22,
+          "centered_secant_gradient": 4.216184743793297e-39,
+          "centered_secant_estimate": 1.29673983597265e-18,
+          "centered_secant_adjusted": 1.079627924512737e-15,
+          "transport_secant_full": 3.264240721671007e-18,
+          "transport_secant_hessian": 1.2152573073210999e-24,
+          "transport_secant_gradient": 4.2094879119183835e-42,
+          "transport_secant_estimate": 4.050185653427815e-21,
+          "transport_secant_adjusted": 3.264232968903663e-18
+        },
+        "baseline": {
+          "reference": 6.015444794293144e-24,
+          "centered": 6.0095234979859364e-24,
+          "transport": 5.921296307206804e-27,
+          "reference_x": 3.007722397146572e-24,
+          "reference_y": 3.007722397146572e-24,
+          "centered_x": 3.0065378219235556e-24,
+          "centered_y": 3.002985676062381e-24,
+          "transport_x": 1.1845752230159946e-27,
+          "transport_y": 4.73672108419081e-27,
+          "density": 7.006125078796684e-28,
+          "energy": 6.621908815086473e-27,
+          "p_R": 2.170570978657344e-25,
+          "p_J": 1.2563299170741188e-31,
+          "scalar_split": 5e-52,
+          "closure": 2.007e-49,
+          "closure_x": 2.8584e-49,
+          "closure_y": 2.35e-49,
+          "directions_reference": 4e-49,
+          "datum_reference": 2e-49,
+          "reverse_reference": 0.0,
+          "datum_reference_x": 2e-49,
+          "reverse_reference_x": 0.0,
+          "datum_reference_y": 2e-49,
+          "reverse_reference_y": 0.0,
+          "directions_centered": 3e-49,
+          "datum_centered": 6.49e-47,
+          "reverse_centered": 0.0,
+          "datum_centered_x": 6.01e-47,
+          "reverse_centered_x": 0.0,
+          "datum_centered_y": 2.54e-47,
+          "reverse_centered_y": 0.0,
+          "directions_transport": 2e-52,
+          "datum_transport": 6.48226e-47,
+          "reverse_transport": 0.0,
+          "datum_transport_x": 6.009005e-47,
+          "reverse_transport_x": 0.0,
+          "datum_transport_y": 2.54459e-47,
+          "reverse_transport_y": 0.0,
+          "exact_full": 5e-49,
+          "centered_full": 4e-49,
+          "transport_full": 1.194e-49
+        },
+        "odd": 5.86755705177879e-34
+      },
+      "stats": {
+        "exact_full": {
+          "rms": 261.0550070186885,
+          "order": 1.9955465586862144,
+          "minimum": -373.2840373864784,
+          "maximum": 373.2840373864784,
+          "mean": -6.106226635438361e-16,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_hessian_x": {
+          "rms": 0.5911938126507154,
+          "order": 1.9899986320261704,
+          "minimum": -1.0567206140563354,
+          "maximum": 1.0567206140563354,
+          "mean": -4.7769481851590335e-18,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_hessian_y": {
+          "rms": 2.359079602083743,
+          "order": 1.9795449181046043,
+          "minimum": -4.216713262643757,
+          "maximum": 4.216713262643757,
+          "mean": 2.177594652448718e-17,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_gradient_x": {
+          "rms": 52.17788425535076,
+          "order": 1.9921718423929522,
+          "minimum": -74.99189506125623,
+          "maximum": 74.99189506125623,
+          "mean": -5.134781488891349e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_gradient_y": {
+          "rms": 208.20885321779377,
+          "order": 1.9817182678175411,
+          "minimum": -299.2386440272734,
+          "maximum": 299.2386440272734,
+          "mean": -2.498001805406602e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_hessian": {
+          "rms": 2.9502734140655114,
+          "order": 1.9816457696500858,
+          "minimum": -5.273433876700092,
+          "maximum": 5.273433876700092,
+          "mean": -1.7957098481791167e-18,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "rms": 260.3867374176666,
+          "order": 1.9838190915253526,
+          "minimum": -374.23053908852955,
+          "maximum": 374.23053908852955,
+          "mean": -1.2212453270876722e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "rms": 260.3491154436964,
+          "order": 1.9838211834308235,
+          "minimum": -372.2690035255273,
+          "maximum": 372.2690035255273,
+          "mean": 1.6653345369377348e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "exact_adjusted": {
+          "rms": 0.7060485286029995,
+          "order": 3.990276127389066,
+          "minimum": -1.015353481121945,
+          "maximum": 1.015353481121945,
+          "mean": -2.4936649967166602e-18,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_full": {
+          "rms": 1041.6133942683232,
+          "order": 1.9846218049494817,
+          "minimum": -1491.2665904760809,
+          "maximum": 1491.2665904760809,
+          "mean": -7.993605777301127e-15,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_hessian_x": {
+          "rms": 0.5906002821558752,
+          "order": 1.9856496600800912,
+          "minimum": -1.0556609075396133,
+          "maximum": 1.0556609075396133,
+          "mean": 3.25271239657492e-18,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_hessian_y": {
+          "rms": 2.356711200187071,
+          "order": 1.9751959635264174,
+          "minimum": -4.2124846344950155,
+          "maximum": 4.2124846344950155,
+          "mean": -1.0138984378633975e-17,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_gradient_x": {
+          "rms": 52.125535314803855,
+          "order": 1.9878257094659326,
+          "minimum": -74.91669990715076,
+          "maximum": 74.91669990715076,
+          "mean": 2.706168622523819e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_gradient_y": {
+          "rms": 207.99996094050053,
+          "order": 1.9773720502688126,
+          "minimum": -298.93859167247615,
+          "maximum": 298.93859167247615,
+          "mean": 6.106226635438361e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "rms": 2.9473114816746695,
+          "order": 1.9772968115699907,
+          "minimum": -5.268145542034628,
+          "maximum": 5.268145542034628,
+          "mean": 2.1681502350868326e-17,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "rms": 260.1254962001483,
+          "order": 1.979472891130233,
+          "minimum": -373.8552915796269,
+          "maximum": 373.8552915796269,
+          "mean": 7.216449660063518e-16,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "rms": 260.0878695472384,
+          "order": 1.9794743129161696,
+          "minimum": -371.89581010254756,
+          "maximum": 371.89581010254756,
+          "mean": 1.1657341758564144e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "rms": 781.526864922088,
+          "order": 1.986330514854649,
+          "minimum": -1119.3707803735333,
+          "maximum": 1119.3707803735333,
+          "mean": 5.551115123125783e-15,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_full": {
+          "rms": 780.5598088217529,
+          "order": 1.9809496966269662,
+          "minimum": -1117.9825530896023,
+          "maximum": 1117.9825530896023,
+          "mean": -5.218048215738236e-15,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_hessian_x": {
+          "rms": 0.0005936749892046,
+          "order": 3.988217085155307,
+          "minimum": -0.001062816291493884,
+          "maximum": 0.001062816291493884,
+          "mean": -2.4716156703084467e-21,
+          "argmin": 95,
+          "argmax": 33,
+          "positive": 55,
+          "negative": 55,
+          "unresolved": 18
+        },
+        "transport_hessian_y": {
+          "rms": 0.002368978485696871,
+          "order": 3.977759944336404,
+          "minimum": -0.004241006057980585,
+          "maximum": 0.004241006057980585,
+          "mean": -5.448431899733655e-20,
+          "argmin": 95,
+          "argmax": 33,
+          "positive": 59,
+          "negative": 59,
+          "unresolved": 10
+        },
+        "transport_gradient_x": {
+          "rms": 0.052387178748958936,
+          "order": 3.9903937498131437,
+          "minimum": -0.0752734183187873,
+          "maximum": 0.0752734183187873,
+          "mean": -1.1519648082658485e-19,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_gradient_y": {
+          "rms": 0.2090437599193967,
+          "order": 3.9799348286257628,
+          "minimum": -0.30035840871212216,
+          "maximum": 0.30035840871212216,
+          "mean": 4.0657581468206416e-19,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_hessian": {
+          "rms": 0.002962653474231659,
+          "order": 3.9798614879462977,
+          "minimum": -0.005303822349474469,
+          "maximum": 0.005303822349474469,
+          "mean": 1.3079379845688474e-20,
+          "argmin": 95,
+          "argmax": 33,
+          "positive": 59,
+          "negative": 59,
+          "unresolved": 10
+        },
+        "transport_gradient": {
+          "rms": 0.26143093794558514,
+          "order": 3.9820366778604446,
+          "minimum": -0.3756318270309094,
+          "maximum": 0.3756318270309094,
+          "mean": -2.222614453595284e-18,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_estimate": {
+          "rms": 0.26143567508778176,
+          "order": 3.9820294267255223,
+          "minimum": -0.3738642959904152,
+          "maximum": 0.3738642959904152,
+          "mean": 3.5236570605778894e-18,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "rms": 780.8210193465659,
+          "order": 1.982398366429404,
+          "minimum": -1118.355746512582,
+          "maximum": 1118.355746512582,
+          "mean": 6.661338147750939e-16,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_exact_hessian": {
+          "rms": 2.9628056570333396,
+          "order": 2.0,
+          "minimum": -5.2958075073336754,
+          "maximum": 5.2958075073336754,
+          "mean": -3.970551643549258e-17,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_exact_hessian": {
+          "rms": 0.01253539891309841,
+          "order": 3.991319850936152,
+          "minimum": -0.022440520909355773,
+          "maximum": 0.022440520909355773,
+          "mean": -2.309389008574547e-19,
+          "argmin": 95,
+          "argmax": 33,
+          "positive": 61,
+          "negative": 61,
+          "unresolved": 6
+        },
+        "leading_exact_gradient": {
+          "rms": 261.3615776254357,
+          "order": 2.0,
+          "minimum": -375.64601476203524,
+          "maximum": 375.64601476203524,
+          "mean": -2.886579864025407e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_exact_gradient": {
+          "rms": 0.9750770801315366,
+          "order": 3.9924266323693884,
+          "minimum": -1.4154756735056666,
+          "maximum": 1.4154756735056666,
+          "mean": 0.0,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_exact_estimate": {
+          "rms": 261.3236876036628,
+          "order": 2.0,
+          "minimum": -373.6757796413336,
+          "maximum": 373.6757796413336,
+          "mean": -3.3861802251067274e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_exact_estimate": {
+          "rms": 0.9748284429834031,
+          "order": 3.992428516832945,
+          "minimum": -1.4075563789738619,
+          "maximum": 1.4075563789738619,
+          "mean": -1.734723475976807e-18,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_centered_hessian": {
+          "rms": 2.9628056570333396,
+          "order": 2.0,
+          "minimum": -5.2958075073336754,
+          "maximum": 5.2958075073336754,
+          "mean": -3.970551643549258e-17,
+          "argmin": 32,
+          "argmax": 96,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_centered_hessian": {
+          "rms": 0.015498052154780846,
+          "order": 3.989136434002702,
+          "minimum": -0.02774434325883024,
+          "maximum": 0.02774434325883024,
+          "mean": -7.190515628800959e-20,
+          "argmin": 95,
+          "argmax": 33,
+          "positive": 61,
+          "negative": 61,
+          "unresolved": 6
+        },
+        "leading_centered_gradient": {
+          "rms": 261.3615776254357,
+          "order": 2.0,
+          "minimum": -375.64601476203524,
+          "maximum": 375.64601476203524,
+          "mean": -2.886579864025407e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_centered_gradient": {
+          "rms": 1.2364588143329411,
+          "order": 3.9902399604259386,
+          "minimum": -1.790723182408355,
+          "maximum": 1.790723182408355,
+          "mean": -1.0408340855860843e-17,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_centered_estimate": {
+          "rms": 261.3236876036628,
+          "order": 2.0,
+          "minimum": -373.6757796413336,
+          "maximum": 373.6757796413336,
+          "mean": -3.3861802251067274e-15,
+          "argmin": 80,
+          "argmax": 48,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_centered_estimate": {
+          "rms": 1.2362215216195673,
+          "order": 3.9902391907832824,
+          "minimum": -1.7814206749642771,
+          "maximum": 1.7814206749642771,
+          "mean": -1.951563910473908e-18,
+          "argmin": 49,
+          "argmax": 79,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_transport_adjusted": {
+          "rms": 783.9977580060465,
+          "order": 2.0,
+          "minimum": -1122.997574044702,
+          "maximum": 1122.997574044702,
+          "mean": -9.992007221626409e-16,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_transport_adjusted": {
+          "rms": 3.1780092163728604,
+          "order": 3.992975458257577,
+          "minimum": -4.644945275884819,
+          "maximum": 4.644945275884819,
+          "mean": 1.6046192152785466e-17,
+          "argmin": 79,
+          "argmax": 49,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "leading_centered_adjusted": {
+          "rms": 783.9977580060465,
+          "order": 2.0,
+          "minimum": -1122.997574044702,
+          "maximum": 1122.997574044702,
+          "mean": -9.992007221626409e-16,
+          "argmin": 48,
+          "argmax": 80,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        },
+        "gap_centered_adjusted": {
+          "rms": 2.4720945217529064,
+          "order": 3.9937440503029773,
+          "minimum": -3.6295917947628737,
+          "maximum": 3.6295917947628737,
+          "mean": -1.6479873021779667e-17,
+          "argmin": 79,
+          "argmax": 49,
+          "positive": 63,
+          "negative": 63,
+          "unresolved": 2
+        }
+      },
+      "ratios": {
+        "exact": 0.0027045967693408563,
+        "centered": 0.7503041620073138,
+        "transport": 1.0003346451122141
+      },
+      "relative": {
+        "exact_hessian": 0.004248893968042265,
+        "exact_gradient": 0.003744726362800458,
+        "exact_estimate": 0.0037443124833440094,
+        "centered_hessian": 0.00525836928032283,
+        "centered_gradient": 0.004753316504513549,
+        "centered_estimate": 0.004753091806132999,
+        "transport_adjusted": 0.004070086662155168,
+        "centered_adjusted": 0.0031631600047419416
+      },
+      "budgets": {
+        "exact_estimate": {
+          "addition": 0.0,
+          "cross": -28.295223919453672,
+          "square_residual": 2.61e-52,
+          "contributions": {
+            "same": 64,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 64,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_adjusted": {
+          "addition": 0.0,
+          "cross": -135930.88009731792,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "exact_gradient": {
+          "addition": 0.0,
+          "cross": 21727.794859383277,
+          "square_residual": 4e-51,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_hessian": {
+          "addition": 0.0,
+          "cross": 2.7893465246576885,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_estimate": {
+          "addition": 0.0,
+          "cross": -28.26053272205551,
+          "square_residual": 4e-54,
+          "contributions": {
+            "same": 64,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 64,
+            "opposite": 62,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_adjusted": {
+          "addition": 0.0,
+          "cross": -541819.9224098512,
+          "square_residual": 1e-50,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "centered_gradient": {
+          "addition": 0.0,
+          "cross": 21684.21859026876,
+          "square_residual": 1e-51,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_hessian": {
+          "addition": 0.0,
+          "cross": 2.7837485956415517,
+          "square_residual": 5e-55,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_estimate": {
+          "addition": 0.0,
+          "cross": -6.300422112558224e-06,
+          "square_residual": 2.31e-59,
+          "contributions": {
+            "same": 60,
+            "opposite": 58,
+            "unresolved": 10
+          },
+          "first_vs_sum": {
+            "same": 60,
+            "opposite": 58,
+            "unresolved": 10
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_adjusted": {
+          "addition": 0.0,
+          "cross": 407.7807569466992,
+          "square_residual": 2.67e-51,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_gradient": {
+          "addition": 0.0,
+          "cross": 0.02190242525659466,
+          "square_residual": 3e-57,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_hessian": {
+          "addition": 0.0,
+          "cross": 2.8128065498751967e-06,
+          "square_residual": 6e-61,
+          "contributions": {
+            "same": 110,
+            "opposite": 0,
+            "unresolved": 18
+          },
+          "first_vs_sum": {
+            "same": 110,
+            "opposite": 0,
+            "unresolved": 18
+          },
+          "second_vs_sum": {
+            "same": 118,
+            "opposite": 0,
+            "unresolved": 10
+          }
+        },
+        "centered_from_full": {
+          "addition": 1.447e-49,
+          "cross": 407535.1312817986,
+          "square_residual": 2.63e-48,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian_x": {
+          "addition": 2e-55,
+          "cross": -0.0007017832838824332,
+          "square_residual": 4.9e-58,
+          "contributions": {
+            "same": 0,
+            "opposite": 110,
+            "unresolved": 18
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 110,
+            "unresolved": 18
+          }
+        },
+        "centered_from_hessian_y": {
+          "addition": 6e-55,
+          "cross": -0.011174499939469907,
+          "square_residual": 1.58e-55,
+          "contributions": {
+            "same": 0,
+            "opposite": 118,
+            "unresolved": 10
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 118,
+            "unresolved": 10
+          }
+        },
+        "centered_from_gradient_x": {
+          "addition": 7e-54,
+          "cross": -5.462917926414986,
+          "square_residual": 5.36e-53,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "centered_from_gradient_y": {
+          "addition": 2e-53,
+          "cross": -86.9865063126133,
+          "square_residual": 9.4e-53,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian": {
+          "addition": 7e-55,
+          "cross": -0.017477025046038888,
+          "square_residual": 1.61e-55,
+          "contributions": {
+            "same": 0,
+            "opposite": 118,
+            "unresolved": 10
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 118,
+            "unresolved": 10
+          }
+        },
+        "centered_from_gradient": {
+          "addition": 2e-53,
+          "cross": -136.04759577880296,
+          "square_residual": 3.3e-52,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "centered_from_estimate": {
+          "addition": 2e-53,
+          "cross": -136.03037530602873,
+          "square_residual": 3.2e-52,
+          "contributions": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 126,
+            "unresolved": 2
+          }
+        },
+        "centered_from_adjusted": {
+          "addition": 1.447e-49,
+          "cross": 1102.2778370125795,
+          "square_residual": 1.9909e-48,
+          "contributions": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 126,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        }
+      },
+      "prediction_signs": {
+        "exact_hessian": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "same": 126,
+          "opposite": 0,
+          "unresolved": 2
+        }
+      }
+    },
+    {
+      "n": 256,
+      "distinct": 192,
+      "checks": {
+        "faces": {
+          "reversal": 0.0,
+          "receipts_1": 8e-47,
+          "kinetic_1": 3.2e-47,
+          "inventory_1": 2.58e-47,
+          "receipts_2": 2.3e-47,
+          "kinetic_2": 2.6e-47,
+          "inventory_2": 1.852e-46,
+          "direct_1": 8e-47,
+          "direct_2": 4e-47,
+          "datum": 1.07699e-45
+        },
+        "harmonic": {
+          "rho": 3.1750729957619916e-20,
+          "rho_x": 4.139882210307502e-18,
+          "rho_y": 4.139882210307502e-18,
+          "rho_sum": 8.279764420615004e-18,
+          "I": 6.354043842010605e-13,
+          "I_x": 8.975575369653564e-11,
+          "I_y": 8.975575369653564e-11,
+          "I_sum": 1.7951150739307127e-10
+        },
+        "rates_x": 0.0,
+        "rates_y": 0.0,
+        "symmetry": {
+          "symmetry": 5e-49,
+          "temperature_symmetry": 0.0,
+          "bias_symmetry": 0.0,
+          "exact_reflection": 0.0,
+          "centered_reflection": 8.01e-47
+        },
+        "square": {
+          "x": 1.121e-46,
+          "y": 3.2e-47
+        },
+        "kinetic_mean": 0.0,
+        "kinetic_exact": 0.0,
+        "inventory_exact": 2.81e-47,
+        "kinetic_centered": 0.0,
+        "inventory_centered": 1.425e-46,
+        "leading": {
+          "reference": 0.0,
+          "transport_x": 2.0794904523697165e-13,
+          "transport_y": 8.317961809478866e-13,
+          "transport": 1.0397452261848582e-12,
+          "centered": 1.0397452261848582e-12,
+          "opposite": 4.892827089850304e-13
+        },
+        "liquid": {
+          "pressure72": 1.1349178667880515e-32,
+          "energy": 4.523925702137241e-26,
+          "energy72": 4.523925701912148e-26,
+          "rr_repeat": 1.8156267033882898e-41,
+          "rj_repeat": 1.6898153595143813e-41,
+          "jj_repeat": 1.7999254477663175e-41,
+          "rrr_repeat": 4.419806883026207e-42,
+          "rrj_repeat": 1.772736030090265e-41,
+          "rjj_repeat": 4.0390883530115174e-41,
+          "jjj_repeat": 2.3632555139440053e-41,
+          "pressure": 4.90458152739239e-24,
+          "temperature": 1.0883503306222149e-29,
+          "estimate": 0.0,
+          "adjusted": 4.90458152739239e-24,
+          "matrix": 0.0,
+          "secant_energy": 4.5239260817354064e-26,
+          "HEOS_temperature": 2.0691004465334117e-11,
+          "HEOS_pressure": 0.00012097092985641211,
+          "HEOS_pr": 7.559508574672691e-13,
+          "HEOS_pe": 1.0338729872216845e-11,
+          "HEOS_rate": 5.960196587295741e-05,
+          "reversal": 0.0,
+          "datum": 4e-49,
+          "rate72": 5.906649296196835e-34,
+          "exact_secant_full": 1.0850123642022485e-15,
+          "exact_secant_hessian": 1.0009737013595875e-22,
+          "exact_secant_gradient": 1.5002429271315546e-39,
+          "exact_secant_estimate": 3.2626425162522234e-19,
+          "exact_secant_adjusted": 1.0850124794823006e-15,
+          "centered_secant_full": 1.0841949720501216e-15,
+          "centered_secant_hessian": 1.0002102741785249e-22,
+          "centered_secant_gradient": 1.4998658729876645e-39,
+          "centered_secant_estimate": 3.260099761881177e-19,
+          "centered_secant_adjusted": 1.0841950875524607e-15,
+          "transport_secant_full": 8.178547876646316e-19,
+          "transport_secant_hessian": 7.63427181062607e-26,
+          "transport_secant_gradient": 3.770541438902576e-43,
+          "transport_secant_estimate": 2.542754371046448e-22,
+          "transport_secant_adjusted": 8.178542907758625e-19
+        },
+        "baseline": {
+          "reference": 4.26557472203463e-24,
+          "centered": 4.264504544316887e-24,
+          "transport": 1.0701777177432436e-27,
+          "reference_x": 2.132787361017315e-24,
+          "reference_y": 2.132787361017315e-24,
+          "centered_x": 2.132573310047961e-24,
+          "centered_y": 2.1319312342689263e-24,
+          "transport_x": 2.140509693543581e-28,
+          "transport_y": 8.561267483888854e-28,
+          "density": 1.0022719978698098e-28,
+          "energy": 1.1704049175302245e-27,
+          "p_R": 1.2264040637808843e-25,
+          "p_J": 7.10892576576312e-32,
+          "scalar_split": 2e-52,
+          "closure": 2.366e-49,
+          "closure_x": 2.3408e-49,
+          "closure_y": 2.286e-49,
+          "directions_reference": 3e-49,
+          "datum_reference": 2e-49,
+          "reverse_reference": 0.0,
+          "datum_reference_x": 2e-49,
+          "reverse_reference_x": 0.0,
+          "datum_reference_y": 2e-49,
+          "reverse_reference_y": 0.0,
+          "directions_centered": 3e-49,
+          "datum_centered": 1.564e-46,
+          "reverse_centered": 0.0,
+          "datum_centered_x": 1.29801e-46,
+          "reverse_centered_x": 0.0,
+          "datum_centered_y": 6.04e-47,
+          "reverse_centered_y": 0.0,
+          "directions_transport": 2e-52,
+          "datum_transport": 1.563741e-46,
+          "reverse_transport": 0.0,
+          "datum_transport_x": 1.298009083e-46,
+          "reverse_transport_x": 0.0,
+          "datum_transport_y": 6.03814e-47,
+          "reverse_transport_y": 0.0,
+          "exact_full": 5e-49,
+          "centered_full": 6e-49,
+          "transport_full": 1.153e-49
+        },
+        "odd": 7.216251158371805e-34
+      },
+      "stats": {
+        "exact_full": {
+          "rms": 65.31412374913195,
+          "order": 1.9988869258297963,
+          "minimum": -93.41483471947237,
+          "maximum": 93.41483471947237,
+          "mean": -1.4224732503009818e-16,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_hessian_x": {
+          "rms": 0.14805475601274368,
+          "order": 1.9975003350865181,
+          "minimum": -0.2648605213557969,
+          "maximum": 0.2648605213557969,
+          "mean": -6.938893903907228e-18,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 125,
+          "negative": 125,
+          "unresolved": 6
+        },
+        "exact_hessian_y": {
+          "rms": 0.5918622135230811,
+          "order": 1.9948908417246127,
+          "minimum": -1.058803513976329,
+          "maximum": 1.058803513976329,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_gradient_x": {
+          "rms": 13.06217324829961,
+          "order": 1.9980434974832566,
+          "minimum": -18.773713517966446,
+          "maximum": 18.773713517966446,
+          "mean": 7.632783294297951e-17,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_gradient_y": {
+          "rms": 52.21721362312626,
+          "order": 1.9954340337870025,
+          "minimum": -75.04920428417063,
+          "maximum": 75.04920428417063,
+          "mean": 5.551115123125783e-17,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_hessian": {
+          "rms": 0.739916969525311,
+          "order": 1.9954133696353789,
+          "minimum": -1.3236640353321258,
+          "maximum": 1.3236640353321258,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "rms": 65.27938687055426,
+          "order": 1.9959565557689563,
+          "minimum": -93.82291780213708,
+          "maximum": 93.82291780213708,
+          "mean": 3.885780586188048e-16,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "rms": 65.2699311624074,
+          "order": 1.9959570822057617,
+          "minimum": -93.35119508319889,
+          "maximum": 93.35119508319889,
+          "mean": 1.457167719820518e-16,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "exact_adjusted": {
+          "rms": 0.04420245356098739,
+          "order": 3.9975689900634768,
+          "minimum": -0.06363963627347537,
+          "maximum": 0.06363963627347537,
+          "mean": -6.505213034913027e-19,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_full": {
+          "rms": 261.09804771587596,
+          "order": 1.9961563301005363,
+          "minimum": -373.875878589295,
+          "maximum": 373.875878589295,
+          "mean": 3.3861802251067274e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_hessian_x": {
+          "rms": 0.1480175845891895,
+          "order": 1.9964134665285131,
+          "minimum": -0.2647939969508251,
+          "maximum": 0.2647939969508251,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 125,
+          "negative": 125,
+          "unresolved": 6
+        },
+        "centered_hessian_y": {
+          "rms": 0.5917136174419135,
+          "order": 1.993803974269504,
+          "minimum": -1.0585375767448617,
+          "maximum": 1.0585375767448617,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_gradient_x": {
+          "rms": 13.058896003690778,
+          "order": 1.9969573578061384,
+          "minimum": -18.769005957865023,
+          "maximum": 18.769005957865023,
+          "mean": 8.326672684688674e-17,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_gradient_y": {
+          "rms": 52.204112529323,
+          "order": 1.9943478886065469,
+          "minimum": -75.03038544860826,
+          "maximum": 75.03038544860826,
+          "mean": -2.7755575615628914e-16,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "rms": 0.739731202020592,
+          "order": 1.9943265019592429,
+          "minimum": -1.3233315736956868,
+          "maximum": 1.3233315736956868,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "rms": 65.26300853214343,
+          "order": 1.9948704116928535,
+          "minimum": -93.79939140647329,
+          "maximum": 93.79939140647329,
+          "mean": 0.0,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "rms": 65.25355250975336,
+          "order": 1.9948707622028565,
+          "minimum": -93.32774604762754,
+          "maximum": 93.32774604762754,
+          "mean": 4.544975507059235e-16,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "rms": 195.84484132396102,
+          "order": 1.9965843393051284,
+          "minimum": -280.5481325416675,
+          "maximum": 280.5481325416675,
+          "mean": -3.4416913763379853e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_full": {
+          "rms": 195.78427518362471,
+          "order": 1.995244283459676,
+          "minimum": -280.4610438698226,
+          "maximum": 280.4610438698226,
+          "mean": -3.164135620181696e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_hessian_x": {
+          "rms": 3.718050878559752e-05,
+          "order": 3.9970549177876666,
+          "minimum": -6.656206545278179e-05,
+          "maximum": 6.656206545278179e-05,
+          "mean": 1.6940658945086007e-21,
+          "argmin": 190,
+          "argmax": 66,
+          "positive": 83,
+          "negative": 83,
+          "unresolved": 90
+        },
+        "transport_hessian_y": {
+          "rms": 0.0001486324002555983,
+          "order": 3.994444549357503,
+          "minimum": -0.0002660875374975347,
+          "maximum": 0.0002660875374975347,
+          "mean": 0.0,
+          "argmin": 190,
+          "argmax": 66,
+          "positive": 100,
+          "negative": 100,
+          "unresolved": 56
+        },
+        "transport_gradient_x": {
+          "rms": 0.003279652343167187,
+          "order": 3.9975989730557453,
+          "minimum": -0.004716055212644674,
+          "maximum": 0.004716055212644674,
+          "mean": 3.049318610115481e-20,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_gradient_y": {
+          "rms": 0.01311070154162657,
+          "order": 3.9949881886920053,
+          "minimum": -0.018852745142697212,
+          "maximum": 0.018852745142697212,
+          "mean": -2.0328790734103208e-19,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_hessian": {
+          "rms": 0.0001858129090385632,
+          "order": 3.99496725270572,
+          "minimum": -0.0003326496029503165,
+          "maximum": 0.0003326496029503165,
+          "mean": -1.3552527156068805e-20,
+          "argmin": 190,
+          "argmax": 66,
+          "positive": 102,
+          "negative": 102,
+          "unresolved": 52
+        },
+        "transport_gradient": {
+          "rms": 0.016390353881948858,
+          "order": 3.9955109719945443,
+          "minimum": -0.023568800355341885,
+          "maximum": 0.023568800355341885,
+          "mean": 8.131516293641283e-20,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_estimate": {
+          "rms": 0.016390671825137402,
+          "order": 3.995509128066717,
+          "minimum": -0.023449035571338688,
+          "maximum": 0.023449035571338688,
+          "mean": -2.710505431213761e-20,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "rms": 195.8006516006423,
+          "order": 1.9956063240552135,
+          "minimum": -280.484492905394,
+          "maximum": 280.484492905394,
+          "mean": 2.1094237467877974e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_exact_hessian": {
+          "rms": 0.7407014142581277,
+          "order": 2.0000000000004037,
+          "minimum": -1.3250678544234797,
+          "maximum": 1.3250678544234797,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_exact_hessian": {
+          "rms": 0.0007846428447101905,
+          "order": 3.9978279828388614,
+          "minimum": -0.0014046504598368788,
+          "maximum": 0.0014046504598368788,
+          "mean": 0.0,
+          "argmin": 190,
+          "argmax": 66,
+          "positive": 112,
+          "negative": 112,
+          "unresolved": 32
+        },
+        "leading_exact_gradient": {
+          "rms": 65.34039440635893,
+          "order": 2.0,
+          "minimum": -93.91150369050881,
+          "maximum": 93.91150369050881,
+          "mean": -1.1102230246251565e-16,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_exact_gradient": {
+          "rms": 0.061022406260653174,
+          "order": 3.998105293743934,
+          "minimum": -0.08868383700643709,
+          "maximum": 0.08868383700643709,
+          "mean": -5.963111948670274e-19,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_exact_estimate": {
+          "rms": 65.3309219009157,
+          "order": 2.0,
+          "minimum": -93.43937272969949,
+          "maximum": 93.43937272969949,
+          "mean": -5.238864897449957e-16,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_exact_estimate": {
+          "rms": 0.0610068259565604,
+          "order": 3.998105768132132,
+          "minimum": -0.08817764650060003,
+          "maximum": 0.08817764650060003,
+          "mean": -5.38712954453735e-19,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_centered_hessian": {
+          "rms": 0.7407014142581277,
+          "order": 2.0000000000004037,
+          "minimum": -1.3250678544234797,
+          "maximum": 1.3250678544234797,
+          "mean": 0.0,
+          "argmin": 65,
+          "argmax": 191,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_centered_hessian": {
+          "rms": 0.0009704557425603205,
+          "order": 3.997280673477543,
+          "minimum": -0.0017373000627871951,
+          "maximum": 0.0017373000627871951,
+          "mean": 5.421010862427522e-20,
+          "argmin": 190,
+          "argmax": 66,
+          "positive": 113,
+          "negative": 113,
+          "unresolved": 30
+        },
+        "leading_centered_gradient": {
+          "rms": 65.34039440635893,
+          "order": 2.0,
+          "minimum": -93.91150369050881,
+          "maximum": 93.91150369050881,
+          "mean": -1.1102230246251565e-16,
+          "argmin": 160,
+          "argmax": 96,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_centered_gradient": {
+          "rms": 0.07740962640046961,
+          "order": 3.997557388813491,
+          "minimum": -0.11225263736177897,
+          "maximum": 0.11225263736177897,
+          "mean": 7.589415207398531e-19,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_centered_estimate": {
+          "rms": 65.3309219009157,
+          "order": 2.0,
+          "minimum": -93.43937272969949,
+          "maximum": 93.43937272969949,
+          "mean": -5.238864897449957e-16,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_centered_estimate": {
+          "rms": 0.07739478124062883,
+          "order": 3.9975571881298313,
+          "minimum": -0.11162668207193872,
+          "maximum": 0.11162668207193872,
+          "mean": -1.0842021724855044e-18,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_transport_adjusted": {
+          "rms": 195.99943950151166,
+          "order": 1.9999999999999998,
+          "minimum": -280.7754445638288,
+          "maximum": 280.7754445638288,
+          "mean": 2.55351295663786e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_transport_adjusted": {
+          "rms": 0.19886760798927194,
+          "order": 3.998243097621614,
+          "minimum": -0.29095165843479326,
+          "maximum": 0.29095165843479326,
+          "mean": 2.168404344971009e-19,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "leading_centered_adjusted": {
+          "rms": 195.99943950151166,
+          "order": 1.9999999999999998,
+          "minimum": -280.7754445638288,
+          "maximum": 280.7754445638288,
+          "mean": 2.55351295663786e-15,
+          "argmin": 97,
+          "argmax": 159,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        },
+        "gap_centered_adjusted": {
+          "rms": 0.15467356832176976,
+          "order": 3.998435321095989,
+          "minimum": -0.22731202216131793,
+          "maximum": 0.22731202216131793,
+          "mean": -6.505213034913027e-19,
+          "argmin": 159,
+          "argmax": 97,
+          "positive": 127,
+          "negative": 127,
+          "unresolved": 2
+        }
+      },
+      "ratios": {
+        "exact": 0.0006767671527029383,
+        "centered": 0.7500815997562618,
+        "transport": 1.000083645211048
+      },
+      "relative": {
+        "exact_hessian": 0.0010604471542443106,
+        "exact_gradient": 0.0009347882874828088,
+        "exact_estimate": 0.0009346850053320975,
+        "centered_hessian": 0.0013119032155322087,
+        "centered_gradient": 0.001186117957806737,
+        "centered_estimate": 0.001186062340882678,
+        "transport_adjusted": 0.0010156636679375564,
+        "centered_adjusted": 0.0007897760659721085
+      },
+      "budgets": {
+        "exact_estimate": {
+          "addition": 0.0,
+          "cross": -1.7819133718801945,
+          "square_residual": 6.5e-54,
+          "contributions": {
+            "same": 128,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 128,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_adjusted": {
+          "addition": 0.0,
+          "cross": -8526.096721205424,
+          "square_residual": 1.6e-51,
+          "contributions": {
+            "same": 0,
+            "opposite": 254,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 252,
+            "opposite": 2,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          }
+        },
+        "exact_gradient": {
+          "addition": 0.0,
+          "cross": 1364.1405816636943,
+          "square_residual": 4e-52,
+          "contributions": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "exact_hessian": {
+          "addition": 0.0,
+          "cross": 0.17525603121708586,
+          "square_residual": 5e-56,
+          "contributions": {
+            "same": 250,
+            "opposite": 0,
+            "unresolved": 6
+          },
+          "first_vs_sum": {
+            "same": 250,
+            "opposite": 0,
+            "unresolved": 6
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_estimate": {
+          "addition": 0.0,
+          "cross": -1.781369774730178,
+          "square_residual": 1.7e-54,
+          "contributions": {
+            "same": 128,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 128,
+            "opposite": 126,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_adjusted": {
+          "addition": 0.0,
+          "cross": -34075.01476297751,
+          "square_residual": 1e-51,
+          "contributions": {
+            "same": 0,
+            "opposite": 254,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 254,
+            "unresolved": 2
+          }
+        },
+        "centered_gradient": {
+          "addition": 0.0,
+          "cross": 1363.4561528571962,
+          "square_residual": 3e-52,
+          "contributions": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_hessian": {
+          "addition": 0.0,
+          "cross": 0.17516804082901685,
+          "square_residual": 0.0,
+          "contributions": {
+            "same": 250,
+            "opposite": 0,
+            "unresolved": 6
+          },
+          "first_vs_sum": {
+            "same": 250,
+            "opposite": 0,
+            "unresolved": 6
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_estimate": {
+          "addition": 0.0,
+          "cross": -2.4103933328269078e-08,
+          "square_residual": 7.41e-61,
+          "contributions": {
+            "same": 104,
+            "opposite": 100,
+            "unresolved": 52
+          },
+          "first_vs_sum": {
+            "same": 104,
+            "opposite": 100,
+            "unresolved": 52
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_adjusted": {
+          "addition": 0.0,
+          "cross": 6.412489404703143,
+          "square_residual": 7.31e-53,
+          "contributions": {
+            "same": 252,
+            "opposite": 2,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 252,
+            "opposite": 2,
+            "unresolved": 2
+          }
+        },
+        "transport_gradient": {
+          "addition": 0.0,
+          "cross": 8.599708596986463e-05,
+          "square_residual": 1.2e-59,
+          "contributions": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "transport_hessian": {
+          "addition": 0.0,
+          "cross": 1.1052456526077096e-08,
+          "square_residual": 4e-63,
+          "contributions": {
+            "same": 166,
+            "opposite": 0,
+            "unresolved": 90
+          },
+          "first_vs_sum": {
+            "same": 166,
+            "opposite": 0,
+            "unresolved": 90
+          },
+          "second_vs_sum": {
+            "same": 200,
+            "opposite": 0,
+            "unresolved": 56
+          }
+        },
+        "centered_from_full": {
+          "addition": 1.624e-49,
+          "cross": 25574.773350747622,
+          "square_residual": 2.912e-48,
+          "contributions": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian_x": {
+          "addition": 4e-56,
+          "cross": -1.1006812765416533e-05,
+          "square_residual": 6.85e-58,
+          "contributions": {
+            "same": 0,
+            "opposite": 166,
+            "unresolved": 90
+          },
+          "first_vs_sum": {
+            "same": 250,
+            "opposite": 0,
+            "unresolved": 6
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 166,
+            "unresolved": 90
+          }
+        },
+        "centered_from_hessian_y": {
+          "addition": 2e-55,
+          "cross": -0.00017589682183640553,
+          "square_residual": 8.9e-57,
+          "contributions": {
+            "same": 0,
+            "opposite": 200,
+            "unresolved": 56
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 200,
+            "unresolved": 56
+          }
+        },
+        "centered_from_gradient_x": {
+          "addition": 2e-54,
+          "cross": -0.08561588950247913,
+          "square_residual": 2.11e-55,
+          "contributions": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          }
+        },
+        "centered_from_gradient_y": {
+          "addition": 3e-54,
+          "cross": -1.368205479479097,
+          "square_residual": 7.1e-54,
+          "contributions": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          }
+        },
+        "centered_from_hessian": {
+          "addition": 2e-55,
+          "cross": -0.00027490507512734546,
+          "square_residual": 1.201e-56,
+          "contributions": {
+            "same": 0,
+            "opposite": 204,
+            "unresolved": 52
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 0,
+            "opposite": 204,
+            "unresolved": 52
+          }
+        },
+        "centered_from_gradient": {
+          "addition": 3e-54,
+          "cross": -2.138336172565521,
+          "square_residual": 1.19e-53,
+          "contributions": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          }
+        },
+        "centered_from_estimate": {
+          "addition": 3e-54,
+          "cross": -2.1380674563866986,
+          "square_residual": 7.7e-54,
+          "contributions": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 2,
+            "opposite": 252,
+            "unresolved": 2
+          }
+        },
+        "centered_from_adjusted": {
+          "addition": 1.6241e-49,
+          "cross": 17.304752114448434,
+          "square_residual": 2.179095e-48,
+          "contributions": {
+            "same": 252,
+            "opposite": 2,
+            "unresolved": 2
+          },
+          "first_vs_sum": {
+            "same": 252,
+            "opposite": 2,
+            "unresolved": 2
+          },
+          "second_vs_sum": {
+            "same": 254,
+            "opposite": 0,
+            "unresolved": 2
+          }
+        }
+      },
+      "prediction_signs": {
+        "exact_hessian": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_gradient": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "exact_estimate": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_hessian": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_gradient": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_estimate": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "transport_adjusted": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        },
+        "centered_adjusted": {
+          "same": 254,
+          "opposite": 0,
+          "unresolved": 2
+        }
+      }
+    }
+  ],
+  "ambient": {
+    "rho0": "998.20715046794174792161003076036525271343775391003881642",
+    "e0": "83905.793863887712848351928176387332846472640342203230334",
+    "pressure": 1.815868781020842e-33,
+    "rho_gap": 1.3415046851150692e-11,
+    "e_gap": 1.0826624929904938e-08,
+    "series": 1.2942586675312455e-24,
+    "pr_e": 2197339.15751151,
+    "pe": 108.41429720296878
+  },
+  "uniform": {
+    "pressure": 4.904700845253753e-24,
+    "rate": 0.0,
+    "estimate": 0.0
+  },
+  "mixed": {
+    "-1": 1.33e-54,
+    "0": 1.33e-54,
+    "2": 6.7e-55
+  },
+  "averages": {
+    "uniform": 6e-53,
+    "affine": 5.333887750859072e-18,
+    "curved": 4.2442203502877344e-17
+  },
+  "centered": {
+    "uniform_x": 4e-53,
+    "uniform_y": 2e-53,
+    "affine_x": 5.99e-53,
+    "affine_y": 4.55e-53,
+    "curved_x": 3.170238422864392e-17,
+    "curved_y": 3.1347876521276367e-17
+  },
+  "phases_sha256": "36613542ef8eff3ce8faa746df6997a5f83c826e6c72f959b4294117e9d2ac6a",
+  "decision": {
+    "orders": {
+      "exact_adjusted": true,
+      "transport_estimate": true,
+      "centered_adjusted": true,
+      "transport_adjusted": true
+    },
+    "close": {
+      "exact_hessian": true,
+      "exact_gradient": true,
+      "exact_estimate": true,
+      "centered_hessian": true,
+      "centered_gradient": true,
+      "centered_estimate": true,
+      "transport_adjusted": true,
+      "centered_adjusted": true
+    },
+    "transport_survives": true,
+    "averaging_canceled": true
+  }
+}

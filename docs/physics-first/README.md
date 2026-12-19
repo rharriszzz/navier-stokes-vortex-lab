@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R336 · 19 December 2026.** On 256² water cells the four-neighbor estimate cut the false pressure rate from 65.31 to 0.0442 Pa/s RMS under exact motion. With centered transport the rate fell from 261.10 to 195.84 Pa/s. The transport error itself grew slightly. Both production failures remain. [Result and figure](WATER_COVARIANCE_RATE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R335 · 19 December 2026.** Using four neighboring cells to estimate pressure variation cut the false acceleration from 1.17008 to 0.000792 m/s² RMS on 256² cells. Halving the cell width reduced the remaining acceleration about sixteenfold and the curl about 64-fold. This check used full inversion at one instant. The two production failures remain. [Result and figure](WATER_COVARIANCE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R334 · 19 December 2026.** On 256² cells two pressure samples cut the extra acceleration from 7.011 to 0.0000329 m/s² RMS. The error from treating a cell as uniform was 1.170 m/s². Two samples stayed below that error on all three grids, though a small residual survives refinement. The two production failures remain. [Result and figure](WATER_GAUSS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
