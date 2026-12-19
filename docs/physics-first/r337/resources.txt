@@ -1,0 +1,118 @@
+R360 · Scientific R337 · PC/WSL2 daisy · Linux x86_64
+One numerical thread, disk scratch, 1,536 MiB address space, 420 s per command.
+GNU time -v on foreground commands. Peak resident memory in KiB.
+
+Stage                        Elapsed   Peak RSS  Exit  Tests
+versions                     0:00.68     122020     0
+plot_env                     0:00.20      51020     0
+inputs                       0:01.06     135528     0
+r329_preflight               0:01.40     141488     0     18
+r330_preflight               0:00.77     140584     0     12
+r330_diagnostic              0:23.03     138884     0
+r330_archive                 0:00.04      16968     0      6
+r330_plot                    0:00.66      87288     0
+r331_preflight               0:01.50     139976     0     13
+r331_driver                  0:42.18     139180     0
+r331_archive                 0:00.04      17140     0      6
+r331_plot                    0:00.48      91188     0
+r332_preflight               0:00.74     137100     0      9
+r332_driver                  2:56.79     156564     0
+r332_archive                 0:00.10      22108     0      6
+r332_plot                    0:00.48      85956     0
+r328_tests                   0:01.00     140308     0     21
+r333_preflight               0:01.98     140052     0     13
+r333_driver                  2:33.27     156752     0
+r333_archive                 0:00.12      25280     0      7
+r333_plot                    0:00.47      86316     0
+r334_preflight               0:03.09     140108     0     15
+r334_driver                  4:45.47     158076     0
+r334_archive                 0:00.20      27452     0      8
+r334_plot                    0:00.49      86956     0
+r335_preflight               0:03.32     139376     0     15
+r335_driver                  3:34.85     156164     0
+r335_archive                 0:00.12      23180     0      8
+r335_plot                    0:00.57      86352     0
+r336_preflight               0:01.87     139244     0     15
+r336_64                      0:39.93     141292     0
+r336_128                     1:17.94     154616     0
+r336_256                     2:35.02     208104     0
+r336_archive                 0:00.16      32972     0      7
+r336_plot                    0:00.51      86808     0
+r337_preflight               0:01.04     139336     0     12
+r337_moments                 0:01.65     139768     0
+r337_points                  0:19.44     138676     0
+r337_64                      0:38.46     143076     0
+r337_128                     1:19.45     158740     0
+r337_256                     2:35.47     224444     0
+r337_archive                 0:00.33      43976     0      9
+r337_plot                    0:00.50      87836     0
+r337_plot_repeat             0:00.38      87492     0
+
+200 targeted tests passed.
+
+[versions]
+/home/rharris/.local/opt/water-acoustics/tools/bin/python ('3.12.16', '2.5.5', '1.17.1', '7.2.0')
+
+[plot_env]
+/usr/bin/python3 3.14.4 3.10.7+dfsg1
+
+[r330_diagnostic]
+Max |packed - direct| (Pa) 1.2390082702040672e-05
+Violations [(62, -1.2390082702040672e-05), (66, -1.2390082702040672e-05)]
+Checked 65 distinct means and 128 signed phases
+
+[r337_moments]
+Exact moments and torque passed on all R323 water and cubic patterns
+
+[r337_points]
+Point series and independent coefficients checked {'point_pressure': 4.132759575384212e-23, 'point_energy': 4.5240350867725764e-26, 'rho': 4.457485912529643e-20, 'J': 9.679795304380693e-13, 'pr': 3.769175983885247e-18, 'pe': 1.486711193084126e-16, 'point_chain': 1.5374692422179248e-23}
+
+[r337_64]
+64 32 phases checked
+64 64 phases checked
+64 adjusted RMS {'exact': 11.220891361266624, 'centered': 3096.62758159959, 'fourth': 111.38734257167232, 'added': 100.16754565986203}
+
+[r337_128]
+128 32 phases checked
+128 64 phases checked
+128 96 phases checked
+128 128 phases checked
+128 adjusted RMS {'exact': 0.7060485286029995, 'centered': 781.526864922088, 'fourth': 7.092389057679768, 'added': 6.386414575307879}
+
+[r337_256]
+256 32 phases checked
+256 64 phases checked
+256 96 phases checked
+256 128 phases checked
+256 160 phases checked
+256 192 phases checked
+256 224 phases checked
+256 256 phases checked
+256 adjusted RMS {'exact': 0.04420245356098739, 'centered': 195.84484132396102, 'fourth': 0.44534020625497067, 'added': 0.40114247634827205}
+{'orders': {'exact_adjusted': True, 'fourth_full': True, 'fourth_adjusted': True, 'added_full': True, 'added_adjusted': True, 'added_estimate': False, 'baseline_full': True, 'baseline_adjusted': True, 'centered_adjusted': True, 'baseline_rho': True, 'baseline_J': True, 'baseline_total': True, 'added_rho': True, 'added_J': True, 'added_total': True}, 'close': {'exact_adjusted': True, 'added_full': True, 'added_adjusted': True, 'added_x_full': True, 'added_y_full': True, 'fourth_adjusted': True, 'added_rho': True, 'added_rho_x': True, 'added_rho_y': True, 'added_J': True, 'added_J_x': True, 'added_J_y': True}, 'same_fourth_order': True, 'larger_rms': {'full': ['averaging', 'averaging', 'averaging'], 'adjusted': ['transport', 'transport', 'transport']}}
+
+R330 through R336 replayed once each. All 21 comparisons matched byte for byte.
+R337 measured once per grid. The two CSV files and JSON matched the archive.
+The final plot reproduced byte for byte.
+
+[Fixed before measurement]
+9334cbf3cc29a37cf8f7a3d555039b7d6ba28e31a0428c5343e79edcbdd39c69  docs/physics-first/r337/PLAN.md
+bd324c94dbae6f3470dbbf886429745b4b11f78e351d73d4e782999f3aa6e000  docs/physics-first/r320/isobar.csv
+c31fc247abaf1b5a5a0e047c45c1f319bb884e0897952b171b1a9d6e1ad42603  docs/physics-first/r323/controls.json
+f4280fa6cbc6846a1c82bfe2d8320994b20d039b63b1a716365eea2c5e75bc75  docs/physics-first/r325/phases.csv
+5fa8e166c69b97ced486681fcd8f34393283dae57582d729c65c39099678bc2b  docs/physics-first/r326/phases.csv
+004d9c478936d1060e14f62166880a4b517c85f9076a47313e665f8153825f00  docs/physics-first/r335/phases.csv
+36613542ef8eff3ce8faa746df6997a5f83c826e6c72f959b4294117e9d2ac6a  docs/physics-first/r336/phases.csv
+7d9d48bccff47595eb9cc208cefc40d4c1b18ffe206f0cefc2bf39c73b1c663e  docs/physics-first/r336/controls.json
+a180e986b9a4109060c7f219682ee35db43f50049a446f02a7e35185ecba5d04  physics_first/water_fourth.py
+d8a9d8c3e703477a1ed18a7b86658dea40dec0df95f900558fb99cf1c20491bc  physics_first/water_fourth_moments.py
+f2ac765f2d038c711c7a5be06241e87f0c5a690c6c64a340d6ec0f8158d01586  physics_first/water_fourth_check.py
+2226a27232b79efb5b7c37d7a5c2962a33ef4342ac39d53ad6f9d0a16d8c1113  tests/test_water_fourth.py
+
+[Archive checks, plot and results]
+f743a40edd4e760809e4204a1d87c2c5453c00d170e4d4ecd5ef708e9a0b5d1a  tests/test_water_fourth_archive.py
+c7e91c7e38125ffc16b6917bea9b8487b0f3414176f4593bbb52b84d4af73122  physics_first/plot_water_fourth.py
+3aba801af275a95cbe046ca354d79ecb72773c3cbb4568db52bc415e85e271c9  docs/physics-first/r337/points.csv
+cc4e1b8f7b6407035d9e502facae88f6d0f7e6b9ee0e0af8d7828c0744675929  docs/physics-first/r337/phases.csv
+39c55c7b7f47ac8d6c68a4e8207f71262bb2c792f0da3bc92e12b9384c05dbc9  docs/physics-first/r337/controls.json
+eac460c3050e08ee771ad2d1e8e2a32e0b08526ab8354c09d787e674f9240f9c  docs/physics-first/r337/pressure.png

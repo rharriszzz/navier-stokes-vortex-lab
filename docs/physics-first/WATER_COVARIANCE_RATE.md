@@ -84,4 +84,4 @@ Now change the rate supplied to every cell from exact to centered. In each direc
 
 This is a diagnostic at one instant. We changed the rate used to read pressure from a fixed set of means. No inferred pressure drove momentum or energy, and no time step was taken. Stability and conservation during evolution remain open. Keep full liquid inversion as the reference, the [volume rule](WATER_ENERGY.md) as the comparison baseline and the [R323 rejection](ISOBAR_MOMENTS.md) for mass moments and torque. The unchanged production routine still fails at [phases 62 and 66](WATER_REPACKING.md).
 
-[Next task](../../SESSION_HANDOFF.md#next-task)
+[Fourth-order transport and the torque check](WATER_FOURTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
