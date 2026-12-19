@@ -1,5 +1,9 @@
 # How tightly can a vortex in water concentrate?
 
+**[Can one vortex ring make another tighten?](OVERVIEW.md)**
+
+An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R324 · 18 December 2026.** On a smooth patch in translating water at 0.5 mm spacing, the excess mass moved 3.74 µm/s too fast horizontally and 7.47 µm/s too fast vertically. The false clockwise torque per unit depth was 0.109 nN. The last refinement cut all three errors about fourfold. Keep the R323 rejection for exact conservation. Stopped at one instant. [Result and figure](SMOOTH_MOMENTS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R323 · 18 December 2026.** Two cooler cells in translating water kept constant pressure and velocity, but the excess mass moved 5.71% too fast horizontally and 9.48% too fast vertically. The false clockwise torque per unit depth was 9.28 nN. Reject the R322 pair with R294 storage for general transport. Stopped at the static compatibility decision. [Proof and figure](ISOBAR_MOMENTS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

@@ -1,0 +1,64 @@
+# Can one vortex ring make another tighten?
+
+*Water vortex research · 18 December 2026*
+
+A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
+
+**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** We have found a configuration where a small part of a ring should initially spin up. We have yet to show that the core shrinks. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
+
+![Cutaway of a simulated vortex ring at 20 milliseconds. Its minor width fell 2.94%, its major width grew 6.10% and its effective area grew 1.46%.](../figures/ring-section.png)
+
+*We cut away a quarter of the simulated ring to show its core. Orange marks the strongest local rotation. The ring itself remained intact. The percentages compare the full cross section with its shape at release.* [How the figure was made](#about-the-figure)
+
+## The same ring gave us two answers
+
+We followed one ring for 20 milliseconds in a viscous, constant-density simulation using water properties at 20 °C. The ring started with a radius of 15 mm and a characteristic core radius of 2 mm. Its strongest rotation traveled **1.63 mm**. [Single-ring calculation](RING_EVOLUTION.md)
+
+To tell whether the core tightened, we measured how much area its rotation occupied. The key quantity is *circulation*, a measure of the total swirl through a cross section. If the same circulation packs into less space, the effective area falls.
+
+| Where we measured | Change in effective area after 20 ms |
+|---|---:|
+| Inside a 4 mm radius following the strongest rotation | −0.54% |
+| Across the full section | +1.46% |
+
+Some circulation crossed the edge of the smaller measuring circle. Once we accounted for it, the apparent contraction disappeared. **The ring flattened and spread.** A second useful check was to ask how large a circle we needed to enclose half the original circulation. It grew for every choice of center we tested. [Measurements, uncertainty and the missing circulation](CONCENTRATION_AND_WATER_STEP.md)
+
+## Two rings give us a testable prediction
+
+Picture two submerged nozzles aimed so that the rings approach at a 60° angle. We would observe them after the pistons have stopped and both rings have detached. The near sides of the rings interact first. We can compare them with the far sides and with a single ring of the same age.
+
+In the [proposed experiment](RING_PREPARATION.md), each ring has a 15 mm radius, a 2 mm core scale and circulation of 0.0036 m²/s. The calculation predicts a striking sensitivity to the closest distance between the two core centerlines.
+
+| Initial gap | Initial rate of change of local rotation at the facing peak |
+|---|---:|
+| 8 mm | +0.142 per second |
+| 9 mm | −0.069 per second |
+
+Moving the rings just **one millimetre** farther apart reverses the prediction. These are calculated rates following the water at release. At the smaller gap, even if the initial rate persisted for 20 milliseconds, the increase would be only about **0.28%**. That gives us a concrete accuracy requirement and a reason to measure the actual release geometry. [Local rates](RING_SECTIONS.md) · [Design for the first 20 milliseconds](RING_EVOLUTION_DESIGN.md)
+
+## Why we are testing water that moves in a straight line
+
+Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
+
+We stripped the problem down to a cooler patch of water drifting with its surroundings. With uniform pressure and velocity and no heat exchange, it should simply travel with the water. Two plausible ways of moving mass and energy across the grid failed in different ways.
+
+- **Moving mass at the average density** carried the patch at the right speed in this test. For some temperature patterns, keeping pressure constant would then require [more energy than the system has available](ISOBAR_BUDGET.md).
+- **Moving mass and energy together to preserve pressure** kept pressure steady at the initial instant. It also moved the excess mass in the cooler patch too fast and [added a turning effect](ISOBAR_MOMENTS.md) with no applied torque. At 0.5 mm spacing, the speed errors were 3.74 and 7.47 micrometres per second along the two axes. Halving the spacing had cut those errors about fourfold. [Smooth patch and grid checks](SMOOTH_MOMENTS.md)
+
+That second rule remains a diagnostic. A calculation intended to tell us what makes water spin faster must account for where its angular momentum comes from.
+
+## What we want to measure next
+
+**First, separate an averaging effect from a transport error.** A grid cell can contain water at several temperatures, all at the same pressure. Does calculating pressure from the cell's average density and energy give that same pressure? We will calculate the averages of a moving temperature wave independently, before choosing how a solver should move them. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+**Then work back up to the rings.** Show that the water calculation can follow a rotating core over time while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference. Only then compare two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
+
+**The goal is a number with a physical explanation.** How small does the core get, for how long, and what stops it? We would look for a stretch of the ring that lengthens and spins faster while the same circulation occupies less area than at release. If it merely spreads more slowly, that is a different outcome worth measuring. If the core splits, we stop assigning it a single width.
+
+The longer-term question is whether viscosity, instability, a pressure drop sufficient to form vapour, or another physical limit intervenes first. We want to compare freely moving rings with flows driven by measurable work at a boundary. So far, the evidence comes from calculations. We have yet to establish a limiting size or demonstrate contraction in a tank. This is a study of finite, measurable scales. It makes no claim about mathematical singularities. [Water model and limits](PHYSICAL_MODEL.md) · [Experiment design](INTERACTING_VORTICES.md)
+
+## About the figure
+
+The [plotting script](../../physics_first/plot_ring_overview.py) sweeps the [saved axisymmetric section](ring-evolution/n16_L80_s4_fields.npz) through 270°. The surface shows 10% of the sampled peak vorticity, the local measure of rotation. The cut faces also mark 40% and 70%. The surface helps locate the core. The numbers come from separate [whole-section measurements](r291/sections/n16_L80_s4.csv), checked against the [published sensitivity study](r291/ring_summary.json). The widths describe the two principal directions of the vorticity distribution. Effective area weights the strength of rotation throughout the section, so its percentage change differs from that of the product of the widths.
+
+To reproduce the figure from the repository root with NumPy and Matplotlib, run `python3 -m physics_first.plot_ring_overview ring-section.png`. Add `--preview` for a 400 × 250 version. The [research index](README.md) links to the individual studies. The repository also preserves an [earlier tracer animation](../../README.md#earlier-visualization-and-boundary-control-work) made by prescribing the motion.
