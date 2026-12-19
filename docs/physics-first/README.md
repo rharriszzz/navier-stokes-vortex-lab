@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R338 · 19 December 2026.** At the facing section the radius enclosing half the original circulation starts shrinking at 0.123 mm/s for an 8 mm gap. At 9 mm it spreads at 0.055 mm/s, compared with 0.840 mm/s in isolation. All three fractions and both centers agree on the signs in this constant-density reference. Persistence and area change remain open. [Result and figure](RING_RADIUS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R337 · 19 December 2026.** On 256² cells fourth-order transport cut the false pressure rate from 195.84 to 0.445 Pa/s RMS with the same four neighbors. In the two-cell water test the excess mass moved at the correct speed with zero torque. These checks used uniform velocity at one instant. Both production failures remain. [Result and figure](WATER_FOURTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R336 · 19 December 2026.** On 256² water cells the four-neighbor estimate cut the false pressure rate from 65.31 to 0.0442 Pa/s RMS under exact motion. With centered transport the rate fell from 261.10 to 195.84 Pa/s. The transport error itself grew slightly. Both production failures remain. [Result and figure](WATER_COVARIANCE_RATE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

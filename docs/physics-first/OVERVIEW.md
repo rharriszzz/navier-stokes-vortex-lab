@@ -4,7 +4,7 @@
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
-**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** We have found a configuration where a small part of a ring should initially spin up. We have yet to show that the core shrinks. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
+**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** Our release calculation predicts that a circle enclosing half the original swirl starts shrinking at an 8 mm gap. At 9 mm it starts growing. We have yet to show how long either effect lasts. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
 
 ![Cutaway of a simulated vortex ring at 20 milliseconds. Its minor width fell 2.94%, its major width grew 6.10% and its effective area grew 1.46%.](../figures/ring-section.png)
 
@@ -36,7 +36,19 @@ In the [proposed experiment](RING_PREPARATION.md), each ring has a 15 mm radius,
 
 Moving the rings just **one millimetre** farther apart reverses the prediction. These are calculated rates following the water at release. At the smaller gap, even if the initial rate persisted for 20 milliseconds, the increase would be only about **0.28%**. That gives us a concrete accuracy requirement and a reason to measure the actual release geometry. [Local rates](RING_SECTIONS.md) · [Design for the first 20 milliseconds](RING_EVOLUTION_DESIGN.md)
 
-## Why we are testing water that moves in a straight line
+## A circle small enough to separate the rings
+
+Take a circle on the near side of one ring. Carry its center with the water and adjust the radius to keep enclosing half the original circulation. At release the radius is about 1.668 mm. We calculated how fast that radius starts changing.
+
+| Other ring | Initial change in radius |
+|---|---:|
+| Absent | +0.840 mm/s |
+| 8 mm away | −0.123 mm/s |
+| 9 mm away | +0.055 mm/s |
+
+Viscosity spreads the rotation at almost the same rate in all three cases. At 8 mm the flow draws rotation inward fast enough to overcome that spreading. At 9 mm it offsets about 93.5% of the spreading. Circles enclosing 25% and 75% of the original swirl agree on the signs. We used a constant-density model at the instant of release. [Rates, figure and uncertainty](RING_RADIUS.md)
+
+## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
 
@@ -47,15 +59,15 @@ We stripped the problem down to a cooler patch of water drifting with its surrou
 
 That second rule remains a diagnostic. A calculation intended to tell us what makes water spin faster must account for where its angular momentum comes from.
 
-## What we want to measure next
-
 **A cell can report the wrong pressure before anything moves.** Water at several temperatures can share one pressure. Treating the [average mass and energy](WATER_AVERAGES.md) in a square as one uniform state gave a [false acceleration](WATER_FORCE.md) of 1.17 m/s² RMS at 0.39 mm spacing. Sampling the pressure slope once added another 7.01 m/s² RMS of error. [Two samples](WATER_GAUSS.md) cut that extra error to 0.000033 m/s². With full pressure inversion, [using the four neighbors](WATER_COVARIANCE.md) to estimate the variation inside each square reduced the original 1.17 m/s² error to 0.000792 m/s².
 
 **Moving the water between cells still changes the pressure reading.** With exact motion, using the neighbors cut the [false rate of pressure change](WATER_COVARIANCE_RATE.md) from 65.31 to 0.0442 Pa/s. With the usual centered rule for moving mass and energy it fell from 261.10 to 195.84 Pa/s. Using [four cells to move mass and energy](WATER_FOURTH.md) across each face brought the remaining error down to **0.445 Pa/s**. The cooler patch moved at the correct speed with no false torque in the two-cell check.
 
-**What does the remaining pressure error do to the water?** A fixed probe can see a change simply because a pattern moves past it. The next check follows the water to isolate how much the computed acceleration and circulation change with the pattern. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+## What we want to measure next
 
-**Then work back up to the rings.** Show that the water calculation can follow a rotating core over time while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference. Only then compare two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
+**Does the same circulation occupy less area when we let the boundary follow the shape of the core?** Compare the initial change in that area with the change inferred from circles. This will tell us how much the answer depends on the shape we use to measure it. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+**Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
 **The goal is a number with a physical explanation.** How small does the core get, for how long, and what stops it? We would look for a stretch of the ring that lengthens and spins faster while the same circulation occupies less area than at release. If it merely spreads more slowly, that is a different outcome worth measuring. If the core splits, we stop assigning it a single width.
 
