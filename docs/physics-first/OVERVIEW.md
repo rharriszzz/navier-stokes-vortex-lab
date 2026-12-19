@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 18 December 2026*
+*Water vortex research · 19 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -49,7 +49,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**First, separate an averaging effect from a transport error.** A grid cell can contain water at several temperatures, all at the same pressure. Does calculating pressure from the cell's average density and energy give that same pressure? We will calculate the averages of a moving temperature wave independently, before choosing how a solver should move them. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**A cell can report the wrong pressure before anything moves.** Water at several temperatures can share one pressure. Treating the [average mass and energy](WATER_AVERAGES.md) in a square as one uniform state gave a [false acceleration](WATER_FORCE.md) of 1.17 m/s² RMS at 0.39 mm spacing. Sampling the pressure slope once added another 7.01 m/s² RMS of error. [Two samples](WATER_GAUSS.md) cut that extra error to 0.000033 m/s². We can now ask how much of the remaining error the neighboring squares can explain. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Then work back up to the rings.** Show that the water calculation can follow a rotating core over time while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference. Only then compare two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

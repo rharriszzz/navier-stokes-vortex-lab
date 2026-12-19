@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R334 · 19 December 2026.** On 256² cells two pressure samples cut the extra acceleration from 7.011 to 0.0000329 m/s² RMS. The error from treating a cell as uniform was 1.170 m/s². Two samples stayed below that error on all three grids, though a small residual survives refinement. The two production failures remain. [Result and figure](docs/physics-first/WATER_GAUSS.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R333 · 19 December 2026.** Sampling the pressure slope once at the correct midpoint added 7.011 m/s² RMS on 256² cells. Estimating the temperature partly canceled that force on all 510 resolved faces, leaving 5.680 m/s² RMS. Using the correct temperature alone would increase the error by 23.44%. Production still fails at two 128² phases. [Result and figure](docs/physics-first/WATER_ATTRIBUTION.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R332 · 19 December 2026.** Refinement alone cannot remove the extra pressure force in translating water. On 256² cells the midpoint formula added 5.680 m/s² RMS, close to the 5.684 m/s² prediction. Halving the spacing cut the added curl about fourfold. Offline pressure checks passed. Production still fails at two 128² phases. [Result and figure](docs/physics-first/WATER_MIDPOINT_FORCE.md) · [Next task](SESSION_HANDOFF.md#next-task)
