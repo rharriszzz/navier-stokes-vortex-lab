@@ -4,7 +4,7 @@
 
 **All three energy fluxes give a false pressure signal.** In a 10 cm periodic square, water from 18 to 22 °C moves at uniform velocity. No fluid element compresses or exchanges heat. Its pressure should remain at 101325 Pa. On the finest grid the original enthalpy flux gives an initial pressure rate from **−279.65 to +279.65 Pa/s**. The grid average is zero. Reversing the velocity reverses every rate.
 
-**Decision.** Keep [mean pressure times face speed](PRESSURE_WORK.md) for the pressure work check. Leave the internal energy flux undecided. Both choices tested with mean pressure move the local density and energy away from the combination required for constant pressure. The next step is to check whether the fixed mass flux permits any conservative energy flux to meet that requirement.
+**Decision.** Keep [mean pressure times face speed](PRESSURE_WORK.md) for the pressure work check. Leave the internal energy flux undecided. Both choices tested with mean pressure move the local density and energy away from the combination required for constant pressure. The [R321 follow-up](ISOBAR_BUDGET.md) tests whether any conservative energy flux can meet that requirement with the fixed mass flux.
 
 ![The temperature falls from 22 to 18 degrees Celsius and rises again. The pressure rate should be zero but alternates between positive and negative. Curvature contributes 195.9 Pa/s RMS, far more than the other effects.](r320/drift.png)
 
@@ -76,4 +76,4 @@ The [water reference](../../physics_first/water_isobar.py) independently solved 
 - The independent absolute density-energy inversion missed the initial pressure by at most 0.000139 Pa. The production midpoint approximation evaluated on the same physical perturbations gave errors from **−54.56 to +53.12 Pa**. That approximation was tested previously for much smaller [acoustic excursions](LIQUID_IMEX.md). Using it here would introduce an initial pressure gradient. Neither recovered pressure entered the fluxes.
 - Dual mass, velocity, local kinetic and pressure work, periodic inventories and both seams passed the [fixed checks](r320/PLAN.md). The largest absolute mean shifted total energy rate was below 5.25 × 10⁻¹³ W/m³. The [replay notes](r320/REPLAY.md) record two arithmetic issues corrected in the rational test before measuring water.
 
-The solver remains unchanged. Pressure recovery over a two-degree excursion, stability and finite-time conservation need separate qualification. The [next question](../../SESSION_HANDOFF.md#next-task) concerns the compatibility of the instantaneous mass and energy rates.
+The solver remains unchanged. Pressure recovery over a two-degree excursion, stability and finite-time conservation need separate qualification. The [three-column check](ISOBAR_BUDGET.md) found a global incompatibility for asymmetric data. [Next task](../../SESSION_HANDOFF.md#next-task)

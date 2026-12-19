@@ -1,10 +1,16 @@
 # Current session handoff
 
+**Scientific R321 · R341 · 18 December 2026.** [Pressure and the energy budget](docs/physics-first/ISOBAR_BUDGET.md) · [Figure](docs/physics-first/r321/budget.png) · [Exact examples and water bounds](docs/physics-first/r321/controls.json) · [Checks and replay](docs/physics-first/r321/REPLAY.md) · [Next task](#next-task). Keep centered mass flux as a baseline only. No conservative energy flux can preserve constant pressure on every translating isobar with this fixed mass and momentum transport. On a 10 cm periodic square with columns at 18, 20 and 22 °C the required power exceeds the available power by 952.15 W per metre of depth. At least one cell must initially lose pressure at 10.245 kPa/s or faster. This is a counterexample at one instant, separate from the R320 wave. Stopped at the feasibility decision.
+
+PC/WSL2 daisy retains ownership and earlier local notes. Start a134a87 published from synchronized afa30f4. Added the constraint, checker, plotter, 18 tests, report and r321 plan, controls, figure, timing and replay. Updated R320’s links, both READMEs, status, direction and coordination records. All 331 targeted tests passed. All 50 prior outputs through R320 and both new files replayed byte for byte. No mass redesign, production change, fit, Q, new vortex, stress, wall, release, new time integration, 3D, FEM, full historical suite or merge. Joint flux feasibility, pressure recovery, stability and time accuracy remain open. Use `/new` after delivery because the obstruction is saved and a coupled flux needs a separate derivation.
+
+**R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
+
+### Previous translation comparison
+
 **Scientific R320 · R340 · 18 December 2026.** [Pressure in translating water](docs/physics-first/WATER_TRANSLATION.md) · [Water table](docs/physics-first/r320/isobar.csv) · [Signed fields](docs/physics-first/r320/rates.npz) · [Checks and replay](docs/physics-first/r320/REPLAY.md) · [Next task](#next-task). Keep mean pressure work as the control. Leave internal energy transport undecided. On a 256² temperature wave moving through water, pressure should remain constant. All three energy rules gave about 195–196 Pa/s RMS and peaks near 280 Pa/s despite correct velocity and periodic balances. The curved constant-pressure relation dominates. The R293 midpoint pressure approximation separately missed the imposed pressure by up to 54.56 Pa. Stopped at the instantaneous comparison.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start ddf9f2e published from synchronized e1d6c15. Added the water reference, diagnostic, driver, plotter, 20 tests, report and r320 plan, water table, measurements, signed fields, figure, timings and replay. Updated R319’s link, both READMEs, status, direction and coordination records. Corrected a rational scale type and floating division of integer pressures before the water measurement. All 313 targeted tests passed. All 46 prior outputs through R319 and four new outputs replayed byte for byte. No fit, production change, Q, new vortex, stress, wall, release, new time evolution, 3D, FEM, full historical suite or merge. Use `/new` after delivery because the water evidence is saved and the conservation question needs a separate proof.
-
-**R320 continuation preference.** A bare `Continue` selects the newest active handoff unless the owner says otherwise. This supersedes the November direction question. Keep the session protocol, existing unfinished tasks and stop conditions.
 
 ### Previous pressure work comparison
 
@@ -1976,13 +1982,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R340 completed for scientific R320 |
+| Field | R341 completed for scientific R321 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R340 start ddf9f2e from e1d6c15. Completion prepared for scoped publication. |
-| Runtime | [R320 replay](docs/physics-first/r320/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1, CoolProp 7.2.0, rational arithmetic, 48-digit decimal water states and 64-bit significands for extended precision. Use ignored disk scratch because /tmp is nearly full. Task processes finished. |
-| Next decision | [Can conservative energy transport keep pressure constant with the fixed mass flux](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R341 start a134a87 from afa30f4. Completion prepared for scoped publication. |
+| Runtime | [R321 replay](docs/physics-first/r321/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1, CoolProp 7.2.0, rational rates and a 60-digit audit of the water table. Use ignored disk scratch because /tmp is nearly full. Task processes finished. |
+| Next decision | [Can a coupled mass and energy flux preserve isobaric translation](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -2167,6 +2173,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can a coupled mass and energy flux preserve isobaric translation?** [R321](docs/physics-first/ISOBAR_BUDGET.md#why-orientation-matters) excludes changing energy alone. Test the feasibility of a consistent symmetric two-state mass and internal energy transfer for uniform velocity and constant pressure before any change to the solver.
+
+1. Replay [R321 and its prerequisites](docs/physics-first/r321/REPLAY.md). Fix the scope, controls, state pairs, precision and resource limits before evaluation. Work at one inviscid instant on periodic data. Use the [R320 liquid isobar](docs/physics-first/r320/isobar.csv), exact polynomial controls and the R321 asymmetric sequences, reversals and symmetric cases. Preserve uniform speed, zero pressure rate in every cell, mass and shifted total energy. Keep absolute pressure work and pressure recovery separate.
+2. Derive the conditions on both sides of one face for arbitrary adjoining states. Decide existence and uniqueness, including equal states, coincident slopes, consistency, symmetry, datum shifts and the limit of nearly equal densities. If feasible on the selected water interval, verify the conditions independently on the table pairs including adjacent and equal states. Check the mass carried per unit speed against the two densities and against the R294 stored face momentum. Identify numerical cancellation and any unresolved differences. If infeasible give a verified obstruction and specify its scope.
+3. For a feasible pair, check periodic assembly, both seams, the tangent rates and global sums. Account explicitly for [R294 staggered storage](docs/physics-first/VISCOUS_WATER_2D.md#from-a-pressure-step-on-a-line-to-two-momentum-equations) and [dual continuity](docs/physics-first/PRESSURE_WORK.md#kinetic-transport-with-unequal-masses) when the transported mass flux may differ from the stored face momentum. Give one decision on whether the pair warrants a separate momentum compatibility study. Distinguish a thermodynamic identity at uniform velocity from qualification for a general flow.
+
+Stop at the coupled feasibility decision, failed prerequisite or independent control, unresolved contradiction or resource limit. No production edit, general momentum redesign, fit, Q, new vortex, stress, wall, release, time advance, 3D or FEM. Use `/new` on daisy after delivery because the energy obstruction is saved and the coupled calculation has its own checks. Send **Continue** separately. Recommended GPT-6.3 Astra/high. Use GPT-6.2 Sol/medium for routine replay or packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical R320 feasibility proposal completed by scientific R321
 
 **Can any conservative energy flux keep translating water at constant pressure with the existing mass flux?** [R320](docs/physics-first/WATER_TRANSLATION.md#why-exact-pressure-work-leaves-an-error) found that all three rules missed the required tangent. Decide whether changing only the energy flux can suffice for arbitrary periodic isobaric data before considering new transfers.
 

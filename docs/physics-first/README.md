@@ -1,5 +1,7 @@
 # How tightly can a vortex in water concentrate?
 
+**Scientific R321 · 18 December 2026.** With centered mass transport, no conservative energy flux can keep pressure fixed for every translating water state. Three columns at 18, 20 and 22 °C would need an extra 952.15 W per metre of depth. Conserving energy forces an initial pressure drop of at least 10.245 kPa/s somewhere in this example. Retain the mass flux as a baseline only. Stopped at the compatibility decision. [Proof and figure](ISOBAR_BUDGET.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R320 · 18 December 2026.** Water moving uniformly at 18–22 °C should keep constant pressure. On 256² cells all three energy fluxes gave false initial pressure rates of about 195–196 Pa/s RMS. The main error came from the curved relation between density and energy at constant pressure. Halving the spacing cut it about fourfold. Stopped at one instant. [Result and figure](WATER_TRANSLATION.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R319 · 18 December 2026.** A column twice as dense as its neighbors moved at uniform pressure and velocity. The original enthalpy flux carried 12.5% too much pressure energy across both density jumps. One neighbor lost exactly what the other gained. With the same internal energy advection, face speed times mean pressure gave the correct compression work in every cell. Stopped at one instant with manufactured inputs. [Result and figure](PRESSURE_WORK.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
