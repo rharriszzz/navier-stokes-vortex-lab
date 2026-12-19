@@ -1,0 +1,67 @@
+R353 · Scientific R330 · PC/WSL2 daisy · Linux x86_64
+One numerical thread, disk scratch, 1,536 MiB address space, 420 s per command.
+GNU time -v, elapsed minutes and seconds, maximum RSS in KiB.
+
+Stage                           Elapsed    Peak RSS   Exit
+R329 preflight (18 tests)       0:01.39      141584      0
+R330 first tests (11)           0:01.10      141040      1
+R330 corrected tests (12)       0:00.79      140408      0
+R330 diagnostic                 0:23.07      139532      0
+R330 draft figure               0:00.70       87432      0
+R330 final figure               0:00.42       86980      0
+R330 figure repeat              0:00.41       86600      0
+R330 archive tests (6)          0:00.17       16888      0
+
+The first diagnostic test suite rejected a two-phase synthetic midpoint.
+See preflight.txt. The new rejection test retains this input. No wave
+measurement preceded the corrected tests. All 36 final tests passed.
+
+Diagnostic service exit 0, runtime 23.131 s. Main PID 0 after exit.
+The driver ran once. Its success requires the failed R329 repacking gate.
+R329 itself was not rerun. The two final plots matched byte for byte.
+
+[Diagnostic console and completion record]
+physics_first/water_repacking.py: OK
+physics_first/water_repacking_check.py: OK
+tests/test_water_repacking.py: OK
+docs/physics-first/r330/PLAN.md: OK
+Max |packed - direct| (Pa) 1.2390082702040672e-05
+Violations [(62, -1.2390082702040672e-05), (66, -1.2390082702040672e-05)]
+Checked 65 distinct means and 128 signed phases
+completed 0
+
+[SHA-256 recorded before the diagnostic]
+902e70bd8e1f47539284d261a1699a4408989febd5f3214e59869cae2a048881  physics_first/water_repacking.py
+3ecd57406684b47233a2f438b5f6ea7fa8411bc33942c9a8e84257c26bffb846  physics_first/water_repacking_check.py
+ea082a6c16765929ab76dd6d9cbd8c431815b0c3fd1d1ea70972109210501375  tests/test_water_repacking.py
+300c5b53d4c22b7c853eb59dd027b9a47e715b975dfdeb012771cc77bca15b52  docs/physics-first/r330/PLAN.md
+
+[SHA-256 outputs]
+e36b08c6cd428f43589963386f4fc2a7b1001554402e0e26d070162ef2b6a3ac  docs/physics-first/r330/phases.csv
+205106c8ba9dedacd15d0361c6fbf42700ab8ecbad0bbae49f2d084ac656ca23  docs/physics-first/r330/controls.json
+2e92503d200836d5b56348bfcc52f3c7151d899db81f54cfd1f3d5fb72567df6  docs/physics-first/r330/pressure.png
+
+[Diagnostic timing, abbreviated local paths]
+	Command being timed: "timeout 420 HOME/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_repacking_check SCRATCH/r330"
+	User time (seconds): 22.98
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 139532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34008
+	Voluntary context switches: 4
+	Involuntary context switches: 142
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

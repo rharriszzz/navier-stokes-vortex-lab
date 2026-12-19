@@ -90,4 +90,4 @@ For another check, write Δq for the magnitude of the difference between the hot
 
 ## Decision
 
-Keep the [volume baseline](WATER_ENERGY.md) and the [R323 rejection](ISOBAR_MOMENTS.md). Leave the 10 µPa failure in force. The [next calculation](../../SESSION_HANDOFF.md#next-task) should identify where the two input routes first diverge enough to matter on the 128² states. The production solver is unchanged. No time step ran.
+Keep the [volume baseline](WATER_ENERGY.md) and the [R323 rejection](ISOBAR_MOMENTS.md). Leave the 10 µPa failure in force. The [R330 diagnosis](WATER_REPACKING.md) found the two affected phases and isolated the change in the returned pressure derivatives. The [next task](../../SESSION_HANDOFF.md#next-task) checks whether those derivatives can be evaluated reliably on the same inputs. The production solver is unchanged. No time step ran.

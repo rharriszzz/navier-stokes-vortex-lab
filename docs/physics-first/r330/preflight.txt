@@ -1,0 +1,30 @@
+test_changed_missing_nonfinite_refused (tests.test_water_repacking.RepackingTests.test_changed_missing_nonfinite_refused) ... ok
+test_decimal_budget_separates_location_evaluation_and_arithmetic (tests.test_water_repacking.RepackingTests.test_decimal_budget_separates_location_evaluation_and_arithmetic) ... ok
+test_exact_float_input (tests.test_water_repacking.RepackingTests.test_exact_float_input) ... ok
+test_exceedance_uses_absolute_value_and_strict_limit (tests.test_water_repacking.RepackingTests.test_exceedance_uses_absolute_value_and_strict_limit) ... ok
+test_fresh_liquid_and_crossed_inputs (tests.test_water_repacking.RepackingTests.test_fresh_liquid_and_crossed_inputs) ... ERROR
+test_inputs (tests.test_water_repacking.RepackingTests.test_inputs) ... ok
+test_ordered_raw_substitutions (tests.test_water_repacking.RepackingTests.test_ordered_raw_substitutions) ... ok
+test_phase_reflection (tests.test_water_repacking.RepackingTests.test_phase_reflection) ... ok
+test_raw_and_decimal_budgets_agree_when_both_states_have_errors (tests.test_water_repacking.RepackingTests.test_raw_and_decimal_budgets_agree_when_both_states_have_errors) ... ok
+test_sign_shape_finiteness_and_last_bit (tests.test_water_repacking.RepackingTests.test_sign_shape_finiteness_and_last_bit) ... ok
+test_uniform (tests.test_water_repacking.RepackingTests.test_uniform) ... ok
+
+======================================================================
+ERROR: test_fresh_liquid_and_crossed_inputs (tests.test_water_repacking.RepackingTests.test_fresh_liquid_and_crossed_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_water_repacking.py", line 69, in test_fresh_liquid_and_crossed_inputs
+    a, b = op.trace(.125, 13.), op.trace(-.25, -5.)
+                                ^^^^^^^^^^^^^^^^^^^
+  File "physics_first/water_repacking.py", line 62, in trace
+    pr, pe = liquid_derivatives(s, CP.DmassT_INPUTS, r, t)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "physics_first/water_midpoint_check.py", line 61, in liquid_derivatives
+    raise ValueError('invalid liquid branch')
+ValueError: invalid liquid branch
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.037s
+
+FAILED (errors=1)

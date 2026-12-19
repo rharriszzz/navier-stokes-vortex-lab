@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R330 · 18 December 2026.** Two of 128 phases exceeded the 10 µPa pressure limit. At both, the midpoint density rounded one binary64 step lower. The returned derivatives accounted for −12.375 µPa of the −12.390 µPa change. The same inputs changed the high-precision reading by only −0.017 µPa. Keep the R329 failure. [Diagnosis and figure](docs/physics-first/WATER_REPACKING.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R329 · 18 December 2026 · Stopped at a failed pressure check.** On 64² water cells the midpoint formula added a false acceleration of 5.61 m/s² RMS. On 128² cells rounding absolute density and energy before subtraction changed a pressure reading by 12.39 µPa, above the fixed 10 µPa limit. The finer force comparison remains open. [Result and failure](docs/physics-first/WATER_MIDPOINT.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R328 · 18 December 2026.** On 256² cells, pressure inferred from exact water cell averages would give a false initial acceleration of 1.17 m/s² RMS. The pressure differences around each square canceled exactly. Dividing by the varying face density left a circulation rate per area of 8.67 × 10⁻⁶ s⁻² RMS. Halving the spacing cut the two errors about fourfold and sixteenfold. Stopped at one instant. [Result and figure](docs/physics-first/WATER_FORCE.md) · [Next task](SESSION_HANDOFF.md#next-task)
