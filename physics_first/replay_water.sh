@@ -2,14 +2,15 @@
 # Run one published replay after its prerequisites. See r326/REPLAY.md for
 # launching in a transient service so the terminal can disconnect safely.
 set -euo pipefail
-if [[ $# != 2 || ( $1 != r325 && $1 != r326 && $1 != r327 ) ]]; then
-    echo "Usage: $0 r325|r326|r327 NEW_DIRECTORY" >&2
+if [[ $# != 2 || ( $1 != r325 && $1 != r326 && $1 != r327 && $1 != r328 ) ]]; then
+    echo "Usage: $0 r325|r326|r327|r328 NEW_DIRECTORY" >&2
     exit 2
 fi
 case $1 in
     r325) module=water_averages ;;
     r326) module=water_transport ;;
     r327) module=water_energy ;;
+    r328) module=water_force ;;
 esac
 ev=docs/physics-first/$1
 wp=${WATER_PYTHON:-"$HOME/.local/opt/water-acoustics/tools/bin/python"}
