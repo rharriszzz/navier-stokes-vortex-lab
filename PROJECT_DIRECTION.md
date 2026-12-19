@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R335 · 19 December 2026.** Using four neighboring cells to estimate pressure variation cut the false acceleration from 1.17008 to 0.000792 m/s² RMS on 256² cells. Halving the cell width reduced the remaining acceleration about sixteenfold and the curl about 64-fold. This check used full inversion at one instant. The two production failures remain. [Result and figure](docs/physics-first/WATER_COVARIANCE.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R334 · 19 December 2026.** On 256² cells two pressure samples cut the extra acceleration from 7.011 to 0.0000329 m/s² RMS. The error from treating a cell as uniform was 1.170 m/s². Two samples stayed below that error on all three grids, though a small residual survives refinement. The two production failures remain. [Result and figure](docs/physics-first/WATER_GAUSS.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R333 · 19 December 2026.** Sampling the pressure slope once at the correct midpoint added 7.011 m/s² RMS on 256² cells. Estimating the temperature partly canceled that force on all 510 resolved faces, leaving 5.680 m/s² RMS. Using the correct temperature alone would increase the error by 23.44%. Production still fails at two 128² phases. [Result and figure](docs/physics-first/WATER_ATTRIBUTION.md) · [Next task](SESSION_HANDOFF.md#next-task)
