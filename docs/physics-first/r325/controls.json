@@ -1,0 +1,423 @@
+{
+  "digits": 56,
+  "manufactured": {
+    "uniform": 6e-53,
+    "affine": 5.333887750859072e-18,
+    "curved": 4.2442203502877344e-17
+  },
+  "uniform": {
+    "HEOS_temperature": 2.3305801732931286e-12,
+    "HEOS_pressure": 1.0459873010404408e-05,
+    "HEOS_pr": 3.0531133177191805e-14,
+    "HEOS_pe": 1.4588330543574557e-13,
+    "HEOS_rate": 0.0,
+    "energy_residual": 0.0,
+    "quadrature_pressure": 0.0,
+    "directional": 0.0,
+    "datum_pressure": 0.0,
+    "datum_rate": 0.0,
+    "reversal_rate": 0.0,
+    "bias": 1.815868781020842e-33,
+    "rate": 0.0
+  },
+  "center_pressure": 4.109554764882094e-23,
+  "grids": [
+    {
+      "n": 64,
+      "checks": {
+        "balances": {
+          "reversal": 0.0,
+          "receipts_1": 6e-48,
+          "kinetic_1": 6e-48,
+          "inventory_1": 5.6e-48,
+          "receipts_2": 1e-47,
+          "kinetic_2": 6.3e-48,
+          "inventory_2": 1.04e-47
+        },
+        "quadrature": {
+          "density": 3.119467982110816e-19,
+          "density_rate_0": 1.3955969226628614e-18,
+          "density_rate_1": 1.3955969226628614e-18,
+          "density_total_rate": 2.7911938453257228e-18,
+          "energy": 5.745832896692431e-12,
+          "energy_rate_0": 2.664506066513296e-11,
+          "energy_rate_1": 2.664506066513296e-11,
+          "energy_total_rate": 5.329012133026592e-11
+        },
+        "recovery": {
+          "HEOS_temperature": 1.9610979506978765e-11,
+          "HEOS_pressure": 0.00011923882993869483,
+          "HEOS_pr": 7.23643367450677e-13,
+          "HEOS_pe": 1.0193401678293412e-11,
+          "HEOS_rate": 4.487262992824981e-05,
+          "energy_residual": 1.1299140775779565e-26,
+          "quadrature_pressure": 6.332367119848153e-14,
+          "directional": 1.0021315514119e-12,
+          "datum_pressure": 0.0,
+          "datum_rate": 1e-49,
+          "reversal_rate": 0.0
+        }
+      },
+      "bias": {
+        "rms": 114.9666331270949,
+        "order": null,
+        "minimum": -187.60858814965403,
+        "maximum": -0.21621534652407715,
+        "mean": -93.94616990450105,
+        "argmin": 16,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 64,
+        "unresolved": 0
+      },
+      "rate": {
+        "rms": 1041.0016054234902,
+        "order": null,
+        "minimum": -1488.4439625231926,
+        "maximum": 1488.4439625231926,
+        "mean": 2.6645352591003757e-15,
+        "argmin": 24,
+        "argmax": 40,
+        "positive": 31,
+        "negative": 31,
+        "unresolved": 2
+      },
+      "leading_bias": {
+        "rms": 115.25751089247635,
+        "order": null,
+        "minimum": -188.1573787986612,
+        "maximum": -0.0,
+        "mean": -94.10934212534357,
+        "argmin": 16,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 62,
+        "unresolved": 2
+      },
+      "leading_rate": {
+        "rms": 1045.2947504146512,
+        "order": null,
+        "minimum": -1494.7031185653343,
+        "maximum": 1494.7031185653343,
+        "mean": -7.993605777301127e-15,
+        "argmin": 24,
+        "argmax": 40,
+        "positive": 31,
+        "negative": 31,
+        "unresolved": 2
+      },
+      "bias_gap": {
+        "rms": 0.3182539195551155,
+        "order": null,
+        "minimum": -0.23065022225261303,
+        "maximum": 0.5487906490071737,
+        "mean": 0.16317222084251848,
+        "argmin": 32,
+        "argmax": 16,
+        "positive": 42,
+        "negative": 22,
+        "unresolved": 0
+      },
+      "rate_gap": {
+        "rms": 4.295053385576679,
+        "order": null,
+        "minimum": -6.25915604214174,
+        "maximum": 6.25915604214174,
+        "mean": 0.0,
+        "argmin": 40,
+        "argmax": 24,
+        "positive": 31,
+        "negative": 31,
+        "unresolved": 2
+      },
+      "R320_volume": {
+        "rms": 3110.3798517401506,
+        "order": null,
+        "minimum": -4454.628695549023,
+        "maximum": 4454.628695549023,
+        "mean": 0.0,
+        "argmin": 24,
+        "argmax": 40,
+        "positive": 31,
+        "negative": 31,
+        "unresolved": 2
+      },
+      "bias_relative": 0.00276822857988098,
+      "rate_relative": 0.00412588545800504,
+      "phase_comparison": {
+        "same": 62,
+        "opposite": [],
+        "unresolved": [
+          0,
+          32
+        ],
+        "rms_ratio": 0.33468632612222127
+      }
+    },
+    {
+      "n": 128,
+      "checks": {
+        "balances": {
+          "reversal": 0.0,
+          "receipts_1": 1.7e-47,
+          "kinetic_1": 1.5e-47,
+          "inventory_1": 5.08e-47,
+          "receipts_2": 1.7e-47,
+          "kinetic_2": 1.28e-47,
+          "inventory_2": 5.29e-47
+        },
+        "quadrature": {
+          "density": 8.232706755883648e-20,
+          "density_rate_0": 1.2805616677527578e-18,
+          "density_rate_1": 1.2805616677527578e-18,
+          "density_total_rate": 2.5611233355055156e-18,
+          "energy": 1.5160832408797428e-12,
+          "energy_rate_0": 2.5378512432447466e-11,
+          "energy_rate_1": 2.5378512432447466e-11,
+          "energy_total_rate": 5.075702486489493e-11
+        },
+        "recovery": {
+          "HEOS_temperature": 2.091837814077735e-11,
+          "HEOS_pressure": 0.00012951588723808527,
+          "HEOS_pr": 8.162359677044151e-13,
+          "HEOS_pe": 1.01108010852613e-11,
+          "HEOS_rate": 5.662401440531539e-05,
+          "energy_residual": 8.076528923766872e-26,
+          "quadrature_pressure": 1.597239151272283e-14,
+          "directional": 2.689903074912062e-13,
+          "datum_pressure": 0.0,
+          "datum_rate": 2e-49,
+          "reversal_rate": 0.0
+        }
+      },
+      "bias": {
+        "rms": 28.796174995503872,
+        "order": 1.9972661113010224,
+        "minimum": -47.00500551093188,
+        "maximum": -0.013536180686551899,
+        "mean": -23.517129535381926,
+        "argmin": 32,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 128,
+        "unresolved": 0
+      },
+      "rate": {
+        "rms": 261.0550070186885,
+        "order": 1.9955465586862144,
+        "minimum": -373.2840373864784,
+        "maximum": 373.2840373864784,
+        "mean": -6.106226635438361e-16,
+        "argmin": 48,
+        "argmax": 80,
+        "positive": 63,
+        "negative": 63,
+        "unresolved": 2
+      },
+      "leading_bias": {
+        "rms": 28.814377723119087,
+        "order": 2.0,
+        "minimum": -47.0393446996653,
+        "maximum": -0.0,
+        "mean": -23.527335531335893,
+        "argmin": 32,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 126,
+        "unresolved": 2
+      },
+      "leading_rate": {
+        "rms": 261.3236876036628,
+        "order": 2.0,
+        "minimum": -373.6757796413336,
+        "maximum": 373.6757796413336,
+        "mean": 3.3861802251067274e-15,
+        "argmin": 48,
+        "argmax": 80,
+        "positive": 63,
+        "negative": 63,
+        "unresolved": 2
+      },
+      "bias_gap": {
+        "rms": 0.019914433926773695,
+        "order": 3.9982919057986717,
+        "minimum": -0.014442186241722915,
+        "maximum": 0.03437178196747226,
+        "mean": 0.01020599595396596,
+        "argmin": 64,
+        "argmax": 33,
+        "positive": 82,
+        "negative": 46,
+        "unresolved": 0
+      },
+      "rate_gap": {
+        "rms": 0.26880036476620534,
+        "order": 3.9980690625340713,
+        "minimum": -0.39220289785191653,
+        "maximum": 0.39220289785191653,
+        "mean": 0.0,
+        "argmin": 79,
+        "argmax": 49,
+        "positive": 63,
+        "negative": 63,
+        "unresolved": 2
+      },
+      "R320_volume": {
+        "rms": 782.3926211759281,
+        "order": 1.99112610940644,
+        "minimum": -1120.655732232793,
+        "maximum": 1120.655732232793,
+        "mean": 3.774758283725532e-15,
+        "argmin": 48,
+        "argmax": 80,
+        "positive": 63,
+        "negative": 63,
+        "unresolved": 2
+      },
+      "bias_relative": 0.0006915652488527751,
+      "rate_relative": 0.0010296694472018396,
+      "phase_comparison": {
+        "same": 126,
+        "opposite": [],
+        "unresolved": [
+          0,
+          64
+        ],
+        "rms_ratio": 0.3336624093237555
+      }
+    },
+    {
+      "n": 256,
+      "checks": {
+        "balances": {
+          "reversal": 0.0,
+          "receipts_1": 1e-46,
+          "kinetic_1": 3e-47,
+          "inventory_1": 3.8e-47,
+          "receipts_2": 2.4e-47,
+          "kinetic_2": 2.67e-47,
+          "inventory_2": 4.399e-47
+        },
+        "quadrature": {
+          "density": 3.1750729957619916e-20,
+          "density_rate_0": 4.139882210307502e-18,
+          "density_rate_1": 4.139882210307502e-18,
+          "density_total_rate": 8.279764420615004e-18,
+          "energy": 6.354043842010605e-13,
+          "energy_rate_0": 8.975575369653564e-11,
+          "energy_rate_1": 8.975575369653564e-11,
+          "energy_total_rate": 1.7951150739307127e-10
+        },
+        "recovery": {
+          "HEOS_temperature": 2.0691004465334117e-11,
+          "HEOS_pressure": 0.00012097092985641211,
+          "HEOS_pr": 7.559508574672691e-13,
+          "HEOS_pe": 1.0338729872216845e-11,
+          "HEOS_rate": 5.960196587295741e-05,
+          "energy_residual": 1.6055645477210487e-27,
+          "quadrature_pressure": 4.0271174059456505e-15,
+          "directional": 1.0293855873834442e-13,
+          "datum_pressure": 0.0,
+          "datum_rate": 2e-49,
+          "reversal_rate": 0.0
+        }
+      },
+      "bias": {
+        "rms": 7.202456402632912,
+        "order": 1.9993162630709618,
+        "minimum": -11.759959739121255,
+        "maximum": -0.0008463666635478131,
+        "mean": -5.881195887195666,
+        "argmin": 65,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 256,
+        "unresolved": 0
+      },
+      "rate": {
+        "rms": 65.31412374913195,
+        "order": 1.9988869258297963,
+        "minimum": -93.41483471947237,
+        "maximum": 93.41483471947237,
+        "mean": -1.4224732503009818e-16,
+        "argmin": 97,
+        "argmax": 159,
+        "positive": 127,
+        "negative": 127,
+        "unresolved": 2
+      },
+      "leading_bias": {
+        "rms": 7.203594430779772,
+        "order": 2.0,
+        "minimum": -11.762109400328622,
+        "maximum": -0.0,
+        "mean": -5.8818338828339725,
+        "argmin": 65,
+        "argmax": 0,
+        "positive": 0,
+        "negative": 254,
+        "unresolved": 2
+      },
+      "leading_rate": {
+        "rms": 65.3309219009157,
+        "order": 2.0,
+        "minimum": -93.43937272969949,
+        "maximum": 93.43937272969949,
+        "mean": 5.238864897449957e-16,
+        "argmin": 97,
+        "argmax": 159,
+        "positive": 127,
+        "negative": 127,
+        "unresolved": 2
+      },
+      "bias_gap": {
+        "rms": 0.0012450206571847405,
+        "order": 3.9995728867129046,
+        "minimum": -0.0009030519374952121,
+        "maximum": 0.0021496612073672594,
+        "mean": 0.0006379956383065702,
+        "argmin": 128,
+        "argmax": 65,
+        "positive": 164,
+        "negative": 92,
+        "unresolved": 0
+      },
+      "rate_gap": {
+        "rms": 0.016805645932000797,
+        "order": 3.999517196468254,
+        "minimum": -0.024538010227118434,
+        "maximum": 0.024538010227118434,
+        "mean": 0.0,
+        "argmin": 159,
+        "argmax": 97,
+        "positive": 127,
+        "negative": 127,
+        "unresolved": 2
+      },
+      "R320_volume": {
+        "rms": 195.89904896435056,
+        "order": 1.9977823704137445,
+        "minimum": -280.6287391450137,
+        "maximum": 280.6287391450137,
+        "mean": 1.9984014443252818e-15,
+        "argmin": 97,
+        "argmax": 159,
+        "positive": 127,
+        "negative": 127,
+        "unresolved": 2
+      },
+      "bias_relative": 0.00017286056139536145,
+      "rate_relative": 0.0002573049283574619,
+      "phase_comparison": {
+        "same": 254,
+        "opposite": [],
+        "unresolved": [
+          0,
+          128
+        ],
+        "rms_ratio": 0.3334070486529913
+      }
+    }
+  ],
+  "close": true
+}

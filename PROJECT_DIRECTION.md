@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R325 · 18 December 2026.** The physical pressure stayed constant. On 256² cells, inferring pressure from the exact mean density and energy gave readings up to 11.76 Pa too low and a rate of 65.31 Pa/s RMS. Halving the spacing cut both errors about fourfold. Use the exact motion of cell averages as the transport reference. Stopped at one instant. [Result and figure](docs/physics-first/WATER_AVERAGES.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R324 · 18 December 2026.** On a smooth patch in translating water at 0.5 mm spacing, the excess mass moved 3.74 µm/s too fast horizontally and 7.47 µm/s too fast vertically. The false clockwise torque per unit depth was 0.109 nN. The last refinement cut all three errors about fourfold. Keep the R323 rejection for exact conservation. Stopped at one instant. [Result and figure](docs/physics-first/SMOOTH_MOMENTS.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R323 · 18 December 2026.** Two cooler cells in translating water kept constant pressure and velocity, but the excess mass moved 5.71% too fast horizontally and 9.48% too fast vertically. The false clockwise torque per unit depth was 9.28 nN. Reject the R322 pair with R294 storage for general transport. Stopped at the static compatibility decision. [Proof and figure](docs/physics-first/ISOBAR_MOMENTS.md) · [Next task](SESSION_HANDOFF.md#next-task)
