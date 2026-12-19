@@ -1,0 +1,396 @@
+R348 on PC/WSL2 daisy. Paths abbreviated. Timings from GNU time -v.
+
+[R308 to R324 replay, 390 tests and 59 comparisons]
+	Command being timed: "/bin/bash -ex scratch/prior.sh"
+	User time (seconds): 347.22
+	System time (seconds): 7.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:55.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 440396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 102
+	Minor (reclaiming a frame) page faults: 5090557
+	Voluntary context switches: 2232
+	Involuntary context switches: 1896
+	Swaps: 0
+	File system inputs: 357712
+	File system outputs: 53184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R348 replay wrapper tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_replay_water"
+	User time (seconds): 0.09
+	System time (seconds): 0.04
+	Percent of CPU this job got: 81%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16364
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 25920
+	Voluntary context switches: 141
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 536
+	File system outputs: 376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[Separate disconnect test with stand-ins]
+Mock replay, waiting client exit -15
+Independent service record verified 0
+Three timed stages and all comparisons passed after client termination.
+
+[R325 replay tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_averages"
+	User time (seconds): 1.79
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 142208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34533
+	Voluntary context switches: 5
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 56
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R325 replay driver]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_averages_check scratch/previous/r325"
+	User time (seconds): 143.95
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:24.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 139280
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33795
+	Voluntary context switches: 4
+	Involuntary context switches: 710
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R325 replay plot]
+	Command being timed: "timeout 420 env -u PYTHONPATH MPLBACKEND=Agg python3 -m physics_first.plot_water_averages scratch/previous/r325 scratch/previous/pressure.png"
+	User time (seconds): 0.41
+	System time (seconds): 0.17
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 83352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 16391
+	Voluntary context switches: 16
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R325 replay, data and figure compared]
+verified 0
+
+[R326 preliminary tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_transport.TransportTests"
+	User time (seconds): 1.20
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35433
+	Voluntary context switches: 10
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 232
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 preflight and replay wrapper tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_replay_water tests.test_water_transport.TransportTests"
+	User time (seconds): 1.16
+	System time (seconds): 0.09
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 140536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 58615
+	Voluntary context switches: 130
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 first driver, reflection indexing error]
+Command exited with non-zero status 1
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_transport_check scratch/first"
+	User time (seconds): 6.22
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 137576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34342
+	Voluntary context switches: 4
+	Involuntary context switches: 39
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+
+[Reflection check error]
+ValueError: independent check 65473113.01451371 exceeds 1e-18
+
+[Grid, folded and mirrored residuals for half the R325 energy rate]
+64 65473113.014513706795402384253421741610562242409875497456 0E-47
+128 65571828.529643035195040924351800239827315832549560125208 0E-46
+256 65596524.335316824036515788195004203884960759775530895944 0E-45
+
+[R326 tests including reflection regression]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_transport.TransportTests"
+	User time (seconds): 1.09
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35415
+	Voluntary context switches: 3
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 corrected driver]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_transport_check scratch/first"
+	User time (seconds): 84.01
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 139452
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34887
+	Voluntary context switches: 4
+	Involuntary context switches: 384
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 archive and transport tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_transport"
+	User time (seconds): 1.12
+	System time (seconds): 0.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34768
+	Voluntary context switches: 4
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 plot]
+	Command being timed: "env -u PYTHONPATH MPLBACKEND=Agg timeout 420 python3 -m physics_first.plot_water_transport scratch/first docs/physics-first/r326/pressure.png"
+	User time (seconds): 0.44
+	System time (seconds): 0.10
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 85028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 16921
+	Voluntary context switches: 47
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 864
+	File system outputs: 560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 replay tests]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m unittest -v tests.test_water_transport"
+	User time (seconds): 1.09
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34771
+	Voluntary context switches: 3
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 replay driver]
+	Command being timed: "timeout 420 ~/.local/opt/water-acoustics/tools/bin/python -m physics_first.water_transport_check repeat/r326"
+	User time (seconds): 83.54
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 139268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34949
+	Voluntary context switches: 4
+	Involuntary context switches: 386
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 replay plot]
+	Command being timed: "timeout 420 env -u PYTHONPATH MPLBACKEND=Agg python3 -m physics_first.plot_water_transport repeat/r326 repeat/pressure.png"
+	User time (seconds): 0.39
+	System time (seconds): 0.19
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 85092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 16854
+	Voluntary context switches: 17
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+[R326 replay, data and figure compared]
+verified 0

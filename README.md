@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R326 · 18 December 2026.** Physical pressure stayed constant. On 256² cells, exact motion of the averages gave an inferred rate of 65.31 Pa/s RMS. Centered transport added 195.78 Pa/s RMS in the same direction at every resolved phase. It accounted for about three quarters of the total signal. Stopped at one instant. [Result and figure](docs/physics-first/WATER_TRANSPORT.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R325 · 18 December 2026.** The physical pressure stayed constant. On 256² cells, inferring pressure from the exact mean density and energy gave readings up to 11.76 Pa too low and a rate of 65.31 Pa/s RMS. Halving the spacing cut both errors about fourfold. Use the exact motion of cell averages as the transport reference. Stopped at one instant. [Result and figure](docs/physics-first/WATER_AVERAGES.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R324 · 18 December 2026.** On a smooth patch in translating water at 0.5 mm spacing, the excess mass moved 3.74 µm/s too fast horizontally and 7.47 µm/s too fast vertically. The false clockwise torque per unit depth was 0.109 nN. The last refinement cut all three errors about fourfold. Keep the R323 rejection for exact conservation. Stopped at one instant. [Result and figure](docs/physics-first/SMOOTH_MOMENTS.md) · [Next task](SESSION_HANDOFF.md#next-task)

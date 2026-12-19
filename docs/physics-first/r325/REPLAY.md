@@ -2,26 +2,25 @@
 
 [Scientific R325](../WATER_AVERAGES.md) is request R347. Follow the [R324 replay](../r324/REPLAY.md) and its prerequisites first. Run the R308 and R309 blocks in the same shell, then through R324 in order. Stop at a failed prerequisite or independent control, unresolved contradiction or resource limit. The [driver](../../../physics_first/water_averages_check.py) checks the [plan](PLAN.md), earlier source and evidence digests. It does not launch the prerequisite runs.
 
-On PC/WSL2 daisy the water environment used Python 3.12.16 with NumPy 2.5.5, SciPy 1.17.1 and CoolProp 7.2.0. System Python 3.14.4 with Matplotlib 3.10.7 generated the figure. Byte comparisons depend on the environment. Omit PYTHONPATH if the water environment includes SciPy. Use ignored disk space because /tmp is nearly full. Run from the repository root.
+On PC/WSL2 daisy the water environment used Python 3.12.16 with NumPy 2.5.5, SciPy 1.17.1 and CoolProp 7.2.0. System Python 3.14.4 with Matplotlib 3.10.7 generated the figure. Byte comparisons depend on the environment. Set scipy to an empty string if the water environment includes SciPy. Use ignored disk space because /tmp is nearly full. Run from the repository root.
+
+For subsequent replays R348 added [completion checks](../r326/REPLAY.md#keeping-the-completion-record) around the original commands. A transient user service keeps the calculation and timers together independently of the terminal. If the client disconnects, inspect the printed unit and directory. A missing result is inconclusive. Do not start another copy. The R347 record below preserves the original timing gap.
 
 ```bash
 set -eu
-wp="$HOME/.local/opt/water-acoustics/tools/bin/python"
-export PYTHONPATH="$HOME/.cache/uv/archive-v0/ZA5M4Rgyhg7TFkFB"
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 scratch=$(mktemp -d "$PWD/.r325.XXXXXXXX.out")
-export TMPDIR="$scratch" MPLCONFIGDIR="$scratch/mpl"
-ev=docs/physics-first/r325
-(
-  ulimit -v 1572864
-  /usr/bin/time -v -o "$scratch/tests.txt" timeout 420 "$wp" -m unittest -v tests.test_water_averages
-  /usr/bin/time -v -o "$scratch/driver.txt" timeout 420 "$wp" -m physics_first.water_averages_check "$scratch/r325"
-  for name in phases.csv controls.json; do cmp "$ev/$name" "$scratch/r325/$name"; done
-  /usr/bin/time -v -o "$scratch/plot.txt" env -u PYTHONPATH MPLBACKEND=Agg timeout 420 python3 \
-    -m physics_first.plot_water_averages "$scratch/r325" "$scratch/pressure.png"
-  cmp "$ev/pressure.png" "$scratch/pressure.png"
-)
+export TMPDIR="$scratch"
+wp="$HOME/.local/opt/water-acoustics/tools/bin/python"
+scipy="$HOME/.cache/uv/archive-v0/ZA5M4Rgyhg7TFkFB"
+unit="water-${scratch##*/}.service"
+echo "$unit $scratch"
+systemd-run --user --wait --unit="$unit" --working-directory="$PWD" \
+  --setenv=PYTHONPATH="$scipy" --setenv=WATER_PYTHON="$wp" \
+  /bin/bash physics_first/replay_water.sh r325 "$scratch/run"
+grep -Fx 'verified 0' "$scratch/run/result"
 ```
+
+For a foreground shell with GNU time and timeout and no user service, substitute `PYTHONPATH="$scipy" WATER_PYTHON="$wp" bash physics_first/replay_water.sh r325 "$scratch/run"` for the systemd-run command. Keep that shell connected and check the same result file.
 
 ## Phase convention
 

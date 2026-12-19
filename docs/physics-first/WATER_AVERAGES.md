@@ -98,4 +98,6 @@ A pressure probe still has zero rate. If a solver reports pressure from a single
 
 The [independent checks](r325/REPLAY.md) reproduced the inferred pressure to 6.34 × 10⁻¹⁴ Pa and its rate to 1.01 × 10⁻¹² Pa/s using harmonic integrals and separate inversions. An independent binary64 implementation of the same water model differed by at most 0.000130 Pa and 0.000060 Pa/s. The decimal reference resolves the observed effects. Neither inversion error nor an assumed pressure gradient drives this comparison.
 
+[R326](WATER_TRANSPORT.md) made this comparison on identical averages. The centered flux added 195.78 Pa/s RMS on 256². The total inferred rate was 261.10 Pa/s RMS.
+
 Stopped at one instant. The production solver is unchanged. The [R323 rejection](ISOBAR_MOMENTS.md) for exact mass moments and torque stands. Stability, mechanical balance and pressure recovery in an evolving calculation remain open. [Next task](../../SESSION_HANDOFF.md#next-task)
