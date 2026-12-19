@@ -1,5 +1,7 @@
 # Project direction — physics and engineering first
 
+**Scientific R322 · 18 December 2026.** Moving mass and energy together kept pressure and velocity fixed at one instant in translating water. In the three-column example the 952.15 W/m energy shortfall vanished. The new mass flux differs from the stored momentum. Using the old mass for momentum alone gave a false acceleration of 2.12 × 10⁻⁶ m/s². Stopped at feasibility. [Derivation and figure](docs/physics-first/ISOBAR_PAIR.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R321 · 18 December 2026.** With centered mass transport, no conservative energy flux can keep pressure fixed for every translating water state. Three columns at 18, 20 and 22 °C would need an extra 952.15 W per metre of depth. Conserving energy forces an initial pressure drop of at least 10.245 kPa/s somewhere in this example. Retain the mass flux as a baseline only. Stopped at the compatibility decision. [Proof and figure](docs/physics-first/ISOBAR_BUDGET.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R320 · 18 December 2026.** Water moving uniformly at 18–22 °C should keep constant pressure. On 256² cells all three energy fluxes gave false initial pressure rates of about 195–196 Pa/s RMS. The main error came from the curved relation between density and energy at constant pressure. Halving the spacing cut it about fourfold. Stopped at one instant. [Result and figure](docs/physics-first/WATER_TRANSLATION.md) · [Next task](SESSION_HANDOFF.md#next-task)
