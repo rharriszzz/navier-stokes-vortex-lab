@@ -11781,3 +11781,9 @@ Checked the published values against saved measurements, including the section w
 All 26 site tests, 40 external checks before deployment and 50 link and asset checks after deployment passed. GitHub Pages reported success. The live HTML, JSON catalog and PNG matched the build byte for byte. Checked the card, image, focus and layout in Chrome at 1360, 810, 390 and 320 pixels locally and live. Followed the live link to the article and verified the heading, cutaway and both tables. Closed the temporary browser and local server.
 
 PC/WSL2 daisy retains ownership and the earlier local notes. Use `/new` after delivery and send **Continue** separately with GPT-6.3 Astra/high. The publication is complete and the [next task](SESSION_HANDOFF.md#next-task) requires a separate calculation of the pressure and pressure rate inferred from exact cell averages of the translating R320 wave. Keep the R323 rejection and the existing stop conditions.
+
+## R347 · 2026-12-18 · Scientific R325 — Pressure inferred from cell averages
+
+User request “please continue”
+
+Started as rharris on retained PC/WSL2 daisy, Mac released. Sole checkout and empty stashes. Verified earlier local notes separately and synchronized by clean fast-forward at ac8eaf0 on research/water-vortex-limits. Publish scoped start and completion. Replay R324 and prerequisites. Derive and measure pressure and pressure rate from exact cell averages in the translating R320 water wave. Check inversion, quadrature, derivatives, signs and balances independently and compare with the saved centered volume result on matching phases. Keep the R323 rejection. Stop at this instantaneous reference comparison, a failed prerequisite or independent control, unresolved contradiction or resource limit. No flux or storage redesign, fit, production change, Q, new vortex, stress, wall, release, time advance, 3D or FEM.
