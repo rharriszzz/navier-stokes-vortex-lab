@@ -1,0 +1,55 @@
+R355 · Scientific R332 · PC/WSL2 daisy · Linux x86_64
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s per command.
+Foreground processes timed by GNU time -v. Maximum RSS in KiB.
+
+Stage                        Elapsed Peak RSS     Exit
+versions                     0:00.61   121876        0
+plot_env                     0:00.25    50848        0
+inputs                       0:00.93   135756        0
+r329_preflight               0:01.42   141188        0
+r330_preflight               0:00.77   140804        0
+r330_diagnostic              0:22.93   138892        0
+r330_archive                 0:00.04    17008        0
+r330_plot                    0:00.70    87316        0
+r331_preflight               0:01.51   139848        0
+r331_driver                  0:42.99   139488        0
+r331_archive                 0:00.04    17140        0
+r331_plot                    0:00.50    91296        0
+r332_preflight               0:00.99   137732        0
+r332_driver                  2:53.05   157008        0
+r332_archive                 0:00.10    22124        0
+r332_plot                    0:00.47    85532        0
+r332_plot_repeat             0:00.39    86000        0
+r328_tests                   0:00.97   140280        0
+
+[R330 replay]
+Max |packed - direct| (Pa) 1.2390082702040672e-05
+Violations [(62, -1.2390082702040672e-05), (66, -1.2390082702040672e-05)]
+Checked 65 distinct means and 128 signed phases
+verified 0
+
+[R331 replay]
+Original pressures and temperatures verified, including 62 and 66
+Signed maxima (Pa) {'change': {'phases': [0], 'signed': [-2.4063047021627426e-07]}, 'direct_error': {'phases': [64], 'signed': [2.2773197209744243e-07]}, 'direct_raw_error': {'phases': [64], 'signed': [2.2773760874885048e-07]}, 'packed_error': {'phases': [64], 'signed': [2.2729503715388018e-07]}, 'packed_raw_error': {'phases': [0], 'signed': [-4.618672042365864e-07]}}
+All 128 phases passed the offline pressure checks. Production still fails.
+verified 0
+
+[R332 measurement]
+64 pressure passed {'change': {'phases': [6, 58], 'signed': [-2.2852327674627304e-07, -2.2852327674627304e-07]}, 'direct_error': {'phases': [32], 'signed': [2.257411760577245e-07]}, 'direct_raw_error': {'phases': [32], 'signed': [2.2573275709106175e-07]}, 'packed_error': {'phases': [32], 'signed': [2.2746503916271496e-07]}, 'packed_raw_error': {'phases': [3, 61], 'signed': [-4.129071686691592e-07, -4.129071686691592e-07]}}
+64 mechanics passed {'full': 18.553789573631708, 'added': 5.61184681503268, 'midpoint': 19.259293055676004, 'limit': 5.6843346390635965, 'added_gap': 0.08071756027450207, 'midpoint_gap': 18.5563859337245}
+128 pressure passed {'change': {'phases': [0], 'signed': [-2.4063047021627426e-07]}, 'direct_error': {'phases': [64], 'signed': [2.2773197209744243e-07]}, 'direct_raw_error': {'phases': [64], 'signed': [2.2773760874885048e-07]}, 'packed_error': {'phases': [64], 'signed': [2.2729503715388018e-07]}, 'packed_raw_error': {'phases': [0], 'signed': [-4.618672042365864e-07]}}
+128 mechanics passed {'full': 4.671911509202521, 'added': 5.6661034339829355, 'midpoint': 7.259003117578741, 'limit': 5.6843346390635965, 'added_gap': 0.02029042448385673, 'midpoint_gap': 4.672568706101972}
+256 pressure passed {'change': {'phases': [28, 228], 'signed': [-2.434244379401207e-07, -2.434244379401207e-07]}, 'direct_error': {'phases': [125, 131], 'signed': [2.2734276997429015e-07, 2.2734276997429015e-07]}, 'direct_raw_error': {'phases': [125, 131], 'signed': [2.2738386461760055e-07, 2.2738386461760055e-07]}, 'packed_error': {'phases': [126, 130], 'signed': [2.2881304553954792e-07, 2.2881304553954792e-07]}, 'packed_raw_error': {'phases': [8, 248], 'signed': [-4.406298634032035e-07, -4.406298634032035e-07]}}
+256 mechanics passed {'full': 1.1700779638058187, 'added': 5.67976997731897, 'midpoint': 5.772095782677388, 'limit': 5.6843346390635965, 'added_gap': 0.005079576017938299, 'midpoint_gap': 1.1702427736561876}
+
+[R332 sources before measurement]
+8f715f93a3de0cb405adecbeea1e33e26a48cc5b985d5bba67f35f8a83ef6725  docs/physics-first/r332/PLAN.md
+2397e20a4e881bb6d7b32eb27590af176e53280defe3c41e30ebc745a99d34c8  physics_first/water_midpoint_force_check.py
+555ee4988b16eee5a1d39b8ed17c947dfad71c2e5d56e8f204922194ddecddd1  tests/test_water_midpoint_force.py
+
+[R332 archive, tests and figure]
+ce5943b2152a7d2cf8d9777130b9524ad18c9f86d5500a8d413d4c2c29943bd0  docs/physics-first/r332/controls.json
+c3c16bedabe5ac3ee07289eb3a1bafb3f07e36d1564c581ab17ecc959c4c4e1e  docs/physics-first/r332/phases.csv
+76ecd9c230a69bb19552ce112b07dc0f2221f28b068f8bfc345d1aaa8b3ccf7c  docs/physics-first/r332/pressure.png
+2c882a3bc49d2e3b85d4fce13c1dadd055e9afde6e53f9b3c351aacdaf8d744e  tests/test_water_midpoint_force_archive.py
+7547e2b1ee43b6049c333db409dff8e45e9e90dce0da7805b3228e17b3bd0f57  physics_first/plot_water_midpoint_force.py
