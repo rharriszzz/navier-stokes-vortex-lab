@@ -1,5 +1,9 @@
 # Current session handoff
 
+**R345–R346 · 18 December 2026 · Public summary through scientific R324.** [Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md) is published at e204b04. The [project directory](https://rharriszzz.github.io/) now links to it from Vortex Lab at site commit 2b8b87b. One simulated ring narrowed along one axis while its effective core area grew by 1.46%. Whether two rings can concentrate the same circulation into less area remains open.
+
+Added the overview, [cutaway](docs/figures/ring-section.png) and [plotting script](physics_first/plot_ring_overview.py). Updated both READMEs, direction, status, request log and this handoff. Verified the saved measurements and reproduced the figure byte for byte. The site catalog, image, tests, README and inventory changed. All 26 site tests and 50 deployed link checks passed. Verified the live files against the build and followed the card to the article in Chrome. Physical Approximation remains unlisted. No new simulation, solver change, scientific suite rerun or merge. Use `/new` on daisy after publication and send **Continue** separately. The summary is saved and the [next task](#next-task) needs a separate pressure reference for cell averages.
+
 **Scientific R324 · R344 · 18 December 2026.** [Smooth translating patch](docs/physics-first/SMOOTH_MOMENTS.md) · [Figure](docs/physics-first/r324/patch.png) · [Measurements](docs/physics-first/r324/controls.json) · [Checks and replay](docs/physics-first/r324/REPLAY.md) · [Next task](#next-task). The excess mass moved 3.74 µm/s too fast horizontally and 7.47 µm/s too fast vertically on the 0.5 mm grid. Torque per depth was −0.108777 nN. The leading prediction agreed within 0.47% for both first moment errors and torque. All three fell about fourfold on the last refinement. Keep R322 as a diagnostic only. The R323 rejection for exact balance stands. Stopped at one inviscid instant with point samples.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start f2d0bf2 published from synchronized f71d65c. Added the smooth water reference, diagnostic, checker, plotter, 17 tests, report and r324 plan, water intervals, controls, figure, timings and replay. Updated R323’s link, both READMEs, status, direction and coordination logs. All 390 targeted tests passed. Reproduced the 56 prior files, decompressed reference, measurements and plot byte for byte. Checked 531 water states, two radial integrals, 24 grid cases, boundaries, kinetic work, pressure, torque and an independent 70-digit sum. No repair search, momentum redesign, production edit, fit, Q, new vortex, stress, wall, release, new time integration, 3D, FEM, full historical suite or merge. Cell averaging, practical small-jump arithmetic, pressure recovery and stability remain open. Use `/new` after delivery because the smooth comparison is saved and the next task changes the physical reference.
@@ -2000,11 +2004,11 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R344 completed for scientific R324 |
+| Field | R345–R346 published through scientific R324 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R344 start f2d0bf2 from f71d65c. Completion prepared for scoped publication. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R344 delivered at 179cfcc. Summary e204b04 verified on this branch. Directory 2b8b87b deployed from the site's main branch. Coordination update prepared for the research branch. |
 | Runtime | [R324 replay](docs/physics-first/r324/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1, CoolProp 7.2.0, 56-digit intervals, exact tangent transfers, long double rates and a separate 70-digit sum. Use ignored disk scratch because /tmp is nearly full. Task processes finished. |
 | Next decision | [How does averaging a translating water wave over each cell affect the pressure reference](#next-task)? |
 
