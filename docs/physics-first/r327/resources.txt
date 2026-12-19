@@ -1,0 +1,28 @@
+R349 on PC/WSL2 daisy. GNU time -v with one numerical thread.
+Elapsed in minutes and seconds. Peak resident memory in KiB.
+R325–R327 limited each command to 1,536 MiB of address space and 420 seconds.
+
+Stage                             Elapsed     Peak RSS  Exit
+R308–R324 replays                 5:57.05       436336     0
+R325 replay tests                 0:01.89       142016     0
+R325 replay driver                2:26.75       139428     0
+R325 replay plot                  0:00.61        83392     0
+R325 data and plot             verified 0
+R326 replay wrapper tests         0:00.15        16376     0
+R326 replay tests                 0:01.38       141380     0
+R326 replay driver                1:23.85       139356     0
+R326 replay plot                  0:00.45        84852     0
+R326 data and plot             verified 0
+R327 preflight                    0:00.81       139464     0
+R327 driver                       0:16.53       143544     0
+R327 plot                         0:00.45        86752     0
+R327 replay tests                 0:00.86       144744     0
+R327 replay driver                0:16.64       143496     0
+R327 replay plot                  0:00.42        86916     0
+R327 data and plot             verified 0
+
+All 459 targeted tests passed, including the original wrapper tests.
+R327 preflight is counted only in the complete R327 test run.
+Earlier comparisons covered 59 files through R324, 3 in R325 and 3 in R326.
+R327 compared phases.csv, controls.json and pressure.png.
+The R324 water table was compared after decompression.

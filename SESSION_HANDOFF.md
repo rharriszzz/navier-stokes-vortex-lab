@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R327 · R349 · 18 December 2026.** [Energy transport on identical cell averages](docs/physics-first/WATER_ENERGY.md) · [Figure](docs/physics-first/r327/pressure.png) · [Signed profiles](docs/physics-first/r327/phases.csv) · [Measurements](docs/physics-first/r327/controls.json) · [Checks and replay](docs/physics-first/r327/REPLAY.md) · [Next task](#next-task). On 256² cells, the specific rule reduced the added pressure rate from 195.78 to 195.00 Pa/s RMS but cut the internal energy rate error by only 0.0017%. At 122 of 256 phases the pressure error fell while the energy error grew. In the R325 datum the pressure improvement came from stronger cancellation with the density error. Keep the volume rule as the comparison baseline and retain the R323 rejection. Stopped at one instant.
+
+PC/WSL2 daisy retains ownership and the earlier local notes. Start a58f1d7 published from synchronized b342777. Added the energy comparison, checker, plotter, 23 tests, report and r327 plan, fields, measurements, figure, timing and replay. Extended replay_water.sh and updated R326’s link, both READMEs, status, direction and coordination records. All 459 targeted tests passed. Reproduced all 65 earlier and three new outputs byte for byte, comparing the R324 reference uncompressed. R325 through R327 each recorded verified completion. Checked both seams and directions, inventories, kinetic split, manufactured controls, signed flux differences, reversal, datum, precision, derivatives, harmonic predictions, pressure cancellation, 18 table rows, figure, links and whitespace. No new flux design, storage change, fit, production change, Q, new vortex, stress, wall, release, time advance, 3D, FEM, full historical suite or merge. Mechanical balance, pressure recovery and stability remain open. Use `/new` after delivery because the energy comparison is saved and the next question concerns the pressure force.
+
+### Previous pressure budget on cell averages
+
 **Scientific R326 · R348 · 18 December 2026.** [Pressure added by centered transport](docs/physics-first/WATER_TRANSPORT.md) · [Figure](docs/physics-first/r326/pressure.png) · [Signed profiles](docs/physics-first/r326/phases.csv) · [Measurements](docs/physics-first/r326/controls.json) · [Checks and replay](docs/physics-first/r326/REPLAY.md) · [Next task](#next-task). With physical pressure fixed, the inferred pressure rate on 256² cells was 65.31 Pa/s RMS under exact translation of the means and 261.10 Pa/s RMS under centered transport. The added 195.78 Pa/s RMS reinforced the reference at all 254 resolved phases and accounted for about 75% of the signal. The leading transport term missed by 0.110% in RMS. Keep the R323 rejection. Stopped at one instant.
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 4ad159d published from synchronized 38d7aa2. Added the replay script, diagnostic, checker, plotter, 25 tests, report and r326 plan, data, figure, timing and replay. Updated R325’s replay instructions and link, both READMEs, direction, status and coordination records. A separate service now owns the replay commands and timers. R325 ran again in 144.06 s with exit zero and complete counters. The earlier exit 143 remains unexplained. The new driver initially compared signed rates at folded indices instead of opposite phases. Preserved the error, verified the pairs independently and added a regression with unchanged limits. All 436 targeted tests passed. All 62 prior and three new outputs matched byte for byte, comparing R324 water JSON uncompressed. Checked pressure derivatives, both directions, seams, balances, reversal, datum, leading terms, signs, tables, figure, local links and whitespace. No flux or storage redesign, fit, production change, Q, new vortex, stress, wall, release, time advance, 3D, FEM, full historical suite or merge. Energy transport choice, pressure feedback, mechanical balance and stability remain open. Use `/new` after delivery because the budget and replay evidence are saved.
@@ -2016,13 +2022,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R348 · Scientific R326 |
+| Field | R349 · Scientific R327 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R347 delivered at 38d7aa2. R348 start 4ad159d published from that synchronized base. Completion prepared for scoped publication. Delivery hash in Git and final response. |
-| Runtime | [R326 replay](docs/physics-first/r326/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1, CoolProp 7.2.0 and 56-digit decimal arithmetic. R325 and R326 use a transient user service and verified result files. Use ignored disk scratch because /tmp is nearly full. Task processes finished. |
-| Next decision | [Does moving specific energy with the mass flux improve transport of cell averages](#next-task)? |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R348 delivered at b342777. R349 start a58f1d7 published from that synchronized base. Completion prepared for scoped publication. Delivery hash in Git and final response. |
+| Runtime | [R327 replay](docs/physics-first/r327/REPLAY.md) used water Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1, CoolProp 7.2.0 and 56-digit decimal arithmetic. R325 through R327 ran with monitored services and verified completion records. Use ignored disk scratch because /tmp is nearly full. Task processes finished. |
+| Next decision | [What false acceleration would the inferred pressure produce in translating water](#next-task)? |
 
 ### Historical R272 checkout
 
@@ -2207,6 +2213,16 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**What false acceleration would the inferred pressure produce in translating water?** The physical pressure is constant. [R325](docs/physics-first/WATER_AVERAGES.md) measured a pressure bias from exact cell averages. [R326](docs/physics-first/WATER_TRANSPORT.md) and [R327](docs/physics-first/WATER_ENERGY.md) studied rates without using that pressure to move water. Isolate the instantaneous mechanical consequence of the existing bias. Keep the volume baseline and the [R323 rejection](docs/physics-first/ISOBAR_MOMENTS.md).
+
+1. Replay [R327 and prerequisites](docs/physics-first/r327/REPLAY.md) once in order. Require successful comparisons and the R325–R327 completion records. Preserve any failure and inspect the service and logs before further action. Fix the controls, resources, precision and sign floors before measurement. Use the R325 means, recovered pressure biases, phases, wave, grids and exact uniform kinetic convention. Use the saved pressure itself, without integrating a rate. Keep midpoint inversion and transport errors separate.
+2. At each positive face use only the [R294 pressure gradient and face density](docs/physics-first/VISCOUS_WATER_2D.md#from-a-pressure-step-on-a-line-to-two-momentum-equations). Difference the inferred pressure across adjacent cells, negate and divide by spacing for the force per volume, then divide by the mean adjacent density for the acceleration. Compare to the zero physical pressure force. Derive the leading acceleration from the R325 smooth bias. Check both directions and seams, sign and units, uniform and manufactured controls, pressure offsets, energy datum, periodic net force and kinetic work, precision, and an independent pressure or gradient evaluation. Distinguish the circulation of the discrete pressure gradient from that of the acceleration after division by density.
+3. Report signed fields, RMS, extrema, signs, orders and departures from the leading prediction. Decide how much spurious motion the initial force would drive per unit time and whether it produces an instantaneous circulation signal. Keep the result separate from a solver time step.
+
+Stop at that static mechanical comparison, a failed prerequisite or independent control, unresolved contradiction or resource limit. No pressure correction, flux or storage redesign, fit, production edit, Q, new vortex, stress, wall, release, time evolution, 3D or FEM. Use `/new` on daisy after delivery because the R327 energy decision is saved. Send **Continue** separately. Recommended GPT-6.3 Astra/high. Use GPT-6.2 Sol/medium for routine replay or packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical R326 energy question completed by scientific R327
 
 **Does moving specific energy with the mass flux improve transport of cell averages?** Compare the two existing [R320](docs/physics-first/WATER_TRANSLATION.md) internal energy rules on the same [R325 means](docs/physics-first/WATER_AVERAGES.md) and [R326 pressure budget](docs/physics-first/WATER_TRANSPORT.md). Retain the [R323 rejection](docs/physics-first/ISOBAR_MOMENTS.md).
 

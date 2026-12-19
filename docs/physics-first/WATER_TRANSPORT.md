@@ -80,6 +80,6 @@ The gaps are measured minus predicted at each phase. On 256² the transport gap 
 
 The earlier [point-state calculation](WATER_TRANSLATION.md) gave 195.90 Pa/s RMS on 256². Its leading error has the same expression as D because using center values in the leading transport term changes only higher orders. Its resemblance to 195.78 Pa/s does not justify subtracting the averaging signal from it. On the actual cell averages we measured the **additional** error directly.
 
-Compare the existing specific-energy and volume-energy rules with the same centered mass flux, physical pressure work and kinetic split. Measure the error in internal energy transport as well as the pressure rate **relative to exact motion of the means**. A smaller pressure signal could otherwise reward a flux for canceling the averaging effect.
+[R327](WATER_ENERGY.md) compared both existing energy rules against exact motion on these means. Carrying energy per kilogram with the mass flux reduced the added pressure rate error by 0.400% and the energy rate error by 0.0017% on 256². Stronger cancellation between the density and energy contributions explains the pressure improvement.
 
 Stopped at one inviscid instant. Keep the [R323 rejection](ISOBAR_MOMENTS.md) for general transport. The production solver is unchanged. Pressure feedback, mechanical balance and stability during evolution remain open. [Next task](../../SESSION_HANDOFF.md#next-task)

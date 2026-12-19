@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R327 · 18 December 2026.** Carrying energy with mass reduced the added pressure rate error by 0.400% and the energy rate error by just 0.0017% on 256² cells. In 122 of 256 positions pressure improved while energy transport got worse. Keep the volume rule as the baseline. Stopped at one instant. [Result and figure](docs/physics-first/WATER_ENERGY.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R326 · 18 December 2026.** Physical pressure stayed constant. On 256² cells, exact motion of the averages gave an inferred rate of 65.31 Pa/s RMS. Centered transport added 195.78 Pa/s RMS in the same direction at every resolved phase. It accounted for about three quarters of the total signal. Stopped at one instant. [Result and figure](docs/physics-first/WATER_TRANSPORT.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R325 · 18 December 2026.** The physical pressure stayed constant. On 256² cells, inferring pressure from the exact mean density and energy gave readings up to 11.76 Pa too low and a rate of 65.31 Pa/s RMS. Halving the spacing cut both errors about fourfold. Use the exact motion of cell averages as the transport reference. Stopped at one instant. [Result and figure](docs/physics-first/WATER_AVERAGES.md) · [Next task](SESSION_HANDOFF.md#next-task)
