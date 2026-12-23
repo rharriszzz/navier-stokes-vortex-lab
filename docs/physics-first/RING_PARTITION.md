@@ -52,4 +52,6 @@ Both pairs have a narrow majority gaining rotation. Yet the [area needed to hold
 
 We checked both sides with independent spatial derivatives and two ways of integrating across the section. The sensitivities cover the numerical measurement in this free-space, constant-density model at release. They exclude variations in the actual launch. The two rings have different release fields at different gaps. These percentages describe a section at one instant. They cannot measure a volume fraction, identify the same parcels between releases or show how long any increase lasts.
 
+The [two principal widths](RING_WIDTH.md) start changing in opposite directions at both gaps, for both the marked region and the contour enclosing fixed circulation. A smaller section can still widen along one axis.
+
 [Shares and decisions](r346/shares.csv) · [Signed budgets](r346/budgets.csv) · [Dividing lines and rims](r346/curves.json) · [Direct checks](r346/checks.csv) · [Uncertainty](r346/uncertainty.csv) · [Controls](r346/controls.json) · [Method and replay](r346/REPLAY.md) · [Next calculation](../../SESSION_HANDOFF.md#next-task)

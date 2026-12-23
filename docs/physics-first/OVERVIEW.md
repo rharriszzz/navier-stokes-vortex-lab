@@ -98,6 +98,12 @@ At **9 mm**, local rotation increases over **50.78%** of the marked area. That p
 
 ![Facing sections with stronger rotation in teal and weaker rotation in rust. The enlarged views show the line separating them and the peak.](r346/partition.png)
 
+## Does a smaller area mean a narrower core in both directions?
+
+At **8 mm**, the boundary enclosing half the original circulation starts flattening. Its shorter semiaxis shrinks at 8.96 mm/s and its longer one grows at 8.72 mm/s. At **9 mm** the shorter one shrinks at 6.54 mm/s and the longer one grows at 6.65 mm/s. The area falls at the smaller gap and rises at the larger one. Following the same water, we find the two widths moving in opposite directions at both gaps even though the marked area shrinks in both cases. [How we measured the two widths](RING_WIDTH.md)
+
+![Equivalent ellipses for the facing sections. In isolation both semiaxes grow. The partner makes the shorter one shrink and the longer one grow faster.](r347/width.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
@@ -115,7 +121,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does the core start narrowing in both directions?** A smaller area can hide a widening in one direction. Measure the two widths of the marked section and the contour enclosing the same circulation, then compare both gaps with isolation. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**How quickly can a single ring flatten on its own?** Use the 41 saved sections of the isolated ring to measure the two widths over 20 milliseconds, both for the marked water and for the contour enclosing fixed circulation. This gives a baseline for recognizing a partner's effect over time. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R347 · 23 December 2026.** At an 8 mm gap the facing section enclosing half the original circulation shrinks in area while its shorter semiaxis narrows at 8.96 mm/s and its longer one grows at 8.72 mm/s. At 9 mm the area grows slightly. Both pairs flatten at release. [Report and figure](RING_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R346 · 23 December 2026.** At 9 mm the peak weakens while rotation increases over 50.78% of the marked half-circulation area. At 8 mm the share is 51.66%. In isolation it is 46.54%. The area needed to enclose half the original circulation starts shrinking only at 8 mm. [Report and map](RING_PARTITION.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R345 · 23 December 2026.** At 9 mm the facing peak weakens while the water marked inside the half-circulation contour starts spinning faster on average. Its mean vorticity rises at a fractional rate of 0.252 per second. At 8 mm it rises at 0.467 per second. In isolation it falls at 0.697 per second. [Report and figure](RING_SPIN.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

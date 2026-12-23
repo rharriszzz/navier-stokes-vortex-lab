@@ -51,3 +51,5 @@ These are constant-density, viscous release calculations. Holding circulation fi
 At 9 mm, the [mean rotation of the marked water](RING_SPIN.md) rises even as the mean within the expanding contour falls. The marked section shrinks faster in proportion than it loses circulation.
 
 The [41 isolated-ring snapshots](RING_SNAPSHOTS.md) resolve 1.300% growth of the half-circulation area over 20 ms. The sampling uncertainty was small enough for both conditional scales in this single-ring test. The [balance of flow and viscosity](RING_BALANCE.md) explains the slowdown in isolation.
+
+The [two widths of the contour](RING_WIDTH.md) start changing in opposite directions at both gaps. At 8 mm the shorter semiaxis shrinks by 8.96 mm/s while the longer one grows by 8.72 mm/s. [Next calculation](../../SESSION_HANDOFF.md#next-task)
