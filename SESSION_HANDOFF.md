@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R341 · R369 · 23 December 2026 · The isolated ring's own flow slowed spreading.** [Report and figure](docs/physics-first/RING_BALANCE.md) · [Rates and checks](docs/physics-first/r341/rates.csv) · [Changes and uncertainties](docs/physics-first/r341/balance.csv) · [Controls](docs/physics-first/r341/controls.json) · [Derivation and replay](docs/physics-first/r341/REPLAY.md) · [Next task](#next-task). Over 20 ms the half-circulation area grew 1.300% against a constant-rate prediction of 2.011%. Inward flow removed 0.741 percentage points. Viscous spreading added back 0.030 points above the prediction. The residual is unresolved. The late direction of the inner 25% rate, circulation carried by the original water, solver accuracy, paired duration and physical preparation remain open.
+
+Retained PC/WSL2 daisy. Start 3da5f3d published from 15dae5c. Earlier local work kept separate. Added ring_balance.py, ring_balance_check.py, plot_ring_balance.py, two test files, RING_BALANCE.md and r341 plan, inputs, rates, balance, controls, plot, timings and replay. Updated RING_CONTOUR.md, RING_SNAPSHOTS.md, overview, both READMEs, status, direction, handoff and logs. R340 replay matched all five files after 41 prerequisite tests. One balance measurement took 36.62 s at 103,876 KiB. All 51 targeted tests passed. Verified component identity, both integral routes, translation, strain, heat, release, space and time sensitivities, area differences, signed residuals, archive, report tables, plot bytes, links and whitespace. Corrected a trapezoid test expectation and a table audit column lookup. No simulation, new release, 3D calculation, pressure replay, solver changes or qualification, search, hardware, FEM, historical suite or merge. Use `/new` after delivery because the balance is saved and following material loops needs a separate error analysis.
+
+### Previous measurement of saved sections
+
 **Scientific R340 · R368 · 23 December 2026 · The isolated ring's half-circulation area grew 1.300% in 20 ms.** [Report and figure](docs/physics-first/RING_SNAPSHOTS.md) · [Series](docs/physics-first/r340/series.csv) · [Uncertainty](docs/physics-first/r340/uncertainty.csv) · [Checks](docs/physics-first/r340/checks.csv) · [Slope and diffusion controls](docs/physics-first/r340/controls.json) · [Method and replay](docs/physics-first/r340/REPLAY.md) · [Next task](#next-task). Continuing the initial rate would give 2.011%. All three contour areas and equal-area radii are above release at 19, 19.5 and 20 ms. The small differences between those outputs for the inner 25% remain unresolved. Half-area uncertainty below 0.00166 percentage points clears both conditional scales on these single-ring samples. Solver error for this observable, paired duration, parent retention, compressible evolution and preparation remain open.
 
 Retained PC/WSL2 daisy. Start f847251 published from 345baf7. Earlier local work kept separate. Added ring_snapshots.py, ring_snapshots_check.py, plot_ring_snapshots.py, two test files, RING_SNAPSHOTS.md and r340 plan, inputs, three tables, controls, plot, timings and replay. Updated RING_CONTOUR.md, overview, both READMEs, status, direction, handoff and logs. R339 hashes and 30 prerequisite tests passed. One series measurement took 28.32 s at 103,928 KiB. All 41 targeted tests passed. Verified the 123 prior sampled radii, 36 diffusion controls, unique components, independent Green and velocity integrals, error components and signed decisions, early slopes, archive, report tables, plot bytes, links and whitespace. No simulation, 3D calculation, new release, pressure replay, solver work or qualification, hardware, search, FEM, historical suite or merge. Use `/new` after delivery because the measurement decision is saved and explaining it needs a separate balance calculation.
@@ -2100,13 +2106,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R368 · Scientific R340 |
+| Field | R369 · Scientific R341 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, empty stashes. Keep the earlier local assessment and notes separate. The auxiliary recovery checkout in `.contour.2nqcmqcl.out/work` is inactive. Use the original checkout. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R339 delivered at 345baf7, R368 start f847251 published. Completion prepared for scoped publication. |
-| Runtime | [R340 resources](docs/physics-first/r340/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
-| Next decision | [Why did the isolated ring's half-circulation area grow more slowly than the initial rate predicts?](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R340 delivered at 15dae5c, R369 start 3da5f3d published. Completion prepared for scoped publication. |
+| Runtime | [R341 resources](docs/physics-first/r341/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
+| Next decision | [How much circulation stays with the water that started inside the half-circulation contour?](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2291,6 +2297,18 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How much circulation stays with the water that started inside the half-circulation contour?** [R341](docs/physics-first/RING_BALANCE.md) found a growing inward flow contribution on an expanding contour. That contour moves relative to the water. Follow a material loop in the [same isolated-ring archive](docs/physics-first/ring-evolution/n16_L80_s4_fields.npz) to distinguish the area change of the original water from the change of area required to keep circulation fixed.
+
+1. Verify [R341 inputs, evidence and the 51 targeted tests](docs/physics-first/r341/REPLAY.md#reproduce-from-the-repository-root). Use [R340 levels](docs/physics-first/r340/series.csv), the [five channels](docs/physics-first/r340/REPLAY.md#what-the-archive-stores) and [saved marker histories](docs/physics-first/ring-evolution/n16_L80_s4.csv). Retain the [R291 limits](docs/physics-first/r291/PROTOCOL.md). Fix floors, controls and measurement errors before evaluating the history. Use Γ₀ = 0.0036 m²/s, ν = 1.003395 × 10⁻⁶ m²/s, 50% primary and 25% and 75% controls.
+2. Seed each closed curve once at its release level. Carry points offline with the sampled meridional velocity from 0 to 20 ms. Never reselect the level for a material curve. Require simple, oriented, resolved curves inside the patch, no extrapolation. Check path accuracy against the saved material markers and known translation and strain. Verify the invariant ∫ r dr dz inside a material loop from axisymmetric incompressibility. Check area change against net outward flow. Compare signed circulation by integrating vorticity and velocity independently and close its change against the viscous transport on the moving rim, including the cylindrical term. See the [balance derivation](docs/physics-first/r341/REPLAY.md#why-the-level-speed-drops-out). Take care that w varies around this rim.
+3. Report changes in material area and circulation from their own release values. Compare with the [fixed-circulation areas](docs/physics-first/r340/series.csv) at the same times, including signed residuals. Vary spatial and temporal interpolation, sampling, path substeps, boundary resolution, precision and quadrature separately. Propagate both sets of errors through each difference. Require combined uncertainty strictly below one quarter of each claimed change at 19, 19.5 and 20 ms. Save the histories, checks, tests, figure and replay. Mark unresolved signs and keep solver error separate. Circulation of a material subset cannot establish retention by a whole parent or persistence for a pair.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop at this material-loop decision, loss of curve identity or resolution, failed prerequisite or independent control, unresolved contradiction or resource limit. Offline tracking of saved velocities only. No flow evolution, new release, 3D calculation, parameter search, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Keep the [deferred pressure study](#deferred-translation), full inversion reference, volume baseline, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after delivery because the balance is saved and following the original water needs a separate trajectory and error analysis. Send **Continue** separately. Recommended GPT-6.3 Astra/high for this calculation and interpretation. Use GPT-6.2 Sol/medium for routine packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical flow and diffusion balance completed by scientific R341
 
 **Why did the isolated ring's half-circulation area grow more slowly than the initial rate predicts?** [The 41 archived sections](docs/physics-first/RING_SNAPSHOTS.md) give +1.300% in 20 ms. Continuing the initial rate would predict +2.011%. Separate flow and viscous contributions to this difference. Use the existing single-ring data only. No flow evolution.
 

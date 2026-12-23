@@ -36,4 +36,4 @@ If the two initial rates held for 20 ms, the changes at 8 and 9 mm would be abou
 
 These are measurement checks on a smooth single ring sampled every 0.25 mm. They exclude the underlying flow solver's error, errors from locating an oblique section, overlap with a partner and experimental noise. A future paired test needs its own uncertainty estimate and the actual change at each output. Holding the enclosed circulation fixed cannot show how much circulation still belongs to either ring. We still have no paired time history or evidence of sustained contraction in water.
 
-The [next calculation](../../SESSION_HANDOFF.md#next-task) asks why the isolated ring's spreading slows. How much of the change comes from the water moving across the section and how much from viscosity?
+The [balance of flow and viscosity](RING_BALANCE.md) explains the slower spreading. Inward flow removed 0.741 percentage points of growth and the increase in viscous spreading added back 0.030 points.

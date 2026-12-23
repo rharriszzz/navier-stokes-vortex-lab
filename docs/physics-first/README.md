@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R341 · 23 December 2026.** Inward flow explains why the isolated ring's half-circulation area grew 1.300% in 20 ms against 2.011% at the initial rate. Flow reduced growth by 0.741 percentage points. Stronger viscous spreading added back 0.030 points. How much circulation stayed with the same water remains open. [Report and figure](RING_BALANCE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R340 · 23 December 2026.** Over 20 ms the area enclosing half the original circulation of the isolated ring grew 1.300%. Holding the release rate constant would predict 2.011%. The measurement uncertainty stayed below 0.00166 percentage points on 41 saved sections. Both proposed signal scales clear that sampling limit. Duration for the pair and solver accuracy remain open. [Report and figure](RING_SNAPSHOTS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R339 · 23 December 2026.** At the facing section the area containing half the original circulation starts shrinking at 1.380 mm²/s at an 8 mm gap. At 9 mm it grows at 0.499 mm²/s, compared with 8.780 mm²/s in isolation. Letting the boundary follow the core shape confirms the signs of the circular measurements. Duration remains open. [Report and figure](RING_CONTOUR.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

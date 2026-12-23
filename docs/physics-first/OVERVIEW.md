@@ -60,6 +60,16 @@ If the isolated ring kept spreading at its initial rate, the area enclosing half
 
 ![The isolated ring's half-circulation contour changes shape. The area enclosing half the original circulation grows 1.30% in 20 milliseconds.](r340/area.png)
 
+## What slowed the spread?
+
+Stretch a short part of the ring and the same water fits into a smaller cross section. In the isolated ring, some parts of the core stretch and others shorten. At release those effects balance across the area holding half the original swirl. As the ring moves, more water flows inward through that perimeter than outward.
+
+Over 20 milliseconds this inward flow took **0.741 percentage points** off the predicted growth. Viscosity continued to spread the rotation and added back **0.030 points** beyond the initial prediction. That accounts for the drop from 2.011% to 1.300%. To measure the partner's effect we need a single ring of the same age for comparison. [How we separated the two contributions](RING_BALANCE.md)
+
+![Inward flow increasingly offsets viscous spreading. Together they account for the observed growth over 20 milliseconds.](r341/balance.png)
+
+The boundary can move relative to the water. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we follow the water that started inside it.
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
