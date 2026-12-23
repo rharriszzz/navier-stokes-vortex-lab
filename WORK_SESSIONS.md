@@ -2513,3 +2513,7 @@ rharris on PC/WSL2 daisy, Linux x86_64. Mac released. Retain /home/rharris/git/n
 ## R364 INTERRUPTED · 2026-12-23T15:45:18Z · Start publication pending
 
 Local start 5e4848c at .contour.2nqcmqcl.out/work remains open. The GitHub connector required unavailable approval for a write. Direct Git could not reach GitHub. The live branch still pointed at cd3bccd. No replay, numerical import, test, measurement or worker started. Preserve the separate local notes. Reconcile the live branch and publish this existing start before resuming R339. Continue in this chat for that recovery. PC/WSL2 daisy retains ownership. Released: no.
+
+## R364 RESUMED · 2026-12-23T15:50:36Z · R367 · Scientific R339
+
+rharris on PC/WSL2 daisy, Linux x86_64, retains /home/rharris/git/navier-stokes-vortex-lab on research/water-vortex-limits tracking origin/research/water-vortex-limits. Mac released. Published 5e4848c and fc36054 from the recovery checkout and synchronized the original clean checkout to fc36054. Earlier notes saved separately. No workload had started. Resume the same R338 replay and R339 initial contour comparison. Stop at the decision, a failed prerequisite or independent control, unresolved contradiction or resource limit.
