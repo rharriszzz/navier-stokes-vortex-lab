@@ -1,0 +1,81 @@
+R340 · R368 · PC/WSL2 daisy · Linux x86_64 · 23 December 2026
+Base 345baf7, start f847251. One numerical thread, disk scratch, 1,536 MiB address space and 420 seconds per command.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for the numerical work.
+System Python 3.14.4, Matplotlib 3.10.7+dfsg1, NumPy 2.3.5 and SciPy 1.16.3 for the plot.
+GNU time -v with timeout. All R339 input and evidence digests matched. All 30 prerequisite tests passed.
+Geometry tests used a manufactured ellipse. Input checks included all earlier sampled circles and 36 diffusion controls.
+One series measurement. Four archived data files matched the scratch outputs byte for byte.
+The second plot from the scratch outputs matched the archived plot byte for byte. Figure visually inspected.
+Audit checked report tables, slope sensitivities, uncertainty breakdown and discrepancy maxima against the data.
+No new flow solution, old release measurement, full historical suite or second R340 series measurement.
+
+command          elapsed   peak KiB    exit
+prerequisite     0:00.68      90248     0
+geometry         0:00.40      95236     0
+inputs           0:01.21     100272     0
+measure          0:28.32     103928     0
+tests            0:00.39      95720     0
+archive          0:00.13      18700     0
+plot             0:00.92     171104     0
+plot_check       0:00.50     170880     0
+suite            0:00.60     101884     0
+audit            0:00.01      13316     0
+
+test_gaussian_and_translation (tests.test_ring_contour.ContourTests.test_gaussian_and_translation) ... ok
+test_inputs (tests.test_ring_contour.ContourTests.test_inputs) ... ok
+test_no_extrapolation_or_mixed_component (tests.test_ring_contour.ContourTests.test_no_extrapolation_or_mixed_component) ... ok
+test_non_circular_loop_derivative (tests.test_ring_contour.ContourTests.test_non_circular_loop_derivative) ... ok
+test_quarter_signal_is_strict (tests.test_ring_contour.ContourTests.test_quarter_signal_is_strict) ... ok
+test_split_errors_cannot_compensate (tests.test_ring_contour.ContourTests.test_split_errors_cannot_compensate) ... ok
+test_matrix_and_physical_checks (tests.test_ring_contour_archive.ContourArchive.test_matrix_and_physical_checks) ... ok
+test_saved_controls (tests.test_ring_contour_archive.ContourArchive.test_saved_controls) ... ok
+test_uncertainties_and_markers (tests.test_ring_contour_archive.ContourArchive.test_uncertainties_and_markers) ... ok
+test_gaussian_dissipation (tests.test_ring_radius.RadiusTests.test_gaussian_dissipation) ... ok
+test_independent_transport_check_rejects_canceling_errors (tests.test_ring_radius.RadiusTests.test_independent_transport_check_rejects_canceling_errors) ... ok
+test_input_guard (tests.test_ring_radius.RadiusTests.test_input_guard) ... ok
+test_linear_strain_changes_sign (tests.test_ring_radius.RadiusTests.test_linear_strain_changes_sign) ... ok
+test_no_substitute_for_missing_or_ill_conditioned_radius (tests.test_ring_radius.RadiusTests.test_no_substitute_for_missing_or_ill_conditioned_radius) ... ok
+test_preflight (tests.test_ring_radius.RadiusTests.test_preflight) ... ok
+test_signed_gaussian_gradient_against_bessel (tests.test_ring_radius.RadiusTests.test_signed_gaussian_gradient_against_bessel) ... ok
+test_three_dimensional_curl (tests.test_ring_radius.RadiusTests.test_three_dimensional_curl) ... ok
+test_unknown_and_threshold_are_unresolved (tests.test_ring_radius.RadiusTests.test_unknown_and_threshold_are_unresolved) ... ok
+test_budgets_and_conditioning (tests.test_ring_radius_archive.RadiusArchiveTests.test_budgets_and_conditioning) ... ok
+test_comparison_and_uncertainties (tests.test_ring_radius_archive.RadiusArchiveTests.test_comparison_and_uncertainties) ... ok
+test_complete_matrix (tests.test_ring_radius_archive.RadiusArchiveTests.test_complete_matrix) ... ok
+test_early_history (tests.test_ring_radius_archive.RadiusArchiveTests.test_early_history) ... ok
+test_circulation_sign_and_velocity_scale (tests.test_ring_strain.RingStrainTest.test_circulation_sign_and_velocity_scale) ... ok
+test_isolated_gaussian_and_its_laplacian (tests.test_ring_strain.RingStrainTest.test_isolated_gaussian_and_its_laplacian) ... ok
+test_radial_kernel_including_coincidence (tests.test_ring_strain.RingStrainTest.test_radial_kernel_including_coincidence) ... ok
+test_gap_and_orientation_are_independent (tests.test_ring_sections.SectionGeometryTest.test_gap_and_orientation_are_independent) ... ok
+test_midpoint_has_no_fractional_rate (tests.test_ring_sections.SectionGeometryTest.test_midpoint_has_no_fractional_rate) ... ok
+test_single_ring_energy_against_angular_integral (tests.test_ring_sections.SectionGeometryTest.test_single_ring_energy_against_angular_integral) ... ok
+test_pair_assignment_at_facing_midplane (tests.test_ring_concentration.ConcentrationTest.test_pair_assignment_at_facing_midplane) ... ok
+test_translated_gaussian_has_known_width_area_and_fraction_radii (tests.test_ring_concentration.ConcentrationTest.test_translated_gaussian_has_known_width_area_and_fraction_radii) ... ok
+test_bad_orientation (tests.test_ring_snapshots.SnapshotTests.test_bad_orientation) ... ok
+test_radial_polynomial_uses_both_coordinates (tests.test_ring_snapshots.SnapshotTests.test_radial_polynomial_uses_both_coordinates) ... ok
+test_refuses_extrapolation_and_missing_flux (tests.test_ring_snapshots.SnapshotTests.test_refuses_extrapolation_and_missing_flux) ... ok
+test_rejects_boundary_contact (tests.test_ring_snapshots.SnapshotTests.test_rejects_boundary_contact) ... ok
+test_rejects_second_peak (tests.test_ring_snapshots.SnapshotTests.test_rejects_second_peak) ... ok
+test_strict_quarter_signal (tests.test_ring_snapshots.SnapshotTests.test_strict_quarter_signal) ... ok
+test_translated_ellipse (tests.test_ring_snapshots.SnapshotTests.test_translated_ellipse) ... ok
+test_diffusion_and_slopes (tests.test_ring_snapshots_archive.SnapshotArchive.test_diffusion_and_slopes) ... ok
+test_error_components_and_decisions (tests.test_ring_snapshots_archive.SnapshotArchive.test_error_components_and_decisions) ... ok
+test_history_and_circles (tests.test_ring_snapshots_archive.SnapshotArchive.test_history_and_circles) ... ok
+test_identity_and_integrals (tests.test_ring_snapshots_archive.SnapshotArchive.test_identity_and_integrals) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.326s
+
+OK
+
+df387843a1ac3a8f785c85e9614fa867ba23e141757126e4ac2a7310bc47ecb2  docs/physics-first/r340/inputs.sha256
+095345a351c56ff938b1d8795e33df1a2aa3a3e058c86b75abfafee12f3628c8  docs/physics-first/r340/checks.csv
+2a31a664d5f3d5fc5d8543b22339a99fbd0aa97a14a1368b51520a9124be8472  docs/physics-first/r340/series.csv
+be160fb20197fe290c1b1e4b7446c26c2afcc3f731254e90ef99829930529b58  docs/physics-first/r340/uncertainty.csv
+8bf9a7263ae37ceb73feceba29dd85f37452bca4cccafe85a36ab5dfd29caec0  docs/physics-first/r340/controls.json
+42579922869ccc57722835bc732181643489a3bd0636c614ebac2a06d81eb640  docs/physics-first/r340/area.png
+90d625be58032ea0de35d73be9e9debb6951a7666bd6f36279d062550b5ae12c  physics_first/ring_snapshots.py
+18f5cefff344716715a056bb7666b9475c62e4c41d41525ab47082fa77693361  physics_first/ring_snapshots_check.py
+86c45a97b21838ba7837c48a1c4874dc75c67c09ea1ad93bee3e521c4c0f8fa6  physics_first/plot_ring_snapshots.py
+62d424400bb0c92cac0a80fbd800a9efb2eb4020144679094e991288e88a2182  tests/test_ring_snapshots.py
+35fd2665291dd493c360618b0952c85eb1829765b811414ef2412735005580ab  tests/test_ring_snapshots_archive.py

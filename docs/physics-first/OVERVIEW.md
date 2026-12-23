@@ -54,6 +54,12 @@ We can trace a line through points with the same rotation through the section an
 
 ![In the facing plane a white curve encloses half the original circulation around the left peak. The area starts growing in isolation and at 9 mm and shrinking at 8 mm.](r339/area.png)
 
+## A first rate can overstate the final change
+
+If the isolated ring kept spreading at its initial rate, the area enclosing half its original swirl would grow 2.01% in 20 milliseconds. In [41 saved views of the ring](RING_SNAPSHOTS.md) it grew **1.30%**. The inner quarter spread less than the outer region. The core also changed shape. We could measure the half-area change to within 0.00166 percentage points on those fields. A second ring could complicate the measurement as the cores approach each other.
+
+![The isolated ring's half-circulation contour changes shape. The area enclosing half the original circulation grows 1.30% in 20 milliseconds.](r340/area.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
@@ -71,7 +77,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can we measure such small changes from snapshots?** The existing single-ring simulation gives us 41 views of the core over 20 milliseconds. We can test whether we recover its area as it flattens and whether the measurement is precise enough for a future comparison with a pair. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Why does spreading slow down?** The saved single-ring sections include water velocity and the action of viscosity. We can check how much each contributes to the changing area. That gives us a physical baseline for judging what a second ring adds. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
