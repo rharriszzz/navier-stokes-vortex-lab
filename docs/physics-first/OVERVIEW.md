@@ -86,6 +86,12 @@ Yes. At the **8 mm gap**, mark the water inside the half-circulation contour at 
 
 ![At 8 mm, arrows show where the contour overtakes the water and where it falls behind. The marked section shrinks faster than the net rate of entry.](r344/exchange.png)
 
+## Can the peak weaken while the water spins faster on average?
+
+Yes. At 9 mm the marked water loses some circulation through viscosity, but its cross section shrinks faster in proportion. Its mean rotation starts rising at **0.252 per second**, even as the strongest rotation falls. At 8 mm the marked mean rises at **0.467 per second**. In isolation it falls at **0.697 per second**. These rates tell us what happens at release. How much of the marked section gains rotation and how long the effect lasts remain open. [Following the same water at release](RING_SPIN.md)
+
+![At 9 mm the marked mean rises while the peak and the mean inside the fixed-circulation contour fall.](r345/spin.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.

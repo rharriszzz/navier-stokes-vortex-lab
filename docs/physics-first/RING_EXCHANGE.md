@@ -45,6 +45,6 @@ Both directions get faster at both gaps. The increases almost cancel. For exampl
 
 ## Limits of the result
 
-This is one instant in the symmetry plane of a free-space, constant-density calculation. A rate of area change in this slice cannot tell us how much **volume** has crossed around the two tilted rings. The [single-ring volume calculation](RING_OVERLAP.md) relies on axial symmetry. We have no paired time history here. Neither mixing, retention over time, sustained contraction nor physical preparation has been established. Whether the **marked water** spins faster on average requires its own circulation and area budgets.
+This is one instant in the symmetry plane of a free-space, constant-density calculation. A rate of area change in this slice cannot tell us how much **volume** has crossed around the two tilted rings. The [single-ring volume calculation](RING_OVERLAP.md) relies on axial symmetry. We have no paired time history here. Neither mixing, retention over time, sustained contraction nor physical preparation has been established. The [circulation and area budgets for the marked water](RING_SPIN.md) show that its mean rotation starts increasing at both gaps.
 
 [Rates and decisions](r344/rates.csv) · [Independent checks](r344/checks.csv) · [Refinements](r344/changes.csv) · [Zero resolution](r344/zeros.csv) · [Uncertainty](r344/uncertainty.csv) · [Controls](r344/controls.json) · [Derivation and replay](r344/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
