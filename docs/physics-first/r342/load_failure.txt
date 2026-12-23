@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/rharris/git/navier-stokes-vortex-lab/physics_first/ring_material_check.py", line 211, in <module>
+    run(parser.parse_args().directory)
+  File "/home/rharris/git/navier-stokes-vortex-lab/physics_first/ring_material_check.py", line 183, in run
+    fixed, controls, seeds, source = load()
+                                     ^^^^^^
+  File "/home/rharris/git/navier-stokes-vortex-lab/physics_first/ring_material_check.py", line 34, in load
+    r, z, frames, centers, checks = check_archive()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 5)

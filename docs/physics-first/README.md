@@ -4,7 +4,9 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
-**Scientific R341 · 23 December 2026.** Inward flow explains why the isolated ring's half-circulation area grew 1.300% in 20 ms against 2.011% at the initial rate. Flow reduced growth by 0.741 percentage points. Stronger viscous spreading added back 0.030 points. How much circulation stayed with the same water remains open. [Report and figure](RING_BALANCE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+**Scientific R342 · 23 December 2026.** After 20 ms the water that started with half the isolated ring's circulation retained 98.621% of its own starting value. Its cross section grew 0.515%. Enclosing the original circulation required 1.300% more area than at release. How much of the original water still lies inside that contour remains open. [Report and figure](RING_MATERIAL.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
+**Scientific R341 · 23 December 2026.** Inward flow explains why the isolated ring's half-circulation area grew 1.300% in 20 ms against 2.011% at the initial rate. Flow reduced growth by 0.741 percentage points. Stronger viscous spreading added back 0.030 points. [Report and figure](RING_BALANCE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R340 · 23 December 2026.** Over 20 ms the area enclosing half the original circulation of the isolated ring grew 1.300%. Holding the release rate constant would predict 2.011%. The measurement uncertainty stayed below 0.00166 percentage points on 41 saved sections. Both proposed signal scales clear that sampling limit. Duration for the pair and solver accuracy remain open. [Report and figure](RING_SNAPSHOTS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 

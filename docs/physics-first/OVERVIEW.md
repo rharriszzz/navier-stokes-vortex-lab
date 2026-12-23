@@ -68,7 +68,13 @@ Over 20 milliseconds this inward flow took **0.741 percentage points** off the p
 
 ![Inward flow increasingly offsets viscous spreading. Together they account for the observed growth over 20 milliseconds.](r341/balance.png)
 
-The boundary can move relative to the water. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we follow the water that started inside it.
+## What happened to the original water?
+
+Imagine marking all the water inside the half-circulation boundary at release. After 20 milliseconds that water occupied **0.515% more area** and held **98.621% of its starting circulation**. Viscosity carried rotation across its edge. To capture the original amount of circulation we needed **1.300% more area** than at release. [Following the water](RING_MATERIAL.md)
+
+![The boundary following the water and the contour enclosing half the original circulation separate. The area of the marked water grows and its circulation falls.](r342/material.png)
+
+The outlines overlap, but each extends beyond the other. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much of the original water remains inside the half-circulation contour.
 
 ## Why we tested water that moves in a straight line
 
