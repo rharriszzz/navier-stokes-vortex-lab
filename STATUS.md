@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R339 · 23 December 2026.** At the facing section the area containing half the original circulation starts shrinking at 1.380 mm²/s at an 8 mm gap. At 9 mm it grows at 0.499 mm²/s, compared with 8.780 mm²/s in isolation. Letting the boundary follow the core shape confirms the signs of the circular measurements. Duration remains open. [Report and figure](docs/physics-first/RING_CONTOUR.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R338 · 19 December 2026.** At the facing section the radius enclosing half the original circulation starts shrinking at 0.123 mm/s for an 8 mm gap. At 9 mm it spreads at 0.055 mm/s, compared with 0.840 mm/s in isolation. All three fractions and both centers agree on the signs in this constant-density reference. Persistence and area change remain open. [Result and figure](docs/physics-first/RING_RADIUS.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R337 · 19 December 2026.** On 256² cells fourth-order transport cut the false pressure rate from 195.84 to 0.445 Pa/s RMS with the same four neighbors. In the two-cell water test the excess mass moved at the correct speed with zero torque. These checks used uniform velocity at one instant. Both production failures remain. [Result and figure](docs/physics-first/WATER_FOURTH.md) · [Next task](SESSION_HANDOFF.md#next-task)

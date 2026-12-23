@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R339 · R364 resumed by R367 · 23 December 2026 · The area enclosing half the original circulation starts shrinking at 8 mm.** [Report and figure](docs/physics-first/RING_CONTOUR.md) · [Signed comparisons](docs/physics-first/r339/comparison.csv) · [Budgets](docs/physics-first/r339/budgets.csv) · [Controls](docs/physics-first/r339/controls.json) · [Derivation and replay](docs/physics-first/r339/REPLAY.md) · [Next task](#next-task). At the facing section the initial area rates were +8.780 mm²/s in isolation, −1.380 at 8 mm and +0.499 at 9 mm. Both gaps slow spreading. All three fractions and both earlier circles agree on direction. The small isolated contour versus peak-circle speed differences at 25% and 50% remain unresolved. Persistence, parent circulation retention and compressible evolution remain open.
+
+PC/WSL2 daisy retains ownership. Published the pending start 5e4848c and interruption fc36054, synchronized the original checkout and published resumption f1a74e0. Earlier local work preserved separately. Added ring_contour.py, ring_contour_check.py, plot_ring_contour.py, two test files, RING_CONTOUR.md and r339 plan, inputs, results, checks, figure, timings and replay. Updated RING_RADIUS.md, overview, both READMEs, status, direction, handoff and logs. R338 replayed once with 21 tests and four byte matches. The single R339 measurement finished in 70.10 s at 90,928 KiB. All 30 targeted tests passed. Checked signed flux, component geometry, independent loop and level derivatives, Gaussian diffusion, drift, refinement, origins, uncertainty, markers, archived arithmetic and figure bytes. No time advance, search, new release design, solver work, pressure replay, 3D evolution, hardware, FEM, historical suite or merge. Use `/new` after delivery because the comparison is saved and the next task evaluates archived snapshots.
+
+### Previous circular radius comparison
+
 **Scientific R338 · R363 · 19 December 2026 · The half-circulation radius starts shrinking at 8 mm and spreading at 9 mm.** [Report and figure](docs/physics-first/RING_RADIUS.md) · [Signed rates](docs/physics-first/r338/comparison.csv) · [Budgets](docs/physics-first/r338/budgets.csv) · [Controls](docs/physics-first/r338/controls.json) · [Derivation and replay](docs/physics-first/r338/REPLAY.md) · [Next task](#next-task). The isolated rate is +0.83964 mm/s. At the facing section the 8 and 9 mm pairs gave −0.12270 and +0.05464 mm/s. Both centers and all three fractions agree on the signs. The constant-density release calculation leaves area, duration and physical realizability open.
 
 PC/WSL2 daisy retains ownership. Earlier local notes and assessment preserved separately. Added ring_radius.py, ring_radius_check.py, plot_ring_radius.py, two test files, RING_RADIUS.md and r338 plan, digests, signed tables, checks, figure, resources and replay. Updated the overview, both READMEs, direction, status, handoff and logs. All 21 targeted tests passed. One measurement exited zero in 32.63 s at 90180 KiB. Verified inputs, release radii and rates, independent loop and disk budgets, diffusion and drift, spatial refinement, isolated history, center sensitivity, archive arithmetic, plot bytes, links and whitespace. Task processes finished. No time advance, solver change or qualification, pressure replay, new release design, parameter search, 3D evolution, hardware, FEM, full historical suite or merge. Use `/new` after delivery because the release comparison is complete and the contour calculation needs a fresh derivation.
@@ -2088,13 +2094,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R363 · Scientific R338 |
+| Field | R364 resumed by R367 · Scientific R339 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
-| Checkout | /home/rharris/git/navier-stokes-vortex-lab, sole local worktree, empty stashes. Preserve the earlier local notes separately. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R363 start dbe9fcb published from synchronized 2958b3b. Completion prepared for scoped publication. Preserve the separate local review and notes. |
-| Runtime | [R338 replay](docs/physics-first/r338/REPLAY.md) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1. One numerical thread. Use disk scratch because /tmp is nearly full. Task processes finished. |
-| Next decision | [Does the area containing the same circulation start shrinking when the boundary follows the core shape?](#next-task) |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, empty stashes. Keep the earlier local assessment and notes separate. The auxiliary recovery checkout in `.contour.2nqcmqcl.out/work` is inactive. Use the original checkout. |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. Recovery published through fc36054 and resumption f1a74e0. Completion prepared for scoped publication. |
+| Runtime | [R339 resources](docs/physics-first/r339/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
+| Next decision | [Can we resolve the change in contour area from the saved isolated-ring fields?](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2279,6 +2285,18 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can we recover changes in contour area from the 41 saved isolated-ring snapshots?** The [R339 release comparison](docs/physics-first/RING_CONTOUR.md) predicts initial shrinking at 8 mm and slower spreading at 9 mm. First test the measurement on a known evolving single ring, where flattening and drift made [carried circles and effective area](docs/physics-first/CONCENTRATION_AND_WATER_STEP.md) disagree in magnitude. This is a reanalysis of saved data only.
+
+1. Check the [R339 inputs and evidence hashes](docs/physics-first/r339/REPLAY.md#reproduce-from-the-repository-root) and all 30 targeted tests. Bind the [41 archived fields](docs/physics-first/ring-evolution/n16_L80_s4_fields.npz), [history](docs/physics-first/ring-evolution/n16_L80_s4.csv) and [R291 section measurements](docs/physics-first/r291/sections/n16_L80_s4.csv) by digest. Verify time, axes, channels, orientation, units, release normalization and the earlier sampled radii. Read [R291 limits](docs/physics-first/r291/PROTOCOL.md) and [sampling details](docs/physics-first/r291/REPLAY.md#measurement-details). Establish numerical floors, independent checks and uncertainty before evaluating the series. No need to regenerate the simulations or release measurements.
+2. For 0 through 20 ms use the signed azimuthal vorticity on the 0.25 mm meridional patch and the area element dr dz. Keep the connected component enclosing the ridge at 50% of Γ₀ = 0.0036 m²/s, with 25% and 75% controls. Require closed regular contours inside the patch, unique level, no extrapolation and separation from other peaks. Check area and flux independently by a second integration method and velocity circulation around the same rim. Test the analytic release and diffusing Gaussian ring sampled on this grid, including half-cell shifts. Check interpolation, quadrature, level, origin, precision and spatial subsampling separately. Distinguish measurement uncertainty on saved samples from solver accuracy.
+3. Report release-relative area and equal-area radius changes alongside the earlier circles and whole-section effective area. Compare the early slope with the R339 isolated rate allowing for archived viscosity and output interval. At the last three outputs apply the quarter-signal rule. Can this sampling distinguish the conditional half-circulation area scales of 0.316% and 0.114%? Use actual changes for any claim, and label unresolved quantities. Save a signed series, uncertainty breakdown, tests, figure and replay. This cannot establish persistence for the pair.
+
+Use disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop at this measurement decision, loss of identity, failed prerequisite or independent control, unresolved contradiction or resource limit. No time advance, 3D calculation, new release, parameter search, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Keep the [deferred pressure study](#deferred-translation), full inversion reference, volume baseline, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after delivery because the instantaneous comparison and its checks are saved and the snapshot measurement needs a separate error analysis. Send **Continue** separately. Recommended GPT-6.3 Astra/high for the measurement and interpretation. Use GPT-6.2 Sol/medium for routine packaging alone and return to high reasoning on failed checks or scientific decisions.
+
+### Historical contour comparison completed by scientific R339
 
 **Does the area enclosing the same circulation also start to shrink if the boundary can follow the shape of the core?** [R338](docs/physics-first/RING_RADIUS.md) found a negative circular radius rate at 8 mm and a positive rate at 9 mm. Test the area inside a contour of constant signed normal vorticity around the facing peak. Adjust the contour level to retain half of the original circulation of one ring. This removes the arbitrary choice of a circular boundary and its center.
 

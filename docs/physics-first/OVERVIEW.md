@@ -1,10 +1,10 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 19 December 2026*
+*Water vortex research · 23 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
-**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** Our release calculation predicts that a circle enclosing half the original swirl starts shrinking at an 8 mm gap. At 9 mm it starts growing. We have yet to show how long either effect lasts. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
+**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** At an 8 mm gap the area enclosing half the original swirl starts shrinking. At 9 mm it starts growing. We see the same signs both with a circle and when the boundary can change shape. We have yet to show how long either effect lasts. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
 
 ![Cutaway of a simulated vortex ring at 20 milliseconds. Its minor width fell 2.94%, its major width grew 6.10% and its effective area grew 1.46%.](../figures/ring-section.png)
 
@@ -48,6 +48,12 @@ Take a circle on the near side of one ring. Carry its center with the water and 
 
 Viscosity spreads the rotation at almost the same rate in all three cases. At 8 mm the flow draws rotation inward fast enough to overcome that spreading. At 9 mm it offsets about 93.5% of the spreading. Circles enclosing 25% and 75% of the original swirl agree on the signs. We used a constant-density model at the instant of release. [Rates, figure and uncertainty](RING_RADIUS.md)
 
+## Letting the boundary change shape
+
+We can trace a line through points with the same rotation through the section and adjust that value until the line encloses half the original swirl. This avoids choosing where to center a circle. At release the enclosed area is about 8.73 mm². With the closer partner, the inward flow overcomes viscous spreading. At 9 mm it cancels about 94% of that spreading. [Area rates and checks](RING_CONTOUR.md)
+
+![In the facing plane a white curve encloses half the original circulation around the left peak. The area starts growing in isolation and at 9 mm and shrinking at 8 mm.](r339/area.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
@@ -65,7 +71,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does the same circulation occupy less area when we let the boundary follow the shape of the core?** Compare the initial change in that area with the change inferred from circles. This will tell us how much the answer depends on the shape we use to measure it. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can we measure such small changes from snapshots?** The existing single-ring simulation gives us 41 views of the core over 20 milliseconds. We can test whether we recover its area as it flattens and whether the measurement is precise enough for a future comparison with a pair. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
