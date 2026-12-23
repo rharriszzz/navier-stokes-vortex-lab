@@ -46,4 +46,6 @@ If the initial rates held for 20 ms, the half-circulation area changes would be 
 
 These are constant-density, viscous release calculations. Holding circulation fixed by construction does not demonstrate that the ring retains it. The selected area also differs from the [effective area of the whole section](CONCENTRATION_AND_WATER_STEP.md). Before claiming sustained contraction, require independent evidence of retained circulation, area and radius decreases, material stretching and stronger rotation together over at least three consecutive outputs. End parent attribution if the cores cease to separate. The compressible rotating-water tests remain unqualified.
 
+[Measuring entry and exit separately](RING_EXCHANGE.md) shows that outside water enters even as the contour shrinks at 8 mm. The marked section itself starts shrinking by 10.16 mm²/s.
+
 The [41 isolated-ring snapshots](RING_SNAPSHOTS.md) resolve 1.300% growth of the half-circulation area over 20 ms. The sampling uncertainty was small enough for both conditional scales in this single-ring test. The [balance of flow and viscosity](RING_BALANCE.md) explains the slowdown in isolation.

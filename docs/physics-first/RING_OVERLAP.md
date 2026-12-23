@@ -48,6 +48,6 @@ All three contours enclosed some water that started outside. At 25%, subtracting
 
 Two methods found the same two crossings at all 40 times after release for each contour. They agreed on the position of each crossing within 0.001 µm. For every part, their area, volume and circulation differed by less than 0.000002% of the corresponding release total. Both methods use the same saved fields. The larger uncertainties above include sensitivity to the paths and the sampled fields.
 
-This analysis uses a [constant-density, axisymmetric simulation of one ring](RING_EVOLUTION.md). It does not establish solver accuracy, the fate of the entire ring or the duration of [narrowing with a partner](RING_CONTOUR.md). A useful next comparison is how fast the contour initially passes through the water at the facing section of the proposed pair.
+This analysis uses a [constant-density, axisymmetric simulation of one ring](RING_EVOLUTION.md). It does not establish solver accuracy, the fate of the entire ring or the duration of [narrowing with a partner](RING_CONTOUR.md). The [paired release calculation](RING_EXCHANGE.md) measures how fast the contour passes through the water in both directions at the facing section.
 
 [Parts in SI units](r343/parts.csv) · [Water shares and differences](r343/series.csv) · [Crossings](r343/crossings.csv) · [Checks](r343/checks.csv) · [Uncertainty](r343/uncertainty.csv) · [Decisions](r343/controls.json) · [Method and replay](r343/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

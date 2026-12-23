@@ -80,6 +80,12 @@ At 20 milliseconds **92.50% of the marked water** lay inside the half-circulatio
 
 ![Orange marks original water outside the contour. Teal marks water that started outside and is now inside. Both are visible at 20 ms.](r343/overlap.png)
 
+## Does water still enter a shrinking contour?
+
+Yes. At the **8 mm gap**, mark the water inside the half-circulation contour at release. As the marked section shrinks, the contour takes in outside water on one side and leaves marked water behind on the other. The two rates differ by **8.78 mm²/s**. The marked section shrinks by **10.16 mm²/s**, so the contour shrinks by **1.38 mm²/s** overall. At **9 mm** the same balance tips the other way. The marked section shrinks by only 8.28 mm²/s. [Where water enters and leaves](RING_EXCHANGE.md)
+
+![At 8 mm, arrows show where the contour overtakes the water and where it falls behind. The marked section shrinks faster than the net rate of entry.](r344/exchange.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.
@@ -97,7 +103,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does a tighter contour keep the same water?** At 8 mm the facing contour starts shrinking. Different parts of its edge could still move in opposite directions relative to the water. Compare those motions at release with the 9 mm gap and the isolated ring. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Does the marked water spin faster on average?** Its cross section starts shrinking at both gaps, but viscosity also carries rotation across its boundary. Compare those effects with each other and with the change at the peak. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R344 · 23 December 2026.** At an 8 mm gap the half-circulation contour starts taking in outside water at 52.07 mm²/s and leaving marked water behind at 43.29 mm²/s. The marked section shrinks by 10.16 mm²/s, so the contour still shrinks by 1.38 mm²/s. At 9 mm it grows by 0.50 mm²/s. [Report and figure](RING_EXCHANGE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R343 · 23 December 2026.** After 20 ms the isolated ring's half-circulation contour still enclosed 92.50% of the water it enclosed at release. Of the water inside at 20 ms, 9.30% had started outside. The enclosed volume increased. [Report and figure](RING_OVERLAP.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R342 · 23 December 2026.** After 20 ms the water that started with half the isolated ring's circulation retained 98.621% of its own starting value. Its cross section grew 0.515%. Enclosing the original circulation required 1.300% more area than at release. The [overlap measurement](RING_OVERLAP.md) follows the volume of water inside. [Report and figure](RING_MATERIAL.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
