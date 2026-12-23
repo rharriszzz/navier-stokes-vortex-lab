@@ -45,3 +45,5 @@ At half circulation the integrated viscous transport predicted a change of −1.
 We used 41 saved sections of a [constant-density, axisymmetric simulation](RING_EVOLUTION.md). Six reference markers agreed within 0.011 µm. The uncertainties measure sensitivity to tracking, interpolation and integration on those samples. Solver error for the material loops remains unknown. The loss applies to the selected water inside each loop. It does not measure a loss from the whole ring or show how long the [two-ring effect](RING_CONTOUR.md) lasts.
 
 [Paths](r342/paths.npz) · [Integrals](r342/integrals.csv) · [Changes and residuals](r342/series.csv) · [Sensitivities](r342/uncertainty.csv) · [Controls](r342/controls.json) · [Derivation and replay](r342/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
+The [overlap measurement](RING_OVERLAP.md) found that 92.50% of the marked water lay inside the half-circulation contour after 20 ms. Of the water then inside, 9.30% had started outside.

@@ -4,7 +4,9 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
-**Scientific R342 · 23 December 2026.** After 20 ms the water that started with half the isolated ring's circulation retained 98.621% of its own starting value. Its cross section grew 0.515%. Enclosing the original circulation required 1.300% more area than at release. How much of the original water still lies inside that contour remains open. [Report and figure](docs/physics-first/RING_MATERIAL.md) · [Next task](SESSION_HANDOFF.md#next-task)
+**Scientific R343 · 23 December 2026.** After 20 ms the isolated ring's half-circulation contour still enclosed 92.50% of the water it enclosed at release. Of the water inside at 20 ms, 9.30% had started outside. The enclosed volume increased. [Report and figure](docs/physics-first/RING_OVERLAP.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R342 · 23 December 2026.** After 20 ms the water that started with half the isolated ring's circulation retained 98.621% of its own starting value. Its cross section grew 0.515%. Enclosing the original circulation required 1.300% more area than at release. The [overlap measurement](docs/physics-first/RING_OVERLAP.md) follows the volume of water inside. [Report and figure](docs/physics-first/RING_MATERIAL.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R341 · 23 December 2026.** Inward flow explains why the isolated ring's half-circulation area grew 1.300% in 20 ms against 2.011% at the initial rate. Flow reduced growth by 0.741 percentage points. Stronger viscous spreading added back 0.030 points. [Report and figure](docs/physics-first/RING_BALANCE.md) · [Next task](SESSION_HANDOFF.md#next-task)
 

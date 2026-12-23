@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R343 · R371 · 23 December 2026 · The half-circulation contour still enclosed 92.50% of the marked water after 20 ms.** [Report and figure](docs/physics-first/RING_OVERLAP.md) · [Regions](docs/physics-first/r343/parts.csv) · [Shares](docs/physics-first/r343/series.csv) · [Crossings](docs/physics-first/r343/crossings.csv) · [Checks](docs/physics-first/r343/checks.csv) · [Errors](docs/physics-first/r343/uncertainty.csv) · [Decisions](docs/physics-first/r343/controls.json) · [Method and replay](docs/physics-first/r343/REPLAY.md) · [Next task](#next-task). Of the 0.8353 mL inside at 20 ms, 9.30% started outside. Of the 0.8191 mL marked at release, 7.50% lay outside. These are instantaneous volume fractions. The marked water retained 98.621% of its original circulation across both regions. The net 25% area difference from subtracting the crescents is unresolved. The previous direct area result stands. Cumulative exchange, solver accuracy, whole-parent retention, paired persistence and physical preparation remain open.
+
+PC/WSL2 daisy retains ownership. Start 17ad8d4 published from synchronized 64134cc. Earlier local work kept separate. Added ring_overlap.py, ring_overlap_check.py, plot_ring_overlap.py, two test files, RING_OVERLAP.md and r343 plan, hashes, five tables, controls, plot, resources and replay. Updated RING_MATERIAL.md, RING_SNAPSHOTS.md, overview, both READMEs, status, direction, handoff and logs. R340–R342 replays matched all 15 files including three figures. One R343 measurement took 32.29 s at 111,808 KiB. All 75 targeted tests passed. Checked analytic disks, near cancellation, tangency refusal, intersections, arc and polar integrals, domain sums, sensitivities, denominators, decisions, tables, figure bytes, links and whitespace. No flow evolution, new release, 3D calculation, search, pressure replay, solver change or qualification, hardware, FEM, historical suite or merge. Use `/new` after delivery because the occupancy results are saved and the paired release rates need a separate derivation.
+
+### Previous material-loop comparison
+
 **Scientific R342 · R370 · 23 December 2026 · The original water retained 98.621% of its starting circulation.** [Report and figure](docs/physics-first/RING_MATERIAL.md) · [Paths](docs/physics-first/r342/paths.npz) · [Integrals](docs/physics-first/r342/integrals.csv) · [Changes and residuals](docs/physics-first/r342/series.csv) · [Errors](docs/physics-first/r342/uncertainty.csv) · [Controls](docs/physics-first/r342/controls.json) · [Derivation and replay](docs/physics-first/r342/REPLAY.md) · [Next task](#next-task). In the isolated ring after 20 ms the water initially carrying half the circulation occupied 0.515% more area, while the area at fixed circulation grew 1.300%. Viscous transport accounts for the 1.379% circulation loss. Mean vorticity fell 1.884%. Volume drift and signed closure residuals are unresolved. The amount of water common to the two regions, solver error, whole-parent retention, paired persistence and physical preparation remain open.
 
 PC/WSL2 daisy retains ownership. Start fd627c2 published from 7d7e2f9. Earlier local work kept separate. Added ring_material.py, ring_material_check.py, plot_ring_material.py, two test files, RING_MATERIAL.md and r342 plan, inputs, load failure, paths, three tables, controls, plot, timings and replay. Updated RING_BALANCE.md, RING_SNAPSHOTS.md, overview, both READMEs, status, direction, handoff and logs. R340 and R341 replays matched all nine files, including both plots. Corrected a six-value archive unpack before tracking and added a release-input test. All 63 targeted tests passed. One complete measurement took 12.17 s at 112,768 KiB. Checked marker paths, translation, strain, varying rim vorticity, identity, volume, independent integrals, sensitivities, ratios, quadratures, decisions, report tables, plot bytes, links and whitespace. No new simulation, 3D calculation, pressure replay, solver change or qualification, search, hardware, FEM, historical suite or merge. Use `/new` after delivery because the paths and decisions are saved and the overlap calculation needs its own geometric checks.
@@ -2112,13 +2118,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R370 · Scientific R342 |
+| Field | R371 · Scientific R343 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, empty stashes. Keep the earlier local assessment and notes separate. The auxiliary recovery checkout in `.contour.2nqcmqcl.out/work` is inactive. Use the original checkout. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R341 delivered at 7d7e2f9, R370 start fd627c2 published. Completion prepared for scoped publication. |
-| Runtime | [R342 resources](docs/physics-first/r342/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
-| Next decision | [How much of the original water remains inside the half-circulation contour?](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R342 delivered at 64134cc, R371 start 17ad8d4 published. Completion prepared for scoped publication. |
+| Runtime | [R343 resources](docs/physics-first/r343/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
+| Next decision | [How fast does the facing contour move through the water at release?](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2303,6 +2309,18 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How fast does the facing contour move through the water at release?** [R339](docs/physics-first/RING_CONTOUR.md) found a shrinking half-circulation section at an 8 mm gap and a growing one at 9 mm. [R343](docs/physics-first/RING_OVERLAP.md) shows that subtracting areas can hide opposite motions. Measure the two initial rates separately in the symmetry plane of the pair and compare with isolation. Use sectional area per time for the pair. The isolated ring's volume weight r relies on axial symmetry.
+
+1. Check the [R339 release inputs, evidence and limits](docs/physics-first/r339/PLAN.md), the [R343 evidence](docs/physics-first/r343/REPLAY.md#reproduce-from-the-repository-root) and the 75 targeted tests. Hash and test verification suffice for the archived studies. No need to repeat the time histories. Fix numerical floors, controls and sensitivity estimates before comparing. Use only the R339 free-space geometry, viscosity, signed field, two placements and their isolated controls. Keep Γ₀ = 0.0036 m²/s, 50% primary and 25% and 75% controls. Retain the [R291 limits](docs/physics-first/r291/PROTOCOL.md).
+2. Derive the outward speed of the fixed-circulation contour relative to the local water along the initial rim from [the changing-level identity](docs/physics-first/r339/REPLAY.md#moving-the-boundary). Keep the full spatial Laplacian, stretching, signs and changing level. Integrate positive and negative parts separately for the one-sided initial rates of fixed-only and material-only **sectional areas**, initially zero. Locate sign changes and bound sensitivity to their quadrature. Compare their signed difference plus material area rate with R339. Independently check local speed, the material rate and integrated rates, including rigid drift, a diffusing Gaussian and a case with opposing motions. Do not infer the two rates from their net.
+3. Save rim profiles, signed totals, uncertainties, controls, tests, plot and replay. Vary quadrature, source count, origin, level, derivative and zero resolution. Compare both gaps with isolation including both errors. Require uncertainty strictly below one quarter of every claimed magnitude. Label unresolved signs. Explain whether the 8 mm contour initially takes in other water even as it shrinks, and how this differs at 9 mm. No finite-time retention, mixing, sustained contraction or hardware inference.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop at this instantaneous comparison, failed prerequisite or independent control, lost identity or resolution, unresolved contradiction or resource limit. No flow evolution, new release design, search, pressure replay, solver change or qualification, 3D run, hardware, FEM or historical allocation. Keep the [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after delivery because the isolated overlap evidence is saved and the paired comparison needs a separate boundary calculation. Send **Continue** separately. Recommended GPT-6.3 Astra/high for the rate derivation and interpretation. Use GPT-6.2 Sol/medium for routine packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical water overlap completed by scientific R343
 
 **How much of the original water remains inside the half-circulation contour?** [R342](docs/physics-first/RING_MATERIAL.md) found that the marked water retained 98.621% of its circulation after 20 ms. That percentage measures rotation. To measure the water itself, intersect the region carried from release with the region selected by [fixed signed circulation](docs/physics-first/RING_SNAPSHOTS.md) at each time. Opposite differences can nearly cancel in the area comparison.
 

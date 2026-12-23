@@ -74,7 +74,11 @@ Imagine marking all the water inside the half-circulation boundary at release. A
 
 ![The boundary following the water and the contour enclosing half the original circulation separate. The area of the marked water grows and its circulation falls.](r342/material.png)
 
-The outlines overlap, but each extends beyond the other. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much of the original water remains inside the half-circulation contour.
+## How much water do the outlines share?
+
+At 20 milliseconds **92.50% of the marked water** lay inside the half-circulation contour. Of the water inside at that instant, **9.30%** had started outside. Those percentages use different totals. The contour enclosed 0.8191 mL at release and 0.8353 mL at the end. The orange and teal areas nearly cancel when we subtract one from the other. The teal area lies farther from the axis on average, so it sweeps out more water per square millimetre. [Measuring the overlap](RING_OVERLAP.md)
+
+![Orange marks original water outside the contour. Teal marks water that started outside and is now inside. Both are visible at 20 ms.](r343/overlap.png)
 
 ## Why we tested water that moves in a straight line
 
@@ -93,7 +97,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Why does spreading slow down?** The saved single-ring sections include water velocity and the action of viscosity. We can check how much each contributes to the changing area. That gives us a physical baseline for judging what a second ring adds. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Does a tighter contour keep the same water?** At 8 mm the facing contour starts shrinking. Different parts of its edge could still move in opposite directions relative to the water. Compare those motions at release with the 9 mm gap and the isolated ring. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

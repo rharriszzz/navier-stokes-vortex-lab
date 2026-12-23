@@ -1,0 +1,51 @@
+{
+  "gamma": 0.0036,
+  "nu": 1.003395e-06,
+  "last_three": {
+    "0.25": {
+      "retained_change": "negative",
+      "outside": "positive",
+      "other": "positive",
+      "present_change": "negative",
+      "material_only_area": "positive",
+      "fixed_only_area": "positive",
+      "net_area": "unresolved",
+      "material_only_volume": "positive",
+      "fixed_only_volume": "positive",
+      "net_volume": "positive",
+      "material_only_circulation": "positive",
+      "fixed_only_circulation": "positive",
+      "net_circulation": "positive"
+    },
+    "0.5": {
+      "retained_change": "negative",
+      "outside": "positive",
+      "other": "positive",
+      "present_change": "negative",
+      "material_only_area": "positive",
+      "fixed_only_area": "positive",
+      "net_area": "positive",
+      "material_only_volume": "positive",
+      "fixed_only_volume": "positive",
+      "net_volume": "positive",
+      "material_only_circulation": "positive",
+      "fixed_only_circulation": "positive",
+      "net_circulation": "positive"
+    },
+    "0.75": {
+      "retained_change": "negative",
+      "outside": "positive",
+      "other": "positive",
+      "present_change": "negative",
+      "material_only_area": "positive",
+      "fixed_only_area": "positive",
+      "net_area": "positive",
+      "material_only_volume": "positive",
+      "fixed_only_volume": "positive",
+      "net_volume": "positive",
+      "material_only_circulation": "positive",
+      "fixed_only_circulation": "positive",
+      "net_circulation": "positive"
+    }
+  }
+}
