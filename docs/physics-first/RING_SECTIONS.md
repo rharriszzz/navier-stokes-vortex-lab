@@ -4,6 +4,8 @@
 
 ![Fractional net rate along the facing radial diameter for three release states and the isolated control. The second panel distinguishes candidate strong-core samples that grow only with the partner from those that also grow in isolation.](ring-experiment/facing.png)
 
+[Integrating over the facing section](RING_PARTITION.md) gives the area and circulation shares gaining rotation at both gaps. With the doubled circulation, both shares exceed half in the pair and fall below half in isolation. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
 ## Normal sections and controls
 
 Evaluate the left ring at 0°, 11.25°, 45°, 90° and 180° from facing. Reflections supply the equivalent arcs on the right and across the y=0 plane. At each station the first section axis is the outward radial vector of the parent circle. The second is its oriented tangent crossed with the radial vector, opposite its propagation normal. Sample r/a = 0, ¼, ½, ¾, 1, 1½ and 2 at 15° intervals, once at r = 0. Use the full summed ω, project the total gradient and vector Laplacian along ω̂, and repeat with the isolated field at the same laboratory points. Direction departs from the geometric tangent by up to 6.72° on the sampled 11.25° near shoulder of the closer pair. Values describe individual material points at release.

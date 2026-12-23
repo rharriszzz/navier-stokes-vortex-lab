@@ -44,4 +44,6 @@ The mean weights each parcel by its **current area in the slice**. It does not t
 
 We checked the circulation rate by differentiating the velocity integral around a moving loop, integrating through the interior with changing area weights and using the two directional rates at the rim. The three checks agree with the marked mean rate within 0.000000005 s⁻¹. Their shared inputs limit what this agreement tells us about the physical model.
 
+The [map of local changes](RING_PARTITION.md) shows how a declining peak at 9 mm can coexist with increasing rotation over 50.78% of the marked area.
+
 [Signed rates and decisions](r345/rates.csv) · [Budgets and refinements](r345/budgets.csv) · [Uncertainty](r345/uncertainty.csv) · [Controls](r345/controls.json) · [Derivation and replay](r345/REPLAY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

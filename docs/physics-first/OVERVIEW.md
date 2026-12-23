@@ -88,9 +88,15 @@ Yes. At the **8 mm gap**, mark the water inside the half-circulation contour at 
 
 ## Can the peak weaken while the water spins faster on average?
 
-Yes. At 9 mm the marked water loses some circulation through viscosity, but its cross section shrinks faster in proportion. Its mean rotation starts rising at **0.252 per second**, even as the strongest rotation falls. At 8 mm the marked mean rises at **0.467 per second**. In isolation it falls at **0.697 per second**. These rates tell us what happens at release. How much of the marked section gains rotation and how long the effect lasts remain open. [Following the same water at release](RING_SPIN.md)
+Yes. At 9 mm the marked water loses some circulation through viscosity, but its cross section shrinks faster in proportion. Its mean rotation starts rising at **0.252 per second**, even as the strongest rotation falls. At 8 mm the marked mean rises at **0.467 per second**. In isolation it falls at **0.697 per second**. These rates tell us what happens at release. How long the effect lasts remains open. [Following the same water at release](RING_SPIN.md)
 
 ![At 9 mm the marked mean rises while the peak and the mean inside the fixed-circulation contour fall.](r345/spin.png)
+
+## How much of the water starts spinning faster?
+
+At **9 mm**, local rotation increases over **50.78%** of the marked area. That part carries **50.66%** of the marked circulation. The dividing line curves around the peak, which lies just on the weakening side. At **8 mm** the gaining side covers **51.66%** of the area, compared with **46.54%** in isolation. Both pairs have a narrow majority gaining rotation, even though only the closer pair starts packing half the original circulation into less area. [Map, signed rates and uncertainty](RING_PARTITION.md)
+
+![Facing sections with stronger rotation in teal and weaker rotation in rust. The enlarged views show the line separating them and the peak.](r346/partition.png)
 
 ## Why we tested water that moves in a straight line
 
@@ -109,7 +115,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does the marked water spin faster on average?** Its cross section starts shrinking at both gaps, but viscosity also carries rotation across its boundary. Compare those effects with each other and with the change at the peak. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Does the core start narrowing in both directions?** A smaller area can hide a widening in one direction. Measure the two widths of the marked section and the contour enclosing the same circulation, then compare both gaps with isolation. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

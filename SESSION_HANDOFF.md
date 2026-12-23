@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R346 · R374 · 23 December 2026 · Just over half the marked area gains rotation at both gaps.** [Report and map](docs/physics-first/RING_PARTITION.md) · [Shares and decisions](docs/physics-first/r346/shares.csv) · [Budgets](docs/physics-first/r346/budgets.csv) · [Curves](docs/physics-first/r346/curves.json) · [Checks](docs/physics-first/r346/checks.csv) · [Uncertainty](docs/physics-first/r346/uncertainty.csv) · [Replay](docs/physics-first/r346/REPLAY.md) · [Next task](#next-task). At 9 mm the facing peak weakens while rotation increases over 50.777% of the marked half-circulation area, carrying 50.655% of its starting circulation. At 8 mm the shares are 51.665% and 51.641%. Alone they are 46.543% and 45.984%. The same majority decisions hold at 25% and 75%. The area needed to enclose the original half-circulation shrinks only at 8 mm. Directional narrowing, duration, whole-parent retention, solver qualification and preparation remain open.
+
+PC/WSL2 daisy retains ownership. Start fddf69f published from synchronized f58bc3b. Earlier local assessment and notes kept separate. Added ring_partition.py, ring_partition_check.py, plot_ring_partition.py, two test files, RING_PARTITION.md and r346 plan, hashes, four tables, two JSON files, figure, timings and replay. Updated RING_SPIN.md, RING_SECTIONS.md, overview, both READMEs, status, direction, handoff and logs. Verified R339–R345 hashes and 98 prerequisites. Measurement took 9.84 s at 98,808 KiB. All 110 targeted tests passed. Verified the two signs, rim contacts, derivatives, independent integrals, area weighting, uncertainty, report tables, links and whitespace. Replay matched all seven numerical and figure files byte for byte. No time-history replay, simulation, new release, 3D run, pressure replay, solver change or qualification, search, hardware, FEM, historical suite or merge. Use `/new` after delivery because the spatial comparison is saved and the next calculation needs separate checks for changes in shape.
+
+### Previous mean rotation of the marked water
+
 **Scientific R345 · R373 · 23 December 2026 · The marked water gains rotation at both gaps.** [Report and figure](docs/physics-first/RING_SPIN.md) · [Rates and decisions](docs/physics-first/r345/rates.csv) · [Budgets](docs/physics-first/r345/budgets.csv) · [Uncertainty](docs/physics-first/r345/uncertainty.csv) · [Controls](docs/physics-first/r345/controls.json) · [Derivation and replay](docs/physics-first/r345/REPLAY.md) · [Next task](#next-task). At the facing half-circulation section, the marked water's mean normal vorticity starts growing at fractional rates of +0.46671 s⁻¹ at 8 mm and +0.25150 s⁻¹ at 9 mm. Alone it falls at −0.69709 s⁻¹. At 9 mm the peak and the fixed-circulation mean fall even as the marked mean rises. The marked section loses circulation but loses area faster in proportion. All three markings agree on sign. The share of the section gaining rotation, duration, whole-parent retention and preparation remain open.
 
 PC/WSL2 daisy retains ownership. Start 807b18e published from synchronized bbf94f9. Earlier local work kept separate. Added ring_spin.py, ring_spin_check.py, plot_ring_spin.py, two test files, RING_SPIN.md and r345 plan, hashes, three tables, controls, figure, resources and replay. Updated RING_CONTOUR.md, RING_EXCHANGE.md, overview, both READMEs, status, direction, handoff and logs. R339–R344 hashes and 87 prerequisites passed. One comparison took 65.83 s at 90,580 KiB. Corrected a one-unit rounding mismatch in the archive test by using the recorded addition order. All 98 targeted tests passed. Verified the moving loop, material area weights, stretch cancellation, Gaussian diffusion, drift, R344 reconstruction, peak and fixed comparisons, refinements, uncertainties, tables, figure bytes, links and whitespace. No time-history replay, flow evolution, new release, 3D run, pressure replay, solver change or qualification, search, hardware, FEM, historical suite or merge. Use `/new` after delivery because the mean rates are saved and locating where rotation grows needs separate spatial checks.
@@ -2130,13 +2136,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R373 · Scientific R345 |
+| Field | R374 · Scientific R346 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, empty stashes. Keep the earlier local assessment and notes separate. The auxiliary recovery checkout in `.contour.2nqcmqcl.out/work` is inactive. Use the original checkout. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R344 delivered at bbf94f9, R373 start 807b18e published. Completion prepared for scoped publication. |
-| Runtime | [R345 resources](docs/physics-first/r345/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
-| Next decision | [How much of the marked section starts spinning faster?](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R345 delivered at f58bc3b, R374 start fddf69f published. Completion prepared for scoped publication. |
+| Runtime | [R346 resources](docs/physics-first/r346/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
+| Next decision | [Does the core start narrowing in both directions?](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2321,6 +2327,18 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Does the core start narrowing in both directions?** [Just over half the marked area gains rotation](docs/physics-first/RING_PARTITION.md) at both gaps, but the [half-circulation contour](docs/physics-first/RING_CONTOUR.md) initially shrinks only at 8 mm. A reduction in area can hide an increase in one width. Measure the initial changes in the two principal widths of the marked section and the fixed-circulation contour, and distinguish narrowing from distortion.
+
+1. Verify [R346 evidence and the 110 targeted tests](docs/physics-first/r346/REPLAY.md#reproduce-from-the-repository-root). Hash and test checks suffice. Keep the [R339 signed component and variations](docs/physics-first/r339/PLAN.md), isolated at both positions and paired at 8 and 9 mm, Γ₀ = 0.0036 m²/s and ν = 1.0034 × 10⁻⁶ m²/s. Primary 50%, controls 25% and 75%. Set numerical floors, conditioning and uncertainty before comparison. Retain [R291 limits](docs/physics-first/r291/PROTOCOL.md).
+2. Use the area centroid and covariance of each outlined region with uniform area weight. Report twice the square root of each eigenvalue as the equivalent ellipse semiaxis. Differentiate the centered moments of the moving water and the changing-level contour, accounting for centroid motion, changing area and off-diagonal terms. Use the [R344 relative rim speed](docs/physics-first/r344/REPLAY.md) and [R345 marked area rate](docs/physics-first/r345/REPLAY.md). Check by independent boundary and interior moment calculations or an independent shape derivative. Include translation, rotation, an affine ellipse, a nearly circular control and viscous Gaussian spreading. Check that the sum of the fractional width rates agrees with the derivative of the log width product. Measure any difference from the fractional area rate, without assuming an ellipse.
+3. Resolve eigenvalue separation before interpreting a principal direction. At degeneracy use the projected symmetric rate on the degenerate subspace or bound the unresolved rates. Propagate tensor, boundary, quadrature, denominator, orientation and comparison errors. Require uncertainty strictly below one quarter of each claimed magnitude. Compare both gaps with matched isolation, save signed moments, tests, a figure and replay. State whether a shrinking area also narrows in both principal directions. Keep uniform area widths distinct from the R291 vorticity-weighted whole-section widths. No inference about sustained concentration or physical preparation.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop at the initial width comparison, lost identity or resolution, failed prerequisite or independent control, unresolved contradiction or resource limit. No evolution, new release design, 3D run, search, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Keep the [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after delivery because the maps and decisions are saved and the width calculation needs new shape checks. Send **Continue** separately. Recommended GPT-6.3 Astra/high for the width calculation and interpretation. Use GPT-6.2 Sol/medium for routine packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical spatial comparison completed by scientific R346
 
 **How much of the marked section starts spinning faster?** At 9 mm [the marked mean rises while the peak falls](docs/physics-first/RING_SPIN.md). Determine whether an increase in local rotation covers most of the marked cross section at release. The [earlier point samples](docs/physics-first/RING_SECTIONS.md) carry no area weights. An area fraction differs from the fraction of circulation carried by the same points.
 

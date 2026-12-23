@@ -1,0 +1,168 @@
+Scientific R346 · R374 · 23 December 2026 · PC/WSL2 daisy · Linux x86_64
+Base f58bc3b, published start fddf69f. Disk scratch on ext4. One numerical
+thread. Address space 1,536 MiB, timeout 420 s per command. GNU time -v.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for the measurements and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+All 213 R339–R345 input and evidence hash checks and 98 prerequisites passed.
+The first five analytic and refusal tests passed. Added two checks for signed
+discrepancies and uncertainty sums, then all seven passed before measurement.
+Verified inputs and source hashes. Both release measurements exited zero.
+All four tables, controls, curves and the final figure reproduced byte for byte.
+Inspected both figure versions and clarified the lower panel and teal label.
+All five archive checks and 110 targeted tests passed. No time-history replay,
+simulation, pressure replay, solver changes or full historical suite.
+
+The initial documentation check validated all nine data rows and the replay
+syntax, then missed the explicit HTML anchor for deferred translation. Checked
+the existing id, corrected that local checker and verified all new links. A
+second check expected next-task links in both older reports. Added a link to
+RING_SECTIONS.md. The final check passed. No measurement or gate changed.
+
+command                 elapsed    peak KiB    exit
+prior                   0:02.59      117908       0
+control                 0:00.44       94624       0
+preflight               0:00.36       94996       0
+measure                 0:09.84       98808       0
+plot                    0:00.63       87984       0
+plot_final              0:00.37       88036       0
+archive                 0:00.84       82564       0
+replay                  0:10.12       98852       0
+plot_check              0:00.57       87652       0
+suite                   0:02.63      117668       0
+audit                   0:00.07       14652       1
+audit_html              0:00.06       14668       1
+audit_ok                0:00.07       15628       0
+
+Final targeted suite
+
+test_gaussian_and_translation (tests.test_ring_contour.ContourTests.test_gaussian_and_translation) ... ok
+test_inputs (tests.test_ring_contour.ContourTests.test_inputs) ... ok
+test_no_extrapolation_or_mixed_component (tests.test_ring_contour.ContourTests.test_no_extrapolation_or_mixed_component) ... ok
+test_non_circular_loop_derivative (tests.test_ring_contour.ContourTests.test_non_circular_loop_derivative) ... ok
+test_quarter_signal_is_strict (tests.test_ring_contour.ContourTests.test_quarter_signal_is_strict) ... ok
+test_split_errors_cannot_compensate (tests.test_ring_contour.ContourTests.test_split_errors_cannot_compensate) ... ok
+test_matrix_and_physical_checks (tests.test_ring_contour_archive.ContourArchive.test_matrix_and_physical_checks) ... ok
+test_saved_controls (tests.test_ring_contour_archive.ContourArchive.test_saved_controls) ... ok
+test_uncertainties_and_markers (tests.test_ring_contour_archive.ContourArchive.test_uncertainties_and_markers) ... ok
+test_gaussian_dissipation (tests.test_ring_radius.RadiusTests.test_gaussian_dissipation) ... ok
+test_independent_transport_check_rejects_canceling_errors (tests.test_ring_radius.RadiusTests.test_independent_transport_check_rejects_canceling_errors) ... ok
+test_input_guard (tests.test_ring_radius.RadiusTests.test_input_guard) ... ok
+test_linear_strain_changes_sign (tests.test_ring_radius.RadiusTests.test_linear_strain_changes_sign) ... ok
+test_no_substitute_for_missing_or_ill_conditioned_radius (tests.test_ring_radius.RadiusTests.test_no_substitute_for_missing_or_ill_conditioned_radius) ... ok
+test_preflight (tests.test_ring_radius.RadiusTests.test_preflight) ... ok
+test_signed_gaussian_gradient_against_bessel (tests.test_ring_radius.RadiusTests.test_signed_gaussian_gradient_against_bessel) ... ok
+test_three_dimensional_curl (tests.test_ring_radius.RadiusTests.test_three_dimensional_curl) ... ok
+test_unknown_and_threshold_are_unresolved (tests.test_ring_radius.RadiusTests.test_unknown_and_threshold_are_unresolved) ... ok
+test_budgets_and_conditioning (tests.test_ring_radius_archive.RadiusArchiveTests.test_budgets_and_conditioning) ... ok
+test_comparison_and_uncertainties (tests.test_ring_radius_archive.RadiusArchiveTests.test_comparison_and_uncertainties) ... ok
+test_complete_matrix (tests.test_ring_radius_archive.RadiusArchiveTests.test_complete_matrix) ... ok
+test_early_history (tests.test_ring_radius_archive.RadiusArchiveTests.test_early_history) ... ok
+test_circulation_sign_and_velocity_scale (tests.test_ring_strain.RingStrainTest.test_circulation_sign_and_velocity_scale) ... ok
+test_isolated_gaussian_and_its_laplacian (tests.test_ring_strain.RingStrainTest.test_isolated_gaussian_and_its_laplacian) ... ok
+test_radial_kernel_including_coincidence (tests.test_ring_strain.RingStrainTest.test_radial_kernel_including_coincidence) ... ok
+test_gap_and_orientation_are_independent (tests.test_ring_sections.SectionGeometryTest.test_gap_and_orientation_are_independent) ... ok
+test_midpoint_has_no_fractional_rate (tests.test_ring_sections.SectionGeometryTest.test_midpoint_has_no_fractional_rate) ... ok
+test_single_ring_energy_against_angular_integral (tests.test_ring_sections.SectionGeometryTest.test_single_ring_energy_against_angular_integral) ... ok
+test_pair_assignment_at_facing_midplane (tests.test_ring_concentration.ConcentrationTest.test_pair_assignment_at_facing_midplane) ... ok
+test_translated_gaussian_has_known_width_area_and_fraction_radii (tests.test_ring_concentration.ConcentrationTest.test_translated_gaussian_has_known_width_area_and_fraction_radii) ... ok
+test_bad_orientation (tests.test_ring_snapshots.SnapshotTests.test_bad_orientation) ... ok
+test_radial_polynomial_uses_both_coordinates (tests.test_ring_snapshots.SnapshotTests.test_radial_polynomial_uses_both_coordinates) ... ok
+test_refuses_extrapolation_and_missing_flux (tests.test_ring_snapshots.SnapshotTests.test_refuses_extrapolation_and_missing_flux) ... ok
+test_rejects_boundary_contact (tests.test_ring_snapshots.SnapshotTests.test_rejects_boundary_contact) ... ok
+test_rejects_second_peak (tests.test_ring_snapshots.SnapshotTests.test_rejects_second_peak) ... ok
+test_strict_quarter_signal (tests.test_ring_snapshots.SnapshotTests.test_strict_quarter_signal) ... ok
+test_translated_ellipse (tests.test_ring_snapshots.SnapshotTests.test_translated_ellipse) ... ok
+test_diffusion_and_slopes (tests.test_ring_snapshots_archive.SnapshotArchive.test_diffusion_and_slopes) ... ok
+test_error_components_and_decisions (tests.test_ring_snapshots_archive.SnapshotArchive.test_error_components_and_decisions) ... ok
+test_history_and_circles (tests.test_ring_snapshots_archive.SnapshotArchive.test_history_and_circles) ... ok
+test_identity_and_integrals (tests.test_ring_snapshots_archive.SnapshotArchive.test_identity_and_integrals) ... ok
+test_affine_strain_and_drift (tests.test_ring_balance.RingBalance.test_affine_strain_and_drift) ... ok
+test_differencing_and_envelope (tests.test_ring_balance.RingBalance.test_differencing_and_envelope) ... ok
+test_independent_terms_cannot_cancel (tests.test_ring_balance.RingBalance.test_independent_terms_cannot_cancel) ... ok
+test_time_integral (tests.test_ring_balance.RingBalance.test_time_integral) ... ok
+test_vector_laplacian (tests.test_ring_balance.RingBalance.test_vector_laplacian) ... ok
+test_cumulative_series (tests.test_ring_balance_archive.BalanceArchive.test_cumulative_series) ... ok
+test_heat (tests.test_ring_balance_archive.BalanceArchive.test_heat) ... ok
+test_independent_slopes (tests.test_ring_balance_archive.BalanceArchive.test_independent_slopes) ... ok
+test_integrals_and_errors (tests.test_ring_balance_archive.BalanceArchive.test_integrals_and_errors) ... ok
+test_signed_combinations_and_decisions (tests.test_ring_balance_archive.BalanceArchive.test_signed_combinations_and_decisions) ... ok
+test_extrapolation (tests.test_ring_material.MaterialTests.test_extrapolation) ... ok
+test_orientation_and_nesting (tests.test_ring_material.MaterialTests.test_orientation_and_nesting) ... ok
+test_ratio (tests.test_ring_material.MaterialTests.test_ratio) ... ok
+test_release_inputs (tests.test_ring_material.MaterialTests.test_release_inputs) ... ok
+test_time_interpolation (tests.test_ring_material.MaterialTests.test_time_interpolation) ... ok
+test_translation_and_strain (tests.test_ring_material.MaterialTests.test_translation_and_strain) ... ok
+test_variable_rim_and_refusals (tests.test_ring_material.MaterialTests.test_variable_rim_and_refusals) ... ok
+test_integrated_transport (tests.test_ring_material_archive.MaterialArchive.test_integrated_transport) ... ok
+test_last_three (tests.test_ring_material_archive.MaterialArchive.test_last_three) ... ok
+test_paths_and_markers (tests.test_ring_material_archive.MaterialArchive.test_paths_and_markers) ... ok
+test_ratios_and_gaps (tests.test_ring_material_archive.MaterialArchive.test_ratios_and_gaps) ... ok
+test_raw_checks_and_sensitivities (tests.test_ring_material_archive.MaterialArchive.test_raw_checks_and_sensitivities) ... ok
+test_coincident_and_contained (tests.test_ring_overlap.OverlapTests.test_coincident_and_contained) ... ok
+test_independent_checks_reject_cancellation (tests.test_ring_overlap.OverlapTests.test_independent_checks_reject_cancellation) ... ok
+test_lens_near_cancellation_and_signed_flux (tests.test_ring_overlap.OverlapTests.test_lens_near_cancellation_and_signed_flux) ... ok
+test_overlap_inputs (tests.test_ring_overlap.OverlapTests.test_overlap_inputs) ... ok
+test_refuse_tangency_and_bad_components (tests.test_ring_overlap.OverlapTests.test_refuse_tangency_and_bad_components) ... ok
+test_seam_and_multiple_crossings (tests.test_ring_overlap.OverlapTests.test_seam_and_multiple_crossings) ... ok
+test_sign_and_normalization (tests.test_ring_overlap.OverlapTests.test_sign_and_normalization) ... ok
+test_denominators_and_signs (tests.test_ring_overlap_archive.OverlapArchive.test_denominators_and_signs) ... ok
+test_intersections (tests.test_ring_overlap_archive.OverlapArchive.test_intersections) ... ok
+test_measurement_envelopes (tests.test_ring_overlap_archive.OverlapArchive.test_measurement_envelopes) ... ok
+test_partitions (tests.test_ring_overlap_archive.OverlapArchive.test_partitions) ... ok
+test_three_consecutive_times (tests.test_ring_overlap_archive.OverlapArchive.test_three_consecutive_times) ... ok
+test_difference_carries_both_errors (tests.test_ring_exchange.ExchangeTests.test_difference_carries_both_errors) ... ok
+test_direction_and_wrap (tests.test_ring_exchange.ExchangeTests.test_direction_and_wrap) ... ok
+test_exact_primitive_and_nyquist (tests.test_ring_exchange.ExchangeTests.test_exact_primitive_and_nyquist) ... ok
+test_gaussian_drift_and_known_arcs (tests.test_ring_exchange.ExchangeTests.test_gaussian_drift_and_known_arcs) ... ok
+test_manifest_and_budget_alignment (tests.test_ring_exchange.ExchangeTests.test_manifest_and_budget_alignment) ... ok
+test_noncompensating_changes (tests.test_ring_exchange.ExchangeTests.test_noncompensating_changes) ... ok
+test_reject_ambiguous_or_degenerate (tests.test_ring_exchange.ExchangeTests.test_reject_ambiguous_or_degenerate) ... ok
+test_all_refinements_and_zeros (tests.test_ring_exchange_archive.ExchangeArchive.test_all_refinements_and_zeros) ... ok
+test_both_sides_and_decisions (tests.test_ring_exchange_archive.ExchangeArchive.test_both_sides_and_decisions) ... ok
+test_direct_zero_locations (tests.test_ring_exchange_archive.ExchangeArchive.test_direct_zero_locations) ... ok
+test_every_profile_and_independent_arc_quadrature (tests.test_ring_exchange_archive.ExchangeArchive.test_every_profile_and_independent_arc_quadrature) ... ok
+test_independent_budgets_and_drift (tests.test_ring_exchange_archive.ExchangeArchive.test_independent_budgets_and_drift) ... ok
+test_bindings (tests.test_ring_spin.SpinTests.test_bindings) ... ok
+test_bounds_and_refusal (tests.test_ring_spin.SpinTests.test_bounds_and_refusal) ... ok
+test_cancelling_defects_are_rejected (tests.test_ring_spin.SpinTests.test_cancelling_defects_are_rejected) ... ok
+test_changing_weights_nonuniform_strain (tests.test_ring_spin.SpinTests.test_changing_weights_nonuniform_strain) ... ok
+test_gaussian_viscous_loop (tests.test_ring_spin.SpinTests.test_gaussian_viscous_loop) ... ok
+test_stretch_once (tests.test_ring_spin.SpinTests.test_stretch_once) ... ok
+test_comparisons_and_quarter_rule (tests.test_ring_spin_archive.SpinArchive.test_comparisons_and_quarter_rule) ... ok
+test_error_sums_and_last_changes (tests.test_ring_spin_archive.SpinArchive.test_error_sums_and_last_changes) ... ok
+test_known_controls (tests.test_ring_spin_archive.SpinArchive.test_known_controls) ... ok
+test_matrix_and_loop (tests.test_ring_spin_archive.SpinArchive.test_matrix_and_loop) ... ok
+test_rates_and_prior_measurements (tests.test_ring_spin_archive.SpinArchive.test_rates_and_prior_measurements) ... ok
+test_bands_are_both_charged (tests.test_ring_partition.PartitionTests.test_bands_are_both_charged) ... ok
+test_extra_zeros_and_missing_contact (tests.test_ring_partition.PartitionTests.test_extra_zeros_and_missing_contact) ... ok
+test_flat_contact_and_outside_level (tests.test_ring_partition.PartitionTests.test_flat_contact_and_outside_level) ... ok
+test_gaussian_and_nearly_cancelling_caps (tests.test_ring_partition.PartitionTests.test_gaussian_and_nearly_cancelling_caps) ... ok
+test_independent_errors_do_not_cancel (tests.test_ring_partition.PartitionTests.test_independent_errors_do_not_cancel) ... ok
+test_input_bindings (tests.test_ring_partition.PartitionTests.test_input_bindings) ... ok
+test_polynomial_and_cell_enclosure (tests.test_ring_partition.PartitionTests.test_polynomial_and_cell_enclosure) ... ok
+test_all_partitions_and_matching_levels (tests.test_ring_partition_archive.PartitionArchive.test_all_partitions_and_matching_levels) ... ok
+test_band_bounds (tests.test_ring_partition_archive.PartitionArchive.test_band_bounds) ... ok
+test_every_uncertainty (tests.test_ring_partition_archive.PartitionArchive.test_every_uncertainty) ... ok
+test_geometry_and_map (tests.test_ring_partition_archive.PartitionArchive.test_geometry_and_map) ... ok
+test_majorities_and_matching (tests.test_ring_partition_archive.PartitionArchive.test_majorities_and_matching) ... ok
+
+----------------------------------------------------------------------
+Ran 110 tests in 2.351s
+
+OK
+
+2eb7de9ad13fc0cee17aa573846e7615c7a62b8d5d35d423a410f663e4a74c54  docs/physics-first/r346/inputs.sha256
+001a93308214ec595e95256cb5ffa7d4f383a5ce4457cc861219435a91e9e777  docs/physics-first/r346/budgets.csv
+00787cd60f7a7d946cb56fcb822b4cfbc10626b74fa7a7756d6d0e655e191f51  docs/physics-first/r346/checks.csv
+9712a1bd086ab3824bebea20f8d09d4473beabe03c433ec83446effe2641addc  docs/physics-first/r346/shares.csv
+9e90b88f0747b06a03f37b98d799b3bec83f263fcedb2336cdc0c8cb52286538  docs/physics-first/r346/uncertainty.csv
+a9cc4edbdd550652ec9a87e485d77010219aff7df9963db79e3f5aca54c0dc1a  docs/physics-first/r346/curves.json
+cf82781a9b86ca07644e7e814770a5ffd752c237c7c3bcf0670f53b3194da0d3  docs/physics-first/r346/controls.json
+b2b4f8b43523d79d059e47e23ca9b0d41a1d4906a9e6d21a2283cac6a6a9cb8f  docs/physics-first/r346/partition.png
+fdf77a087f927c87360752ebc47a1ea3c2dd6259b71fd49edd03f5a1f2f9c00a  docs/physics-first/r346/REPLAY.md
+59c5291650dcb8aee771016b4361b35d26ca21bf16e5bba0742a3fdfab35d28a  physics_first/ring_partition.py
+6346e4f825759013c815da3ba5777e2258636dc96edc362bca9d75bda14d80a0  physics_first/ring_partition_check.py
+6d071e6f2b89eeade1f56e138f216b9cd8b292d4ee5b37dab4ca865a405eaa9a  physics_first/plot_ring_partition.py
+49d20b8150f53c1160270d1174ef9bfc1fa22693a3586320ceff019497e796f8  tests/test_ring_partition.py
+4155d790f207397cbb856ab9ec1373a86a6205ce294a13bec6bb65a2f31f205c  tests/test_ring_partition_archive.py
