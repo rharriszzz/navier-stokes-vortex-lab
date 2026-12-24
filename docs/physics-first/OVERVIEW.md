@@ -76,6 +76,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **Moving the grid by eighths of a cell** gave us 64 placements at each gap. All 180 new comparisons passed. With the grid axes fixed, the effect of moving along both axes was close to the sum of the two separate changes. [Where an offset matters most](RING_PHASE.md)
 
+**Moving both axes together** adds an interaction beyond summing their separate changes. On the 0.5 mm grid our [interaction bound](RING_MIXED.md) at 7 mm uses at most 0.00968 of the 0.03002 percentage points of observed margin, including numerical sensitivity. It covers arbitrary translations on the represented rims.
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -165,7 +167,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**What happens between the tested positions?** First put an upper limit on how much moving one grid axis can change the effect of moving the other. That will tell us whether we can study each axis separately. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can every grid position pass?** Limit the change from moving each axis separately, then add the bound on the part due to both coordinates. Keep the same orientation and known outlines. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

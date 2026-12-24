@@ -1,0 +1,67 @@
+Scientific R357 · R392 checkpoint 4 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 5494973.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 620 prior hashes, 254 prerequisites and 27 bound inputs. Derived
+uniform mixed and four-term bounds on the six represented rims. Checked
+156 combinations, 4,704 terms, 384 mixed observations and 192 corrected
+interactions. The first development command for all rims stopped because
+addition rounded a square-edge probe up to 3.0000000000000036 mm from
+the center. Kept the 3 mm domain and used the adjacent in-domain float
+only when this happened. All 1,734 square probes were then in bounds.
+A synthetic test comparing two double-precision transforms differed
+by 1.0381e-14 at one mode. Checked each against an independent rational
+reference at the same 1e-14 tolerance. Both passed. No change to the
+measurement, archived margins or physical controls.
+
+All 269 targeted tests passed. The outer timer for the reproduction
+returned 143 before its timeout child finished, with no outer timing
+record. Inspected the surviving process tree. The same original bounded
+script continued through the numerical command, file comparisons, plot
+and all 269 tests. No duplicate worker launched. The numerical command
+itself returned 0 and recorded its counters. Independently compared all
+nine CSVs, controls and plot with fresh scratch after completion. All
+eleven files were byte-identical. The log showed 647 input and prior
+checks and both suites OK. All workers exited. No observed memory event.
+Reviewed plot, syntax, links and whitespace. No saved-history replay,
+evolution, new release, search, noise, outline fitting, 3D run, pressure
+replay, solver change or qualification, hardware, FEM, historical
+allocation, full historical suite or merge.
+
+Command                                      seconds   max RSS KiB  exit
+Prior 254 tests                                 3.96        156340     0
+Mode construction                               0.73         79716     0
+Two-rim diagnostic                              1.25        101700     0
+First command with rounded probe                1.11         97228     1
+Archive calculation                           105.26        124448     0
+Method tests before rational comparison         0.52         92876     1
+Eight method tests                              0.54         92684     0
+Plot                                            0.50         80208     0
+All 269 tests                                   4.38        165288     0
+Replay numerical command only                 101.16        123896     0
+Outer reproduction timer                     missing       missing   143
+
+SHA-256 of sources, tests, evidence and report
+2efc729ac1e28666e7a8e434255462a14515b1a7ab1be16fe9fb3d7ea3b2c05d  physics_first/ring_mixed.py
+3db6793e61d16c6445fe49730a53b41cab70d8b202e20534111b85a3e4c947b9  physics_first/ring_mixed_check.py
+040c09092878fdbf0eb6ebc99048193d878d4344152fee085d5838120687ca76  physics_first/plot_ring_mixed.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+61b2b9295b5d0bced3e1461d78bda4f4addd3740ba5288546f896de473c77733  tests/test_ring_mixed.py
+7dcc5ebe6b0878f070026b61eba659b338efa03d358fac7d32a96fb2844eebdc  tests/test_ring_mixed_archive.py
+465dbb9fd56606c291ddbbfc0d6e39b9553d75ce58291eae6a774975af9d6551  docs/physics-first/RING_MIXED.md
+f1547d1daedbf21db89224e47d5a9d2cfec68d6e31b95adbc40dfcb29f9f65cf  docs/physics-first/r357/PLAN.md
+e88b21b5cea9cc988c1da90f72ce9c7acb7e38d7ddee5d4a959f7a0d62e72dff  docs/physics-first/r357/inputs.sha256
+760789fa064b738e63c410c92fde3b39f554e17d053d94c2ed4301402d50bfc1  docs/physics-first/r357/REPLAY.md
+1c6041bb131e1aab641ae73c2dc5ae274c854646d86801b7cbdc5793936630e9  docs/physics-first/r357/controls.json
+d8ac56dc09ce6035e5894af72b0da7d8cf792d87c6ac991e182a19f29ccb4016  docs/physics-first/r357/budgets.csv
+65f402cc57e1ff17f990884116da0030abcf7adc3f2d2a68a65ccad994becf0a  docs/physics-first/r357/comparison.csv
+5564087ed9a9140510142d80eb7a6bea12308872cd219cce6ca5e0562807ab90  docs/physics-first/r357/rims.csv
+612dd23a6e3756372e1c05e5fc0e7d3deb3a77ab7745cded3814273bfb24024c  docs/physics-first/r357/uncertainty.csv
+e75ed6538687b398fe2afca8cfa71f4ee701836f3f4fbad368915b45b4808a33  docs/physics-first/r357/modes.csv
+7ed06762720f7944c81e410f1cc8c9db0f02d97c75f33235875d87660dabfabb  docs/physics-first/r357/terms.csv
+a6c02c02bcd2016b2656c24d6b8ea6cfb7c62877d5939d0bd46dc60328355e5c  docs/physics-first/r357/observations.csv
+c8e326b541b4e94ab53ebab0ec33d019acc4aef64cbcbd4556ed884d75e059eb  docs/physics-first/r357/checks.csv
+45e5c23ba6210df9a2e72ef0cf7b02f2b7d421e45553fd225bdd31a8a1cf629e  docs/physics-first/r357/interactions.csv
+aee8f798dddb1316d1291c8650fb443133db9b3c7389282a7c73c71c138c5f24  docs/physics-first/r357/mixed.png
