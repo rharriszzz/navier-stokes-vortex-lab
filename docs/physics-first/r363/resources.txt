@@ -1,0 +1,49 @@
+Scientific R363 · R392 checkpoint 10 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 0df0a22.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 953 prior hashes, 329 prerequisites and 43 bound inputs. Checked
+544 exact coefficient rows, 4,704 angular contributions, 156 settings and
+768 signed component checks. Verified 96 original rim totals and all 48
+R362 measurements. All 339 targeted tests passed. Fresh replay matched
+ten CSVs, control data and figure byte for byte and passed both suites.
+Result hashes checked separately. No prior evidence changed. No remaining
+worker or one-use attempt.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             5.39  246740  0
+Mode pilot                0.94   86768  0
+7 mm pilot                1.73  110120  0
+Full archive             61.71  107564  0
+Method tests              0.64   96832  0
+Figure                    0.56   81396  0
+Tests                     6.39  246568  0
+Fresh replay             73.07  247076  0
+  numerical part         60.72  107580  0
+
+SHA-256
+da8e0feb9c2ed39e4b2836f5d9385ba99015a215de08a97086fafffbce8169d9  physics_first/ring_mean_modes.py
+706e922403fca7f9e70042e63e44d42c7c3e9292aac3731d8f5f8b4470a69e95  physics_first/ring_mean_bound.py
+7126f9043ad6736d82e63862dc723056cb30668eb50b37938a2c77c3dcc7db78  physics_first/ring_mean_bound_check.py
+fd1b06459904773834bd6b87a24034ad63dae640dd0297e44030d42b7f2a4c5f  physics_first/plot_ring_mean_bound.py
+ab642cdbf5888eee0f69bd15e08573eb1c4f4ed94dfc492f101adbb5b0550ebd  tests/test_ring_mean_bound.py
+870c5cf3cc36a9a54c938bba060d0db3382c0769ee7282c46b078f79a2644165  tests/test_ring_mean_bound_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+ebdc4d20d1a614b673b6f106e296e80895eaf3e5c1bdef5395dc071811318b75  docs/physics-first/RING_MEAN_BOUND.md
+4100fcc94dc27b78a2ca023a1f167f823741b1b860ce101d5bc0b2fffaaa7dcb  docs/physics-first/r363/PLAN.md
+05e0eb8afe677b00a324f99c75dcd9a1aa5607350ee8f8e381ad416b0059850e  docs/physics-first/r363/inputs.sha256
+1768def0e028254a94fe06207ca256011d3f8d5eb2d549c979eefac55b76d037  docs/physics-first/r363/REPLAY.md
+bc30f3a45a789039b4e85513a0d12eebf0edcc8ed10dbb7d48d5c3aafc5faee8  docs/physics-first/r363/controls.json
+d2708fef81cb32491cda9f88e860b519507fd861d4343f0d52dce6241800946d  docs/physics-first/r363/budgets.csv
+544d59773a66632ece46435d6dfa725fc2df338667654316623649b8e33ca236  docs/physics-first/r363/checks.csv
+ca54dd1ec4d682f1489018a61fcb712f99cf9f6ea2855d08ce87cba582b6ca44  docs/physics-first/r363/coefficients.csv
+7c73e09d56a5c6e12726cc43343f72fe9c9391a6f9b95cdb223eb58460eced9a  docs/physics-first/r363/comparison.csv
+f318af4832713c95a7aaf9a1e03bfad2dbb38cfab08c2430a5cfadc5994c7d4e  docs/physics-first/r363/modes.csv
+c2400b7c4e7d0eb8109ef7c48b91a4bb0a33278c8871f98bfa7b365c1a4486df  docs/physics-first/r363/observations.csv
+191256739326903f8d93f816adff10049f777066b7783361f2cce4571f2788cd  docs/physics-first/r363/probes.csv
+da823af1921170fce898cc60f1d565a361ff82e4a298ddec60de949de09c17a8  docs/physics-first/r363/rims.csv
+df5f8f45b873c7d4529d973647942a9e4d739649d782f713e7e8af9b0b688efc  docs/physics-first/r363/terms.csv
+d7d21d717f66eba0e3bfa43a4824d795f8602334b176ef8398dd6a55d16316ff  docs/physics-first/r363/uncertainty.csv
+ddadffa71db94ce775e0abe820a888ad468cfb18a31ef497d8de5dacbe742800  docs/physics-first/r363/mean_bound.png

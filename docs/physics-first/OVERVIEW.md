@@ -88,6 +88,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **We can account for the area of each reading.** Fit a cubic whose averages over the same sixteen squares match the data. [The previous miss fell to 0.97353%](RING_RECONSTRUCT.md). All 36 tests passed. The correction made six estimates worse and brought every circulation measurement closer to its target.
 
+**The two directions interact weakly.** For the cubic that uses square averages we kept part of the error with each individual direction. The [remaining interaction](RING_MEAN_BOUND.md) at 7 mm can cost at most 0.00414 percentage points at any grid position and square width from zero to a full cell.
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -177,7 +179,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Could the corrected grid work anywhere?** Bound how the two coordinates interact when the grid can slide and the square width can vary from a point up to a full cell. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can the corrected grid start anywhere?** Bound the changes along each direction for all square widths up to 0.5 mm. Keep both directions and both outlines at the same width. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

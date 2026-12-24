@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R363 · 23 December 2026.** For the corrected 0.5 mm grid, the remaining interaction between directions costs at most 0.00414 percentage points at 7 mm. The bound covers every translation and square width up to a full cell. Both individual directions still need a bound. [Report and figure](docs/physics-first/RING_MEAN_BOUND.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R362 · 23 December 2026.** A cubic matched to the same sixteen square averages brings the previous miss down from 1.02176% to 0.97353%. All 36 finite cases meet the 1% test, although six individual estimates have larger errors than before. [Report and figure](docs/physics-first/RING_RECONSTRUCT.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R361 · 23 December 2026.** Averaging and interpolation each passed alone. Together, 0.5 mm squares on a 0.5 mm grid missed at a vertical half-cell shift at 7 mm, giving 1.02176% too much slowing. The other 35 tested cases passed. [Report and figure](docs/physics-first/RING_WINDOWS.md) · [Next task](SESSION_HANDOFF.md#next-task)

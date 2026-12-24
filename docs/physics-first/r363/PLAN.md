@@ -1,0 +1,15 @@
+# R363 · Interaction over all positions and square widths
+
+Verify R339–R362 hashes and 329 tests. Use the [R362 cubic reconstruction](../r362/REPLAY.md), h = 0.5 mm and the three recorded gaps. Keep both half-circulation contours fixed. Allow any shared grid translation and any common full width 0 ≤ w ≤ h. Keep the point observations, corrected measurements, prior misses, unresolved signs, K and E.
+
+## A uniform mixed allowance
+
+Use the [R360 velocity representation](../r360/REPLAY.md) with half width 3.25 mm. At each rim point use local Chebyshev coordinates in units of 2.5h, enough for the full stencil and window. Check coverage. Compute each one-axis cubic error on a local mode as an exact rational polynomial in cell fraction t and λ = (w/h)². Use the degree-16 Bernstein representation in λ. Bound values, first and second t derivatives and periodic derivative jumps uniformly, using exact Bernstein hulls in t. Verify seams, zeros through degree three, quartic and point limits and independent quadrature.
+
+For each mode choose the midpoint of its range enclosure as a fixed center. Split the tensor response into a signed constant, two signed one-axis changes and a product of the deviations from the two centers. Retain all terms. Bound the last part for all translations and widths with angular RMS norms and a separate spatial remainder. Also calculate the bound using zero centers for comparison. Check exact bandwidth, polynomial fields, independent local expansions, source, polynomial and contour refinements and both origins. Use the [R357 controls and floors](../r357/PLAN.md) and the [R359 releases](../r359/PLAN.md). Keep deterministic bounds distinct from numerical sensitivity. Require each independent discrepancy, last change and shift below 0.00002 mm²/s per term. Use the larger subtotal plus shift over both origins.
+
+## Finite comparisons
+
+Reconstruct all 96 R362 rim readings and 48 estimates by splitting at grid lines and integrating the new decomposition. Check signed contributions with 8 and 12 Gaussian nodes per piece, both origins and an independent expansion. Require the residual mixed part inside its allowance, reconstruction within six flux floors per side, twelve times upper K for the corrected estimate, and agreement within combined sensitivities. Include both errors, outward endpoints, full interval products and quotients, magnitude across zero and strict quarter-signal decisions. Compare the centered mixed allowance against the smallest margin observed at each gap. This allowance alone cannot establish the total error between samples.
+
+Keep derivation, modes, comparisons, controls, sensitivity, figure, tests and replay. Keep [R291 limits](../r291/PROTOCOL.md). Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction or resource limit. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation.
