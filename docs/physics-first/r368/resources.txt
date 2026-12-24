@@ -1,0 +1,53 @@
+Scientific R368 · R394 checkpoint 1 · 24 December 2026 · PC/WSL2 daisy
+Local work on research/water-vortex-limits from 88a5fed. Linux x86_64,
+rharris, disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command. Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1.
+Plots with Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 1,367 prior checksum entries and 397 prerequisite tests, 77 inputs,
+440 nodes at three source counts and twelve R365 digests. Checked 576 signed
+settings, 880 full settings, 80 signed comparisons, 20 estimates, fifteen
+decision polynomials at three sites and 1,503 decimal comparisons. All 412
+tests passed. A fresh replay matched 18 CSVs, controls and the figure byte
+for byte. No one-use attempt or allocation consumed. Earlier archives unchanged.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites        6.56  246744  0
+Measurements        14.37   97508  0
+Figure               0.74   85688  0
+Tests                6.78  246524  0
+Fresh replay        27.54  247480  0
+  numerical part    14.46   96596  0
+
+SHA-256
+295ff17037f32bdded5d78d0b5efd9231db1a36874c25001ca43ad785b4c9214  physics_first/ring_width_sites.py
+902ef5b90c1551016f57ab03c611d8014b25df0cb53e0ad538a9edf61e782e0d  physics_first/ring_width_sites_check.py
+0696d843fadd2c9940dc5912519a8ba1dbef2a9f8a9138e1df46ccb75014775e  physics_first/plot_ring_width_sites.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+b3c9e1e856ea2d1f4dc37257aa09d9b46f1859e078aac91f817cc2a1622d3003  tests/test_ring_width_sites.py
+46f6e1f77fcbd43409db0454587e4a6acc7de049aff8c97e0d076efc39faf5b2  tests/test_ring_width_sites_archive.py
+f4b9ffab8895de738aac2a2d45fbf47d83cf0ce29c59d459f68900d7b60199f0  docs/physics-first/RING_WIDTH_SITES.md
+fe0e6c5d2acbb97740537ddaad7a241dcc6d78f60b46b055aeb3f94bb912e0ed  docs/physics-first/r368/PLAN.md
+8690c1995f2551015204c278fc0899d66186fd9eacad4d2a0f3a845c80a13bd5  docs/physics-first/r368/REPLAY.md
+7cf992cf5055f1cfde2dffa89a1a085b6c527768a28880d1148bbb1c785e513a  docs/physics-first/r368/bernstein.csv
+5a9101bc99206662a25c3924c2d57d55a6d0cd916aa26e3e779e2d8c875b965c  docs/physics-first/r368/budgets.csv
+d478340352c807235eeb1c730f273899653d3f7566df87c60fe32c1bb6857777  docs/physics-first/r368/charged.csv
+473301da566642c4bf3e8f417df1d991090af74674626962022f1232aae7753b  docs/physics-first/r368/checks.csv
+9e05b3a02e28c90b342a11f820597d2faf5ec4ec8b1e3a5229ac495c32ce7b61  docs/physics-first/r368/common.csv
+fa62b4d65c8203e2d65caa9cb752e9f70e84de948c9a11d0fe4e74850dda3acb  docs/physics-first/r368/comparison.csv
+7dfd54d95cbabfb2e2b97081e8608a32eb832217016433a5b9eb3e5874daebd2  docs/physics-first/r368/controls.json
+b975490f9bc604ee2541f59b85ed00ccac76880721e8a8a646a5e6aecb0d6a44  docs/physics-first/r368/crossings.csv
+4a642040f97f03ee2cff45a1026f12270b594831d8d7aafcc6bc7dea498630ca  docs/physics-first/r368/decisions.csv
+31ee15317b1bfbcd38f83fd4a8074954640bfedbf8c68615bae3d9289886f693  docs/physics-first/r368/identity.csv
+132ca1f6a11fa082cf345788dc84bcc97ce89d1bc4b97eaf93de9ab94c65b400  docs/physics-first/r368/inputs.sha256
+e6ae4162b3472db9be412d9fe13906bb13f1c54260ce67af14ce82355e3ebb6d  docs/physics-first/r368/integrals.csv
+2886550f3fe64dd5333f03138d629be548e8a492686077f4775adc6214dd2393  docs/physics-first/r368/nodes.csv
+efe4cc70c1c2fd70abb21ecd54fac3e078a783cca5543c3667f9d14a362856dc  docs/physics-first/r368/polynomial_nodes.csv
+2302653a4ce263bccf24556a6be94592f9b35534b036a6f2fe27c2119ef51c2a  docs/physics-first/r368/powers.csv
+bd6b6684a00ee576831100286a13871dae1b9f2f8dd853c2a3c515fac6c5fbc7  docs/physics-first/r368/probes.csv
+a0caead774b9bb074c4023635fe9291d2d019dc070b03627959563f72b405d43  docs/physics-first/r368/replay.sh
+d05c3d67b68f9fda6ac6e0ced306cfa31d7f9146f11c3ec5a31197a7a49fff8d  docs/physics-first/r368/rims.csv
+38c8269bc0b319e384bfe512e80333b8fe67aac4dc12abefd61aea81804e2edd  docs/physics-first/r368/sensitivity.csv
+cf125de548be78139e98a93d8711b8f504d9651f1100893935190443b828340f  docs/physics-first/r368/settings.csv
+422e4a4463f467d5be7f60088db6d5a6ad3e38d433ce71472eb07ccb200c9da9  docs/physics-first/r368/uncertainty.csv
+3aca7b58ed207d19565756a6a9c6de63a5a4f26c51588d368416e291a9fd0264  docs/physics-first/r368/width_sites.png

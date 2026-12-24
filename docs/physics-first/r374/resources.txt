@@ -1,0 +1,84 @@
+Scientific R374 · Requests R394 and R395 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, research/water-vortex-limits. R394 local work from
+88a5fed, resumption published at 3264eb4. Disk scratch, one numerical thread,
+1,536 MiB address-space limit and 420 seconds per command. Python 3.12.16,
+NumPy 2.5.5 and SciPy 1.17.1. Plot via Python 3.14.4, NumPy 2.3.5 and
+Matplotlib 3.10.7+dfsg1. Exact fractions and decimal use the standard library.
+
+Verified 2,109 earlier checksum entries through R373 and 41 immediate inputs.
+Verified all 29 original snapshot hashes, relocating only the two old tests.
+Before recovery, four of five tests passed and the original subtraction failed.
+Measured the area center, 6 high-precision controls, 36 local integrations
+and 36 centered ring contrasts separately. Rebuilt the original rate limits,
+384 residual intervals, 336 phase probes and all 4,008 width decisions.
+No changes to the original 19 CSVs, controls, scientific gates or resource
+limits. Replayed 22 CSVs, controls and figure byte for byte. All 477 targeted
+tests passed. No one-use allocation or attempt. No historical suite or
+saved-history replay.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites through R373           8.16   247936  0
+Original measurements               65.78   439444  0
+Reproduced archived test failure     1.16   101664  1
+New controls alone                   7.26   105128  0
+Figure                               0.38    82640  0
+Targeted tests                      14.77   248612  0
+Replay measurements                 78.00   440452  0
+Full R374 replay                   100.48   440452  0
+
+R395 independent replays of the six preceding R394 checkpoints in a clean
+copy. Times include prerequisite and comparison checks. Same columns.
+R368     28.10 247772 0  All 20 generated files matched.
+R369     32.02 247236 0  All 14 generated files matched.
+R370     31.95 247216 0  All 16 generated files matched.
+R371     37.04 247876 0  All 18 generated files matched.
+R372     31.13 248552 0  All 17 generated files matched.
+R373     42.08 248200 0  All 18 generated files matched.
+
+SHA-256 checksums relative to the repository root
+2d628bfcc207ede347bbd62315e2e4e538aee4897ce53af8c7cc711320166f8e  physics_first/ring_slope_verify.py
+4b60ae265ea60255403bf303865d2dff4eba6a2196de790f45803a74d5a73e2b  physics_first/plot_ring_slope_axes.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+0574971dafb6bdb82459f4e3c35611958ee2ac9870153e0de20d111d6dc98c9d  physics_first/ring_slope_axes.py
+44fe5673733ec8f345e3bbec8f32b29b79a948ed68d3c2f8e4a63e253f32f963  physics_first/ring_slope_axes_check.py
+0f8375f3cb7894f1aacef637e14897cc7b7a48915977b42f75a4d1916d1d9532  physics_first/ring_slope_control.py
+1412bfa4ebdd84706c286bd0524f09e1aa81e6198d6de4931eadf6473f0d4b83  tests/test_ring_slope_axes.py
+6dbd2fa699f7fe7c91c1ce04046ae8715c8de016d98a2586396506eea7f776ab  tests/test_ring_slope_axes_archive.py
+f14e0457d9366ae2a71d5b560758e66ae06fcc497b3db7ce3251c2a5a69297ea  docs/physics-first/RING_SLOPE_AXES.md
+8276193bc79801c4af443d2fc2e1b863e7da7f1b7f4cdb959c86819b92ea1212  docs/physics-first/r374/INTERRUPTED.md
+18d21d523d2e594096623491ed81e706a68bce1a6771b5c5ca9a4dc50a980942  docs/physics-first/r374/PLAN.md
+9b9e28e8944d39fadc626b6091e4578e317fddf6d9ba2a257f041c2b9d09b721  docs/physics-first/r374/RECOVERY.md
+826926122dcd5f53f073f7c0bb7babca2427b1393330c601986e25d85154a43e  docs/physics-first/r374/REPLAY.md
+887e317a6f87ce1715d7e20ad24b56f7c73db123d0e730e9ad504b5951127021  docs/physics-first/r374/budgets.csv
+548971dc8e84795cc18005de3f06f45c13416136cbee0e2dabf729d790522f32  docs/physics-first/r374/centered.csv
+74c506bd0ae440fa07aa77d642477e638e80371ad961b415a28d437986f1f651  docs/physics-first/r374/charges.csv
+1fa6b301f0d547e1f33ce80975f38389be149402e13341d614ef26a06d2d3341  docs/physics-first/r374/checks.csv
+a87f761200a93983f10055910b6cc21170c3a1b97522220edd7ca27f34133b91  docs/physics-first/r374/conditions.csv
+950df9152b2d1311d780ec1084ad7ac0194dcad9b12e5ed46192ae7ece838cf6  docs/physics-first/r374/controls.json
+42bb9f4c120e81611d7c02967c55518fa9e66315a59b29726395d3141d0095c7  docs/physics-first/r374/diagnostic.txt
+67803171180470d6b6debbe858ef8626d3c793e241b02b7f1f92a2e95539f36f  docs/physics-first/r374/differences.csv
+6f6e20a5d8ba2f54478f1d025f8a8ea461d082af5181ee94b3f57b36e75a2a6d  docs/physics-first/r374/fixture.csv
+586bc635f125676d952027064aff2e9f2ce996a1f4eb60596250b4bbfa3ba592  docs/physics-first/r374/inputs.sha256
+33f1c375edfe32846e2247fe539c6551013e6ce8b08cb0c6d002a1f7ba02e7b1  docs/physics-first/r374/integration.csv
+d3928e535121b9829761a68b6a71c746339f21afffd38906a6d8a08b7ea3806b  docs/physics-first/r374/interrupted/before_test.txt
+7a2812c997d4a48bc4c44442aac847c8d377d0785ced6ce782b95302be5449c4  docs/physics-first/r374/interrupted/original-manifest.txt
+f491e4e1329e3436f0cccc2c10dc3c52becdefcfde7ac6e763884f20fb30d475  docs/physics-first/r374/interrupted/test_ring_slope_axes.py.txt
+3c1b5090e0afdc555148d215eaa04a26a68e5df736b10f4b9e49caa9c61d4e9e  docs/physics-first/r374/interrupted/test_ring_slope_axes_archive.py.txt
+f8fcf5d83ea7cb01a39013251d5a5c1d10af994835c0e7230c2d5a004f1bc393  docs/physics-first/r374/margins.csv
+f6461841d851521ba730f1ad58bb54834e5a0c62e05bb6116584e48daaba7d48  docs/physics-first/r374/measurement.txt
+d7701940aab6693ede0d3c39c14f8c0ca1afc2df672b51db9082858dc5648fb2  docs/physics-first/r374/partial.sha256
+a86d97b70067d2232edf9859e7501a1dea392360fed2b639677ad56cda919a90  docs/physics-first/r374/probes.csv
+8a452f9ca4e44e7fb55249513f60430f3ae57c9c4175c323eca785161515d9b5  docs/physics-first/r374/ranges.csv
+4f996a25cd01c43968dbd10f8c2a8a3db925a7d4f7aa7daf69a46256387afd59  docs/physics-first/r374/reconstruction.csv
+2c9c51615e00931375efc4e4bbe33ea1ec4f174d3b9af8801241bad7d410b826  docs/physics-first/r374/rectangles.csv
+3d034cb3d8d4c257d48c8c4938fe6f7f90e02a2c78c4678cd70db80416682247  docs/physics-first/r374/refinements.csv
+980dedf928a6fe5281dcdba020560f608fbe3981122c4f0e9f27b22dc2409bb3  docs/physics-first/r374/remainder.csv
+4acd55d8911781b07eeafa86d3cea65412c3dd96a24c9e685cf3d9cecaed7b03  docs/physics-first/r374/replay.sh
+0682724b901a3011bebe4b1b23dac3bb225744c845c13eee94717c6e0415621d  docs/physics-first/r374/residual_limits.csv
+cba7821f1524cd614511b708ad87552839bde59b8b2b465bd24606857e2fcdd2  docs/physics-first/r374/sectors.csv
+e4d640096ff60698b9b7f11dbba767cb570bdd7635bad04bdc1ffc1dadf6f5e9  docs/physics-first/r374/sensitivity.csv
+a335323b2508c42e3df9c8e83536bd30f556bef4e3f18f886a96b691bdb4996d  docs/physics-first/r374/signed.csv
+5e6adffb950f2dcdb9251651f0473e69d19e42d67d31ac52e1c7a7e2995139c1  docs/physics-first/r374/slope_axes.png
+57c2058b7a45a243d60e16c60004ea87e755b6905f35f5da82ffc832daf98714  docs/physics-first/r374/slopes.csv
+f1df0aee289fcf2bb109ea28aef997bea1f44079da19a7d7c12458dad6d95c46  docs/physics-first/r374/summary.csv
+349918eb92e16c50446c66c04906f6c5a1798acc28960fd9412a4b2f6bcf407f  docs/physics-first/r374/uncertainty.csv

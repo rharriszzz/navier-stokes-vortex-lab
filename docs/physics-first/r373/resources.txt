@@ -1,0 +1,51 @@
+Scientific R373 · R394 checkpoint 6 · 24 December 2026 · PC/WSL2 daisy
+Local work on research/water-vortex-limits from 88a5fed. Linux x86_64,
+rharris, disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command. Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1.
+Plots with Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 2,035 earlier checksum entries, 454 prerequisites and 45 inputs.
+Checked 1,088 rational rows, 384 controls, 156 settings, 144 probes,
+36 integrals, 40 earlier endpoints and 96 exact conditions. First pass
+24.29 s, 109,888 KiB, exit 0. Repeated with a separate value charge.
+All 464 tests passed. Replay matched 16 CSVs, controls and the figure.
+No one-use attempt or allocation consumed. Earlier archives unchanged.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites          7.04   248460   0
+Measurements          24.03   109816   0
+Figure                 0.52    82356   0
+Tests                  8.09   248584   0
+Fresh replay          39.16   248204   0
+  numerical part      23.58   109904   0
+
+SHA-256
+bc4dfe2f4b6bfe5e39c8361d0b396a963dbfb87ae453548a1fd35eeb3345b524  physics_first/ring_true_width_check.py
+d1407c8ac4640c6488afe6a82bf5510b5cff0f2feeb26ab069f2d6e6fcfe2a01  physics_first/plot_ring_true_width.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+897282509e5fc33b9b46fd516001e16d8e8742b03287522f8340d3d12526eda4  physics_first/ring_true_width.py
+276265f0b6d31b30b95fd39c77b0194e78e6fb3729e71cd390f96adde466276d  tests/test_ring_true_width.py
+dfbe212c3ad533857c9d8bf725835b1603dc9a6159f79c39e570c6f3440d0f8d  tests/test_ring_true_width_archive.py
+4144c94287be34b5a8e73df2d5675f6cbfb12cdbccfcd9c1d9e78f10434b7839  docs/physics-first/RING_TRUE_WIDTH.md
+0d56a49ae5918d569ec4f9905c07f449832736073b9162fa22cddf8177108adc  docs/physics-first/r373/PLAN.md
+5b26c6ffba87014732dd5a75b4d84dcae2962791c07b0da474b664ed0b9a42f8  docs/physics-first/r373/REPLAY.md
+a181e064becf9f863d2d158d0d0ced4eb0236cf2c53c1e988bc1a06e9b8003eb  docs/physics-first/r373/budgets.csv
+8643cfae7f851379fbe9c5b267987d874e2e049c7635a3d442e7e5c33d9ffa8e  docs/physics-first/r373/checks.csv
+c606236a78b9ee1277a5d51677ab331430fe896a09b35b6e665becd4cd0071eb  docs/physics-first/r373/coefficients.csv
+dd22a6e669ba56b88e3f2c3833edb34b44f31741190b72e96cb942f314e86cb5  docs/physics-first/r373/conditions.csv
+bcd0864f47ae6e9bb5631756328a084b8732290247f6cb3ac21a912421793c45  docs/physics-first/r373/controls.csv
+b0eda38dc15102d46b3fbe967600a38e1cee5e211f0f8669ab1490e09800a6ec  docs/physics-first/r373/controls.json
+4a79668852e18959f1ba2aebd7e7f1a2897c8ee61d163c48f8b86d714d757465  docs/physics-first/r373/inputs.sha256
+603076574d7df254583c15cc6752706e9c19d46395459e5ac8e37741bf04685a  docs/physics-first/r373/integrals.csv
+4492ff25744e8c8f2041865e8af848bef5117abed22096e2b37e2f1e264a80a2  docs/physics-first/r373/margins.csv
+a3ab6cc9a64768cd35aacbddda7f5c464a5710a4cf073cba400bdf153b7fa293  docs/physics-first/r373/modes.csv
+09e17105f8935af0a8c2525567e1f974e0e7893be1e69ab0cfdbcb12ef9e8f52  docs/physics-first/r373/probes.csv
+dd23ed2e20d52944d7a0abf9e65b69deea86f079d3463fcafaff754a6c500b34  docs/physics-first/r373/rectangles.csv
+d75ef5a24793bb6d4b071c9d047b431d05aae7fa1ef692b615f305983228891a  docs/physics-first/r373/replay.sh
+b13678411da5dd2b8ac40be6c2aeff95d0b0fadaf82f14645902a04b811b3d8d  docs/physics-first/r373/signed.csv
+b40ce5d4beeca4d38d282d720fec17bd21c8109b27035b6a4b682ce7cf519d4a  docs/physics-first/r373/slopes.csv
+0818cada7251d5bbd43acf90909c5a183ba2c9880ed1cb1031a9a17f279cb2cd  docs/physics-first/r373/summary.csv
+5e059935af66a5b247f74193137619232c0836b0b7bd4cbba5db26eeafb9f010  docs/physics-first/r373/true_width.png
+899de4821bf6fae8408d66fc57cb9da048ef181e0c275ed60b9b35aae8bab427  docs/physics-first/r373/uncertainty.csv
+58f300dacb530d6fb2055b055bd79dede1451ff9eb56e214624ca2a6e9b53201  docs/physics-first/r373/validation.csv
+b98a623c379ca72805773c6869cdfc42cd9789a1c9ca17eebe144bc11ec18592  docs/physics-first/r373/weights.csv

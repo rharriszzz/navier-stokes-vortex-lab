@@ -1,5 +1,105 @@
 # Current session handoff
 
+**R395 completed the open R394 comparison · Scientific R374 · 24 December 2026.** [Next task](#next-task) · [Report and figure](docs/physics-first/RING_SLOPE_AXES.md) · [Method and replay](docs/physics-first/r374/REPLAY.md)
+
+At a 7 mm gap, using a 0.500 mm square in reconstruction keeps the modeled error in the initial slowing below 0.97674% at every grid placement, even when the actual width is anywhere from point samples to 0.500 mm. More generally, assumed widths of 0.418–0.500 mm cover the whole actual interval, with an upper bound of 0.99125% including sensitivity. The strict test stays inconclusive at 0.417 mm. The estimate depends on known signed outlines, the common aligned grid and exact averages at release. No minimum instrument accuracy or later-time result follows.
+
+The [R374 zero-width control](docs/physics-first/r374/REPLAY.md#resolving-the-zero-width-test) is resolved. The center error alone exceeded the small variation radius in the synthetic example. Exact area moments, 60-digit integration and direct centered products explain the original subtraction and meet the same strict radius. The 19 original tables, driver and controls are unchanged. Checked both endpoints of all 384 residual intervals against exact sums of the stored terms, 144 direct rates and 4,008 width decisions. All 477 targeted tests passed. Fresh R368–R374 replays matched 127 generated files. [Checks, limits and hashes](docs/physics-first/r374/resources.txt)
+
+PC/WSL2 daisy retains ownership on research/water-vortex-limits. R395 resumed R394 from 88a5fed with published record 3264eb4. Deliver the seven R394 comparisons and R395 timing rule on the research upstream only. Keep the eleven earlier local files separate. No active scientific processes, reserved attempts, allocation or machine transfer. The old seven-hour window ended on 24 December. R395 did not restart it. For future timed requests, [check the target between completed steps only](docs/workflow/SESSION_PROTOCOL.md#when-to-check-a-time-target). Finish the active comparison, checks and authorized delivery even when they run over.
+
+Use `/new` on daisy after confirming publication, then send **Continue**. The 7 mm question has a saved result and the next comparison concerns the existing 9 mm case. Recommend GPT-6.3 Astra with high reasoning for the next scientific check, medium for packaging alone.
+
+### Earlier R394 interruption resolved by R395
+
+The following entries describe earlier checkpoints. For current instructions use the [owner table](#owner-and-checkout) and [next task](#next-task).
+
+**R394 interrupted during R374 verification · 24 December 2026.** [Next task](#next-task)
+
+UTC at closeout 2026-12-24T16:01:54Z. Seven hours requested from 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Elapsed 9:09:40, overrun 2:09:40. The recorded UTC time jumped from 07:53:39 to 16:00:03 between observations. The last diagnostic finished at 16:00:06. The reason for the gap is unknown. No continuous work is claimed during it. After detecting the expired window, only preservation and closeout followed.
+
+Six verified local checkpoints R368–R373. At a 7 mm gap on an aligned 0.500 mm grid with known outlines, assuming 0.380 mm for a 0.500 mm square passed at two of three locations. The third remained unresolved. At 0.382 mm all three passed. The [all-position result](docs/physics-first/RING_JOINT_SHIFTS.md) covers assumed widths 0.418–0.500 mm with a true 0.500 mm square. [Unknown widths](docs/physics-first/RING_TRUE_WIDTH.md) are covered from 0.490 to 0.500 mm with a 0.500 mm correction. These are sufficient conditions in the release model. They establish neither a necessary tolerance nor a sustained effect.
+
+Verified 2,109 checksum entries and 464 prerequisite tests through R373. All six fresh replays matched. R374 is unfinished. Its driver completed in 65.78 s at 439,444 KiB, exit 0. Four of five new tests passed. A synthetic zero-width residual exceeded its analytic radius at floating-point scale. Its cause and the wider claim remain unverified. Kept physics_first/ring_slope_axes.py, ring_slope_axes_check.py, both tests/test_ring_slope_axes modules, 19 tables, controls, diagnostic, plan and [snapshot hashes](docs/physics-first/r374/partial.sha256). The R374 archive test is partial. No final R374 suite, figure, replay, full historical suite or saved-history replay. Earlier changes and checks are recorded at each checkpoint. Updated the handoff, status, direction, both READMEs and logs. [Interrupted test and evidence](docs/physics-first/r374/INTERRUPTED.md)
+
+R394 STARTED stays open. PC/WSL2 daisy, rharris, retains ownership on research/water-vortex-limits at synchronized base 88a5fed. Eleven pre-existing local files preserved. No active task workers, one-use attempts or allocations. No staged work, stash, commit, push, merge or machine transfer. Local delivery and transfer pending. Released: no.
+
+Continue in this chat on daisy because the unpublished R394 session and failing fixture remain open. Use the current model at high reasoning for the independent numerical check. Medium effort suffices for packaging alone after verification. The timed window has ended and does not renew on resumption.
+
+### Previous local checkpoint 6
+
+**R394 checkpoint 6 · Scientific R373 · 24 December 2026 · Allow the true width and the assumed width to differ.** [Next task](#next-task)
+
+R394 local checkpoint 6 at 2026-12-24T07:47:45Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+At the 7 mm gap and 0.500 mm pitch, assuming 0.500 mm covers actual square widths 0.490–0.500 mm. An assumed 0.475–0.500 mm covers true 0.493–0.500 mm, and assumed 0.450–0.500 mm covers true 0.496–0.500 mm. The first bound on the derivative in squared true width ratio spans both signs. The indicated intervals are sufficient, with no necessity or hardware claim. The spatial error applies to values only.
+
+Added physics_first/ring_true_width.py, ring_true_width_check.py, plot_ring_true_width.py, tests/test_ring_true_width.py, test_ring_true_width_archive.py, RING_TRUE_WIDTH.md and r373 evidence. Verified 2,035 prior checksum entries, 454 prerequisites, 45 immediate inputs, 1,088 exact rows, 384 controls, 156 settings, 144 probes, 36 integrals and 40 prior endpoints. Logged a separate charge for all new value discrepancies. All 464 tests and 29 hashes passed. Final measurements took 24.03 s at 109,816 KiB. Fresh replay took 39.16 s with 18 matched files. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_TRUE_WIDTH.md) · [Widths](docs/physics-first/r373/summary.csv) · [Limits](docs/physics-first/r373/slopes.csv) · [Direct checks](docs/physics-first/r373/integrals.csv) · [Conditions](docs/physics-first/r373/conditions.csv) · [Method and replay](docs/physics-first/r373/REPLAY.md) · [Resources and hashes](docs/physics-first/r373/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous local checkpoint 5
+
+**R394 checkpoint 5 · Scientific R372 · 24 December 2026 · A 0.418 mm assumed width covers all positions of the grid.** [Next task](#next-task)
+
+R394 local checkpoint 5 at 2026-12-24T07:36:40Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+For the same true 0.500 mm squares at the 7 mm gap, the sufficient interval starts strictly above about 0.41723161 mm through 0.500 mm. Signed integration of the main two-direction terms brings the mixed upper allowance below 0.000407 points, with individual signs unresolved. At 0.400 mm the bound with sensitivity is 0.99409% and the quarter test is inconclusive. Direct misses and unresolved cases stand. No claim of necessity or instrument tolerance.
+
+Added physics_first/ring_joint_shifts.py, ring_joint_shifts_check.py, plot_ring_joint_shifts.py, tests/test_ring_joint_shifts.py, test_ring_joint_shifts_archive.py, RING_JOINT_SHIFTS.md and r372 evidence. Verified 1,932 prior checksum entries, 444 prerequisites, 75 immediate inputs, 18 disk controls, 168 probes, 192 settings, 192 tiles, 19 earlier intervals and 501 widths. Fixed the new test’s rounding expectation for an exact zero change. No data or gate change. All 454 tests and 28 hashes passed. Measurements took 16.31 s at 125,328 KiB. Fresh replay took 30.88 s with 17 matched files. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_JOINT_SHIFTS.md) · [Widths](docs/physics-first/r372/decisions.csv) · [Mixed allowance](docs/physics-first/r372/interaction.csv) · [Prior observations](docs/physics-first/r372/checks.csv) · [Numerical charges](docs/physics-first/r372/uncertainty.csv) · [Method and replay](docs/physics-first/r372/REPLAY.md) · [Resources and hashes](docs/physics-first/r372/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous local checkpoint 4
+
+**R394 checkpoint 4 · Scientific R371 · 24 December 2026 · A 0.433 mm assumed width covers every grid position.** [Next task](#next-task)
+
+R394 local checkpoint 4 at 2026-12-24T07:27:58Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+At a 7 mm gap on a 0.500 mm grid with true 0.500 mm squares, the strict sufficient interval now runs from above about 0.43297526 mm through 0.500 mm. The largest one-direction allowance on either rim fell more than fiftyfold. The 0.400 mm bound including sensitivity is 0.99659%, still inconclusive. No claim of necessity or change in the physical response. The remaining placement allowance is mainly the interaction of the two grid directions.
+
+Added physics_first/ring_phase_chord.py, ring_phase_chord_check.py, plot_ring_phase_chord.py, tests/test_ring_phase_chord.py, test_ring_phase_chord_archive.py, RING_PHASE_CHORD.md and r371 evidence. Verified 1,756 prior checksum entries, 435 prerequisites, 147 inputs, R370 regeneration, 24 circular controls, 24 arc lengths, 264 probes, 19 previous intervals and 501 widths. All 444 tests and 29 hashes passed. Measurements took 21.97 s at 228,792 KiB. Fresh replay took 35.45 s with 18 matched files. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_PHASE_CHORD.md) · [Width decisions](docs/physics-first/r371/decisions.csv) · [Limits](docs/physics-first/r371/bounds.csv) · [Geometry](docs/physics-first/r371/geometry.csv) · [Comparison](docs/physics-first/r371/comparison.csv) · [Method and replay](docs/physics-first/r371/REPLAY.md) · [Resources and hashes](docs/physics-first/r371/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous local checkpoint 3
+
+**R394 checkpoint 3 · Scientific R370 · 24 December 2026 · An assumed 0.443 mm suffices at every grid position.** [Next task](#next-task)
+
+R394 local checkpoint 3 at 2026-12-24T07:18:30Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+At a 7 mm gap and a true 0.500 mm square on a 0.500 mm grid, a sufficient interval for all common translations runs strictly above about 0.44265251 mm through 0.500 mm. The upper bound includes sensitivity of 0.00287 points. At 0.400 mm it reaches 0.99814% and remains inconclusive under the quarter rule. This leaves the three-site pass at 0.382 mm and known misses intact. No claim that the boundary is necessary. The full-width bound is 0.98126%.
+
+Added physics_first/ring_width_range.py, ring_width_range_check.py, plot_ring_width_range.py, tests/test_ring_width_range.py, test_ring_width_range_archive.py, RING_WIDTH_RANGE.md and r370 evidence. Verified 1,603 prior checksum entries, 424 prerequisites, 126 inputs, 384 settings, 192 probes, 384 phase sectors, all nine signed contrasts, ten direct intervals and 501 decimal width decisions. All 435 targeted tests and 27 hashes passed. Measurements took 17.17 s at 223,044 KiB. Fresh replay took 32.04 s with 16 matched files. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_WIDTH_RANGE.md) · [Sufficient widths](docs/physics-first/r370/decisions.csv) · [Brackets](docs/physics-first/r370/crossings.csv) · [Contributions](docs/physics-first/r370/bounds.csv) · [Prior results](docs/physics-first/r370/endpoints.csv) · [Method and replay](docs/physics-first/r370/REPLAY.md) · [Resources and hashes](docs/physics-first/r370/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous local checkpoint 2
+
+**R394 checkpoint 2 · Scientific R369 · 24 December 2026 · An incorrect width leaves a position-independent shift.** [Next task](#next-task)
+
+R394 local checkpoint 2 at 2026-12-24T07:11:02Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+At 7 mm an incorrect width leaves a constant quadratic-mode error. Separate the position-independent part before bounding interactions. The joint allowance for all positions is below 0.00326 points over every assumed width through the true 0.500 mm and below 0.00285 at 0.380 mm. Both close margin comparisons remain unresolved at 0.380 and 0.400 mm. Keep the earlier finite decisions. No all-position conclusion without the separate signed responses.
+
+Added physics_first/ring_width_modes.py, ring_width_bound.py, ring_width_bound_check.py, plot_ring_width_bound.py, tests/test_ring_width_bound.py, test_ring_width_bound_archive.py, RING_WIDTH_BOUND.md and r369 evidence. Verified 1,475 prior checksum entries, 412 prerequisites, 102 inputs, all 64 polynomials at 35 rational coordinates, 2,048 mean and RMS pairs, 156 settings, 144 signed term checks, 18 rim reconstructions and nine contrasts. All 424 targeted tests and 26 hashes passed. Measurements took 18.06 s at 104,776 KiB. Fresh replay took 31.72 s with 14 matching files. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_WIDTH_BOUND.md) · [Interaction](docs/physics-first/r369/comparison.csv) · [Margins](docs/physics-first/r369/room.csv) · [Signed checks](docs/physics-first/r369/observations.csv) · [Mode intervals](docs/physics-first/r369/modes.csv) · [Method and replay](docs/physics-first/r369/REPLAY.md) · [Resources and hashes](docs/physics-first/r369/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous local checkpoint 1
+
+**R394 checkpoint 1 · Scientific R368 · 24 December 2026 · The 0.380 mm assumption leaves one of three positions undecided.** [Next task](#next-task)
+
+R394 local checkpoint 1 at 2026-12-24T07:02:52Z. PC/WSL2 daisy retains ownership on research/water-vortex-limits from synchronized 88a5fed. Original UTC window 2026-12-24T06:52:14Z to 2026-12-24T13:52:14Z. Eleven earlier local files preserved. No commit, push, transfer or merge.
+
+At the 7 mm gap, the upper R365 prediction site gives +0.99417% when 0.380 mm is used for a true 0.500 mm square. It leaves only 0.00583 points against a required 0.00601. The original placement and lower site pass. The lower site passes throughout. For all three together a resolved pass requires more than about 0.38122254 mm through 0.500 mm. Preserve both misses at zero, undecided equalities and unresolved quadratic signs. This leaves arbitrary translations open.
+
+Added physics_first/ring_width_sites.py, ring_width_sites_check.py, plot_ring_width_sites.py, tests/test_ring_width_sites.py, test_ring_width_sites_archive.py, RING_WIDTH_SITES.md and r368 evidence. Verified 1,367 prior checksum entries, 397 prerequisites, 77 inputs, 440 nodes at three source counts, twelve R365 digests, 576 signed settings, 880 full settings, 80 signed comparisons, 20 estimates, all decision roots and 1,503 exact decimal comparisons. All 412 targeted tests and 31 hashes passed. Measurements took 14.37 s at 97,508 KiB. Fresh replay took 27.54 s with 20 matching outputs. Reviewed figure, links, syntax and whitespace. Updated the overview, both READMEs, direction, status, handoff and logs. Task processes finished. No one-use attempt or allocation consumed. No saved-history replay or full historical suite. [Report and figure](docs/physics-first/RING_WIDTH_SITES.md) · [Decisions](docs/physics-first/r368/decisions.csv) · [Boundaries](docs/physics-first/r368/crossings.csv) · [Three-site limit](docs/physics-first/r368/common.csv) · [Measurements](docs/physics-first/r368/comparison.csv) · [Method and replay](docs/physics-first/r368/REPLAY.md) · [Resources and hashes](docs/physics-first/r368/resources.txt)
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Previous width comparison completed by R393
+
 **R393 · Scientific R367 · 24 December 2026 · The 0.380 mm assumption passes at the original miss placement.** [Report and figure](docs/physics-first/RING_ASSUMED_WIDTH.md) · [Boundaries](docs/physics-first/r367/crossings.csv) · [Coefficients](docs/physics-first/r367/powers.csv) · [Intervals](docs/physics-first/r367/bernstein.csv) · [Measurements](docs/physics-first/r367/comparison.csv) · [Method and replay](docs/physics-first/r367/REPLAY.md) · [Resources and hashes](docs/physics-first/r367/resources.txt) · [Next task](#next-task)
 
 At the original 7 mm miss placement, the central error crosses 1% at 0.33585 mm. With the strict quarter rule the assumed width must exceed about 0.37941750 mm to pass. Below about 0.28569845 mm it misses. The range between the two exact boundaries includes both equalities and is undecided. A 0.380 mm assumption passes for true 0.500 mm readings at this placement. A 0.375 mm assumption remains undecided. The total error decreases even though the quadratic coefficient in squared width has unresolved sign. Other placements with incorrect widths remain open. No hardware tolerance or experimental inference.
@@ -2238,6 +2338,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R395 · R394 completed through scientific R374 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain ownership on daisy. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Preserve the eleven earlier local files separately, including the local timed workflow. Empty stashes. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. R395 resumption 3264eb4. Confirm the delivery tip locally and upstream. No merge or transfer. |
+| Runtime | R394 window ended. R395 finished the interrupted step. No active scientific processes, reservations or one-use attempts. Check future time targets between completed steps only. |
+| Next task | [Test the fixed full correction at the existing 9 mm gap](#next-task). [Latest evidence](docs/physics-first/r374/REPLAY.md) |
+
+### Historical R393 checkout
+
 | Field | R393 · Scientific R367 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
@@ -2439,6 +2549,74 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can the same 0.500 mm correction cover every true width at the 9 mm gap?** The sign of the bias reverses between the [two gap changes](docs/physics-first/RING_MEAN_TRANSFER.md). A correction that works for the 7 mm gap may cost accuracy at 9 mm. Use the existing 9 mm release and fixed calibration. Test this one correction, at all placements and for actual aligned square widths from zero to 0.500 mm. Keep the signed outlines and grid shared by the two sides. Preserve the 7 mm evidence as a control.
+
+Verify R339–R374 and 477 targeted tests. Use the [R364 full-square endpoint](docs/physics-first/r364/widths.csv) for gap_high with its original charges, check against the [R365 direct sites](docs/physics-first/r365/comparison.csv), and keep the same K and 9 mm effect E. Bound the signed rate in squared true width at fixed full correction as in [R374](docs/physics-first/r374/REPLAY.md). Keep both origins, independent expansions and split checks, manufactured controls, integrated derivative versus endpoint differences, drift, relabeling, refinements, seam and angular charges, all numerical floors and the spatial allowance once on values. Require strict quarter resolution. Report both error limits and distinguish an inconclusive enclosure from a measured miss. Save the evidence, figure, tests and byte replay. Stop at this one comparison even if inconclusive.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on a failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` in this daisy checkout after verified delivery, then send **Continue**. The 7 mm result, recovery and replay form a complete boundary. Recommend GPT-6.3 Astra with high reasoning for the 9 mm analysis or a failed scientific check. Use medium effort for routine packaging once the evidence is settled. Recheck availability and reassess the next model and effort at completion. The R394 window has ended. For any future timed run [check the target only between completed steps](docs/workflow/SESSION_PROTOCOL.md#when-to-check-a-time-target).
+
+### Historical R374 recovery completed by R395
+
+The verification and original tasks below are complete. The proposal above is the current handoff.
+
+**Resume R394 at the unfinished R374 verification on daisy.** Resolve the R374 noncircular zero-width control. Confirm the cancellation with an independent analytic or higher-precision reference, directly integrate the small centered products and check the complete derivative with its own numerical error accounted for. Keep the original fixture, failed evidence, all floors and strict tests. If resolved, finish the archive checks, report, figure and byte replay. Do not extend the result or change direction before that verification. [Interrupted test and evidence](docs/physics-first/r374/INTERRUPTED.md) · [Plan](docs/physics-first/r374/PLAN.md) · [Last verified result](docs/physics-first/RING_TRUE_WIDTH.md)
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy because the unpublished R394 session and failing fixture remain open. Use the current model at high reasoning for the independent numerical check. Medium effort suffices for packaging alone after verification. The timed window has ended and does not renew on resumption.
+
+### Original R374 task at checkpoint 6
+
+**Which true square width is most demanding at the 7 mm gap?** Check [R373](docs/physics-first/r373/REPLAY.md) and 464 tests. Keep its two independent widths, grid, outlines, E and K. Tighten the derivative bound by integrating the two signed one-direction terms at true point width, with explicit bounds on departures over all true widths and the remaining interaction. Use every common assumed-width control and all prior numerical and spatial charges. Check both origins, independent expansions, direct split integrals, manufactured data, drift, periodicity, refinements, angular and phase allowances including seam jumps. Recover the original derivative controls and signed observations. Test both error margins without changing the quarter rule. Record the bound even if it remains inconclusive. Save reproducible evidence and tests.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R373
+
+**Does one assumed width also cover unknown true square widths at the 7 mm gap?** Verify [R372](docs/physics-first/r372/REPLAY.md) and 454 tests. Keep the aligned 0.500 mm grid and the same 7 mm release, signed outlines, K and E. Let the true full square width range from zero to one cell, independently of the common assumed width in that same interval. Bound the derivative of the represented signed estimate in squared true width ratio at every position. Use exact mode polynomials, mean and RMS checks, independent direct mean and endpoint comparisons, both origins, drift, periodicity, refinements and all original floors. Keep the uniform spatial remainder on values. If justified, transfer the sufficient interval using the derivative bounds. Preserve the strict gate and distinguish representation from sensitivity. Save tests, evidence, figure and replay.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R372
+
+**How much of the interaction between grid shifts survives signed integration?** Verify [R371](docs/physics-first/r371/REPLAY.md) and 444 tests. Retain the same gap, true 0.500 mm square and pitch, signed outlines, calibration and common assumed width. Integrate the R369 mixed term for modes 4 through 8 in each direction by joint cyclic correlation, retaining the other modes by RMS and the spatial remainder once. Check the tail, angular and phase allowances including seam contacts, independent local expansions, direct off-grid probes, manufactured cases, both origins, drift, periodicity, refinements and all original numerical floors. Rebuild the all-position sufficient interval with the result if the controls permit. Preserve the strict gate, earlier observations and unresolved cases. Archive a reproducible comparison and tests.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R371
+
+**Can accounting for cell crossings tighten the allowance between phase knots?** Use the same release, outlines, 0.500 mm true square and pitch and [R370](docs/physics-first/r370/REPLAY.md) decomposition. Check R370 and 435 tests first. Bound interpolation of the angular sum between adjacent phase knots with curvature and the mass crossing a seam. Retain uniform angle and assignment charges, both origins, independent direct integration at off-knot points, numerical floors, refinements and the old bound for comparison. Re-evaluate the sufficient interval without assuming improvement or changing the quarter rule. Preserve all unresolved cases and direct checks. Save the proof, data, figure, tests and replay.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R370
+
+**Which assumed widths suffice at every grid position at the 7 mm gap?** Use the [R369 controls](docs/physics-first/r369/REPLAY.md) and 424 tests, same release, true square and pitch of 0.500 mm, K, E, and known signed outlines. Bound the horizontal and vertical responses separately at the three common Bernstein controls. Retain every R364 check, charge, floor, derivative jump, angular and spatial allowance and strict quarter rule. Compare against the three archived sites and the matched endpoint. Distinguish a sufficient interval from a necessary width. A loose bound cannot establish a miss. Archive evidence, tests, figure and replay.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R369
+
+**How large can the interaction between the two grid directions be at 7 mm when the assumed width is wrong?** Keep h and the true width at 0.500 mm, the same signed outlines, K and E. Vary only both common grid phases and the common assumed width from zero to h. Verify the [R368 evidence](docs/physics-first/r368/REPLAY.md) and 412 tests first. Split the two endpoint axis kernels exactly in the squared assumed width, including modes below degree four. Bound the centered mixed contribution and spatial remainder for the whole interval. Keep the unequal endpoint products at the middle Bernstein control. Use both origins, independent expansions, manufactured fields, refinements, drift, periodicity and reconstructions against all three fixed sites. Preserve all margins and earlier misses. Archive the controls, figure, tests and replay before proceeding to the separate one-axis terms.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or a necessary owner decision. No new release design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Continue in this chat on daisy while R394 is active. The next comparison uses the same evidence. Keep the original target of 2026-12-24T13:52:14Z. Use high reasoning for analysis and for any failed check, medium for routine packaging alone.
+
+### Historical comparison completed by scientific R368
 
 **Does assuming 0.380 mm also pass at the two 7 mm placements selected in R365?** Keep the true square width and pitch at 0.500 mm. Use the [R365 preset lower and upper placements](docs/physics-first/r365/PLAN.md) at phases (17144, 31758)/32768 and (956, 15608)/32768 respectively. Retain the original release, K, E and both known half-circulation outlines. The upper prediction site gave more error at full correction than the R367 placement. Its margin at 0.380 mm is unknown.
 

@@ -1,0 +1,13 @@
+F....
+======================================================================
+FAIL: test_non_circular_two_direction_terms_and_complete_derivative (tests.test_ring_slope_axes.ReferenceSlopeTests.test_non_circular_two_direction_terms_and_complete_derivative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_ring_slope_axes.py", line 64, in test_non_circular_two_direction_terms_and_complete_derivative
+    self.assertTrue(np.all((lo < residual) & (residual < hi)))
+AssertionError: np.False_ is not true
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.883s
+
+FAILED (failures=1)

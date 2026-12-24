@@ -98,6 +98,20 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **How much of the width do we need to account for?** We kept the readings from 0.5 mm squares at the 7 mm placement that missed. Assuming a width of 0.25 mm still gave too much slowing. At 0.375 mm the result was too close to call. Using [0.380 mm or more, through 0.500 mm](RING_ASSUMED_WIDTH.md), brought the error within 1% at that placement.
 
+**Moving the grid changes this close call.** With the same true width, assuming 0.380 mm left [one of three grid positions undecided](RING_WIDTH_SITES.md). In 0.001 mm steps the first shared pass was 0.382 mm.
+
+**Part of a width mistake stays the same when the grid moves.** After accounting for that term separately, the [remaining interaction between directions](RING_WIDTH_BOUND.md) costs at most 0.00326 percentage points at 7 mm for every assumed width from zero to 0.500 mm.
+
+**What works at every grid position?** With the true width still 0.500 mm at a 7 mm gap, [0.443 mm through the full width](RING_WIDTH_RANGE.md) suffices. The gap between this result and 0.382 mm at three positions reflects uncertainty about the worst case.
+
+**How far can the grid move between samples?** Only a [short part of each outline](RING_PHASE_CHORD.md) can cross a grid line. Taking that into account brings the sufficient width at the 7 mm gap down to 0.433 mm, with the same numerical requirements.
+
+**How much do the two shifts add together?** Summing [their joint contribution with its signs](RING_JOINT_SHIFTS.md) keeps its allowance below 0.000407 percentage points. At the 7 mm gap, 0.418 to 0.500 mm suffices for the assumed width when the true square fills the grid cell.
+
+**What if we know only a range for the true width?** A correction for 0.500 mm squares covers [actual widths of 0.490 to 0.500 mm](RING_TRUE_WIDTH.md) at every position at the 7 mm gap. We kept the uncertainty in both widths.
+
+**Can we use one correction even if we don’t know that width?** Yes, at the 7 mm gap. [Accounting for cancellation around the outline](RING_SLOPE_AXES.md) shows that a 0.500 mm correction covers everything from point readings to 0.500 mm squares at every grid position. The upper error bound is 0.97674%. We still assume exact square averages and known outlines. [Next task](../../SESSION_HANDOFF.md#next-task)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

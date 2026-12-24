@@ -4,6 +4,20 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R374 · 24 December 2026.** At the 7 mm gap, a 0.500 mm correction keeps the error in estimated slowing below 0.97674% for every actual square width from zero to 0.500 mm and every grid placement. The earlier synthetic test is resolved. [Report and figure](docs/physics-first/RING_SLOPE_AXES.md) · [Verification](docs/physics-first/r374/REPLAY.md#resolving-the-zero-width-test) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R373 · 24 December 2026.** At the 7 mm gap, a correction for 0.500 mm squares also covers actual widths from 0.490 through 0.500 mm at every grid position. Both widths can vary independently in two other sufficient ranges. [Report and figure](docs/physics-first/RING_TRUE_WIDTH.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R372 · 24 December 2026.** At the 7 mm gap, adding the two-direction interaction with its signs makes 0.418–0.500 mm sufficient for every grid position with true 0.500 mm squares. The interaction costs at most 0.000407 percentage points including sensitivity. [Report and figure](docs/physics-first/RING_JOINT_SHIFTS.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R371 · 24 December 2026.** At a 7 mm gap, accounting for the short arcs that can cross grid lines brings the sufficient correction down to 0.433 mm at every grid position for a true 0.500 mm square. [Report and figure](docs/physics-first/RING_PHASE_CHORD.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R370 · 24 December 2026.** At a 7 mm gap, 0.443–0.500 mm is sufficient for every position of the aligned grid when the square is truly 0.500 mm wide. Three selected positions already passed at 0.382 mm. [Report and figure](docs/physics-first/RING_WIDTH_RANGE.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R369 · 24 December 2026.** At the 7 mm gap the part that depends on both grid shifts can cost at most 0.00326 percentage points. This covers every assumed width up to the true 0.500 mm square. The two individual shifts still need checking. [Report and figure](docs/physics-first/RING_WIDTH_BOUND.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**Scientific R368 · 24 December 2026.** With a true 0.500 mm square at a 7 mm gap, assuming 0.380 mm works at two positions and is undecided at a third. All three pass from 0.382 mm in steps of 0.001 mm. [Report and figure](docs/physics-first/RING_WIDTH_SITES.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R367 · 24 December 2026.** At the 7 mm gap and the grid position that previously missed, using 0.380 mm for a true 0.500 mm square gives a resolved pass. At 0.375 mm the result remains undecided. Treating the averages as points still misses. [Report and figure](docs/physics-first/RING_ASSUMED_WIDTH.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R366 · 23 December 2026.** Accounting for the known width of each square keeps the error below 1% for all grid positions across nine modeled releases. Gap changes leave the least room. The largest bound is 0.98215% at 7 mm. [Report and figure](docs/physics-first/RING_MEAN_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)

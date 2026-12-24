@@ -1,0 +1,48 @@
+Scientific R370 · R394 checkpoint 3 · 24 December 2026 · PC/WSL2 daisy
+Local work on research/water-vortex-limits from 88a5fed. Linux x86_64,
+rharris, disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command. Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1.
+Plots with Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 1,603 prior checksum entries, 424 prerequisites and 126 inputs.
+Checked 384 settings, 192 direct probes, 384 sectors, 18 rim and nine
+contrast controls, ten earlier intervals, three roots and 501 width steps.
+All 435 tests passed. Fresh replay matched 14 CSVs, controls and the PNG.
+No one-use attempt or allocation consumed. Earlier archives unchanged.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites          6.86   247296   0
+Measurements          17.17   223044   0
+Figure                 0.53    84088   0
+Tests                  6.96   246224   0
+Fresh replay          32.04   247068   0
+  numerical part      17.75   225576   0
+
+SHA-256
+7ff50b4565172f8b6b19c4c606ffa4a82a88ba92e1b62495c3c9d3250ca597de  physics_first/ring_width_range_check.py
+b9ab9a2ae12f4a78d4d1bf9ff655e3d4d08bdad51332e9544a14af982af9c7d4  physics_first/plot_ring_width_range.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+e662a270357ebf2e7cceec8400874eb4726bf89ff28b944a0f0c677c9d39d11c  physics_first/ring_width_range.py
+e312e7e83042baa1bbafe84c54fc4b87c263a6974caa193fa802ea8ed506f4f8  tests/test_ring_width_range.py
+24e3211a28ee8646504deb8935056bcfc44299d5f41abc4fd05ce1a85ef783ab  tests/test_ring_width_range_archive.py
+5180ecdd9535cdb80757c067894e1cddfdcd4c143f5249295b511430fa182f43  docs/physics-first/RING_WIDTH_RANGE.md
+18fe16e8c511dd19718c5a4b33fd6dbcefbc3e72d273521a8a2d53cb31ea4ec0  docs/physics-first/r370/PLAN.md
+6c26f4e26513d39ff6959275c303054ed70bd670ea56481f604283691f1a128d  docs/physics-first/r370/REPLAY.md
+f42e98ca06e2ca408b9db6a27fbaf568c26adec884957c25d6146785bd14af63  docs/physics-first/r370/axis_checks.csv
+d7d7d8077c0c0428b3d29139113383b852fe65d6b0e190a45007ce663098681f  docs/physics-first/r370/bounds.csv
+1bc8d1466a736ef2b68305b4bc5f996d1d96dae853b72f3f07aab828ccd7c090  docs/physics-first/r370/budgets.csv
+0553016b94a29899b8a93ba6184c025e9e0f1d346bcf988574f5d0ba9cd2be20  docs/physics-first/r370/charges.csv
+c2a96afefff1d45850b899635009a118fecbbfe4c286858c574d74b9492d04c0  docs/physics-first/r370/checks.csv
+138638b1bebc3903396313e9df380351239b37b4eecb2d5045b9be57eeaf78ad  docs/physics-first/r370/controls.json
+767f919494dc2e7a1b80642a18df2325f0e10e9933216c8791750afb80c50da0  docs/physics-first/r370/crossings.csv
+3c8cb59e8ff51d26f5c55a27aff5cac208f637078af39ae2ece8af934c05849e  docs/physics-first/r370/decisions.csv
+c473a7685deeea2472666a16ba8144266eeccadc0e58aebb88f9e2919790303d  docs/physics-first/r370/endpoints.csv
+4ff9b0a7028ce18fe4395365e5ee3890dc5e117a63d16e72b013fa7a4289d421  docs/physics-first/r370/inputs.sha256
+def8f427a9a26414c6ddd7e744beb3eb9a07fb2185f2cc77ef45b0fdb385bb96  docs/physics-first/r370/matched.csv
+8f73d38ed02567b2a9a3e0dee6dedc9edeedb0f62a7d04e968b740d1fb1749be  docs/physics-first/r370/probes.csv
+85751ee5b7b24ed2a4ca482951bb05a9354b09b6e1f15d1e92e1a1894847d015  docs/physics-first/r370/ranges.csv
+459302539d571891a8c3bab01b67a120c13f1cd7e7f5732fcbc32ad2329aa289  docs/physics-first/r370/replay.sh
+cf3d05a07239c67e700bec2f59bccc004a7ebc20eee3b12f3722141d3e28fcc1  docs/physics-first/r370/rims.csv
+888eda9d86471a15ed01ab9a79084639e8ee67b2b8c34bbb3793b589fed60e6f  docs/physics-first/r370/sectors.csv
+8505f861693db5848ae3eeb7aa0ca2656b835d1c1f9c9e7db19de00a7cb78e3d  docs/physics-first/r370/uncertainty.csv
+4c34503dc079d86dc9f3db02b599e3dcab6e214ed58d22f94bce9b350dc014bf  docs/physics-first/r370/width_range.png

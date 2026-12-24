@@ -1,0 +1,18 @@
+facing residual controls verified
+facing reference axes verified
+far residual controls verified
+far reference axes verified
+0 0.04461900774270704 0.06386861734786375 positive positive
+1 0.043670683064608605 0.06481832737908755 positive positive
+2 0.04270605365010709 0.06578225559556462 positive positive
+0.382  0 inconclusive
+0.4  0 inconclusive
+0.417  0 inconclusive
+0.418 0.0 501 sufficient
+0.425 0.0 501 sufficient
+0.45 0.0 501 sufficient
+0.475 0.0 501 sufficient
+0.5 0.0 501 sufficient
+
+Wall seconds, peak resident KiB and exit status
+65.78 439444 0

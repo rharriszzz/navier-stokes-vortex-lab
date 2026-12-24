@@ -106,6 +106,25 @@ append an INTERRUPTED note with checkpoints/process state and keep its STARTED
 record open. `released: no` on a completed task retains the machine as next
 owner; it does not mean the old agent should continue running.
 
+## When to check a time target
+
+**R395 · 24 December 2026.** For a timed run, record the original UTC
+start and target once. Compare with the target only between completed
+steps, when deciding whether to start the next one. A step is one bounded
+handoff task or research comparison, including its required checks, cleanup,
+evidence, handoff, and any authorized publication and verification. Finish
+the active step even if it takes longer than the requested time. Report
+the actual elapsed time and any overrun. Once the target has been reached,
+close out without starting another step.
+
+A command ending, a progress update, or context compaction within a step
+is not a stopping point for the time target. On automatic resumption,
+recover the recorded step and target and finish that step. Keep command
+timeouts, resource limits, one-use allocations, scientific gates, ownership,
+permissions and explicit user stops in force throughout. Timing records
+and resource monitoring may still be required within a step. The time
+target alone never warrants an interrupted record.
+
 ## Short continuation request
 
 When the user says **Continue** as a task instruction in this repository

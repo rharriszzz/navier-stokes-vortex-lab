@@ -1,0 +1,50 @@
+Scientific R372 · R394 checkpoint 5 · 24 December 2026 · PC/WSL2 daisy
+Local work on research/water-vortex-limits from 88a5fed. Linux x86_64,
+rharris, disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command. Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1.
+Plots with Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 1,932 prior checksum entries, 444 prerequisites and 75 inputs.
+Checked 18 disk controls, 168 direct probes, 192 settings, 192 tiles, 19
+earlier intervals and 501 widths. Corrected an archive-test expectation
+for exact zero against the existing rounding rule. No measurement change.
+All 454 tests passed. Replay matched 15 CSVs, controls and the figure.
+No one-use attempt or allocation consumed. Earlier archives unchanged.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites          6.89   248076   0
+Measurements          16.31   125328   0
+Figure                 0.65    82448   0
+Tests                  7.64   248076   0
+Fresh replay          30.88   247984   0
+  numerical part      16.12   124012   0
+
+SHA-256
+d4d9e886f608cc032b6375dfb94b0f1621bd37429109fe6cb026bdb885112aa5  physics_first/ring_joint_shifts_check.py
+e788943152ce87af59d25f42574a80eb6bfc918b36d45b8a393136f657fa154b  physics_first/plot_ring_joint_shifts.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+0d2a1e3d6aaa52ef98a58df29f06420fa265e95e763ed25b6bede254f3d050c2  physics_first/ring_joint_shifts.py
+73fd963a59efc9322966ba995ba215aaa972af4255b74e4d6f00ef6cd247b889  tests/test_ring_joint_shifts.py
+922ed0827cf50026f9d59e4bc00f5a823895db513fad644c45ea01470cba410a  tests/test_ring_joint_shifts_archive.py
+4859c703594eee5c6077f099c6ecf3d7799182376148c7614e603f0b2260b63b  docs/physics-first/RING_JOINT_SHIFTS.md
+d014c9d89c34118329819a6964252a2ec0adb8fc96574f7634df9db649c2aab5  docs/physics-first/r372/PLAN.md
+542941f86da7e34a754bf59ead58eda22f5803febf080e7cb9f31da997868bb9  docs/physics-first/r372/REPLAY.md
+5098b4e8f68893bf593e9550c45d36f95c3727452f8e83024338435423d3f95a  docs/physics-first/r372/bounds.csv
+96f9e982f017e046b310c875ea05798f193fc6b0c171b7bcac044e20162f6f20  docs/physics-first/r372/budgets.csv
+78210aff6dcb2390553125a7c5df470f8e83dd7ef97955a1154a0beb85daff3b  docs/physics-first/r372/charges.csv
+4a32f587e7a7447dfb4f39b476fd05708cad9f4fa37d836066567e1627bed23c  docs/physics-first/r372/checks.csv
+2c88a91689d49441fb9f62cf625cb044d8b7f761ee311c2035d7fcc904876025  docs/physics-first/r372/comparison.csv
+942480e92041c606d64654ff2a48449c409e119f72ab7d829edfdcdab9bfed10  docs/physics-first/r372/controls.json
+7ad112458ddc9b5a5b1b8ec0e3cb9c9429032673034f3be653238d1b4b9fa977  docs/physics-first/r372/crossings.csv
+4dbd003cf5227523ca8c42931c58a6aade09bcd1728275d094eaa0c5d9c8909a  docs/physics-first/r372/decisions.csv
+de698c88c8db9808c80796ec5959d8161ad706b0737d730dbce31c69c4102697  docs/physics-first/r372/endpoints.csv
+aa8670c42469332d695e8c522a7d29c99182f985f94169da97eb4df13539931b  docs/physics-first/r372/inputs.sha256
+d33e0997b83aa835f9de902818e683d1adf0415a478d02850571c346f59a1a16  docs/physics-first/r372/interaction.csv
+93ab5766487f3e836ca844f6141b45a3e7318bb94ddb3fff801a6e6378b8d0b4  docs/physics-first/r372/joint_shifts.png
+48283677ae9fb1418809f55f640d1570aa27999c42e49c457568473414a62101  docs/physics-first/r372/matched.csv
+822568013a8758c619bbc8e05b879c3a7309b0631c2d50e9e5f52a9ae0915ca4  docs/physics-first/r372/probes.csv
+53c7f3e446ce76447a121f719d777e168edf08eccd0cb46c405f7865707eace2  docs/physics-first/r372/replay.sh
+a4ab873c186b8f44d1daefca40b6b374c4a7168b3c72989b29a7c5c37b3832ed  docs/physics-first/r372/rims.csv
+d7459b7a21eb0eefcf736ba342754b5da0bb58e22321530c1d53bda05a79e4bd  docs/physics-first/r372/sectors.csv
+03a7e6a6979bb56e6caa139061f0a0fb3460b45af60a0026abd3bb0bca52bf6d  docs/physics-first/r372/tails.csv
+1180201fbde266a2d9973e28da80dfbaa1b996cc39cea47da44d5fc078018e75  docs/physics-first/r372/uncertainty.csv

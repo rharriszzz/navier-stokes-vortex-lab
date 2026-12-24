@@ -1,0 +1,98 @@
+"""Check the R374 signed slope enclosure and the transfer to all true square widths."""
+from fractions import Fraction as F
+from itertools import product
+import json
+import math
+import unittest
+
+from tests.test_ring_assumed_width_archive import upward
+from tests.test_ring_grid_archive import BASE, ORIGINS, SIDES, bounds, combine, magnitude, outward, read, times
+from tests.test_ring_offsets_archive import AXES, P, T, plus
+from tests.test_ring_true_width_archive import index, limit_conditions
+from tests.test_ring_width_range_archive import SCALE, key
+
+
+def rows(name, n=374):
+    return read(BASE/f'r{n}'/(name+'.csv'))
+
+
+def up(x):
+    return upward(float(x)) if x else 0.
+
+
+class SignedSlopeEvidence(unittest.TestCase):
+    def test_difference_hulls(self):
+        # Evaluate exact rational differences at every sixteenth of a cell.
+        source = {(int(r['endpoint']), int(r['mode']), int(r['true_index'])):
+                  (int(r['denominator']), list(map(int, r['numerators'].split())))
+                  for r in rows('coefficients', 373)}
+        def tag(r):
+            return r['kind'], int(r['endpoint']), int(r['mode']), int(r['true_index'])
+        centers = {tag(r): F(float(r['center'])) for r in rows('modes', 373)}
+        differences = rows('differences')
+        self.assertEqual(len(differences), 2112)
+        basis = [[math.comb(34, i)*t**i*(16-t)**(34-i) for i in range(35)] for t in range(17)]
+        for r in differences:
+            kind, b, k, j = tag(r)
+            change = centers[tag(r)]-centers[kind, b, k, 0]
+            self.assertEqual(F(r['change']), change)
+            self.assertEqual(float(r['shift']), up(abs(change)))
+            den, a = source[b, k, j]
+            p = [x-y for x, y in zip(a, source[b, k, 0][1])]
+            if kind == 'rate':
+                p = [16*(x-y-z) for x, y, z in zip(source[b, k, j+1][1], source[b, k, 1][1], p)]
+            lo, hi = map(lambda f: F(float(r[f])), ('low', 'high'))
+            self.assertEqual(float(r['radius']), up(max(hi-change, change-lo)))
+            if not j:
+                self.assertEqual(float(r['radius']), 0.)
+            for v in basis:
+                x = F(sum(a*b for a, b in zip(v, p)), den*16**34)
+                self.assertTrue(lo <= x <= hi)
+
+    def test_reference_budgets_and_chords(self):
+        settings = {(*key(r), r['setting']): r for r in rows('budgets')}
+        charges = {key(r): r for r in rows('charges')}
+        errors = {key(r): r for r in rows('uncertainty')}
+        self.assertEqual(set(errors), set(product(SIDES, ORIGINS, AXES, range(3))))
+        self.assertEqual(len(settings), 384)
+        self.assertEqual(len(rows('probes')), 336)
+        for r in settings.values():
+            self.assertLess(float(r['discarded']), 1e-10)
+            self.assertGreater(int(r['angles']), 2*int(r['degree']))
+            self.assertEqual(len(r['digest']), 64)
+        disk = json.loads((BASE/'r374/controls.json').read_text())['disk']
+        self.assertEqual(len(disk), 24)
+        for r in disk:
+            self.assertLess(r['fourth'], 1e-10)
+            self.assertLess(r['discrepancy'], 1e-9)
+            self.assertLess(r['error'], r['limit'])
+        levels = dict(source=256, radial=12, angular=64, digits=9, order=28, angles=T//2, phases=P//2)
+        for k, c in charges.items():
+            jumps = int(c['contacts'])*float(c['speed'])*float(c['jump'])
+            trapezoid = (math.tau/T)**2*(float(c['smooth'])+jumps)/8
+            self.assertAlmostEqual(float(c['trapezoid']), trapezoid, delta=1e-18)
+            seam = float(c['length'])*float(c['jump'])/(4*P)
+            self.assertAlmostEqual(float(c['seam']), seam, delta=1e-18)
+            self.assertEqual(float(c['between']), upward(float(c['assignment'])+float(c['seam'])))
+            err = math.fsum(float(c[f]) for f in ('trapezoid', 'assignment', 'between'))
+            self.assertEqual(float(c['total']), upward(err))
+            probes = [r for r in rows('probes') if key(r) == k]
+            self.assertEqual(len(probes), 14)
+            for p in probes:
+                on_grid = (float(p['phase'])*P).is_integer()
+                lim = upward(float(c['assignment'])+float(c['trapezoid'])) if on_grid else float(c['total'])
+                self.assertEqual(lim, float(p['limit']))
+                self.assertEqual(float(p['difference']), abs(float(p['prediction'])-float(p['expected'])))
+                self.assertLess(float(p['difference']), lim)
+            changes = {f: float(settings[*k, f'{f}_{n}']['change']) for f, n in levels.items()}
+            changes['independent'] = float(settings[*k, 'independent']['change'])
+            for f in ('split', 'alternate', 'gauss', 'drift'):
+                changes[f] = max(float(r['difference' if f == 'split' else f]) for r in probes)
+            r = errors[k]
+            for f, x in changes.items():
+                self.assertEqual(float(r[f]), x)
+            self.assertLess(max(changes.values()), 2e-5)
+            self.assertEqual(float(r['floor']), 2e-5)
+            self.assertEqual(float(r['subtotal']), upward(math.fsum([2e-5, *changes.values()])))
+            highest = max(float(errors[k[0], o, *k[2:]]['subtotal']) for o in ORIGINS)
+            self.assertEqual(float(r['total']), upward(highest+float(r['shift'])))

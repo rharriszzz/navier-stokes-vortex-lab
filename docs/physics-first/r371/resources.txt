@@ -1,0 +1,50 @@
+Scientific R371 · R394 checkpoint 4 · 24 December 2026 · PC/WSL2 daisy
+Local work on research/water-vortex-limits from 88a5fed. Linux x86_64,
+rharris, disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command. Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1.
+Plots with Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 1,756 prior checksum entries, 435 prerequisites and 147 inputs.
+Rebuilt R370 and checked 24 circular controls, 24 arc lengths, 264 probes,
+19 prior intervals and 501 width decisions. All 444 tests passed.
+Fresh replay matched 16 CSVs, controls and the figure.
+No one-use attempt or allocation consumed. Earlier archives unchanged.
+
+Wall seconds, peak resident KiB and exit status
+Prerequisites          6.74   247152   0
+Measurements          21.97   228792   0
+Figure                 0.33    83512   0
+Tests                  6.84   248116   0
+Fresh replay          35.45   246780   0
+  numerical part      21.12   229276   0
+
+SHA-256
+5f7baeca706cf6343bcb6304cb4807271f1d7197565656bbf9aae6e9f75afd1c  physics_first/ring_phase_chord_check.py
+f6c5debfa3ec07e963a881229942b917ec9ebd1912f371d27acf7c992278cf7e  physics_first/plot_ring_phase_chord.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+85fb3752be24fc415d97adfdd1c1db44367a2f5899dae6120f2a6f5e92849dad  physics_first/ring_phase_chord.py
+320bc24d49fa9306047a5378c47cd6485b6ef545e5a74be09224e6c6486a755d  tests/test_ring_phase_chord.py
+dfa039d6d68f1a7b9a74a8d4e66e84514cb02caefd7914c90ed1ac86e5db957f  tests/test_ring_phase_chord_archive.py
+6b3353d072b2d343c88444d960baff1ab80a375a53a3c17c6da9d2ae50ade496  docs/physics-first/RING_PHASE_CHORD.md
+0a0dda023c3b6f1577b1d9f1d15a2e7963139511cda6eb1258247e00e44c8b47  docs/physics-first/r371/PLAN.md
+f573bce13a5e4d4b13f03c132e31a1c8d7b73ff77c0382cb7d365b63e1625d56  docs/physics-first/r371/REPLAY.md
+48b1135459b779e3256fc812e33e0a5e12825248ea4deef9ffdb8fa6fb7326d3  docs/physics-first/r371/axis_checks.csv
+7546060a8eeb666f8e6ca6e71a31f909509f0d6f6d407572369b9f19b45ea4a5  docs/physics-first/r371/bounds.csv
+096564bd0c8bce45fe9e2de878dca69fd735cc721f0875c82b8faf7a819d8060  docs/physics-first/r371/charges.csv
+a791f7710d8946f26d9d60ee042725ead8f36dc33bc5621f62f9773ad2fc4f01  docs/physics-first/r371/checks.csv
+2357ddef159bf2aa9fed7e1db090dc37cab15477c8d1a2d1c1c6fececc2439f0  docs/physics-first/r371/comparison.csv
+202e2c992fe6dfece0ae3057f63d91d689b9769cdd82f32c03b9e8ec37d42af3  docs/physics-first/r371/controls.json
+730508f21d5ce66040d27f05e4ee18561d99f688639e91719dc04819f3fe450a  docs/physics-first/r371/crossings.csv
+883ef67a977924697f84219dc6a4ef2c92b432021af21d366d986442a92ee753  docs/physics-first/r371/decisions.csv
+404a610cd86b32002a83b3a059801370ae2429b8b991eca6fc9d10e95b3a913b  docs/physics-first/r371/endpoints.csv
+60def4b42bf73c8740f4ec65f25ac9e008003bde799b6e5053a17f0ed24e5b0d  docs/physics-first/r371/geometry.csv
+26fe6ddc5553788f3b0ff7c0cde358e861f9a0153004c66cd911c0e5c2c892bf  docs/physics-first/r371/harmonics.csv
+e09dd185fa53e967af606edbd04d6cfb0716a4c4bb3dfc70ee6357a962fed574  docs/physics-first/r371/inputs.sha256
+8f9dd761ee40bad72ec1735cd7032cc9efa2f5d8f7675f49690b7b865d49b681  docs/physics-first/r371/lengths.csv
+2400674ddaaaa1dd4a393fdd8487cf67e4db713d4496f64b444d69ab8508cca2  docs/physics-first/r371/matched.csv
+5da43c5b3d5cd7b74e66e2a3d013ad3016782677669923572603ee1022c8f322  docs/physics-first/r371/phase_chord.png
+68ab53c2ca8be2ae2ff6faa235e5c2b01aea78169fbfadbd1b54f580d37f1a7b  docs/physics-first/r371/probes.csv
+ca0fb23ebb7732293c1158a3666cc145c4dd0e907143408d2b5d38cc8d1cd7da  docs/physics-first/r371/ranges.csv
+d5e0a3de298501892a32e802a656eddc0b1c20f5a8f7bc03b73f69f320d2d60c  docs/physics-first/r371/replay.sh
+ed5a8271ef331a368b04ab0f5555e6935384945285a732ae5b69adaeb791bf65  docs/physics-first/r371/rims.csv
+6c2a6f43a23b883e395c582b2b3421118f842f44c7fd1b65e9a7dddda6b88882  docs/physics-first/r371/uncertainty.csv
