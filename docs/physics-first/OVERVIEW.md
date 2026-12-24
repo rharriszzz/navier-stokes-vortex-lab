@@ -92,6 +92,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **We can slide the grid anywhere.** The corrected method stays within 1% at all three gaps for every size of square up to 0.5 mm. At 7 mm the [upper limit of 0.98215%](RING_MEAN_RANGE.md) leaves very little room for additional error.
 
+**A direct check came close to the bound.** Of [twelve new measurements](RING_MEAN_DIRECT.md), the largest error was +0.97381% at 7 mm. For this check we averaged the original velocity over the squares at each grid node. All twelve measurements fit inside the predicted limits.
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -181,7 +183,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How close can the actual measurements get to these limits?** Use the underlying velocity directly where the two individual directions predict the largest changes. Include new widths and positions between the earlier samples. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Does the corrected grid work for the other six releases?** Check every position and square width for the archived changes in ring strength, core size and tilt. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

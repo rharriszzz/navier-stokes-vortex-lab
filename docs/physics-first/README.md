@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R365 · 23 December 2026.** Directly averaging the Gaussian velocity at 2,706 nodes confirms twelve new measurements within the predicted limits. At 7 mm the largest observed error was +0.97381%, below +0.97532% with sensitivity. [Report and figure](RING_MEAN_DIRECT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R364 · 23 December 2026.** Accounting for the known width of the squares keeps the error below 1% at every grid position for the three gaps. This covers any width between a point and 0.5 mm. At 7 mm the upper bound is 0.98215%. [Report and figure](RING_MEAN_RANGE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R363 · 23 December 2026.** For the corrected 0.5 mm grid, the remaining interaction between directions costs at most 0.00414 percentage points at 7 mm. The bound covers every translation and square width up to a full cell. Both individual directions still need a bound. [Report and figure](RING_MEAN_BOUND.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

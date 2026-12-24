@@ -1,0 +1,57 @@
+Scientific R365 · R392 checkpoint 12 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 4cafc2a.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 1,090 prior hashes, 352 prerequisites and 60 bound inputs. Checked
+2,706 node means, 528 integration settings, 192 signed component rows,
+24 side totals and 12 full estimates. Fresh replay matched eleven CSVs,
+control data and figure byte for byte and passed both suites. Result
+hashes verified separately. No remaining worker or one-use attempt.
+
+First archive test run failed a byte equality on an independent reconstruction
+of the numerical node charges. Python 3.12 sum of native floats compensated
+the sum. The calculation adds NumPy scalars from left to right. Four rows
+differed by at most 3.24e-27 mm²/s. Tested explicit order and additionally
+checked all 24 final allowances against exact rational sums and products of
+the recorded inputs. Unchanged measurement code, original data and gates.
+All 364 tests passed. Adjusted tick alignment and outward labels after
+initial figure inspection. Re-rendered and reviewed the final figure.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             6.10  245644  0
+7 mm pilot                2.40   97208  0
+Full archive             42.48  107224  0
+Method tests              0.30   88132  0
+Initial figure            0.42   82344  0
+Final figure              0.35   82680  0
+Initial test run          6.27  246648  1
+Tests                     6.08  245752  0
+Fresh replay             55.41  245968  0
+  numerical part         42.57  107808  0
+
+SHA-256
+6f3bbb32d832ae1cebbb42b43af1c6127fac86641f7e3107e9b0fe8bce6570ad  physics_first/ring_mean_direct.py
+7509ffdeea04d0442118aa46ae960eafe91db916a95dd28471d582bdb8396933  physics_first/ring_mean_direct_check.py
+c056efe518c811c46106bc415b786a31997bff6a035aa455006fd06765fe79a3  physics_first/plot_ring_mean_direct.py
+c6e4521646970cbcf82a52261c8d4ec9d0ff21aa5f037dea6d033af61515cf3d  tests/test_ring_mean_direct.py
+7e6dcd1fa257f562761f57ce2117f13900dfbfbaaa3b2eef0a8245beae8f0455  tests/test_ring_mean_direct_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+7864dcdcfb9aa27873150708f5ed113a9dcbc11a1351a91ba984506ad86b8b60  docs/physics-first/RING_MEAN_DIRECT.md
+9634aa7bc1a5900b5bd599d78d8b6f70fd26114bdc9fcdb06d47a5014e8b6909  docs/physics-first/r365/PLAN.md
+bf96129b89bc854c4c40d5ac4d5acf54ea8b9d99cdda2665b2e3a975794ef8d1  docs/physics-first/r365/inputs.sha256
+06ecdb08ed54b3309fce618261093b2c406e540a6b1c62cf1bf061cfd249c68d  docs/physics-first/r365/REPLAY.md
+95ed8ec801998bae158b7b1ebbe6fe46f763ce650ec9b27841c8cdff532c3ab9  docs/physics-first/r365/controls.json
+dcb149098cc40a90713a8ff6c614c061e81cbeeee28fcf5dc50e1a987f7ef72c  docs/physics-first/r365/budgets.csv
+da22423db04782c9c10303172b849d36f4e8ac735145dd5abc64d8bc9951e38b  docs/physics-first/r365/charged.csv
+dee386afafc9c8400cb34edc530665b26ec177e65a174d513f5cddef7a555e75  docs/physics-first/r365/checks.csv
+c399f82e37c9c5a91a05d7c1a20b667f6997401f54bcff17e1724f20c48a4e48  docs/physics-first/r365/comparison.csv
+75195a1a056e02df4e73eee12b3b6700b23dc5fb2ff3538b0ccd00876dc1f463  docs/physics-first/r365/extrema.csv
+23571e2306cbdaa238cf1ba1bf8948ff86b84d3bfe70fc6ec52b8ff1994a1302  docs/physics-first/r365/nodes.csv
+83a1492c0b0477d57ab4de21962fe7c728ae411021e476677de3788f89736c79  docs/physics-first/r365/predicted.csv
+a15b41a13ba5fa4255756ebb22746774df3eadd07eb14da53fd789efc323bc04  docs/physics-first/r365/rims.csv
+5ebf0a6316105e16123c5561d6a514ad4f37435bb58fff4bd5af35b7209a32d1  docs/physics-first/r365/sides.csv
+accba6926c0a40403e4641e38153b992850c931322dd0be1208de1e80d5ed320  docs/physics-first/r365/terms.csv
+7d3a58e27aa0031a9fb5c315441175b0ecc797eebf8c3613eec59215ca9abb31  docs/physics-first/r365/uncertainty.csv
+dac25e978e321737ff9053bdb18276e5cf8d06cbd1ddb87d4156524f4ae118de  docs/physics-first/r365/mean_direct.png
