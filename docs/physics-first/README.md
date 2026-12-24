@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R358 · 23 December 2026.** At the three modeled gaps any translation of the 0.5 mm cubic grid meets the 1% target on known half-circulation outlines. At 7 mm the error can cost up to 0.97941% of the partner’s effect including numerical sensitivity. [Report and figure](RING_OFFSETS.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R357 · 23 December 2026.** At 7 mm the interaction between horizontal and vertical grid shifts can cost at most 0.00968 percentage points in the modeled measurement. The observed margin was over 0.03002 points. Changes along each individual axis still need a bound. [Report and figure](RING_MIXED.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R356 · 23 December 2026.** Moving the 0.5 mm grid by eighths of a cell added 180 tests of cubic sampling. All passed at the three gaps. The largest error remained below 0.9700% including numerical sensitivity. The fixed set leaves positions between samples open. [Report and figure](RING_PHASE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

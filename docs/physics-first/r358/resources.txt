@@ -1,0 +1,53 @@
+Scientific R358 · R392 checkpoint 5 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint b361daf.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 668 prior hashes, 269 prerequisites and 29 bound inputs. Calculated
+two one-axis changes per rim at each of 32,768 phases and checked 288 split
+integrals, 384 earlier rim measurements and 192 corrected estimates. Two
+development runs of the synthetic spectrum test failed at 1e-14 from
+forming the reference angles in double precision. Used an extended-precision
+reference and reduced whole turns before the independent double-precision
+check. Both evaluations passed at the same tolerance. No physical criteria
+or numerical budgets changed. All 283 targeted tests passed. Fresh replay
+regenerated the ten data files and figure byte for byte and passed both
+suites. Checked the final result hashes separately. No change to prior
+evidence. No live task workers or one-use allocation.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             4.66  164384  0
+Pilot                     1.56  172880  0
+Synthetic tests           0.87  167352  1
+Synthetic tests           0.91  167120  1
+Synthetic tests           0.85  167484  0
+Archive                  35.02  170516  0
+Initial figure            0.55   82520  0
+Outward labels            0.34   82620  0
+Tests                     5.05  246188  0
+Fresh replay             43.60  246380  0
+  numerical part         34.21  170868  0
+
+SHA-256
+f22c4b0e566a39541f467239546af20819b561c645f71e3a5d4f54d4242836c6  physics_first/ring_offsets.py
+745a115d4c1b6b3e8ea8e711ae189a0ad922ddc3206e8c6f14fbe2286b022cb7  physics_first/ring_offsets_check.py
+368119f1e5cb034f2ec20ef1734ff24e69296160b77dcb2f5abc5ff498d82985  physics_first/plot_ring_offsets.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+209ea6f00532567e49a56283c78c9a04cdd610a76ab653e7f4e16bfaeb7c2fc6  tests/test_ring_offsets.py
+25fec6798ec28163ef1a3ebcf346301fc9ad795a7cccd98c992dcd9c82563400  tests/test_ring_offsets_archive.py
+68a692437f09ee5ba470074b4e2ed9870218054fb33aff89d5137cd493da991b  docs/physics-first/RING_OFFSETS.md
+9550b223c3da1030af42fffd02e29044d70d7ca86a3e727203defb1c822e77b1  docs/physics-first/r358/PLAN.md
+14b67d554baad42b5139d94344095291624039cb518a3daf035e1d46449f0290  docs/physics-first/r358/inputs.sha256
+bdb02c692c79beb005416b7d6652dbe14cca18f08d503eebd3e0af3782fca1e6  docs/physics-first/r358/REPLAY.md
+5c158b16baeb7e006f0a4764f5aa7d5ae348352916aff57f7a7f5cbe75b826e7  docs/physics-first/r358/controls.json
+ebdcaa7b419e8b2e822abaf2438cd4cf8926c24559ea05dcb748e125a16f78dc  docs/physics-first/r358/budgets.csv
+f854071cc508a6a7c764f6e87fbf8faba64dbb8f0cf63a180d5051f28e121950  docs/physics-first/r358/comparison.csv
+d004eed28e019d46756746e873f4ca5296e869b71b1e7b7cd9b139b3b693865a  docs/physics-first/r358/rims.csv
+b29a9ad24ae180c81061b61f7e8a9139456226ac0ec5bbffa37616a390adcde8  docs/physics-first/r358/uncertainty.csv
+1a2e1a25e59238abf5d309713f608a9ecb018cf67a2b434a7bf0a22db4e0d8e5  docs/physics-first/r358/charges.csv
+984e4a871a38d09c9530582d9a482cc12778c40185403d3107350584d215b99b  docs/physics-first/r358/probes.csv
+d71385073c16382293f504d94eaaf1bfc1920fdbd5a76391fbd8910ae2961a30  docs/physics-first/r358/ranges.csv
+9f390d591bbba00b37d8e7e23b401633ba3038fcc90a95617955360bbb80d161  docs/physics-first/r358/sectors.csv
+e286807837c94ec07e966ecc3953a7445c87f267297d3f2f9740ef278d261905  docs/physics-first/r358/checks.csv
+8300a79134effd502dbd4dea154be692818aee20b273ec6a72ada5eb3393b641  docs/physics-first/r358/offsets.png
