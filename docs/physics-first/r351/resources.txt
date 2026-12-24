@@ -1,0 +1,44 @@
+Scientific R351 · R379–R382 · 23 December 2026 · rharris on PC/WSL2 daisy
+Linux x86_64, ext4 disk scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Synchronized b984a17, published start f4f1c29.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for calculation and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for plotting.
+
+Verified 388 R339–R350 hashes, 166 prerequisites and 19 inputs.
+Two gaps × two sides × isolated or paired × three circulation fractions ×
+two origins × eleven settings = 528 budgets. The 48 fine measurements
+passed the laboratory checks. All 24 facing references, 12 isolated side
+checks and 12 placement checks passed. All six total comparisons met the
+approximation tolerance. The bias remains resolved at every fraction.
+Revised the figure text to distinguish reduced growth from spreading.
+The independent replay matched all three tables, controls and final PNG
+byte for byte. The 180 targeted tests include all six report rows.
+No time evolution, saved-history replay, new release, parameter search,
+3D run, pressure replay, solver change or qualification, hardware, FEM
+or historical allocation. The full historical suite was not run.
+
+GNU time     elapsed  peak KiB  exit
+prior 0:03.42 122936 0
+controls 0:00.60 81904 0
+measure 2:04.06 91260 0
+plot 0:00.73 82808 0
+archive 0:00.04 18096 0
+figure 0:00.34 82336 0
+replay 2:06.75 90948 0
+replayplot 0:00.45 82252 0
+tests 0:03.39 123356 0
+
+60cc64007f16c839977276f58084ad01abd0ecf8b2843addd9a664b30b2c9f5b  docs/physics-first/r351/PLAN.md
+ac1aebe53ca32766506efadb9a4cc72310b4c4a469afd4264c6255bf804863ce  docs/physics-first/r351/inputs.sha256
+8ebaedffc7c2e5ce4f006890d67264bf671de8dfb398cdee0ab60b09c2e1580a  docs/physics-first/r351/comparison.csv
+4f46b3ff004aeddc9435458abf556f5609a2ddaab5c0686fe3ab55dc77b98197  docs/physics-first/r351/budgets.csv
+6bb3a6a128104456557b60628e6dcf065cb382ba9da240d5c9bb77b54dee5ce2  docs/physics-first/r351/uncertainty.csv
+936e91d5e8828318f725133d21140968d80ad20ad3ac0ec3171d5547d9868b24  docs/physics-first/r351/controls.json
+f3d6a2066f94f63d9a3e0258eeb702f4b620fca057066a137ebd1a4b9ba428ab  docs/physics-first/r351/sides.png
+3cf09df5524a86e4caf88709156583ee362d8de5c727f729a02d3f28df0c89e9  docs/physics-first/r351/REPLAY.md
+dce3e0cb91d83827737e01ecd8574b36d1b507b7f8c1297a77f22db98cc3c9f6  docs/physics-first/RING_SIDES.md
+9687aa6bb049240cd671e4802296326bc8cf260110da6f535bc158cd7292e89e  physics_first/ring_sides.py
+4e0b35ec82763eee5de7a22d1e6b343db64d5d36d9db56afd992b7eca8db96af  physics_first/ring_sides_check.py
+47997a8a640390e88dacdb12495f0a3264b3cd535528c30dd7a492bcc92fdd78  physics_first/plot_ring_sides.py
+eeecf5c6244b41f60d699151913d7a306564a5b602b0315c34cf014b37614e4b  tests/test_ring_sides.py
+d4d0b7a8d53d416431252a2932d5985d50acc284bfaee12d1990d90e5888a172  tests/test_ring_sides_archive.py

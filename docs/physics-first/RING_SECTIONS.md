@@ -44,6 +44,8 @@ Integrate signed ω·t on a disk of radius 2a in each plane, and independently i
 
 The 8 mm facing disk reaches the symmetry midpoint. Reduced signed flux there reflects the partner’s opposite tail in the constructed field. These are different initial fields with different apertures in space. A time history with tracked sections is essential to infer thinning. [All circulation, centroid and principal-width measurements](ring-experiment/section_shape.csv)
 
+The [comparison of initial area rates](RING_SIDES.md) uses the local tangent at 0° and 180°. At the far side the partner induces a measurable inward flow even though its local vorticity is negligible.
+
 ## Numerical checks and the cancellation point
 
 At regular points, 128→256 and 256→512 source changes are under 8 × 10⁻¹⁴ s⁻¹ in fractional net rate. Central section samples reproduce the centerline calculation. The independent Cartesian velocity-difference projection has maximum errors 0.06769, 0.01696, 0.00425 and 0.00107 s⁻¹ at a/8, a/16, a/32 and a/64. The coarse off-axis Cartesian estimate exceeds 0.02 s⁻¹. Its fourfold error reduction and the independent difference directly along ω̂ (errors ≤0.00707 and 0.000111 s⁻¹ at the extreme steps) distinguish finite-offset bias from source error. Divergence and curl discrepancies stay below 4.1 × 10⁻¹³ s⁻¹. Doubling section integration from 8×24 to 16×48 radial Gauss/periodic angular nodes while doubling source resolution changes flux/Γ by <1.4 × 10⁻⁹ and widths by <8 × 10⁻⁹ mm. Stokes flux and loop circulation agree within 10⁻¹² Γ on the fine disks.

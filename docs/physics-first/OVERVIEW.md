@@ -54,6 +54,12 @@ We can trace a line through points with the same rotation through the section an
 
 ![In the facing plane a white curve encloses half the original circulation around the left peak. The area starts growing in isolation and at 9 mm and shrinking at 8 mm.](r339/area.png)
 
+## Can we compare two sides of the same ring?
+
+The other ring affects both sides. At 8 mm the far side spreads at **8.12 mm²/s**, a little slower than the **8.78 mm²/s** of a ring alone. Comparing the facing and far sides catches 93.50% of the partner’s effect. At 9 mm it catches 92.68%. Keep the isolated ring for a precise comparison. [Where the missing share goes](RING_SIDES.md)
+
+![Overhead view of the two sections and the share of the initial slowing missed by using the far side as a control at 8 and 9 mm.](r351/sides.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -143,7 +149,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can the far side of the same ring stand in for an isolated ring?** Comparing both sides in a single release could make the partner's effect easier to measure. Check how much the partner also changes spreading on the far side at 8 and 9 mm. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can one correction work for different releases?** The comparison between opposite sides misses 6.50% of the slowing at the nominal gap. Check whether correcting for that shortfall improves the estimate across the nine existing preparations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

@@ -30,6 +30,8 @@ The [earlier circles](RING_RADIUS.md) had to stay circular even if the core flat
 
 The [nine preparation checks](RING_SENSITIVITY.md) show how much this conclusion depends on the starting core. At the same 8 mm gap a thinner 1.8 mm core spreads at 0.561 mm²/s. Its isolated control spreads at 8.772 mm²/s.
 
+The [far side of the same ring](RING_SIDES.md) gives a useful approximate baseline. Using it in place of an isolated ring understates the slowing of the half-circulation section by 6.50% at 8 mm and 7.32% at 9 mm.
+
 ## What the circle got right
 
 The equal-area radius is the radius a circle would need to cover the measured area. It lets us compare three definitions in the same units.
