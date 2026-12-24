@@ -1,0 +1,15 @@
+# R366 · Transfer the square-mean result to all six remaining releases
+
+Before calculation verify R339–R365 hashes and 364 tests. Preserve [R359](../r359/PLAN.md) identities, roles, geometry, reference E, calibration K and known half-circulation outlines. The six remaining cases separately change circulation to 3,240 or 3,960 mm²/s, core to 1.8 or 2.2 mm, or tilt to 25° or 35°. They all have 8 mm gap. No combinations, retuning or interpolation between physical releases. Include the nominal case and 7 and 9 mm gap cases from R364 in the final table.
+
+## All positions and widths
+
+Use [R363 centered mixed bounds and signed constants](../r363/REPLAY.md) and [R364](../r364/REPLAY.md) on each of the six changes. Both signed rims see one translated 0.5 mm laboratory grid and one common width 0 ≤ w ≤ 0.5 mm, both components, known outlines and the [R362 inverse](../r362/REPLAY.md). Preserve the full mode net, 17 common width indices, 32,768 phase knots, 65,536 integration angles and the R363 and R364 settings and probes. Include velocity remainder once. Keep all floor, final change, independent expansion, origin, period and drift checks, all signed errors and both sides. No relaxed thresholds. Require the same outward intervals and strict quarter rule for signs, denominators and the margin from 1%. A loose bound alone is inconclusive.
+
+## Independent controls
+
+Rebuild all four point placements from [R359](../r359/samples.csv) for each new release. Directly integrate full-width square means at the [R361 miss placement](../r361/comparison.csv) (0, 1/2) on all six using [R365](../r365/REPLAY.md). Retain the same direct node, source, contour, identity, origin and quadrature checks. Use the independent four-term split with both origins at all five readings per release. Check each axis against R364 knot values within one floor, constant and mixed against R363 calculations and the net reconstruction within six floors per side. Compare corrected estimates within twelve floors times upper K. Require agreement within combined sensitivity as well. Require every direct error interval inside the appropriate endpoint control as well as the full bounds.
+
+For both strength changes verify linear scaling of flow, both exact signed nets, both measured full-width nets, all 68 unscaled directional extrema, both constants and both mixed bounds against the nominal case. Verify invariance of the viscous part of the partner effect. Use both sensitivities and a limit of ten floors per quantity. Avoid assuming proportionality of the normalized error.
+
+Report all nine modeled cases, preserving earlier misses and unresolved signs and [R291 limitations](../r291/PROTOCOL.md). Save evidence, derivation, figure, tests and replay. Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop on failed prerequisite or independent control, lost identity or resolution, unresolved contradiction or resource limit. No new release, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation.

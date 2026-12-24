@@ -94,6 +94,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **A direct check came close to the bound.** Of [twelve new measurements](RING_MEAN_DIRECT.md), the largest error was +0.97381% at 7 mm. For this check we averaged the original velocity over the squares at each grid node. All twelve measurements fit inside the predicted limits.
 
+**One calibration worked for all nine releases.** When we used the known square width, [each grid position and width](RING_MEAN_TRANSFER.md) gave an estimate within 1%. The largest error bound for the six other changes was 0.57965%, at a tilt of 35°. The smallest margin overall was 0.01785 percentage points at the 7 mm gap. [All thirteen comparisons](r366/RUN.md)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -183,7 +185,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does the corrected grid work for the other six releases?** Check every position and square width for the archived changes in ring strength, core size and tilt. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**How accurately must we know the size of a reading?** Keep the actual readings fixed at the placement that missed and change the width assumed in the calculation. We know the results at both ends. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

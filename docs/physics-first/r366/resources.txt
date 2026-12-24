@@ -1,0 +1,69 @@
+Scientific R366 · R392 final study · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint e51133c.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 1,173 prior hashes, 364 prerequisites and 72 bound inputs.
+Checked 9,408 mixed contributions, 312 mixed settings, 768 one-axis
+settings, 384 independent one-axis probes, 13,056 sectors, 204 ranges,
+102 pairs of limits and 156 scaling checks. Direct full-width check at
+1,408 nodes, 264 integration settings. Verified all 60 signed nets and
+30 estimates including earlier point controls. Preserved previous misses
+and unresolved signs. All 380 targeted tests passed. Fresh replay matched
+24 CSVs, controls and figure byte for byte and passed both suites. Verified
+final hashes separately. Reviewed the figure, links and all run outputs.
+No prior archived result changed. No one-use allocation consumed.
+
+Additional R357 verification after R366 replay. The first R357 outer
+timer had returned 143. Replayed the full published R357 script from
+fresh scratch. Status zero, both suites passed, all eleven files matched,
+including an independent byte check. Numerical part 101.75 s.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             6.21  246760  0
+Full archive            223.30  425332  0
+Method tests              0.38   80928  0
+Figure                    0.41   83080  0
+Tests                     6.24  247616  0
+Additional R357         110.29  165020  0
+Fresh replay            240.52  425096  0
+  numerical part        227.48  425096  0
+
+SHA-256
+b62266b6c79092d2cf16dec12832f36d06e7d3ec9f77b5ad5aa2d1dc0305e73c  physics_first/ring_mean_transfer.py
+778cd38f0fc24a5cf5ff2ed7d45d15ed759f0cfa276d658b1a151c3adcd30ae9  physics_first/plot_ring_mean_transfer.py
+9662aecc3733ed5dd2264350de134f38d315f5d2c1bd940dafa6785dbad854bb  tests/test_ring_mean_transfer.py
+1e6ac2709458d8ef505605792f35f52384dfdda9eda56333d115e51d5c6dc8bf  tests/test_ring_mean_transfer_archive.py
+c98a525f2d5a9c428cc3c24240bd40a43b177d0d2ceadff599de9082ff7f322e  docs/physics-first/r366/RUN.md
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+2b6e6eac2f34c2829a8b9c468fe6cce22df39a381a4ae64ad95e25b2e7606b82  docs/physics-first/RING_MEAN_TRANSFER.md
+b566fdbd76b430390cb6db4d3e71d833b7a794d839a1c5778a6321aa4ca86816  docs/physics-first/r366/PLAN.md
+05a15e2f87304e70cb816dfb6fa1a695c2a6f7d1a7ff1c41fb26c163f45c95fa  docs/physics-first/r366/inputs.sha256
+7849a39a7a35ee32550b138069f417178c131b610bba5ce1ec0a4cc20da29f0f  docs/physics-first/r366/REPLAY.md
+2d9b7d1113c1712778b10365b0076f26ca8741ac54bde99e876917feb9eabaf9  docs/physics-first/r366/controls.json
+211503c6640289ee3650fb10808fbdfdbf6bbcdadf99359b1f010e059b39727d  docs/physics-first/r366/axis_budgets.csv
+c45f76951a7625da2a2e58f013e462950608625a28ada01b717e6f6916b4532a  docs/physics-first/r366/axis_charges.csv
+3c0a629b81283c5c0e1999809d42c1caa2834127ea126c984e1e8e6b1052bf72  docs/physics-first/r366/axis_comparison.csv
+7524c4e9e6d56344286ccfbdbb3266b852b65d64fde5f313ec6c6dc56ba58942  docs/physics-first/r366/axis_probes.csv
+78a32fdc604d84e36d28bd01c57ba027d1a6488f1a6c67f6c6976bcd9d4a1282  docs/physics-first/r366/axis_ranges.csv
+7dc71ea303fd6fda5513b02f5a2e5862fbeb1f2ede145a160c5f2c9d976285e9  docs/physics-first/r366/axis_sectors.csv
+50b9d99236e25a293f8978b95bbafa45b90fc05ba91e6313391107bd81481bf3  docs/physics-first/r366/axis_uncertainty.csv
+443c759806e532d1324d319222a7adef3a8b8b23692607c46356553236cd43c1  docs/physics-first/r366/axis_widths.csv
+f986001b4ff034175b8dec94facc32e892a73bce30b182d38f2e6357b92125e7  docs/physics-first/r366/checks.csv
+e2238ef683ac43ef2225409e9b966c3775a567a60fdbc8f8af009f26df17dbf4  docs/physics-first/r366/comparison.csv
+7556d1b6072b40e72d7b878d256ac47e15eea824a36549f02cbc3959d92bd428  docs/physics-first/r366/grid_budgets.csv
+a2c5cffa2e5c4b98c28e8e5cfb293147fcbfe2c19a409b91ec20cb4c590505c3  docs/physics-first/r366/grid_charged.csv
+c86027ba84f4dda4917988b07ff5aed61848af8c55481a7be0b15a8c363b8349  docs/physics-first/r366/grid_nodes.csv
+cc600071f71cd2ee3b35f6be033e5e6d933aab5e7d75ebe9cde9cc07fe0ec6eb  docs/physics-first/r366/grid_rims.csv
+f5e925270e15c31256e7498d9dc518c65093c444198e92dd30b2ab92d3fbeb23  docs/physics-first/r366/grid_sides.csv
+1b598cc237f3b2e5e11a1b84a3f1fd089cf9c251acbdd8540b802ddae07eabbb  docs/physics-first/r366/grid_terms.csv
+82c5471871cb6eae046f79805776407569abb8e4c05bd4b7b1d820b33449fa62  docs/physics-first/r366/grid_uncertainty.csv
+7fb2c6d44611d003363ba1d11821d5df8a705140c100e728f550bbcba56627ee  docs/physics-first/r366/joint_budgets.csv
+480fba56e848ab191263eb674211d37599c8cb118937bb579469c9ab93291712  docs/physics-first/r366/joint_rims.csv
+6cf6884edda334d57f8b92007141c51486a5534b33a3c64625f30be83ea0d8c8  docs/physics-first/r366/joint_terms.csv
+e8e89ce45a5dc2e2a25ef4afdaf41ff06e3e3348ee05be1fd13b0a7e63799ffe  docs/physics-first/r366/joint_uncertainty.csv
+b4cd4283a3e4b79ba9ab19f80e23b1a61739861518c8b922275f07057c64d3c0  docs/physics-first/r366/limits.csv
+7bdcd65727b095b02e00b6f0c8e0bc93ff0bd5fe7de5ecf95a63aba8c095feda  docs/physics-first/r366/samples.csv
+11417727c25ba91392d56b7b13cc39dad74e799453f29cc3233fb8af48ebd45c  docs/physics-first/r366/scaling.csv
+4a2fe26e953e6550305b3f7da7be471b8a11980503a3284dead7da65a0487122  docs/physics-first/r366/mean_transfer.png
