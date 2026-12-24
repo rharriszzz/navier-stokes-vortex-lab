@@ -1,0 +1,92 @@
+Scientific R375 · Request R398 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, research/water-vortex-limits. Synchronized at 18d4192,
+started at 6145d61. Disk scratch, one numerical thread, 1,536 MiB address
+space and 420 seconds per command. Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Figures via Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1.
+
+Verified 2,196 entries through R374, 29 R374 interruption hashes and 58
+immediate inputs. Replayed the 7 mm control. Rebuilt the R364 full-square
+limits at 9 mm and reproduced the four R365 matched measurements. The first
+R375 run stopped on an internal sum check. See arithmetic.txt, original_sums.csv
+and ROUNDING.md. The corrected version uses exact addition, rounds outward
+and retains the larger allowances. All 1,664 residual pairs passed the same
+check. No scientific inputs or thresholds changed. All ten direct measurements
+passed. The 1% test for every position and width remains inconclusive.
+
+The clean-copy replay ran the 477 prerequisites, reproduced all 24 R374 and
+40 R375 generated files byte for byte and passed all 499 targeted tests.
+Rechecked the final 55 hashes in the checkout and the replay copy after
+including the written method. No full historical suite, saved-history replay,
+time advance, pressure or 3D work, solver changes, one-use attempt or allocation.
+
+Wall seconds, peak resident KiB and exit status
+477 prerequisites                   14.24  248148  0
+R374 control                        76.55  438980  0
+Direct measurement check            23.13  101988  0
+R375 before sum correction          92.89  441136  1
+Isolated sum diagnostic              3.35  107176  0
+10 method tests                      0.61   82652  0
+R375 with sum correction            93.67  440324  0
+Final figure                         0.36   83812  0
+22 method and archive tests          0.38   86480  0
+499 targeted tests                  15.03  248604  0
+Clean-copy R374 calculation         73.25  439432  0
+Clean-copy R375 calculation         92.49  440884  0
+Clean-copy replay including both  194.82  440884  0
+
+SHA-256 checksums relative to the repository root
+c659ab0e0f574eddd00825eb7f5ea3985ba67ff02f1cca893c172c2a0ea657c6  docs/physics-first/RING_GAP_WIDTH.md
+4caf8751ce9ffbb1198519c48c79526c2c5d0355ffad45ec2e5428bc195e8138  docs/physics-first/r375/PLAN.md
+ef07b7420b1298c535eba5480bf025ce66cb50d36227182a2fef25809e96b28b  docs/physics-first/r375/REPLAY.md
+736f00343ec7f847811e68bda1a120a12be782b7883ffaaa4a54788c6c0c53f9  docs/physics-first/r375/ROUNDING.md
+ca3a666288b05faba49d81bb900c1c127e8df527065471847802c37c985947a8  docs/physics-first/r375/arithmetic.txt
+5b8415acb06057d26398a41ab379b0d9e9a934978ea5cd3c723e8b49707eeea4  docs/physics-first/r375/budgets.csv
+5b76cd9e65e92f009bab5d6c599626ae9242be99d5f3b49d404c1cf5ce538fd4  docs/physics-first/r375/centered.csv
+7935472601fc93e62eab2cdc041555a348e7e90e037aa05e2aeadea54baefae1  docs/physics-first/r375/charges.csv
+0865ccf120b8581fc0fc7ed138273b4e9cf87600c85745c81cc70b5cfc80e187  docs/physics-first/r375/checks.csv
+ec24e6fead3bb69687b24228ee0f363a204e72b8ab634887f146996584bf1df5  docs/physics-first/r375/comparison.csv
+7c194cff68cc5c70e76454d11946dcb7929afd15c6e9e9345c2866fe1bcdc452  docs/physics-first/r375/conditions.csv
+eef9d66740b3f2ea46386e27753770ef19bfdf7e7c828418ce8cf505137dc20a  docs/physics-first/r375/controls.json
+5eb5db19bab03ed80f410f1867532ce2d5271c337b7360111d4dbcea55e7d442  docs/physics-first/r375/direct_budgets.csv
+5312b6b7260b7a1d374910351159ff39f3a8b4f4a1372a2c1167b2acfd1b2f46  docs/physics-first/r375/direct_charged.csv
+5039afeb70655e7cb9dedf3e3b90732dc1966cda49ccd59ee4031ac50e16f7f8  docs/physics-first/r375/direct_matched.csv
+e8a753abebc44ef52ba0966e48d3a7ab4c52808cccf1369410e42b8cf7a1627d  docs/physics-first/r375/direct_nodes.csv
+330a98ad61c4643399b29c35c43866569eaee0d903d35fca701b2a7e772502d8  docs/physics-first/r375/direct_observations.csv
+6272438090ad819503022129e27b917791ecc41b0a12667f9532c1eed5b94bb7  docs/physics-first/r375/direct_rims.csv
+70771e365a3ac0550f52ef95c41f9d766e993a084f5a7adeb9216046950e1ce7  docs/physics-first/r375/direct_uncertainty.csv
+337ba9ee5415a9aca429d86c59b51cd96553a4e10cfd73b8ea0dd5a6a59c806b  docs/physics-first/r375/endpoint.csv
+8c90214960f4c5ac0fd17e5db1da03f372b74c39d00c1fad1a9e77341f9f4923  docs/physics-first/r375/gap_width.png
+112f2f5ca69a233c9a44575da7a6dfc12f7942219b6a7bb675672007e8e70d6d  docs/physics-first/r375/geometry.csv
+164ea745c56f39e62eee19f0f8b6a0fe7d71d359949d8f2da8aee9525586248a  docs/physics-first/r375/initial_budgets.csv
+38483fd919eebf4b32d3aa5d4a608527f9b2883edb2d185f3f24ef687f693d19  docs/physics-first/r375/initial_controls.csv
+d4d60d1c37e392c38728455142e575a3fc6862c91be55b9a73413d31284191ef  docs/physics-first/r375/initial_integrals.csv
+e0f1b3c01ed06d1d7cba1e434c6f962191bdf91d354cb25ceb1cc6fe44d7878c  docs/physics-first/r375/initial_probes.csv
+534df8456c4a32331658ede4331f14ae307f6aa3a910c85a4ddef5201dc5b9e6  docs/physics-first/r375/initial_signed.csv
+f4a69326a4a472ba69d3f59382888f6f99b00f362d79ef247aa85665e4d3be0b  docs/physics-first/r375/initial_slopes.csv
+a2aaec1ff0bad1df12a4e0d753fb760ddebb8f7770732f40f85b2c09a62ef750  docs/physics-first/r375/initial_uncertainty.csv
+454d3307b9ea729e06cf4cd261bcaabc65dd8e4241201aace866af436394a07e  docs/physics-first/r375/inputs.sha256
+66f49022f0d8adcfcbcec18e43a7c207d8cfe0737e6fccefac6251a17b2b38df  docs/physics-first/r375/lengths.csv
+b99d1adcdb154aaa23b4db38d36c71723d42e5b6273989ca57bd6c18b8fc2f90  docs/physics-first/r375/original_sums.csv
+d87a24ded1975ce68d8dcf41e15edefaf9a0f2f5f47a69f599955d3ed024a268  docs/physics-first/r375/probes.csv
+a724ce578f993cc87b5c43151cfc371b617e8d1ff06f2940c5d1dc7ecb730040  docs/physics-first/r375/ranges.csv
+369a6694b6162b1c7c3d4ba04af8a30616acf1702ef14b2be847223db5c24ee5  docs/physics-first/r375/reconstruction.csv
+ad8a9c94cdc13ea3a2d11660250e593e223bc2de446d9aa57e32f7b781699b42  docs/physics-first/r375/refinements.csv
+f22318796e6aca309b5166c8452dba9036d3a7a1f590e980ecdfa605bd8a98b9  docs/physics-first/r375/remainder.csv
+3714911b01d39c20d27469022a69250326328c8b496a0a0ee590494e2dfc52c9  docs/physics-first/r375/replay.sh
+4afeb4cf5b3330552c6790222074275e8d59b61720129c8e173f8eea05f123f2  docs/physics-first/r375/residual_limits.csv
+0e1a5befeff6ba0657bef3bc7c831cef5cb9f41d0c2d25805fbdc0133f208d40  docs/physics-first/r375/sectors.csv
+e4c7218a1e0ccd9b40429e9ae4e6623179c035ce416bfc428d6d57fcc5dfd906  docs/physics-first/r375/sensitivity.csv
+30ffd3c70e1700bfcb49d5495c0f6b1347357504a7c5b3785d60b9eda76fe162  docs/physics-first/r375/signed.csv
+426d9175cbe7bbae37fec84078272707a8ad6c32b7e54cc5012451f43835a9f2  docs/physics-first/r375/slopes.csv
+3677ce0f6444a5c1539779d715588d7d41a8831f79cf383d90346f2f493723de  docs/physics-first/r375/summary.csv
+8ec0d110d89dfda9d12a512d2ae5c021291e411dac7cfc5e7dc5a62c9740f895  docs/physics-first/r375/uncertainty.csv
+f5014a67a5ac217480ddd14d3f67fb3241c4a4e0264143a74ded036d4229395d  docs/physics-first/r375/validation.csv
+5db70fbc83f38f5ca271601b80056f38a942d87f8160b1fa4ad3968db31a4d8e  docs/physics-first/r375/values.csv
+52000cfb86b28db69d8ec9fdcf68e1fc6e6ccf690b3ec2814339318c419f1b64  physics_first/plot_ring_gap_width.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+cd98621119af4149eefe92d723d7998580020125a6d072e6bc1e92006ca623bd  physics_first/ring_gap_readings.py
+13c629df73ab0e793c724531bf9003046bbcd8e2897893817cd2fddd7a76613b  physics_first/ring_gap_remainder.py
+810e311255e0861720ec79d84911ec132ebb65a86cc5dee0ef0b7debaae1ce72  physics_first/ring_gap_width.py
+116646cda2d7edf104b4faf8aa53516fd3a05ee20a92e58e81f01d2ddf84b92c  physics_first/ring_gap_width_check.py
+a5c28ae03a1ae6f72abe7b04544efb176d488b609532c4c366c7924ddd12cca3  tests/test_ring_gap_width.py
+0f7c72e3ec06221587b70e0a2866be51a6196f95a87aa57feecc7a8614abb72e  tests/test_ring_gap_width_archive.py

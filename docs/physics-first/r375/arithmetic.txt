@@ -1,0 +1,35 @@
+R375 first calculation before correcting the final sum
+Command in the recorded environment
+timeout 420 "$wp" -u -m physics_first.ring_gap_width_check "$dir/r375"
+Original driver SHA-256
+d8787bd3aea1dcde72618bb31385f79acb17e0dde825b8f60c063ecadce6f43b  physics_first/ring_gap_width_check.py
+The traceback omits the local checkout path.
+facing two residual enclosures and derivative integrals verified
+facing signed phase responses and centered products verified
+facing direct and split measurements verified
+far two residual enclosures and derivative integrals verified
+far signed phase responses and centered products verified
+far direct and split measurements verified
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "physics_first/ring_gap_width_check.py", line 257, in <module>
+    run(parser.parse_args().directory)
+  File "physics_first/ring_gap_width_check.py", line 223, in run
+    controls['intermediate_shortfalls'] = check_sums(tables['remainder'])
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "physics_first/ring_gap_width_check.py", line 86, in check_sums
+    require(F(row['lower']) < center-radius <= center+radius < F(row['upper']),
+  File "physics_first/ring_radius.py", line 23, in require
+    raise ValueError(message)
+ValueError: residual endpoints fail to cover the exact sum
+Wall seconds, peak resident KiB and exit status
+92.89 441136 1
+The output directory was empty. No all-position conclusion was used.
+
+Isolated diagnostic of the original R374 addition on the 9 mm terms
+far peak 5 sum difference -7.199780051661553e-21 limits 2.668153783851046e-20 -4.235164736271502e-22 center -3.8298510647292245e-05 radius 9.641293060701934e-05 radius ulp 1.3552527156068805e-20
+['0x1.11388bb566217p-14', '0x1.305be746ffadcp-17', '0x1.2fc0413891914p-17', '0x1.eda3dd5a811adp-19', '0x1.3dcb47090c771p-17']
+records 128 radius below 6 outside 1
+Wall seconds, peak resident KiB and exit status
+3.35 107176 0

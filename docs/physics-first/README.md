@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R375 · 24 December 2026.** At a 9 mm gap, all ten direct checks with a 0.500 mm correction passed. The largest underestimate of the slowing reached 0.97903% including sensitivity. The bound for every position and width reaches 1.00533%, leaving the 1% guarantee open. [Report and figure](RING_GAP_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R374 · 24 December 2026.** At the 7 mm gap, a 0.500 mm correction keeps the error in estimated slowing below 0.97674% for every actual square width from zero to 0.500 mm and every grid placement. The earlier synthetic test is resolved. [Report and figure](RING_SLOPE_AXES.md) · [Verification](r374/REPLAY.md#resolving-the-zero-width-test) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R373 · 24 December 2026.** At the 7 mm gap, a correction for 0.500 mm squares also covers actual widths from 0.490 through 0.500 mm at every grid position. Both widths can vary independently in two other sufficient ranges. [Report and figure](RING_TRUE_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
