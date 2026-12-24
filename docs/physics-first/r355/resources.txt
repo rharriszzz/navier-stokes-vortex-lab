@@ -1,0 +1,48 @@
+Scientific R355 · R392 checkpoint 2 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 11973c6.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 545 earlier hashes, 228 prerequisites and 20 bound inputs.
+The first standalone polynomial development check encountered multiple
+zeros on both axes from its common X²Z² factor. Tested the unshifted
+integrals directly and also used a constant translation for simple roots.
+No release measurement had started. Kept all original control thresholds.
+Both polynomial constructions passed with both orientations. The 1,584
+measurements retained all direct, cell, circulation and refinement checks.
+All 36 target decisions passed. Sampling gains were positive in 15 cases,
+negative in one and unresolved in 20. Five positive sampling gains coincided
+with larger absolute final errors. All 72 circulation errors improved.
+All 242 targeted tests passed. Fresh replay reproduced six CSVs, JSON and
+figure byte for byte. Reviewed plot, links, replay syntax and whitespace.
+No saved-history replay, evolution, new release, search, noise, outline
+fitting, 3D run, pressure replay, solver change or qualification, hardware,
+FEM, historical allocation, full historical suite or merge.
+
+Command                                      seconds   max RSS KiB  exit
+Prior 228 tests                                 4.17        130124     0
+Cubic measurement and gains                    21.70         95980     0
+Four method tests                               0.39         84024     0
+Final plot                                      0.34         84460     0
+All 242 tests                                   4.40        133856     0
+Reproduction through final tests               29.42        133444     0
+
+SHA-256 of sources, tests, evidence and report
+aa8ddbb36fda8504f5524c7d1a85fd24528d5f0b179d1910b3c913bc10f06568  physics_first/ring_cubic.py
+ee8018ab3ce4fcfd8ea8dc1a6ccb8132be5c984e6fbe30bd17e14fe8364899fd  physics_first/plot_ring_cubic.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+0c1cecaba122ac7192104d68d0987c46e19cd244ade9d5cd246c74c48055e969  tests/test_ring_cubic.py
+1802530cf209ac4d847371791aa4fd4d768198bf9c4ed8548ef42013f23c9074  tests/test_ring_cubic_archive.py
+262b7fef2e72bb3f1cac3b6c486d3b1bf3218efb14e9de8ee7f9a8603a77b5fc  docs/physics-first/RING_CUBIC.md
+e4d84fd458a8e87547476591bd30eb7d3b7f78381228cec5d2f06f1464caaa31  docs/physics-first/r355/PLAN.md
+38dd6458ea347f79d0392657033bed985873c074c5e78a9f0b34c0e4c9a13800  docs/physics-first/r355/inputs.sha256
+6a6169b55995185e8e2aaaeb71542c56bd73a307520f5e92311989950068b98a  docs/physics-first/r355/REPLAY.md
+f1fe1806b50d2b53d4785bd92e8bf4676adce8076079ab00cbfd9cf5be41b136  docs/physics-first/r355/controls.json
+75ba26d21557b86263d9748652acf311bc878766fd92e519ab316a73166f0b3a  docs/physics-first/r355/budgets.csv
+b45c079857ce5534eacffbb4946e8140095d34080a31c67008be5463bbbc8957  docs/physics-first/r355/comparison.csv
+aa93705bb739f396d4a75b040446dea3b47975bb1cc96242d830ae11ee65ca42  docs/physics-first/r355/rims.csv
+7a2e081718095e555c5c2a57484e7fa65f06124bf1363ba147fd58f483a00ad3  docs/physics-first/r355/uncertainty.csv
+882789c4de364f8c1917a8bfb5c0354a6f8acdd2c813b886ef48469c290e98a7  docs/physics-first/r355/gains.csv
+d9aa7f11c8c5e13daf9b64b9acd72dfee8b2102e72ff75c3ee9192cd1c7c7562  docs/physics-first/r355/side_gains.csv
+5d8b4370b074a2b558f18dee8e32b99295d7dd0a219e45cd93b9c80d34e967fa  docs/physics-first/r355/cubic.png
