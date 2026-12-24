@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R367 · 24 December 2026.** At the 7 mm gap and the grid position that previously missed, using 0.380 mm for a true 0.500 mm square gives a resolved pass. At 0.375 mm the result remains undecided. Treating the averages as points still misses. [Report and figure](RING_ASSUMED_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R366 · 23 December 2026.** Accounting for the known width of each square keeps the error below 1% for all grid positions across nine modeled releases. Gap changes leave the least room. The largest bound is 0.98215% at 7 mm. [Report and figure](RING_MEAN_TRANSFER.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R365 · 23 December 2026.** Directly averaging the Gaussian velocity at 2,706 nodes confirms twelve new measurements within the predicted limits. At 7 mm the largest observed error was +0.97381%, below +0.97532% with sensitivity. [Report and figure](RING_MEAN_DIRECT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

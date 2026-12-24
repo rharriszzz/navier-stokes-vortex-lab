@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 23 December 2026*
+*Water vortex research · 24 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -95,6 +95,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 **A direct check came close to the bound.** Of [twelve new measurements](RING_MEAN_DIRECT.md), the largest error was +0.97381% at 7 mm. For this check we averaged the original velocity over the squares at each grid node. All twelve measurements fit inside the predicted limits.
 
 **One calibration worked for all nine releases.** When we used the known square width, [each grid position and width](RING_MEAN_TRANSFER.md) gave an estimate within 1%. The largest error bound for the six other changes was 0.57965%, at a tilt of 35°. The smallest margin overall was 0.01785 percentage points at the 7 mm gap. [All thirteen comparisons](r366/RUN.md)
+
+**How much of the width do we need to account for?** We kept the readings from 0.5 mm squares at the 7 mm placement that missed. Assuming a width of 0.25 mm still gave too much slowing. At 0.375 mm the result was too close to call. Using [0.380 mm or more, through 0.500 mm](RING_ASSUMED_WIDTH.md), brought the error within 1% at that placement.
 
 ## How much does the release matter?
 

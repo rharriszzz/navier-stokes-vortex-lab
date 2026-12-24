@@ -1,0 +1,52 @@
+Scientific R367 · R393 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, local disk scratch, one numerical thread, 1,536 MiB
+address space and 420 s per command. Synchronized 06662cc, start e1a7614.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for plotting.
+
+Verified 1,281 prior hashes, 380 prerequisites and 58 inputs. Computed on
+220 nodes at three source counts. Repeated six R362 digests. Checked both
+signed orientations, two independent grids, eight assumed widths, 704 full
+settings, 64 integral comparisons, 16 estimates and five exact root brackets.
+Corrected a reserved keyword in a new test before it could run. All 397
+targeted tests passed. Fresh replay repeated both suites and matched 16 CSVs,
+controls and figure byte for byte. Verified 28 source and result hashes.
+No change to an earlier archive. No one-use attempt or allocation consumed.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             6.68  248276  0
+Measurements             11.11   95888  0
+Figure                    0.34   83292  0
+Tests                     6.75  246944  0
+Fresh replay             24.61  247004  0
+  numerical part         10.51   96096  0
+
+SHA-256
+9b65c4ae72c7243eb9a5726f45337c7927d85d2ff40db7daf1c30db85cc1ad49  physics_first/ring_assumed_width.py
+01dc53cafc2623a140b7b93482daa6de93214babc06a5dab05d24746ae9657ae  physics_first/ring_assumed_width_check.py
+fb1f9f09c0a3519c6b52752ad24d9c68f4997284aa5da5d058b97244cb148e2a  physics_first/plot_ring_assumed_width.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+78e3201b0adbe5d6d79395b8d2c3a240af8fae1c3e597ca5c85cad7aa7c3007b  tests/test_ring_assumed_width.py
+4fb1ca050fab3b5463810dd3635611bc989fbbaa2a4735046dc72e5ddcafce7c  tests/test_ring_assumed_width_archive.py
+147a5c33df4f8e39c1fd90d7e669d9bc05eb662c44d30e1039bfe57987fd9312  docs/physics-first/RING_ASSUMED_WIDTH.md
+3b7d21a10d33328c909871526b0da08c83bc6c5972941ccc6fc7d0ca00331827  docs/physics-first/r367/PLAN.md
+3ab3e5546b7b96832f81187eb4422a00e53e771e5827bb6d427a86e0625f956a  docs/physics-first/r367/REPLAY.md
+53e03bd5a2c1369c0e7ecc5f8e989a490d1e007232e5b5a5371f59b4984e5b25  docs/physics-first/r367/inputs.sha256
+2e0da7287c96742d30dd12874389e2d7a2016b63ae3f01d7bfd585bc08db1b07  docs/physics-first/r367/bernstein.csv
+1c3cae8bde54e5f3a5390daf15f15c696b2257a18371c9b124b5cbc234e88d3e  docs/physics-first/r367/budgets.csv
+090e98b57fde09e7d9b76725d673afe4f5c1b44af984f5b79b4b16711903a5b7  docs/physics-first/r367/charged.csv
+7d90125cab0f98e69d04c44907f785e40da5dfb2f5fab0b9cc002798a27f61ca  docs/physics-first/r367/checks.csv
+f1b06a15c5896a5aeb03750ce66bcf1ba10a903a8744afe56d18984b08196bd1  docs/physics-first/r367/comparison.csv
+b968de612a8de2acc4f9d0f3253b183e81dbd81b9056b6052b8d119a70d01ead  docs/physics-first/r367/crossings.csv
+614736e48e5f441e5351339d137e74988ab983fc0d8cdd7c0cb5e6899679bd57  docs/physics-first/r367/direct_nodes.csv
+a4632190630a855fb9938ed60a45a8476112de34ea9a434102a05c5fc8d58c1d  docs/physics-first/r367/identity.csv
+0244c2a78beaef7c9696ca9f89f60b0b6ab770d6e4b67e9030f6bfabda66be60  docs/physics-first/r367/integrals.csv
+b080628ad762d75954d6ff486a1278cf3fe31bda5186c73afb8198b380bafcf1  docs/physics-first/r367/nodes.csv
+01c6aa260a4caa21ec296e6dbe0856b802bde5e38a8be5c5bff6ea910962d101  docs/physics-first/r367/powers.csv
+2f278db9fb97d2718b44fb75d73356c52e1d06c1ec64df8af89a580b52bfc106  docs/physics-first/r367/probes.csv
+28d792e136e115625be7344c2caee58de321b704488533d2c2fad0a1c574a087  docs/physics-first/r367/rims.csv
+827613990b745ec8377adf47a01bd4ccb6b119b6d623a4d2bb57b01576725c7d  docs/physics-first/r367/sensitivity.csv
+878f6d52099724a45b7503c3bf96d6e7369e4e26a0d4081d83db4b9c875da16b  docs/physics-first/r367/settings.csv
+4339d349a7d51a7da21e7d9f6097e4450ee2f5c681951565b837d4f05a18ad3d  docs/physics-first/r367/uncertainty.csv
+d97e19df755c55b34c37d2614f11be1fae0f054530a01e11366509244fcd9df2  docs/physics-first/r367/controls.json
+6dd3e48403ea3f4da2a14315bf26a7d6efae0695083ca74dab25f69bc4399416  docs/physics-first/r367/assumed_width.png
