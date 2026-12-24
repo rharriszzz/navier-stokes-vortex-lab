@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R360 · 23 December 2026.** An average over a 0.5 mm square at each point on a known outline brings the 7 mm gap to 0.99394% error including sensitivity. Only 0.00606 percentage points remain before accounting for grid positioning. [Report and figure](docs/physics-first/RING_AVERAGE.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R359 · 23 December 2026.** All eight single changes and the nominal calibration passed for every translation of the aligned 0.5 mm point grid. The two gap changes left the least room. Tilt came next. Strength and core changes stayed within 0.058%. [Report and figure](docs/physics-first/RING_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R358 · 23 December 2026.** At the three modeled gaps any translation of the 0.5 mm cubic grid meets the 1% target on known half-circulation outlines. At 7 mm the error can cost up to 0.97941% of the partner’s effect including numerical sensitivity. [Report and figure](docs/physics-first/RING_OFFSETS.md) · [Next task](SESSION_HANDOFF.md#next-task)

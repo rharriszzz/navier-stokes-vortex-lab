@@ -1,0 +1,49 @@
+Scientific R360 · R392 checkpoint 7 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint b490081.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 784 prior hashes, 297 prerequisites and 30 input hashes. The
+7 mm pilot checked line and area, actual Gaussian averaging, two polynomial
+operations and the leading prediction. A synthetic radial profile with
+r = 1 + 0.2 cos(2θ) touched zero in r−r″ at the minor axis. The strict
+convexity guard rejected it before the synthetic integral. Kept it as
+a rejection test and added a strictly convex profile with amplitude 0.15
+for the affine control. Neither the scientific inputs nor the gate changed.
+All 306 targeted tests passed. Checked 576 velocity probes, 780 settings
+and 120 sensitivity rows. Fresh replay reproduced six CSVs, controls and
+the figure byte for byte and passed both test suites. Final hashes verified
+separately. No previous data change, remaining worker or one-use attempt.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             4.69  246056  0
+7 mm pilot                2.82  130892  0
+Full archive             28.31  131396  0
+Synthetic tests           0.31   84012  1
+Synthetic tests           0.32   83940  0
+First figure              0.75   82244  0
+Final labels              0.34   82072  0
+Tests                     5.41  246172  0
+Fresh replay             37.20  246420  0
+  numerical part         26.94  131416  0
+
+SHA-256
+1743fd6900f3c7bc2182dc9e1a3a4302def5afb8f7cde170ffd22f0a7881aec7  physics_first/ring_average.py
+665431516e88f1d4caafc9cdcd9fad7e756583f66e79d3a46232dd7d6b16dc9e  physics_first/ring_average_check.py
+80be203a5070e2f8104b3629d8007f7ebc0f299281b02fce21e075bc47c273c0  physics_first/plot_ring_average.py
+6bf9bb461a4988e2d1b804eab774b5720a454ee237677e67ccd7267caee0c237  tests/test_ring_average.py
+f1ca1a8eaa935c6269827911f1bec904b59e40488e093dc4faf3594ca4fb9c60  tests/test_ring_average_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+edaf809a53d4c29a428dbae6c4f4b3752d9172182b3b994def74c141522adb84  docs/physics-first/RING_AVERAGE.md
+94a6231cc3f78abf3554ed699a8a45c531538107c26a6fa9912561efbfb0b882  docs/physics-first/r360/PLAN.md
+75baef81dbd00b226903576df5a9cf33f053176d8e14c8055ffc53f6a63f903e  docs/physics-first/r360/inputs.sha256
+95af7cd22690156644c53df3525c346a3a754d7785e70259e1459f4737ef6263  docs/physics-first/r360/REPLAY.md
+08ef8afcad270df4b0017b34a4d360a7903be278b7cbff3121e89bdabb8bd0f4  docs/physics-first/r360/controls.json
+178eed64fc5876789baf4cafbef2648f745fd1e50a10ab530d783d17ee61dabf  docs/physics-first/r360/budgets.csv
+6c3f327f4fbd3168793a9396371878630996b1325894a39ab82d7cf699bbfc0b  docs/physics-first/r360/changes.csv
+def6f104c81d765203851dadcee7ac3019f3febf5ab87740686ebf7af678ea8f  docs/physics-first/r360/comparison.csv
+4cd4a143c97630b7998442a192c1ba69d2b9e7c3c54652af1fa38abb546c7893  docs/physics-first/r360/probes.csv
+c8a50ffb347a38cee52a39039237a2a714fe21814a7f27bb76e0dee00aa645c4  docs/physics-first/r360/rims.csv
+e6391efa1ab644099d3855866b4c84a83c8174cb56c9d62a90a9023309a93686  docs/physics-first/r360/uncertainty.csv
+5f85240b7e60c971fcf2a935b145d85780461c0b37eb881f760b8a83965dea88  docs/physics-first/r360/average.png
