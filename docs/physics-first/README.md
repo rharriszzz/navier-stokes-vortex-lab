@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R352 · 23 December 2026.** A single correction to the difference between opposite sides of a ring reduced the largest error in the partner’s effect from 7.32% to 0.88% at half circulation. It helped in all eight other releases. The 7 mm gap gave too much slowing after correction and the 9 mm gap too little. [Report and figure](RING_CALIBRATION.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R351 · 23 December 2026.** Comparing opposite sides of a ring captures 93.50% of the partner’s initial effect on spreading at an 8 mm gap and 92.68% at 9 mm. The far side also spreads more slowly than an isolated ring. [Report and figure](RING_SIDES.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R350 · 23 December 2026.** In seven geometries the facing section starts shrinking at a lower circulation than the peak needs to strengthen. At a 9 mm gap the two thresholds are 3,817 and 3,865 mm²/s per ring. Between them the area shrinks while the peak weakens. [Report and figure](RING_ONSET.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

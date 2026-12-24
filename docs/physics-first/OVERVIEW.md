@@ -60,6 +60,8 @@ The other ring affects both sides. At 8 mm the far side spreads at **8.12 mm²/s
 
 ![Overhead view of the two sections and the share of the initial slowing missed by using the far side as a control at 8 and 9 mm.](r351/sides.png)
 
+Multiplying the difference between the facing and far rates by **1.06949** compensates for the missing share at the nominal 8 mm gap. We used the same factor in eight other releases. The largest half-circulation error fell from 7.32% to 0.88% of the partner’s effect. The correction overshot at 7 mm and fell short at 9 mm. [What happens when we change the release](RING_CALIBRATION.md)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -149,7 +151,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can one correction work for different releases?** The comparison between opposite sides misses 6.50% of the slowing at the nominal gap. Check whether correcting for that shortfall improves the estimate across the nine existing preparations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can one velocity map reveal the partner’s effect?** We can measure how much water flows across each outline in a single view. Check how closely the difference between those two measurements estimates the slowing, including the effect of leaving out viscosity. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

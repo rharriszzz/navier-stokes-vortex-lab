@@ -1,0 +1,52 @@
+Scientific R352 · R383 · 23 December 2026 · rharris on PC/WSL2 daisy
+Linux x86_64, ext4 disk scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Synchronized f502a37, published start b774a01.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for calculation and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for plotting.
+
+Verified 421 R339–R351 hashes, 180 prerequisite tests and 26 bound inputs.
+Nine releases × two far-side fields × three fractions × two origins ×
+eleven settings gave 1,188 budgets. All 108 fine measurements passed the
+laboratory, drift and moving-loop checks. Verified 54 isolated comparisons
+with R349, 24 controls against R351 and 24 strength comparisons. The
+nominal half-circulation factor reduced the error in all 24 tests on the
+other preparations. The remaining sign was unresolved in four of these.
+The nominal 50% row is a calibration check. Its residual sign is unresolved.
+
+A scratch sed command for recording the replay path failed to parse before
+execution. Used awk to record the path and checked the script with bash -n.
+The fresh replay reproduced five tables, controls and plot byte for byte.
+The archive timing is for the five data checks before report verification.
+All 195 targeted tests include both report checks. No time evolution,
+saved-history replay, new release design, search, 3D run, pressure replay,
+solver change or qualification, hardware, FEM or historical allocation.
+The full historical suite was not run.
+
+GNU time       elapsed   peak KiB    exit
+prior 0:03.73 124072 0
+geometry 0:00.41 83720 0
+measure 4:31.71 93416 0
+controls 0:00.38 79760 0
+compare 0:00.27 82616 0
+archive 0:00.05 21192 0
+plot 0:00.74 83108 0
+replay 4:42.97 93616 0
+tests 0:03.39 124672 0
+
+c27ddc36aa2fab000d4e23d49a3e50a3310e9c07d0568c71267510bbd7c2982a  docs/physics-first/r352/PLAN.md
+14a2a6f0ca104374a0d4db29fbcda2c6fcacd4b5d4fe16bac79ef39a14a8de51  docs/physics-first/r352/inputs.sha256
+c773478cb64b30c20782e059480a9e1bb834e0cff7a83ef27549a8ebefad073f  docs/physics-first/r352/budgets.csv
+ab8b5d0f0c9a92d4c96a81044272d8466ca5fa8c8dc9ad53ef5664d62f844265  docs/physics-first/r352/uncertainty.csv
+609070156debf972b516b5a55c006420700217a1ddeca9006f79bd0bf340eafc  docs/physics-first/r352/far.csv
+5600d477268698afb1f1e69992512ecd2d9e92c4209b88ec70d39e4c1266bc07  docs/physics-first/r352/controls.json
+9cef1eea5ed27b5cc673f33ef07b828b28c0b9aaa7716c98191af38b0cbcb4ad  docs/physics-first/r352/sides.csv
+615e8633e03b6041317f21581082f078b3712d223ae8fcf319e1f41809245519  docs/physics-first/r352/comparison.csv
+c40b5144c521093b33bdd4ad1ea6e2606786803d072c1a5ec40b6f0e2308e8e9  docs/physics-first/r352/calibration.png
+4a3db1d6ab63886a0939ffe3f2ab09adbfa36d728a46c41e7c85f6d02e614672  docs/physics-first/r352/REPLAY.md
+947d810cebd0bb09c95be5f27ac90d7c40cd2eea8dca7803b737971cd304d43d  docs/physics-first/RING_CALIBRATION.md
+a72c30e7ee9b47547dfd19623d95a0197d7cffb8e3eafc023de4983ae7283dde  physics_first/ring_far.py
+3fe02cf1ebc8aabd24f833409240915e158cbde9aeaf9af4a4e74ead5aaff4da  physics_first/ring_calibration.py
+eda6d3b9d8063501a306a1319f238f8aa0ff2a952f35ff8120540a6ef38033c8  physics_first/plot_ring_calibration.py
+d8ea8340833cf437ed77d2ac312a486083ce89cbff30f23b497c03a3413ef05a  tests/test_ring_far.py
+832179a55beb1f01299fc5aa34343fcd032678b3b2d9bcaeda3334f0ab0fcf31  tests/test_ring_calibration.py
+86b5194c3810d3d3dfa5f605130b401050700908d07c721c97805ddfe53d656e  tests/test_ring_calibration_archive.py
