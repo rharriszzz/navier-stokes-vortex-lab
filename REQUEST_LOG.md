@@ -12305,3 +12305,11 @@ Reproduced the [old failure](docs/physics-first/r374/interrupted/before_test.txt
 The scoped delivery includes the R368–R373 reports, calculations, tests, figures and evidence recorded at the six checkpoints, R374 ring_slope_axes, ring_slope_axes_check, ring_slope_control, ring_slope_verify and plot_ring_slope_axes under physics_first, both R374 test modules, RING_SLOPE_AXES.md and r374 evidence. Updated the project and physics READMEs, overview, direction, status, handoff, timing instructions and both logs. Rechecked 2,196 checksum entries through R374 and 29 interruption hashes. All 477 targeted tests passed. Seven fresh replays matched 127 files byte for byte. Checked the figure, added links, script syntax and scoped preservation. No full historical suite, saved-history replay, new release, pressure or 3D run, allocation or transfer.
 
 PC/WSL2 daisy retains ownership. The resumption was published at 3264eb4 on research/water-vortex-limits. Keep the eleven earlier local files separate. The owner’s timing change also supersedes the previous local instruction to stop mid-task. Use `/new` in this checkout after verified delivery, then send **Continue**. The [next task](SESSION_HANDOFF.md#next-task) tests a fixed 0.500 mm correction for the existing 9 mm gap, where the bias reverses. Recommend GPT-6.3 Astra with high reasoning for the numerical comparison and any failed check, medium for packaging alone. The completed 7 mm result and its recovery are saved.
+
+## R398 · 2026-12-24 · Scientific R375 — A fixed square correction at the 9 mm gap
+
+User request
+
+> continue
+
+**Started.** Follow the [current handoff](SESSION_HANDOFF.md#next-task) for one comparison. At the existing 9 mm gap test a fixed 0.500 mm reconstruction width for every actual aligned square width from zero to 0.500 mm and every common grid placement. Keep K, the 9 mm E, the signed outlines, all charges and the strict quarter test. Check the full-width and direct observations, independent rates and the saved 7 mm evidence. Publish the scoped start and result on the configured research branch. Preserve the earlier local files separately, including R396–R397. Stop at this comparison or an independent stop. No new release, search, solver, evolution, allocation or transfer.
