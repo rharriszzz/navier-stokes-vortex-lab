@@ -80,6 +80,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **The grid can start anywhere** at each of the three gaps. Sampling horizontally and vertically changes the estimate in opposite directions. We [bounded both contributions](RING_OFFSETS.md) including what could happen between samples. The 0.5 mm cubic grid stays within 1% for every translation on these known half-circulation outlines. The least room is at 7 mm, only 0.02059 percentage points.
 
+**The point grid worked across all nine releases.** We kept the calibration fixed and [checked each change separately](RING_TRANSFER.md). The gap changes brought the estimates closest to the 1% boundary. Tilt changes stayed within 0.577%, and changes in strength or core size stayed within 0.058%.
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -169,7 +171,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does the grid also work for the other releases?** Check the same rule when circulation, core size or tilt changes, one at a time. Keep the original calibration. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**How much does the area of a reading matter?** Average velocity over a small square centered on each point of the outline. First isolate averaging by itself, before combining it with grid sampling. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

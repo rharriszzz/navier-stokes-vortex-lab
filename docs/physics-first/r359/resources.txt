@@ -1,0 +1,54 @@
+Scientific R359 · R392 checkpoint 6 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 470ec10.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 718 prior hashes, 283 prerequisites and 37 bound inputs. Core-width
+pilot checked both origins, reference nets and coverage on the four rims.
+Archive covered six new releases, all 12 rims, 9,408 mode terms, 576 axis
+probes, 48 independent direct rim readings and 48 strength-scaling tests.
+The three previous gap results were retained unchanged. All 297 targeted
+tests passed. Fresh replay reproduced seventeen CSVs, controls and figure
+byte for byte and passed both suites. Result hashes checked separately.
+No prior evidence changed. No remaining workers or one-use attempt.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             4.61  246628  0
+Core pilot                1.53   94668  0
+Full archive            174.72  172476  0
+Figure                    0.53   82180  0
+Tests                     5.16  246460  0
+Fresh replay            187.03  246360  0
+  numerical part        176.73  172816  0
+
+SHA-256
+13fbe7d935dbbe111450b5a7b4321a41cf5ae7e6241e03e4f0006703ddfdab26  physics_first/ring_transfer.py
+b8ce1e913a4ab5456d216ff1ef3825b6f53019acf6e377afc61b79b4753c9312  physics_first/ring_transfer_check.py
+00999ea96766ae1694a0933a4747e7fdb422d7fda4fd6abf131b5370f1b9f7e8  physics_first/plot_ring_transfer.py
+f2e96b3ffde9da94c8f5e3f2804a1e68d77391d583e290a48e31046b6ee78ffd  tests/test_ring_transfer.py
+21b8e78f187ed98f051db9de81c2887ea8b42b69fe57365441f3166cf4462454  tests/test_ring_transfer_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+29058d93a2b84369c9a15d434d3a07216969141c943e2f974b73f287d6c42800  docs/physics-first/RING_TRANSFER.md
+64d74ee5bd4b4fc0fc092845851f95fed8929880e82462041144534f661fe79e  docs/physics-first/r359/PLAN.md
+4a953a3cebba929367aac36e38c443008cf71851cd9f7fce4275077d822d48e2  docs/physics-first/r359/inputs.sha256
+a5278eb96d7af5749872bf5274260d8425ae5f62edb1fe0ed101d9c4093430ab  docs/physics-first/r359/REPLAY.md
+2bd05b102d736be87986c58336af8ce54c731f46b6eda6bf76c74b28309cbbca  docs/physics-first/r359/controls.json
+1f81344023d5e390f4efee32e2aa41e01de1030fa521f2d1f7cb0e182eba06af  docs/physics-first/r359/axis_budgets.csv
+8b8b663b62d28fa38c67c6f8afb20824608ab88c7d52a71bc8ad866d035c2bce  docs/physics-first/r359/axis_charges.csv
+80dcbcd02543b261512d3398f3730163d1ce75ffedaae100370d88f7adc6f032  docs/physics-first/r359/axis_probes.csv
+c441f71a5fdfbe107bc111097da8774c53821fa84608daa2df49dbc3ec2d58b1  docs/physics-first/r359/axis_ranges.csv
+0c30627d90edd25137935b2f5c457e48b3e9765a7d832a677d41d30398886c79  docs/physics-first/r359/axis_sectors.csv
+8601326cb180934fc3c7ca20720c7c446aebd434ec95f0c6d713d2937d0e3aff  docs/physics-first/r359/axis_uncertainty.csv
+65c1705de11cfb8d41850bebc14dc5a2d67871c3a181ada5eefdaf23138013e2  docs/physics-first/r359/checks.csv
+181360060303f55bf774d28df681636932f63eda4216cba1928f2605e2fbe819  docs/physics-first/r359/comparison.csv
+66a372485f9e2970ec6ea760e463a054f64108da95d0cb99fde39a755c3a194a  docs/physics-first/r359/grid_budgets.csv
+481aa41442334028d1f21ef42c7cddd61db1adaae8f297ef33a8a3a381024eb8  docs/physics-first/r359/grid_rims.csv
+10e0783351757e9564b5143c8048309b14f02a29737a13b955544ef089fb2466  docs/physics-first/r359/grid_uncertainty.csv
+b0129681f59c5a8cb01d0df39b003aeab2503dc60e1193e09a6f63447dabcdbe  docs/physics-first/r359/joint_budgets.csv
+d7516772ef205778367ff5b86ccb8bf68804d79cfd49694d1c1429f849f72a46  docs/physics-first/r359/joint_rims.csv
+0368a37d754a550e142e97a908dab19e8a9089936c401211b2032055fc01c2bf  docs/physics-first/r359/joint_terms.csv
+6a12efa8f6c9dec57338a7288170d4c53a07b2c05aab056d8e0e71fa864cfe09  docs/physics-first/r359/joint_uncertainty.csv
+87cb466aac727eec816710ab19a3c7bf9dedd8a824685681c6f961fa609f132d  docs/physics-first/r359/samples.csv
+65a0eff13ca063b3e3ba4930d1d064f96fe176cd4bd5fc8e0efdf9fef8e8d640  docs/physics-first/r359/scaling.csv
+1062bd352e6958836c39651735b01460190a9a5f88b809d4ad220bda2e600444  docs/physics-first/r359/transfer.png
