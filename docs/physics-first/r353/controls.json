@@ -1,0 +1,270 @@
+{
+  "linear": [
+    {
+      "normal_y": 1,
+      "dilation_s": 3.0,
+      "spin_s": 0.0,
+      "expected": 56.548667764616276,
+      "net": 56.548667764616276,
+      "cartesian": 56.54866776386975
+    },
+    {
+      "normal_y": 1,
+      "dilation_s": -2.0,
+      "spin_s": 0.0,
+      "expected": -37.69911184307752,
+      "net": -37.69911184307752,
+      "cartesian": -37.69911184257983
+    },
+    {
+      "normal_y": 1,
+      "dilation_s": 0.0,
+      "spin_s": 12.0,
+      "expected": 0.0,
+      "net": 2.3717505786458698e-14,
+      "cartesian": 2.7902947984069054e-15
+    },
+    {
+      "normal_y": -1,
+      "dilation_s": 3.0,
+      "spin_s": 0.0,
+      "expected": 56.548667764616276,
+      "net": 56.548667764616276,
+      "cartesian": 56.54866776386974
+    },
+    {
+      "normal_y": -1,
+      "dilation_s": -2.0,
+      "spin_s": 0.0,
+      "expected": -37.69911184307752,
+      "net": -37.69911184307752,
+      "cartesian": -37.69911184257983
+    },
+    {
+      "normal_y": -1,
+      "dilation_s": 0.0,
+      "spin_s": 12.0,
+      "expected": 0.0,
+      "net": -5.820380556051904e-15,
+      "cartesian": 1.8540200984727133e-14
+    }
+  ],
+  "geometry": [
+    {
+      "release": "nominal",
+      "gamma": 0.0036,
+      "scale_s": 285.52129443087813,
+      "facing": {
+        "gap_a": 4.0,
+        "min_midplane_mm": 1.1200000000000003,
+        "inner_min": 0.8422256406400477,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10002614645167929,
+        "descent_outer": 0.1615787048592724
+      },
+      "far": {
+        "distance_a": 18.57210403950324,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 17.024101615137752,
+        "min_midplane_mm": 27.100762113533158,
+        "partner_ratio_max": 2.6990989359380992e-127,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "gamma_low",
+      "gamma": 0.00324,
+      "scale_s": 256.9691649877903,
+      "facing": {
+        "gap_a": 4.0,
+        "min_midplane_mm": 1.1200000000000003,
+        "inner_min": 0.8422256406400477,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10002614645167929,
+        "descent_outer": 0.1615787048592724
+      },
+      "far": {
+        "distance_a": 18.57210403950324,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 17.024101615137752,
+        "min_midplane_mm": 27.100762113533158,
+        "partner_ratio_max": 2.6990989359380992e-127,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "gamma_high",
+      "gamma": 0.00396,
+      "scale_s": 314.07342387396596,
+      "facing": {
+        "gap_a": 4.0,
+        "min_midplane_mm": 1.1200000000000003,
+        "inner_min": 0.8422256406400477,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10002614645167929,
+        "descent_outer": 0.1615787048592724
+      },
+      "far": {
+        "distance_a": 18.57210403950324,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 17.024101615137752,
+        "min_midplane_mm": 27.100762113533158,
+        "partner_ratio_max": 2.6990989359380992e-127,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "core_low",
+      "gamma": 0.0036,
+      "scale_s": 352.720559389925,
+      "facing": {
+        "gap_a": 4.444444444444445,
+        "min_midplane_mm": 1.4080000000000004,
+        "inner_min": 0.8479589337088576,
+        "outer_max": 0.19384381635311,
+        "descent_inner": 0.10923106705862724,
+        "descent_outer": 0.1799329987792914
+      },
+      "far": {
+        "distance_a": 20.6356711550036,
+        "left_min_a": 6.893333333333334,
+        "right_min_a": 19.07566846126417,
+        "min_midplane_mm": 27.388762113533158,
+        "partner_ratio_max": 7.488913957447385e-160,
+        "inner_min": 0.847958979655401,
+        "outer_max": 0.19384381635311,
+        "descent_inner": 0.1093195314262472,
+        "descent_outer": 0.18109469582805027
+      }
+    },
+    {
+      "release": "core_high",
+      "gamma": 0.0036,
+      "scale_s": 235.80124951959198,
+      "facing": {
+        "gap_a": 3.6363636363636362,
+        "min_midplane_mm": 0.8319999999999999,
+        "inner_min": 0.8362398312258065,
+        "outer_max": 0.20559408376068994,
+        "descent_inner": 0.08406299929728667,
+        "descent_outer": 0.10325951568471985
+      },
+      "far": {
+        "distance_a": 16.883730945002945,
+        "left_min_a": 5.378181818181817,
+        "right_min_a": 15.3455469228525,
+        "min_midplane_mm": 26.812762113533157,
+        "partner_ratio_max": 2.0772378962779835e-103,
+        "inner_min": 0.8362577577057113,
+        "outer_max": 0.20559408376068994,
+        "descent_inner": 0.09335013931520618,
+        "descent_outer": 0.16681315121919482
+      }
+    },
+    {
+      "release": "gap_low",
+      "gamma": 0.0036,
+      "scale_s": 285.52129443087813,
+      "facing": {
+        "gap_a": 3.5,
+        "min_midplane_mm": 0.6200000000000003,
+        "inner_min": 0.8421835339954744,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.08304626672296343,
+        "descent_outer": 0.060283718249086675
+      },
+      "far": {
+        "distance_a": 18.115812634197948,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 16.591088913245535,
+        "min_midplane_mm": 26.600762113533158,
+        "partner_ratio_max": 1.3513230484391973e-120,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "gap_high",
+      "gamma": 0.0036,
+      "scale_s": 285.52129443087813,
+      "facing": {
+        "gap_a": 4.5,
+        "min_midplane_mm": 1.6199999999999999,
+        "inner_min": 0.8422270505994505,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10131792853437993,
+        "descent_outer": 0.17317401119949072
+      },
+      "far": {
+        "distance_a": 19.030591938006005,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 17.457114317029973,
+        "min_midplane_mm": 27.60076211353316,
+        "partner_ratio_max": 3.2906257088667025e-134,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "tilt_low",
+      "gamma": 0.0036,
+      "scale_s": 285.52129443087813,
+      "facing": {
+        "gap_a": 4.0,
+        "min_midplane_mm": 1.1200000000000003,
+        "inner_min": 0.8422256406400477,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10002614645167929,
+        "descent_outer": 0.1615787048592724
+      },
+      "far": {
+        "distance_a": 18.70178960539333,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 19.327045293444684,
+        "min_midplane_mm": 28.309233611099497,
+        "partner_ratio_max": 3.119574503278072e-129,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    },
+    {
+      "release": "tilt_high",
+      "gamma": 0.0036,
+      "scale_s": 285.52129443087813,
+      "facing": {
+        "gap_a": 4.0,
+        "min_midplane_mm": 1.1200000000000003,
+        "inner_min": 0.8422256406400477,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10002614645167929,
+        "descent_outer": 0.1615787048592724
+      },
+      "far": {
+        "distance_a": 18.420050089906894,
+        "left_min_a": 6.0600000000000005,
+        "right_min_a": 14.466910327040999,
+        "min_midplane_mm": 25.694561328669753,
+        "partner_ratio_max": 4.828981464484998e-125,
+        "inner_min": 0.8422270794335941,
+        "outer_max": 0.1994929787267345,
+        "descent_inner": 0.10137780110310869,
+        "descent_outer": 0.17398880722107754
+      }
+    }
+  ]
+}

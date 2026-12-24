@@ -1,0 +1,49 @@
+Scientific R353 · R384 · 23 December 2026 · rharris on PC/WSL2 daisy
+Linux x86_64, ext4 disk scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Synchronized c9448e7, published start b92eb39.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for calculation and tests.
+System Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the plot.
+
+Verified 464 R339–R352 hashes, 195 prerequisite tests and 29 bound inputs.
+Nine releases × two sides × three fractions × two origins × nine settings
+gave 972 measurements, 108 fine determinations and 54 flux comparisons.
+The ideal map passed the 1% test at half circulation in eight changed
+releases. At three quarters and 7 mm the error exceeded 1.355% throughout
+its numerical range. All 27 decisions were resolved, with four unresolved
+residual signs. Kept the frozen calibration and the failed comparison.
+
+The first measurement and the archive run had identical values for all
+shared measurements. Added percentage contributions and left unmeasured
+coarse drift and root charges blank in the archive. The tables timing is
+for the first six archive checks. The full run includes the report check.
+All 213 targeted tests passed. The documented replay checked 508 hashes
+and reproduced four CSVs, JSON and PNG byte for byte in fresh scratch.
+No saved-history replay, time evolution, new release, search, 3D run,
+pressure replay, solver change or qualification, hardware, FEM,
+historical allocation, full historical suite or merge.
+
+GNU time       elapsed   peak KiB    exit
+prior 0:03.65 124012 0
+units 0:00.49 88324 0
+measure 0:13.66 94776 0
+archive 0:13.69 94732 0
+tables 0:00.19 22712 0
+plot 0:00.67 85876 0
+tests 0:03.80 129524 0
+replay 0:21.58 128508 0
+
+6ee177c4ae1ea182056b0551789053b9d34863f4b651e0b1bd873cee08a5e77f  docs/physics-first/r353/PLAN.md
+289973c7d6afaa3d189f264eb2479a44f2d1b3787f41aba4c100311786e2afd6  docs/physics-first/r353/inputs.sha256
+583e1743958ab3fdca7c33e889bb6c6c393b61f7e2d494df9017615257a35f05  docs/physics-first/r353/budgets.csv
+10c2bf0735fb27f837f21adfdf1885a87fd6b9c1d60bcced6c8ad96037ff713c  docs/physics-first/r353/uncertainty.csv
+c4cd312dc4714f7d0613556a9716b848f80b4399b6748081009fa8d43873b20c  docs/physics-first/r353/rims.csv
+ecb9cc10f1495f6127e6893118a1abd28c01780db69f9ed3e10c6e75ac44c3ca  docs/physics-first/r353/comparison.csv
+adcc780ec6705a4a3b14a4ebdfdc1e665e5316b3a3be706939c7cd9aed013270  docs/physics-first/r353/controls.json
+da182944744dfbd50c1db8266de2c73df961e162f5819eae03862191d7fdf7ba  docs/physics-first/r353/map.png
+1c6d10837c755dce01b2e67840b3cc8454d2aee51dc5f6b36862eb7aea2ab3d7  docs/physics-first/r353/REPLAY.md
+f423e58c6d0124b0d500b0c660eb3b96ce32a8eb19859ed3e6c3a3517f32178a  docs/physics-first/RING_MAP.md
+7a5ccb2fb522fe4233b59d8527acb7451e8b75f832b406a44c9d332b9655755a  physics_first/ring_map.py
+f6dcb1d124541645330780d9793a3c288e56efd26df7cc7d7138aeb8965c27c6  physics_first/ring_map_check.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+02022b3eb4926169972cca0d2f91d9a921c2c5859aa46b013842f49ecc9d4276  tests/test_ring_map.py
+51b7ee76fa3aa754151c28f19b27ae47891c310c752a66d43ff39dcca018e9be  tests/test_ring_map_archive.py

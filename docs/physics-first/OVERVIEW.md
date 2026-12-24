@@ -62,6 +62,14 @@ The other ring affects both sides. At 8 mm the far side spreads at **8.12 mm²/s
 
 Multiplying the difference between the facing and far rates by **1.06949** compensates for the missing share at the nominal 8 mm gap. We used the same factor in eight other releases. The largest half-circulation error fell from 7.32% to 0.88% of the partner’s effect. The correction overshot at 7 mm and fell short at 9 mm. [What happens when we change the release](RING_CALIBRATION.md)
 
+## Can we use a single picture of the flow?
+
+Suppose we know the outlines on both sides and the water velocity along each one. Add the flow outward around each outline and subtract the flow inward. Compare the two net flows with the same correction as before. This leaves out a small difference in how fast viscosity spreads rotation on the two sides.
+
+At half circulation the largest error in the eight other releases was **0.938% of the slowing**. On a wider outline enclosing 75%, a 7 mm gap gave too much slowing by **1.356%**. At the nominal far outline the inward and outward flows almost cancel. We still need to check how accurately a map sampled at separate points can measure the difference. [One map at release](RING_MAP.md)
+
+![Errors for the eight changes in release conditions. All half-circulation results fall inside 1%. The widest outline at 7 mm falls outside.](r353/map.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
