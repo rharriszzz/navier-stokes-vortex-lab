@@ -1,0 +1,47 @@
+Scientific R364 · R392 checkpoint 11 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 610262a.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 1,019 prior hashes, 339 prerequisites and 49 bound inputs. Checked
+all 544 exact coefficient rows, 384 settings, 192 independent probes, 6,528
+sectors, 102 signed ranges and 51 pairs of limits. Rebuilt 96 rim totals and
+48 previous corrected comparisons. All 352 targeted tests passed. Fresh
+replay matched ten CSVs, control data and figure byte for byte and passed
+both suites. Result hashes checked separately. No prior evidence changed.
+No remaining worker or one-use attempt.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             5.98  246488  0
+7 mm pilot                2.72  300648  0
+Full archive             50.69  414284  0
+Method tests              0.63   97452  0
+Figure                    0.55   81796  0
+Tests                     6.57  246696  0
+Fresh replay             60.25  413124  0
+  numerical part         47.40  413124  0
+
+SHA-256
+00657120feb781cc316904603f6ec1c72f9ea6719b288c831ff810fb7185d606  physics_first/ring_mean_range.py
+d7f6d55e3e2abaf36906672b474b2c16bd3b2ced91b612a6c0c595cff3452d97  physics_first/ring_mean_range_check.py
+4c57d435e4e7cbfbd9fc81c00b97225aee1c6ecb31770180e9b3e7ddbeac3055  physics_first/plot_ring_mean_range.py
+5abc21b1a21eaef33327e6efeb3e3a509b3fd9c3af687b08eb01f384f93f19c7  tests/test_ring_mean_range.py
+d5bc89c1cde576e5ec433bbc58eddd3ad303cd168be9015bdcfd8186711c9b02  tests/test_ring_mean_range_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+f1ce51017db297fdc84c4bea7f22750f302812443801192929615e029cfdc6e5  docs/physics-first/RING_MEAN_RANGE.md
+28b2f5e7445956456cef52284e5682b9b6cfb47b91a1d6b9a2113dc38badc7ad  docs/physics-first/r364/PLAN.md
+2d7ccb0568cfe909a25e5fbd2ad9d485d72c6dbf9b9a78c7e3254d0bbfdd2d59  docs/physics-first/r364/inputs.sha256
+0cce5f21f8b853aa57b8a001ef8d4fd805218de28e5de96fc5f28ad321aecded  docs/physics-first/r364/REPLAY.md
+fd91eeae9f2d21995fe84a7a642efc3c2ed990766e1ad34f6442e7848a120320  docs/physics-first/r364/controls.json
+d1fd129c7aa7664c1ecc4fb01961993310d79dbd7afe9a9cd4d764a9ac3c3928  docs/physics-first/r364/budgets.csv
+0258295bdae960b02545c966c89658602ae8d817469054314cee2d36751531a5  docs/physics-first/r364/charges.csv
+a44648ee1c8aacd88c0ffc4819853dd076cdfdb6620e1377d2e9abeb1dde7e5b  docs/physics-first/r364/checks.csv
+026ceca53d499b94be51e589e5f65a8061cb3ffcbb1e5715f44e27fe6dbfd608  docs/physics-first/r364/comparison.csv
+f2b9addb1d9b4b825d04293efa1ecb1a60c06277e112fd4bf33d3b053dcb53fd  docs/physics-first/r364/probes.csv
+c2f3968a57d1e3cf70b44d2b525c77bdc5a44e8b163f956a593af818c85a4ffc  docs/physics-first/r364/ranges.csv
+a1f36623970f1c51e1df52eb18f261b24ec9cf3224344848aac532f85c88de7d  docs/physics-first/r364/rims.csv
+ddf8c0bb13f6b6768f52f0b77610a807505f59077622ab5281448ba25f914af8  docs/physics-first/r364/sectors.csv
+4898ad4fce1dbba6b7ae098fd9007fb76644b880e5d9f0688e87d7a755101f62  docs/physics-first/r364/uncertainty.csv
+20094b75d1412d8314cab829138a6483c76a57c5c3d8512c59f9c23a25679a16  docs/physics-first/r364/widths.csv
+18a19e7c186e6c4f7aeed754d1f806cf4fc4f40e72e7f545f162b883d62f4d56  docs/physics-first/r364/mean_range.png
