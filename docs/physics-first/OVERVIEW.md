@@ -62,6 +62,14 @@ We checked nine releases, changing circulation, core size, gap or tilt one at a 
 
 ![All nine arrows from the single ring to the pair point toward slower spreading. Six cross zero into the shaded region where the area starts shrinking.](r349/preparation.png)
 
+## What a weakening peak can hide
+
+A weaker peak can go with a smaller area. At a **9 mm gap**, the model predicts that the area enclosing half the original circulation starts shrinking above **3,817 mm²/s** per ring. The peak needs about **3,865 mm²/s** to start strengthening. In between, the mean rotation inside the contour rises while the strongest rotation falls.
+
+We found this ordering at [all seven geometries](RING_ONSET.md). The nine archived releases each fell outside their own interval of disagreement. The intervals come from scaling both rings together at fixed geometry.
+
+![Thresholds for area loss and peak growth at seven geometries. The 9 mm gap example shows where a shrinking area and a fading peak coexist.](r350/onset.png)
+
 ## A first rate can overstate the final change
 
 If the isolated ring kept spreading at its initial rate, the area enclosing half its original swirl would grow 2.01% in 20 milliseconds. In [41 saved views of the ring](RING_SNAPSHOTS.md) it grew **1.30%**. The inner quarter spread less than the outer region. The core also changed shape. We could measure the half-area change to within 0.00166 percentage points on those fields. A second ring could complicate the measurement as the cores approach each other.
@@ -135,7 +143,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can the peak predict whether the area shrinks?** In the nine releases the peak strengthens in the same six cases where the half-circulation area starts shrinking. Compare the circulation needed for each effect at the existing geometries to see how far that agreement goes. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can the far side of the same ring stand in for an isolated ring?** Comparing both sides in a single release could make the partner's effect easier to measure. Check how much the partner also changes spreading on the far side at 8 and 9 mm. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

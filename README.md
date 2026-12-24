@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R350 · 23 December 2026.** In seven geometries the facing section starts shrinking at a lower circulation than the peak needs to strengthen. At a 9 mm gap the two thresholds are 3,817 and 3,865 mm²/s per ring. Between them the area shrinks while the peak weakens. [Report and figure](docs/physics-first/RING_ONSET.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R349 · 23 December 2026.** A second ring reduced the initial rate of spreading in all nine releases. The area enclosing half the original circulation shrank in six. It grew with a 1.8 mm core, a 9 mm gap or 25° tilt per ring. [Report and figure](docs/physics-first/RING_SENSITIVITY.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R348 · 23 December 2026.** A single ring already flattened by 0.5 ms. After 20 ms its half-circulation section was 4.16% narrower along one axis and 5.70% wider along the other. Its area grew 1.30%. [Report and figure](docs/physics-first/RING_SHAPE.md) · [Next task](SESSION_HANDOFF.md#next-task)

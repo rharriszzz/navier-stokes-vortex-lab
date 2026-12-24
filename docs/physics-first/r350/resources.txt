@@ -1,0 +1,49 @@
+Scientific R350 · R378 · 23 December 2026 · PC/WSL2 daisy, Linux x86_64
+Synchronized 5b523fd, published start 52579f4. Disk scratch on ext4.
+One numerical thread, 1,536 MiB address space, timeout 420 s per command.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for measurements and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 354 prior hashes, 149 prerequisite tests and 21 current inputs.
+Nine peak evaluations at three source counts, two derivative orders and
+three spacings. Reused all 27 paired R349 area budgets and separate errors.
+Seven peak and 21 area thresholds. Compared 21 signed separations and
+tested nine analytic midpoints inside the reference band.
+After the first check, included the uncertainty of the calculated midpoint
+in both margins and rates and checked the original peak magnitude. Verified
+that all 28 zeros and peak checks were byte-identical. Adjusted the figure
+to separate the nominal label from the 3240 marker. The final calculation
+and its replay matched on all three tables, checks.json and the PNG.
+All 166 targeted tests passed, including the ten report rows.
+No simulation, saved-history replay, new release design, 3D run, pressure
+replay, solver change or qualification, search, hardware, FEM or historical
+allocation. These are analytic strength comparisons at release.
+
+GNU time        elapsed  peak KiB  exit
+prior 0:03.52 122444 0
+controls 0:00.41 83012 0
+measure 0:00.32 83680 0
+plot 0:00.73 85676 0
+plotfinal 0:00.38 85832 0
+controlfinal 0:00.29 83112 0
+final 0:00.31 83564 0
+figure 0:00.38 85488 0
+archive 0:00.04 16728 0
+report 0:00.03 16892 0
+replay 0:00.42 83700 0
+replayfigure 0:00.44 85508 0
+tests 0:03.21 123380 0
+
+a34c81a853523318e4173fc90fb844117308bb51d4fa5bb509a46348a365e0b6  docs/physics-first/r350/inputs.sha256
+67d577b1c6511f27bffc12b698a88fef7ff7b6a686676677cd86e6b600ab30f8  docs/physics-first/r350/zeros.csv
+0f99a441bcb6de8af041c5f0e304613d0e000838335731cf484237abc9d14080  docs/physics-first/r350/comparison.csv
+eb8059f74746443684eca7062c6cbe5c135997fa0702d1b31eac9e8c30325392  docs/physics-first/r350/samples.csv
+2127433608b5f44e8428f942e9d088c5b6369bb89f278aae92a725a68cadae68  docs/physics-first/r350/checks.json
+2482e91c144cf48e894d5c77a3cd590a0e5cce2cea2cf20c91768166b9508002  docs/physics-first/r350/onset.png
+ccb3800801d9536ed64b1d82b4f0cd8ed04c702f2173921d2663529a76d93904  docs/physics-first/r350/REPLAY.md
+3cd1271a013065e6c4967737617b48a1999ee57efa51b41680733c9d8e44a01f  docs/physics-first/RING_ONSET.md
+14f26c1b9bc822c8ccdfe22491aa606e8419a5b980cbe2ce14e0bb9c7c7579ea  physics_first/ring_onset.py
+c1d72260ff22b426d7cef9a4a01063c1ee3813a80fce6d367540ca8ecb5573c6  physics_first/ring_onset_check.py
+4eaa0d8487b8f03b08b73d43c8926a5dad69201df906999bdcb6517d9ad1d951  physics_first/plot_ring_onset.py
+000dd17744fa3b1f90748a9a96b7ae30ce88054dc959391985e9aed734b49f96  tests/test_ring_onset.py
+300bb74d5dd48d2cf429c5ea14004d804fb69828e4bc9a79904427cef2926d61  tests/test_ring_onset_archive.py
