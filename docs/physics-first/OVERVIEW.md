@@ -104,6 +104,12 @@ At **8 mm**, the boundary enclosing half the original circulation starts flatten
 
 ![Equivalent ellipses for the facing sections. In isolation both semiaxes grow. The partner makes the shorter one shrink and the longer one grow faster.](r347/width.png)
 
+## How quickly can one ring flatten on its own?
+
+In the first saved view after release, just **0.5 milliseconds** later, the isolated ring had already flattened. The long direction of its half-circulation section had turned through 29°. By 20 milliseconds the shorter axis had shrunk **4.16%** and the longer one had grown **5.70%**. The area grew **1.30%**. The same water we marked at release also flattened and occupied more area. We need a single ring of the same age to tell how much of the flattening comes from the partner. [How both widths changed](RING_SHAPE.md)
+
+![Changes of both widths and area for the marked water and the fixed-circulation section. The long axis of the latter turns through 73 degrees in 20 milliseconds.](r348/shape.png)
+
 ## Why we tested water that moves in a straight line
 
 Before we trust a small change in rotation, we need to know how much rotation the numerical method can introduce on its own. Our liquid-water solver reproduced [the speed of sound](LIQUID_IMEX.md) and [viscous slowing between parallel layers](VISCOUS_WATER_2D.md) on resolved tests. Rotating water has been harder. An earlier [rotating test](DISK_MASS_BALANCE.md) missed its local accuracy target. A later [test on a moving vortex](ELLIPTIC_GRADIENT.md) cut the number of patches with the wrong sign of circulation change from 22 to 10 out of 5,212, while increasing the largest acceleration error.

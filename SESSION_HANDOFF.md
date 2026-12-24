@@ -1,5 +1,11 @@
 # Current session handoff
 
+**Scientific R348 · R376 · 23 December 2026 · A lone ring flattens by the first saved half millisecond.** [Report and figure](docs/physics-first/RING_SHAPE.md) · [Signed changes](docs/physics-first/r348/series.csv) · [Moments](docs/physics-first/r348/moments.csv) · [Uncertainty](docs/physics-first/r348/uncertainty.csv) · [First interval](docs/physics-first/r348/first.csv) · [Rate check](docs/physics-first/r348/rates.csv) · [Decisions](docs/physics-first/r348/controls.json) · [Replay](docs/physics-first/r348/REPLAY.md) · [Next task](#next-task). At 20 ms the isolated half-circulation section had narrowed 4.165% along its short axis and widened 5.703% along its long one. Area grew 1.300%. The marked water narrowed 3.697%, widened 4.374% and occupied 0.515% more area. Both sections already flattened at 0.5, 1 and 1.5 ms. All six histories pass both width tests relative to release at every saved time after release. Small differences between product and area growth remain unresolved. The precise turnaround time, solver accuracy, paired duration, whole-parent retention and preparation remain open.
+
+PC/WSL2 daisy retains ownership. Start 982423b published from synchronized d353bb7. Earlier local assessment and notes kept separate. Added ring_shape.py, ring_shape_check.py, plot_ring_shape.py, tests/test_ring_shape.py, test_ring_shape_archive.py, RING_SHAPE.md and r348 plan, manifest, five tables, decisions, figure, resources and replay. Updated RING_WIDTH.md, RING_SNAPSHOTS.md, RING_MATERIAL.md, overview, both READMEs, direction, status, handoff and logs. Verified 282 R339–R347 hashes, 122 prerequisites and 26 R348 inputs. Measurement took 42.68 s at 122,104 KiB. All 135 targeted tests passed. Checked independent moments, areas, rigid and affine motion, near circles, diffusion, path and field variations, labels, angle sampling, viscosity adjustment, tensor rates, signed changes, error sums, 17 report rows, links, replay syntax and whitespace. All seven data and figure files reproduced byte for byte. No flow evolution, new release, 3D calculation, pressure replay, solver change or qualification, hardware, search, FEM, full historical suite or merge. Use `/new` after delivery because the isolated history is saved and testing preparation sensitivity needs separate release checks.
+
+### Previous initial width comparison
+
 **Scientific R347 · R375 · 23 December 2026 · Both pairs flatten at release.** [Report and figure](docs/physics-first/RING_WIDTH.md) · [Signed comparisons](docs/physics-first/r347/rates.csv) · [Moments](docs/physics-first/r347/moments.csv) · [Checks](docs/physics-first/r347/checks.csv) · [Uncertainty](docs/physics-first/r347/uncertainty.csv) · [Replay](docs/physics-first/r347/REPLAY.md) · [Next task](#next-task). At 8 mm the facing half-circulation contour loses area at 1.380 mm²/s while its shorter semiaxis shrinks at 8.960 mm/s and its longer one grows at 8.716 mm/s. At 9 mm the two rates are −6.540 and +6.649 mm/s and area grows at 0.499 mm²/s. Both marked sections shrink in area and widen in one direction. The isolated marked rates and the small differences between width product and area rates for the paired half-circulation contours are unresolved. Duration, whole-parent retention, solver qualification and preparation remain open.
 
 PC/WSL2 daisy retains ownership. Start 5679b0d published from synchronized 624e069. Earlier local assessment and notes kept separate. Added ring_width.py, ring_width_check.py, plot_ring_width.py, two test files, RING_WIDTH.md and r347 plan, inputs, four tables, controls, figure, resources and replay. Updated RING_CONTOUR.md, RING_PARTITION.md, overview, both READMEs, status, direction, handoff and logs. Verified R339–R346 hashes and 110 prerequisites. The measurement took 71.91 s at 96,416 KiB. Corrected an archive test's addition order after verifying all 432 sums. All 122 targeted tests passed. Six numerical and figure files reproduced byte for byte. Verified signed moments, level sensitivities, both area budgets, axis separation, orientation, determinant, decisions, report tables, links and whitespace. No time-history replay, simulation, new release, 3D run, pressure replay, solver work or qualification, search, hardware, FEM, historical suite or merge. Use `/new` after delivery because the release comparison is saved and the isolated history needs separate sampling checks.
@@ -2142,13 +2148,13 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R375 · Scientific R347 |
+| Field | R376 · Scientific R348 |
 |---|---|
 | Owner | PC/WSL2 daisy, user rharris. Mac released per the published handoff. |
 | Checkout | /home/rharris/git/navier-stokes-vortex-lab, empty stashes. Keep the earlier local assessment and notes separate. The auxiliary recovery checkout in `.contour.2nqcmqcl.out/work` is inactive. Use the original checkout. |
-| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R346 delivered at 624e069, R375 start 5679b0d published. Completion prepared for scoped publication. |
-| Runtime | [R347 resources](docs/physics-first/r347/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
-| Next decision | [How quickly can a single ring flatten on its own?](#next-task) |
+| Branch and publication target | research/water-vortex-limits → origin/research/water-vortex-limits. R347 delivered at d353bb7, R376 start 982423b published. Completion prepared for scoped publication. |
+| Runtime | [R348 resources](docs/physics-first/r348/resources.txt) used Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1, one numerical thread and disk scratch. Task processes finished. |
+| Next decision | [How sensitive is the initial area decrease to the way the rings are released?](#next-task) |
 
 ### Historical R272 checkout
 
@@ -2333,6 +2339,18 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How sensitive is the initial area decrease to the way the rings are released?** A [single ring flattens quickly](docs/physics-first/RING_SHAPE.md). The [area enclosing half the release circulation](docs/physics-first/RING_CONTOUR.md) is more informative. At nominal 8 mm it starts shrinking, while at 9 mm it grows. Test how robust the direction of that change is across the existing preparation checks.
+
+1. Verify [R348 evidence and 135 targeted tests](docs/physics-first/r348/REPLAY.md#reproduce-from-the-repository-root). Hash and test checks suffice. Use exactly the [nine archived one-factor cases](docs/physics-first/ring-experiment/sensitivity.csv) from [ring preparation](docs/physics-first/RING_PREPARATION.md), each paired and with the right ring removed. Keep R = 15 mm, the archived geometry, each row’s core width, circulation and tilt, and release ν = 1.0034 × 10⁻⁶ m²/s. No new candidates. Set floors and checks before comparing.
+2. For the [R339 signed peak component](docs/physics-first/r339/REPLAY.md) at the facing plane, measure the initial area rate at fixed fractions of **that row’s** original circulation, 50% primary and 25% and 75% controls. Check separability and the level bracket for each geometry. Propagate each changed input through the field, derivatives, scale, target and loop. Preserve R339 numerical checks and variations. Verify nominal 8 and 9 mm against R339, diffusion and drift controls, independent circulation and level-rate calculations, and the circulation scaling of flow and viscous contributions at fixed geometry.
+3. Save signed flow and viscous budgets, area rates, matched pair minus isolation, uncertainties, tests, a figure and replay. Distinguish absolute shrinking from slower spreading and compare with the archived peak signs. Apply the strict quarter-signal rule including both errors on differences. Keep the [R291 limits](docs/physics-first/r291/PROTOCOL.md). These one-factor variations do not bound joint preparation errors or establish duration.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop at that release sensitivity decision, lost identity or resolution, failed prerequisite or independent control, unresolved contradiction or resource limit. No time evolution, new release design, parameter search, pressure replay, solver changes or qualification, 3D run, hardware, FEM or historical allocation. Keep the [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after delivery because the isolated history is saved and the preparation checks need separate release calculations. Send **Continue** separately. Recommended GPT-6.3 Astra/high for the calculation and interpretation. Use GPT-6.2 Sol/medium for routine packaging alone and return to high reasoning for scientific decisions or failed checks.
+
+### Historical isolated shape history completed by scientific R348
 
 **How quickly can a single ring flatten on its own?** Both pairs [narrow along one axis at release](docs/physics-first/RING_WIDTH.md). In isolation the marked semiaxis rates are indistinguishable from zero even though the off-diagonal covariance rate is nonzero. Measure how the same two widths change in the saved isolated history before using flattening to identify an effect of a partner.
 

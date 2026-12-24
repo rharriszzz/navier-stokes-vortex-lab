@@ -10,6 +10,8 @@ The [41 saved snapshots](RING_EVOLUTION.md) come from a constant-density, axisym
 
 [Signed time series](r340/series.csv) · [Uncertainty by source](r340/uncertainty.csv) · [Independent checks](r340/checks.csv) · [Controls and slopes](r340/controls.json) · [Plan](r340/PLAN.md) · [Method and replay](r340/REPLAY.md)
 
+The [two widths](RING_SHAPE.md) changed in opposite directions by the first saved time after release. At 20 ms the short axis had shrunk 4.16% while the long one had grown 5.70%.
+
 ## What the shape changes
 
 | Original circulation | Area change at 20 ms | Equal-area radius change | Circle about peak | Circle about carried marker |

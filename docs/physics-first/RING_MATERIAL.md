@@ -8,6 +8,8 @@ After 20 milliseconds, the water that started with half the isolated ring's circ
 
 *The left panel shows the same scale in both directions. Darker blue indicates stronger rotation. The right panel compares each quantity with its own starting value. The circles use the integrated rates of area change and viscous transport.*
 
+The [two principal widths](RING_SHAPE.md) show how the marked water changed shape. By 20 ms its short axis had shrunk 3.70% and its long axis had grown 4.37%.
+
 ## Two ways to follow a core
 
 Imagine marking the water inside a loop at release. The dashed line moves with that water. No water crosses it, but viscosity can transfer rotation through it. The teal line follows the strongest rotation and adjusts to enclose exactly 0.0018 m²/s of circulation at every instant. It can pass through the marked water.

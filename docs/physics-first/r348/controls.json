@@ -1,0 +1,109 @@
+{
+  "gamma": 0.0036,
+  "nu": 1.003395e-06,
+  "release_nu": 1.0034e-06,
+  "decisions": {
+    "0.25": {
+      "marked": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "fixed": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "marked_minus_fixed": {
+        "last_three": {
+          "minor": "positive",
+          "major": "negative",
+          "product": "negative",
+          "area": "negative",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        }
+      }
+    },
+    "0.5": {
+      "marked": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "fixed": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "marked_minus_fixed": {
+        "last_three": {
+          "minor": "positive",
+          "major": "negative",
+          "product": "negative",
+          "area": "negative",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        }
+      }
+    },
+    "0.75": {
+      "marked": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "fixed": {
+        "last_three": {
+          "minor": "negative",
+          "major": "positive",
+          "product": "positive",
+          "area": "positive",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        },
+        "first_flattening_frame": 1
+      },
+      "marked_minus_fixed": {
+        "last_three": {
+          "minor": "negative",
+          "major": "negative",
+          "product": "negative",
+          "area": "negative",
+          "excess": "unresolved",
+          "turn_deg": "negative"
+        }
+      }
+    }
+  }
+}

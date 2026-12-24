@@ -1,0 +1,40 @@
+Scientific R348 · R376 · 23 December 2026 · PC/WSL2 daisy, Linux x86_64
+Synchronized d353bb7, published start 982423b. Disk scratch on ext4.
+One numerical thread, 1,536 MiB address space, timeout 420 s per command.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for measurements and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+282 R339–R347 hash checks and 122 prerequisite tests passed. Verified 26
+R348 inputs and ran seven analytic and refusal tests before measurement.
+Measured 246 shapes on 41 saved sections, with offline path variations.
+Six archive tests passed. Clarified the figure caption and input reader,
+added an explicit manifest length check and ran all 135 targeted tests.
+Replayed all five tables, decisions and the final figure byte for byte.
+No flow evolution, new release, 3D calculation, pressure replay, solver
+changes or qualification, historical suite or historical allocation.
+
+GNU time       elapsed  peak KiB  exit
+prior 0:03.08 118164 0
+controls 0:00.63 93044 0
+measure 0:42.68 122104 0
+archive 0:00.31 89140 0
+plot 0:00.87 87432 0
+plotfinal 0:00.40 87116 0
+tests 0:03.06 122856 0
+replay 0:43.88 121768 0
+repeatplot 0:00.41 87036 0
+
+0edae8fb5de2ef441f63f2589d56f5de832e11d05a5dae56eec9d0d3383b1330  docs/physics-first/r348/inputs.sha256
+560a18cf76fb720f896ad95dcd5d8d675804a66bb818249dcfb0b078319693c1  docs/physics-first/r348/moments.csv
+a4333e872e9d55c91ae99dabcbe3f09e94dec80b971e91032d44b2290c48f713  docs/physics-first/r348/uncertainty.csv
+ef90ac3b654461797e5642690948651c851f0a8144dde4ede453e22ca36d9ec3  docs/physics-first/r348/series.csv
+510271c2b912d140c189ce29d122064fabb0fd315bb3cb6d2ab02a8893b356c3  docs/physics-first/r348/rates.csv
+479345265142278024fc314395fb8253b1e3bdcb977dcdb3eab66e4a674c9fab  docs/physics-first/r348/first.csv
+7dffeb483ffb4cbebbd90ed8a16a2ce92465a0974116cb07f9421c6d336a4e82  docs/physics-first/r348/controls.json
+c80edb439af6d5908ac37cb801ce3ddd1c011d61e3b02a5aedd863ba2dd1608c  docs/physics-first/r348/shape.png
+937c03c94e030f18003f626d0af033349b096127fd440377244c8eeb7909f220  docs/physics-first/r348/REPLAY.md
+e9a9978643965fe8155962d428ae719193fe62d650422e75a478b9efbf8ff1e7  physics_first/ring_shape.py
+0e1a2ec488875fb048b2f2f468d659ed3d0176e9dfaec1138ed65dd59e70222a  physics_first/ring_shape_check.py
+9d5f0172ab9fd78544be036cb45d4c994f2bf65b51004f8ef48080df142c64bf  physics_first/plot_ring_shape.py
+275e3a0b37d96970717f239f3712df8572931d148ce4752e7b50e3a0c15e02ca  tests/test_ring_shape.py
+70746a50a3b3141bf6b38ebf7dc1001f35cf48fd4387acd029e5aa59d705cd07  tests/test_ring_shape_archive.py

@@ -6,6 +6,8 @@ At an **8 mm gap**, half the original circulation starts occupying less area. Do
 
 ![Equivalent ellipses for the facing half-circulation section. Both axes grow in isolation. With a partner, the shorter axis shrinks and the longer one grows. Only the 8 mm pair loses area.](r347/width.png)
 
+The [isolated history](RING_SHAPE.md) shows how quickly this comparison changes. Both fixed-circulation semiaxes start growing in isolation, yet by 0.5 ms the shorter one is already smaller than at release.
+
 ## What the two widths measure
 
 Take a slice through the near side of the left ring. Trace the [contour enclosing half its starting circulation](RING_CONTOUR.md), or 1,800 mm²/s. Give every square millimetre inside equal weight. Find the center of that area and measure how far it spreads about the center in every direction. The greatest and least spreads give two perpendicular axes.
