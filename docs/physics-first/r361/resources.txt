@@ -1,0 +1,45 @@
+Scientific R361 · R392 checkpoint 8 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 3febda3.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 832 prior hashes, 306 prerequisites and 37 input hashes. Checked
+all 10,836 node readings, 96 rims, 2,112 integration settings and 768
+uncertainty rows. Of 36 positive-width trials 35 passed and one missed
+the scientific target. All independent controls passed, including 12
+point comparisons. All 317 targeted tests passed. Fresh replay reproduced
+nine CSVs, controls and the figure byte for byte and passed both suites.
+Result hashes verified separately. No prior evidence changed. No remaining
+workers or one-use attempt.
+
+Wall seconds, maximum resident KiB and exit status
+Prerequisites             4.82  246948  0
+Full archive             52.90   99272  0
+Method tests              0.59   86752  0
+Figure                    0.58   81356  0
+Tests                     5.76  246284  0
+Fresh replay             62.94  246884  0
+  numerical part         52.12   99060  0
+
+SHA-256
+ca9cc908e30df3845575188504aa862d4072d7d678b4063172c9b2c853927f16  physics_first/ring_windows.py
+8a09dc6b14de42fbf38ad3118de78c910b4cff19330e50fbed521495a920b3cc  physics_first/plot_ring_windows.py
+e257a504107bc69f34abadaa3dd8df8d6a3bdc1d37c902f9f237d6efc6f123f0  tests/test_ring_windows.py
+e36b780907c94dd5e0d32594ea7ca13a076a0bfa09f43c651cf5c63d7b32eb58  tests/test_ring_windows_archive.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+93b9ac49852d1978602fc2dc37a98134fbdcf8c0b024f6dd54b964a33db62c8a  docs/physics-first/RING_WINDOWS.md
+5e7321088810085ffa6a7d8ae4a607c40b95310791e4350c1f353ff886170d0a  docs/physics-first/r361/PLAN.md
+97da11186ad03f9c6f876ccc8767cb985ba956287175a6d320330066fd9b2252  docs/physics-first/r361/inputs.sha256
+aa640768ddc7084531ff08b86b3c64500abeccfc38b3d49ee8ab7bcb846ef685  docs/physics-first/r361/REPLAY.md
+a5a4b56da8e1937fa587aa933bc415ba77c42bec3558697d944bedcb9c2c0372  docs/physics-first/r361/controls.json
+6b33fa0ac88dcdaf6efe1e1d31a7a610d682afb2f6dd0a0e62f49407c5e0749c  docs/physics-first/r361/budgets.csv
+f2ef61e404692c905b39434282288199b96c44dcd8a3bcd5bf02f39b0e60cc0e  docs/physics-first/r361/changes.csv
+d128c9b9c8791374ba9406421a7147601863955d5a71b515dedf2fb2ba3b4f6e  docs/physics-first/r361/charged.csv
+d0dc8797931c492fd5feb526ffdefc8ff08a2db03f76938daa9b16fce321bc29  docs/physics-first/r361/comparison.csv
+d70bda2e82a1a21b0115574be1b282a0effe7461d0706482cbd005fe82912cea  docs/physics-first/r361/effects.csv
+c35c827bbd42452c6092426f5b5bd569cbd8fec8470bf548b8c80e755f4ecf56  docs/physics-first/r361/nodes.csv
+75b7135aaab2eca82a45b2ca2828afa1c8a2fb33fc162b41e37c21726cfb3afe  docs/physics-first/r361/repeats.csv
+ad9fbfdcf5b13bd126c8756c04af585a5bd47b14a521829a5be6155d8f6a8dde  docs/physics-first/r361/rims.csv
+632966450faae745233a081e1b565377df5a9237599681259d6f53c9c798228f  docs/physics-first/r361/uncertainty.csv
+cfb8380b4c1f035f74c3fac34638d44953346e01342f19f6589508476053210e  docs/physics-first/r361/windows.png

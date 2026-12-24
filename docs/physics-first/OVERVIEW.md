@@ -84,6 +84,8 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **The area of a reading matters.** When a 0.5 mm square is centered exactly on each point of the outline, [averaging within the square](RING_AVERAGE.md) shifts the reading toward more slowing. At 7 mm the estimated error reaches 0.99394% including sensitivity. At 9 mm that shift helps because the perfect map underestimated the slowing.
 
+**Averaging and interpolation together can miss.** At 7 mm, moving the 0.5 mm grid vertically by half a cell and using averages over a 0.5 mm square at each node gave [1.02176% too much slowing](RING_WINDOWS.md). Each effect passed separately. All 24 tests at the two smaller square widths passed.
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -173,7 +175,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**What happens when the squares lie on a grid?** Combine the two effects in the same measurement and check whether either one alone could predict a miss. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can we use the same readings more accurately?** Use a cubic polynomial whose square averages match the sixteen given velocities. Keep the old calibration and grid. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
