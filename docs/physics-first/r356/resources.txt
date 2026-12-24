@@ -1,0 +1,45 @@
+Scientific R356 · R392 checkpoint 3 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Start 3046aeb, preceding checkpoint 923e5f5.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 582 earlier hashes, 242 prior tests and 23 bound inputs.
+At 0.5 mm spacing all 12 repeats and 180 added measurements passed.
+The table contains 8,448 settings, 384 rims and 3,072 uncertainty rows.
+Grid reindexing, cached intersections, independent integration, both
+origins and five refinements passed. Shared measurements matched R355.
+All four errors were retained in every interaction. No interaction sign
+was resolved. The first plot used positional tick labels. Fixed the
+keyword argument before checking the figure and running the fresh replay.
+All 254 targeted tests passed. Replay matched four CSVs, JSON and figure
+byte for byte. Reviewed plot, replay syntax, links and whitespace.
+No saved-history replay, evolution, new release, search, noise, outline
+fitting, 3D run, pressure replay, solver change or qualification, hardware,
+FEM, historical allocation, full historical suite or merge.
+
+Command                                      seconds   max RSS KiB  exit
+Prior 242 tests                                 3.83        132976     0
+Translation measurements                       39.68        107072     0
+Three new method tests                          0.35         81892     0
+Plot before tick label keyword                  0.52         85400     1
+Final plot                                      0.41         93096     0
+All 254 tests                                   4.07        155960     0
+Reproduction through final tests               47.15        156360     0
+
+SHA-256 of sources, tests, evidence and report
+63d4ea5a44b128817d3c9085f588abc7536bae06f85340116846d38979cb3ee8  physics_first/ring_phase.py
+4ceedbf6b0167b19d2369aa6ed3ac6a25d1c9f2b7ecdd3cda2f8147e0868a9a6  physics_first/plot_ring_phase.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+a5b078c054ab3b803d96089a7e5f3a7269127082575ea039d5eca9c30bfda4a2  tests/test_ring_phase.py
+040015da57edbaa978fb6d51be67739077f3940dced6ba66b3de89d56cb48025  tests/test_ring_phase_archive.py
+5fecd8d6abb1a757e53baf71d762c21c2934df0b0e515bdee8a823935962fbd8  docs/physics-first/RING_PHASE.md
+a4d4acdc92791f0ede6eb3efd19336490185965179503c7f926558dbd6ab0c79  docs/physics-first/r356/PLAN.md
+b03792eca814d8bc318acb0652c5eb2625b50dd15b73de45bc75b77aa0de676c  docs/physics-first/r356/inputs.sha256
+5389c503b22b4ea8aef707d621c4eb0015fb097f4556beea28d9e3b2bd35f95e  docs/physics-first/r356/REPLAY.md
+0c77b0259f3781d0bb675f25e23751e61986e5e7cb732f92f64c30d849e6f915  docs/physics-first/r356/controls.json
+1f02494314ec6dd7d0c861d8e5119fd12b8557b9fafc39b21c2a285be6e1fc9c  docs/physics-first/r356/budgets.csv
+c358c9c0c10c16ecc6e684f428600bf696d5fe2fd6218277bcb475e0b30aac3c  docs/physics-first/r356/comparison.csv
+5c16c4f324310fd2a2a70e2e0893d662bdae1c6f91b05c13fc955807d44dbdfb  docs/physics-first/r356/rims.csv
+7495572d8b8bef7774a709d60b8a45e9c8871f085274957f7d719837d63dddab  docs/physics-first/r356/uncertainty.csv
+b81ffec11c7cab4568cedad4412f3652063282df51b136f5b84d049db592c132  docs/physics-first/r356/phase.png

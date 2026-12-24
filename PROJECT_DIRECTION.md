@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R356 · 23 December 2026.** Moving the 0.5 mm grid by eighths of a cell added 180 tests of cubic sampling. All passed at the three gaps. The largest error remained below 0.9700% including numerical sensitivity. The fixed set leaves positions between samples open. [Report and figure](docs/physics-first/RING_PHASE.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R355 · 23 December 2026.** Using sixteen nearby velocity readings instead of four cut the largest error on the 0.5 mm grid from 1.276% to 0.968% of the partner’s effect. All 36 cubic measurements passed the 1% test. In five cases better sampling removed an error cancellation. [Report and figure](docs/physics-first/RING_CUBIC.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R354 · 23 December 2026.** A 0.125 mm grid passed the 1% test for measuring the partner’s slowing at every tested gap and placement. At 7 mm, shifting the 0.25 mm grid by half a cell on both axes changed a miss into a pass. [Report and figure](docs/physics-first/RING_GRID.md) · [Next task](SESSION_HANDOFF.md#next-task)
