@@ -12103,3 +12103,21 @@ Started as rharris on retained PC/WSL2 daisy. Mac released. Sole registered chec
 **Changes and checks.** Added physics_first/ring_onset.py, ring_onset_check.py, plot_ring_onset.py, tests/test_ring_onset.py, test_ring_onset_archive.py, RING_ONSET.md and r350 plan, manifest, three tables, checks, plot, resources and replay. Updated RING_THRESHOLDS.md, RING_PREPARATION.md, overview, both READMEs, status, direction, handoff and logs. Verified 354 prior hashes, 149 prerequisites and 21 R350 inputs. Final calculation took 0.31 s at 83,564 KiB. Checked peak location, curl, full diffusion, independent derivatives, sources, scaling, reconstructed signs, all error corners, band edges, midpoint uncertainty and ten report rows. All 166 targeted tests passed. Documented replay passed with 388 hashes and five data and figure files reproduced byte for byte. Checked links and whitespace. Task processes finished. No saved-history replay, flow evolution, new release design, search, 3D run, pressure replay, solver changes or qualification, hardware, FEM, full historical suite or merge.
 
 PC/WSL2 daisy retains ownership. Start 52579f4 published from synchronized 5b523fd. Earlier local assessment and notes kept separate. Completion prepared for scoped publication. Use `/new` after delivery because the threshold comparison is saved and the far side needs a separate orientation and separation check. [Next task](SESSION_HANDOFF.md#next-task) · Compare the initial facing and far-side area rates at both gaps and measure the bias from using the far side as an isolated control. Stop at that comparison, lost identity or resolution, failed prerequisite or independent control, unresolved contradiction or resource limit. GPT-6.3 Astra/high for the science, GPT-6.2 Sol/medium for routine packaging alone and high reasoning again for interpretation or failed checks. Prompt **Continue**.
+
+## R379 · 2026-12-23 · Scientific R351 — Can the far side serve as a control?
+
+User request “nontinue”
+
+Interpreted as resuming the latest handoff, confirmed in R380. Same owner rharris on PC/WSL2 daisy, Mac released, sole registered checkout, empty stashes, no open session. Verified and saved nine earlier local files separately. Clean fast-forward synchronization at b984a17 on research/water-vortex-limits. Scope is the initial facing and far-side area comparison for 8 and 9 mm with matched isolation, both origins, 25%, 50% and 75% of original circulation. Check R350 hashes and 166 prerequisites, the orientation, separation, budgets and bias with propagated errors. Stop at this comparison, lost identity or resolution, failed prerequisite or independent control, unresolved contradiction or resource limit. No evolution, new release, search, 3D run, pressure replay, solver work, hardware, FEM or historical allocation.
+
+## R380 · 2026-12-23 · Confirmation of R379
+
+User request “yes”
+
+Confirmed the request to resume the latest task. Same bounded scope as R379. The original spelling did not explicitly invoke the publication shorthand.
+
+## R381 · 2026-12-23 · Publish R379 and bring the result to main
+
+User request “ok, i take it this is a learning experiment where you are not sure it better, and you want to use a branch?  Yes, as long as word of it gets back to the main branch, and if it succeeds, it gets merged.”
+
+Confirmed scoped publication for R379–R380. Explain the existing research branch, report the outcome on main either way and merge successful work. At synchronization main is f348cf6, an ancestor 155 commits behind the research tip, so a full branch merge also carries the prior water investigation. Keep the local assessment and notes private. The test concerns whether a within-ring comparison recovers the direction and approximate size of the partner effect. Exact equivalence and measurement sensitivity are separate questions.
