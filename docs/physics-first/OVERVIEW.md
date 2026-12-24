@@ -66,9 +66,11 @@ Multiplying the difference between the facing and far rates by **1.06949** compe
 
 Suppose we know the outlines on both sides and the water velocity along each one. Add the flow outward around each outline and subtract the flow inward. Compare the two net flows with the same correction as before. This leaves out a small difference in how fast viscosity spreads rotation on the two sides.
 
-At half circulation the largest error in the eight other releases was **0.938% of the slowing**. On a wider outline enclosing 75%, a 7 mm gap gave too much slowing by **1.356%**. At the nominal far outline the inward and outward flows almost cancel. We still need to check how accurately a map sampled at separate points can measure the difference. [One map at release](RING_MAP.md)
+At half circulation the largest error in the eight other releases was **0.938% of the slowing**. On a wider outline enclosing 75%, a 7 mm gap gave too much slowing by **1.356%**. At the nominal far outline the inward and outward flows almost cancel. [One map at release](RING_MAP.md)
 
 ![Errors for the eight changes in release conditions. All half-circulation results fall inside 1%. The widest outline at 7 mm falls outside.](r353/map.png)
+
+**Position matters when velocity is sampled on a grid.** At the 7 mm gap, sampling every 0.25 mm and using four nearby points gave 1.008% too much slowing. Moving the grid by half a cell in both directions reduced that error to 0.930%. A 0.125 mm grid met the 1% target for all twelve combinations of gap and placement tested. [The effect of grid spacing](RING_GRID.md)
 
 ## How much does the release matter?
 
@@ -159,7 +161,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can one velocity map reveal the partner’s effect?** We can measure how much water flows across each outline in a single view. Check how closely the difference between those two measurements estimates the slowing, including the effect of leaving out viscosity. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Could the same grid tell us more?** Try using sixteen nearby velocity readings on the same grid to estimate the flow between samples. Check the error introduced by interpolation separately from the error in the final estimate. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

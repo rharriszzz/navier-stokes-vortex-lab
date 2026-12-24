@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
+**Scientific R354 · 23 December 2026.** A 0.125 mm grid passed the 1% test for measuring the partner’s slowing at every tested gap and placement. At 7 mm, shifting the 0.25 mm grid by half a cell on both axes changed a miss into a pass. [Report and figure](RING_GRID.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R353 · 23 December 2026.** A single ideal velocity map on known outlines recovered the partner’s initial slowing to within 1% in all eight other releases at half circulation. The largest error was 0.938%. At three quarters and a 7 mm gap the map overstated the slowing by 1.356%. [Report and figure](RING_MAP.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R352 · 23 December 2026.** A single correction to the difference between opposite sides of a ring reduced the largest error in the partner’s effect from 7.32% to 0.88% at half circulation. It helped in all eight other releases. The 7 mm gap gave too much slowing after correction and the 9 mm gap too little. [Report and figure](RING_CALIBRATION.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

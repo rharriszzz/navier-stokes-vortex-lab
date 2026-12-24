@@ -1,0 +1,62 @@
+Scientific R354 · R392 checkpoint 1 · 23 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, ext4 scratch, one numerical thread, 1,536 MiB address
+space and 420 s per command. Synchronized 2c0e0a0, published start 3046aeb.
+Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1 for tests and measurements.
+Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1 for plotting.
+
+Verified 508 earlier hashes, 213 prerequisite tests and 21 bound inputs.
+Three releases, two sides, twelve grids, two origins and eleven settings
+gave 1,584 rows. Direct R353 controls were repeated for the six rims.
+32 passes, three misses and one unresolved margin out of 36 comparisons.
+The 0.125 mm spacing passed at all twelve tested combinations.
+
+Development checks retained the numerical gates. The quick diagnostic
+used 64 rays and a 4,096-point trapezoid on the two changed gaps only.
+It anticipated the three misses. It had no uncertainty test. The initial
+sufficient bound on |r''| was too conservative for the control ellipse.
+Replaced it with a lower bound on r-r'' for the same ellipse. The first
+grid command stopped on Cartesian duplicate polynomial roots at the seam
+and a shared knot. At 7 mm the z = -7.5 mm line produced four records
+for two intersections. Merged coincident roots per grid line using the
+same 2e-13 rad cut tolerance. A circle test first reproduced the count
+error and then passed. No location, threshold or grid was dropped.
+The second measurement and the archive agree byte for byte on comparison.csv.
+The archive adds the global integrand derivative bound to the one-way charges.
+The first archive test applied interval multiplication in a different
+order for the far term and differed by one floating point step. Matched
+the recorded order and verified inclusion with exact rational corners.
+All 228 targeted tests passed. Replay in fresh scratch matched four CSVs,
+controls and figure byte for byte. Reviewed plot, local links and whitespace.
+No saved-history replay, evolution, new release, search, noise, outline
+fitting, 3D run, pressure replay, solver change or qualification, hardware,
+FEM, historical allocation, full historical suite or merge.
+
+Command                                      seconds   max RSS KiB  exit
+Prior 213 tests                                 3.68        129672     0
+Quick diagnostic                                2.18         92792     0
+Grid with duplicated knot records               0.88         94004     1
+Grid after knot fix                            19.19         96008     0
+Eight method tests                              0.50         87648     0
+Archived measurement                           20.19         95836     0
+Plot with separate number columns               0.41         86960     0
+Full tests with alternate operation order       4.34        129904     1
+Full 228 including rational corners             3.66        130376     0
+Reproduction through final tests               26.97        130236     0
+
+SHA-256 of sources, tests, evidence and report
+4f148622b30648faa58cefd2493ee9d8f6eb69a32a2ccb3557b50473efa3ca99  physics_first/ring_grid.py
+7e94edbe2674c029f52685673d237a250ccc218c57d11cfc38b81cd9b696f24c  physics_first/ring_grid_check.py
+b501e632f909011fdd3f5dc20d2bba7744df162bae42ef4c0baa57d541cde291  physics_first/plot_ring_grid.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+7434a2bbb7bc55543a807a1ff8b4cde32c2faa33befb2baed1ac5e7431ce0b93  tests/test_ring_grid.py
+bf2aaeab2a65d07a6347ffe3f7dea9bf08ef4905b890d381a609e4fa6784b960  tests/test_ring_grid_archive.py
+00c58a1a5551a13a6c44ba894c92bf59caf74619a1c8cc86bcb77eaced45bdf5  docs/physics-first/RING_GRID.md
+bce6a627a694586cc6567bd36e5c3a8ac4eeaf9f627f876b0b95defe18513ef7  docs/physics-first/r354/PLAN.md
+d224d2e1430f8a0e973b75b6e9f86415e88edfae14e43555b8a17cfde3f48621  docs/physics-first/r354/inputs.sha256
+28b1a06d47a6ef623e18430353ee07a30b1e64fd322d33362ed03eba0894021e  docs/physics-first/r354/REPLAY.md
+45656a28b3e126a0607be68514a152c57d1387652b480f0270e9ad08680525f1  docs/physics-first/r354/controls.json
+03f4980ca7a1050ceb665473868cf47427246da98ca6c34b437f30390791de67  docs/physics-first/r354/budgets.csv
+b2b937bf1826f597c1e704d78616389584690d69fd3c5d62505930330203786f  docs/physics-first/r354/comparison.csv
+d06cbcb37dbf0e3454e5129287f5f154648f7ab60dba7a34202ae3fd7c64429c  docs/physics-first/r354/rims.csv
+3a7cb131f8c183f233fa1c5a4059ee87c85bc10344bf16a6e40e7004f3275012  docs/physics-first/r354/uncertainty.csv
+745d0ec56b36f3169853e7d85ed5ecae1f521108bf75715ef456fe7f615a132e  docs/physics-first/r354/grid.png
