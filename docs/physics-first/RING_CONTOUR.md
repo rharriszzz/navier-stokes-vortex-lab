@@ -28,6 +28,8 @@ The [earlier circles](RING_RADIUS.md) had to stay circular even if the core flat
 
 *Last three columns give area rate in mm²/s.* Each contour closed around the left peak before reaching the midplane. Differentiating circulation along the boundary independently reproduced the area rates within 2.52 × 10⁻⁸ mm²/s. The estimated numerical uncertainty is below 0.000021 mm²/s per rate and 0.000041 mm²/s per paired difference. All signs clear the quarter-signal test. These checks cover the calculation at fixed inputs. They exclude uncertainty in the [physical release](RING_PREPARATION.md).
 
+The [nine preparation checks](RING_SENSITIVITY.md) show how much this conclusion depends on the starting core. At the same 8 mm gap a thinner 1.8 mm core spreads at 0.561 mm²/s. Its isolated control spreads at 8.772 mm²/s.
+
 ## What the circle got right
 
 The equal-area radius is the radius a circle would need to cover the measured area. It lets us compare three definitions in the same units.

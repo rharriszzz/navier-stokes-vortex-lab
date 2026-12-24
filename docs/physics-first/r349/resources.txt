@@ -1,0 +1,48 @@
+Scientific R349 · R377 · 23 December 2026 · PC/WSL2 daisy, Linux x86_64
+Synchronized be2abfe, published start 0cff001. Disk scratch on ext4.
+One numerical thread, 1,536 MiB address space, timeout 420 s per command.
+Python 3.12.16, NumPy 2.5.5 and SciPy 1.17.1 for measurements and tests.
+Python 3.14.4, NumPy 2.3.5 and Matplotlib 3.10.7+dfsg1 for the figure.
+
+Verified 322 R339–R348 hashes and 135 prerequisites. Checked the nine
+geometries and archived profiles before integrating. Added a manifest
+length guard and verified the final 21 inputs and seven control tests.
+Measured 1,188 budgets, with 108 fine determinations and ten variations
+each. Six archive checks passed before the report and plot review.
+No saved-history replay, flow evolution, new release design, 3D run,
+pressure replay, solver changes or qualification, search, hardware, FEM
+or historical allocation.
+
+Replay of physics_first.ring_sensitivity_check into fresh disk scratch
+reported exit 143 for the outer command. The time file stayed empty.
+The existing timeout 420 process and its one-thread Python child were
+still running, with 1,610,612,736 bytes as the child's address limit.
+No restart. Verified both processes ended and compared all 54 printed
+results, three CSVs and controls.json byte for byte with the first run.
+The replay worker's own exit status, elapsed time and peak RSS are unknown.
+The measurement's exit status and timing below are available.
+Regenerated the final figure from each set of tables and compared the PNG
+bytes. All 149 targeted tests passed including 18 report rows.
+
+GNU time       elapsed  peak KiB  exit
+prior 0:03.30 122808 0
+check 0:00.74 82444 0
+controls 0:00.45 82968 0
+measure 4:09.75 92148 0
+archive 0:00.06 22584 0
+plot 0:00.85 85064 0
+plotfinal 0:00.46 84480 0
+repeatplot 0:00.37 84808 0
+tests 0:03.39 123204 0
+
+1df5365593628cc330259a2713ead7e6ccb46616917707da97901f5dd1f45263  docs/physics-first/r349/inputs.sha256
+399950cdc59776f70c8b1d7a1a9d6fc5d93aa2d9054b7a3330eb7d9cd9e167f4  docs/physics-first/r349/budgets.csv
+7f961f9ebb096a535dc695f01f395aae1ad0fe99012a76f55402943161784a31  docs/physics-first/r349/rates.csv
+058238a3b1983c8cfb4ccf89ba68f7c250a2779e5c617835fdbd1a11588a14d1  docs/physics-first/r349/uncertainty.csv
+0967a6b4559b044a6a0974b5e8326677c85f3e85401c2921a3733d9795a0bc4d  docs/physics-first/r349/controls.json
+169a771e9668dfb792b22b8f87d1dd0b351ea82a077289eeda86e1ba097a8db0  docs/physics-first/r349/preparation.png
+57bd39b1f93fbad648de75ede2386f1db762ea7c95dcb38614add5ca8ada6492  docs/physics-first/r349/REPLAY.md
+4607e0c34d670c0c54824cde32b3fa5671d685aefc5883ba05f2e8ef8fbef9e0  docs/physics-first/RING_SENSITIVITY.md
+27edd72fc87d47afefc9a63ba2e0e24e57c62c1c96c4a6b5b56c5d9d721f17a4  physics_first/plot_ring_sensitivity.py
+f440ed7f243268d9d371116174d3f75c17a76d953e1d79b5481b00d8dc271370  tests/test_ring_sensitivity.py
+ae482259b6303e5e6dcc16cfe2201c0dcd380db41bacc236f6dfc8e028c15ad9  tests/test_ring_sensitivity_archive.py
