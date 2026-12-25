@@ -12371,3 +12371,11 @@ Added physics_first/ring_fixed_endpoint.py, ring_fixed_rate.py, ring_fixed_readi
 Stopped as requested at the comparison. No full historical suite, new design, release, retuning, search, noise, fitting, time advance, pressure replay, 3D run, solver work, equipment, FEM or historical allocation. All prior stops stand. PC/WSL2 daisy retains ownership. Published start c76b29b after synchronization at 536a292. Completion prepared for scoped commit and push to origin/research/water-vortex-limits with live verification. Preserve the six earlier local files separately. No merge or transfer.
 
 [Next task](SESSION_HANDOFF.md#next-task) — keep the signs of the changes along each grid direction for the three open cases. Recover the original limits and 15 checks, apply both strict tests with all controls, save the comparison and byte replay, then stop even if a limit stays open. Stop earlier on a failed control, loss of identity or resolution, unresolved contradiction, resource limit or necessary owner decision. Use `/new` on daisy after verified publication, then **Continue**. This comparison has a complete record. Recommend GPT-6.3 Astra high for the numerical work, xhigh for a new derivation or unresolved disagreement, medium for routine packaging. Recheck availability and effort at the next boundary.
+
+## R403 · 2026-12-24 · Scientific R378 — Signed changes around three paired outlines
+
+User request
+
+> continue
+
+**Started.** Follow the [current handoff](SESSION_HANDOFF.md#next-task) for one comparison. At the 8 mm gap retain signed contributions at a common shift for the 1.8 mm core and 25° and 35° tilts only. Recover the R377 limits, controls, four open margins and 15 observations. Keep the fixed 0.500 mm correction, all common widths and shifts, each release’s own allowances and both strict tests. Separate launch repeatability from measurement. Supply checks, figure and byte replay, then stop even if inconclusive or earlier on an independent stop. Scoped start and delivery to the configured research upstream. Preserve the six earlier local edits separately. No new release, search, retuning, evolution, solver, hardware, allocation or transfer.
