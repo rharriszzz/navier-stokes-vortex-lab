@@ -1,5 +1,17 @@
 # Current session handoff
 
+**R405 · Scientific R380 · 24 December 2026 · [Velocity scale errors at the 9 mm gap](docs/physics-first/RING_GAIN.md)** · [Figure](docs/physics-first/r380/gain.png) · [Next task](#next-task)
+
+The two axis contributions have opposite signs in all ten readings. Opposite scale errors can move the estimate about **11.5 times as far** as the same fractional error on both axes. A bound of **155.32 ppm shared** or **13.52 ppm per axis** suffices to keep all ten estimates within 1% of the partner’s initial slowing. The lower placement with point readings sets both [limits](docs/physics-first/r380/summary.csv). The core still grows. Keep these four placements and known outlines at release separate from the [all-position result with exact readings](docs/physics-first/RING_GAP_POINT.md).
+
+[What is hardest to do in water?](docs/physics-first/RING_GAIN.md#what-is-hardest-to-do-in-water) For production, check whether the gap, core scale, strength and tilt repeat at the same age. For measurement, check calibration along the two axes separately. Actual errors, outline location, timing, tracer slip, walls, variability between launches and duration remain open. No camera requirement or measured failure follows.
+
+Added four ring_gain calculation modules, plot_ring_gain.py, two test_ring_gain modules, the report and [R380 evidence](docs/physics-first/r380/REPLAY.md). Updated both READMEs, direction, status, overview, this handoff and the logs. Verified the 3,064 prior entries, 29 interruption hashes, 138 inputs, 22 result hashes, 622 prerequisite and 657 targeted tests. Recovered all 13 direct tables and checked 60 source digests, 80 component products, 240 scaled maps and 80 strict inequalities. The [clean replay](docs/physics-first/r380/resources.txt) matched 16 R379 and 10 R380 files byte for byte in 85.24 s, peak RSS 290,676 KiB, exit 0. The separate report check now includes the R349 difference row. [Request and outcome](REQUEST_LOG.md#r405--2026-12-24--scientific-r380--velocity-scale-errors-at-the-9-mm-gap)
+
+Stopped at the ten readings. No full historical suite, new release, design, search, retuning, simulated noise, fitting, time evolution, 3D, pressure replay, solver work, hardware or FEM. No reservation or one-use attempt. PC/WSL2 daisy retains ownership. After verified publication use `/new` on daisy, then send **Continue**. The gain comparison is saved. The next task concerns a direction error relative to the fixed grid. Recommend GPT-6.3 Astra high.
+
+### Historical additive sensitivity completed by R404
+
 **R404 · Scientific R379 · 24 December 2026 · [Velocity errors at the 9 mm gap](docs/physics-first/RING_VELOCITY.md)** · [Figure](docs/physics-first/r379/velocity.png) · [Next task](#next-task)
 
 A spatially uniform velocity offset cancels around each closed outline. When errors can vary independently, **0.00003560 mm/s (35.60 nm/s) per component** suffices for all ten estimates to stay within 1% of the partner’s initial slowing. Individual [sufficient bounds](docs/physics-first/r379/summary.csv) reach 380.24 nm/s. The lower placement with point readings starts at −0.977185% signed error and has the least room. Keep the four placements, fixed full-square correction and known outlines at release separate from the [all-position result with exact velocities](docs/physics-first/RING_GAP_POINT.md).
@@ -2414,6 +2426,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R405 · Scientific R380 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier local files separately, including the standing questions and their evidence. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. R404 delivery verified at 239a05f. Clean fast-forward synchronization there and published start e4377d5. Verify scoped delivery against the tracking and live tips. No merge. |
+| Runtime | Gain calculations, controls and clean replay complete. No active task worker, reservation or one-use attempt. All historical stops and spent allocations stand. |
+| Next task | [Test the effect of a common error in velocity direction relative to the grid at the ten 9 mm readings](#next-task). |
+
+### Historical R404 checkout
+
 | Field | R404 · Scientific R379 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2689,6 +2711,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How closely must the reported velocity directions align with the grid at 9 mm?** [R380](docs/physics-first/RING_GAIN.md) shows why the relative calibration of the two axes matters. For the same ten readings only, apply one constant in-plane rotation to the reported velocity vectors on both sections. Hold the positions, outlines and grid fixed. With x horizontal and z vertical use (uₓ cos θ − u_z sin θ, uₓ sin θ + u_z cos θ). This isolates a direction error. A consistent change of coordinates for the whole measurement should leave the physical result unchanged.
+
+1. Verify 3,224 R339–R380 checksum entries, the 29 R374 interruption hashes and 657 targeted tests. Freeze the plan and inputs. Recover the [ten R375 charged measurements](docs/physics-first/r375/direct_observations.csv), four R376 point repeats, [R379 maps and weights](docs/physics-first/r379/REPLAY.md) and [R380 signed components and decisions](docs/physics-first/r380/REPLAY.md). Keep both half-circulation outlines, K, E, four recorded placements, actual widths and the full-square 0.500 mm correction. Use zero gain error here.
+2. Derive how much tangential motion a rotation mixes into each outward flux. Check the sign on each section from its normal and loop orientation before subtracting far from facing. Compare the crossed node products with the [original circulation and net integrals](docs/physics-first/r375/direct_budgets.csv). Independently pass the rotated velocities through the forward measurement. Include zero angle, both signs, a manufactured circle with known radial and tangential motion and a consistent coordinate rotation as controls. Keep both origins, projection, quadrature, integer relabeling, drift, all source and contour refinements, floors and outward costs. Account for uncertainties in the velocity readings, weights, K and E without canceling errors between contributions.
+3. For each observation find a sufficient symmetric angular allowance about zero. Cover the entire interval, including the cosine term and any interior extremum. Use outward trigonometric bounds and exact comparisons on the stored inputs. Separate deterministic shifts from numerical sensitivity and require [both strict tests for both margins](docs/physics-first/r380/REPLAY.md#how-the-open-cutoffs-work). Report radians and degrees with conservative rounding. Distinguish inclusive passes, excluded equalities and unresolved results. Supply signed evidence, tests, a figure and clean byte replay. Stop after the ten measurements.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_GAIN.md#what-is-hardest-to-do-in-water). Distinguish repeatable production of the release from measuring its initial slowing. A direction error on known coordinates differs from an optical distortion that also moves the grid and outlines. Leave real calibration, noise, timing, outline location, tracer slip, wall effects, launch variability and duration open. No camera requirement, measured failure or result for other grid shifts.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier on a failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or necessary owner decision. No new release, design, placement search, retuning, simulated noise, outline fit, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Keep the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+After verified R405 publication use `/new` on daisy, then send **Continue**. The scale comparison and its controls are saved. Direction needs its own sign and angular checks. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement and medium for packaging alone. Recheck availability and effort at the next boundary.
+
+### Historical velocity scale comparison completed by R405
 
 **How much velocity scale error can the 9 mm measurements tolerate?** [R379](docs/physics-first/RING_VELOCITY.md) separates a constant offset from errors that can differ at every node. Compare one fractional scale error shared by both components with two separately bounded scale errors, one per laboratory axis. Each gain is constant across the map and common to both sections. Use the same ten readings at the four recorded placements only.
 

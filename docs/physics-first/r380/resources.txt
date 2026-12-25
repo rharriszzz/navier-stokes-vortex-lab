@@ -1,0 +1,98 @@
+Scientific R380 · Request R405 · 24 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+239a05f. Published start e4377d5. Disk scratch, one numerical thread,
+1,536 MiB address space and 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. Paths and overrides appear in replay.sh.
+
+The 3,064 R339–R379 checksum entries, 29 R374 interruption hashes and
+622 prerequisite tests passed before freezing the plan and 138 inputs.
+The R379 driver recovered all 13 R375 and R376 direct tables, including
+the original ten charged measurements and four repeated points. The
+60 source grid digests, 80 signed products, 240 scaled maps and 80
+strict inequalities agree. For all ten estimates the inclusive scale
+allowances are 155.32 ppm shared or 13.52 ppm per axis. The bounds
+apply to the fixed outlines and four recorded placements only.
+
+GNU time reports elapsed seconds, maximum resident memory in KiB and
+exit status. The development runs overlap in scope with the clean
+replay. The whole replay includes its component rows.
+
+Working copy                               seconds      KiB exit
+Prior and interruption hashes                 0.18     7932    0
+Numerical environment                         0.14    28612    0
+Plotting environment                          0.28    51040    0
+622 prerequisite tests                       16.20   290400    0
+R379 recovery                                37.05   105172    0
+R379 figure                                   0.86    87608    0
+Signed axis products                          0.04    15560    0
+Import and reporting units                    0.30    80484    0
+All source maps and node addresses           14.35   103016    0
+First reading with both costs                 2.15   103112    0
+Ten readings and all signs                   17.92   102600    0
+Inspect extrema and open cutoffs              0.02    12980    0
+19 method tests                               0.48    87704    0
+First 11 archive tests                        0.33    24440    0
+All 16 archive tests                          0.30    25760    0
+657 targeted tests                           16.54   302756    0
+First figure                                  0.67    89596    0
+Figure with explicit axis labels              0.43    89292    0
+Initial report arithmetic check               0.01    13144    1
+Report check with all three rate rows         0.02    13428    0
+
+The extra report checker initially expected just the paired and isolated
+rates for 9 mm, half circulation. The R349 rates table also contains the
+difference. Checked the three by name and verified that the difference
+equals pair minus isolated and the R375 reference E exactly. Confirmed
+all ten report rows, both illustrative changes, 20 rounded bounds, the
+two limiting cutoffs and all quoted numerical control limits. No change
+to the study, inputs, results or gates. The two local output logs have
+the following hashes in order.
+
+3cce73ea3ef201ff63de5346e23db3562267ab38b252d3a92510c0950a4b93b7
+314b053caa160791765f143b78c72ed16569f5f4c0b88f90ae1204108efb374f
+
+Fresh export of e4377d5 plus this study     seconds      KiB exit
+Whole clean replay                           85.24   290676    0
+622 prerequisite tests                       15.95   288140    0
+R379 readings, weights and controls          34.07   105832    0
+R379 figure                                   0.76    87764    0
+R380 comparison                              17.68   102904    0
+R380 figure                                   0.40    89320    0
+657 targeted tests                           16.00   290676    0
+
+The clean replay compared all 16 R379 and 10 R380 files byte for byte.
+The working copy matches those files too. Verified inputs and results
+before and after the replay. No full historical suite, new release,
+design, search, retuning, noise simulation, outline fitting, time advance,
+3D run, pressure replay, solver change or qualification, hardware, FEM
+or historical allocation.
+
+A separate staged export verified the 3,224 cumulative entries and
+29 interruption hashes and passed 657 targeted tests in 17.08 s,
+peak RSS 290,828 KiB, exit 0.
+
+SHA-256 from the repository root, excluding this timing record
+
+abb1e5b11065d8141a8f7c3611f874b0bb489f87510765b208a6befdbfd628c0  docs/physics-first/RING_GAIN.md
+7236c1ac65c7375b8bbcbb1ddd1de7fbccddb39f83316fbf325b968e63a7ce34  docs/physics-first/r380/PLAN.md
+954dcdbf2da6169555581dcf0b8f08aed9ca663a6779a8d6dee7d6a374ec56a5  docs/physics-first/r380/REPLAY.md
+0d0ddfafa20e8b06e8f84b08e6ddfb97dae3184c7948d60b984b7d545c267d9c  docs/physics-first/r380/changes.csv
+2c4393f874ad08fba9b56319760e16e2a6a580fbc6593c04ff45d2a837ad22f1  docs/physics-first/r380/components.csv
+60f7d88c83d35c2ad5c69fcc517ff297cb7ddf2733963356080a29bd847df84e  docs/physics-first/r380/conditions.csv
+09c5d67d7c40ddba818eb358fb59944641c4bd062aeff109811b2534cac43ced  docs/physics-first/r380/corners.csv
+df292b7fff649be4c815642a763d84b1c8cb010db3dfc14ae2c30557132acf27  docs/physics-first/r380/forward.csv
+252b0502ffd9ff02d2dfccaef723f3be3bcaa46bb462bb6b00330d0c5960cea2  docs/physics-first/r380/gain.png
+0cdb67b4e2e9a9ba73a7e43fa4c2002da91fdee6ff0c3067a0fc7b6d4704cca9  docs/physics-first/r380/inputs.sha256
+cb157b973091ffb97e66db7d077da4c48608d06587877b1e261e3c80a80f69d3  docs/physics-first/r380/nodes.csv
+10089b28109b0abaa91ebdb914231f1aef45eb88259e2b725aab36925379e088  docs/physics-first/r380/products.csv
+4e6127ed3376b3b659f670eb9f9c4798258c5716f2708fce75149aeb0d2bd6c8  docs/physics-first/r380/replay.sh
+18b124a759ef8cb84870def419640f6dd9e7a055ac878066d90384fe923b7862  docs/physics-first/r380/summary.csv
+4b01207c77a7d8fa644ac6f2b49d658f96655c9088a9f14c5a5fd94e56773f37  docs/physics-first/r380/uncertainty.csv
+76b4695f15f723f88dcad8f7df4d3428e45e6b211d5ac03a8c454a2cd9e9248f  physics_first/plot_ring_gain.py
+2d67efcb720e891f2479906185a6824608b38bba0cee4f5eca6246e34e95a76c  physics_first/ring_gain.py
+4ba5b7ecaf2475ec883987972e6b7896bd893e88a88ddc4ebac9f2de9635b114  physics_first/ring_gain_check.py
+50f46b8acbccf205d851f726a899d7c77a872b182e55730969eac6ea3c4afb9b  physics_first/ring_gain_forward.py
+55ad2d88b0a50d742d297ff7a9434344cddf0521cd21f34e1d7f19862e7ec61a  physics_first/ring_gain_inputs.py
+e379d7eb38435e6a696c62b3e50651dac5152ab23d15149855e0c32a1eb6135a  tests/test_ring_gain.py
+31a621d1dd06d01c5b6258ac0859fc4fe3d2a992ccdbd0f7f4c9267f1d9d396d  tests/test_ring_gain_archive.py

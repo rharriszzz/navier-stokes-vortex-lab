@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R380 · 24 December 2026.** At the 9 mm gap, opposite scale errors on the two velocity axes can change the estimated initial slowing about **11.5 times as much** as the same error on both axes. For the ten modeled readings, **155.32 ppm shared** or **13.52 ppm per axis** suffices to stay within 1% on known outlines at release. [Report and figure](docs/physics-first/RING_GAIN.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R379 · 24 December 2026.** At the 9 mm gap, a uniform velocity offset cancels. If errors can vary at every grid point, **35.60 nm/s per component** suffices to keep all ten estimates within 1% of the initial slowing. This worst case uses four recorded grid placements and known outlines at release. [Report and figure](docs/physics-first/RING_VELOCITY.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R378 · 24 December 2026.** One correction for 0.500 mm squares keeps the error in the estimated initial slowing **below 1% for all nine modeled releases**. The result covers every shift of the aligned 0.500 mm grid and any common averaging width from a point to a full square. It assumes exact velocities and known outlines at release. The 9 mm gap leaves the smallest margin. [Report and figure](docs/physics-first/RING_SIGNED_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)

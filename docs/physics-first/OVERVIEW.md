@@ -126,6 +126,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![Opposing weights on the facing and far sides. Across ten readings at four grid placements, sufficient velocity allowances range from 35.60 to 380.24 nm/s.](r379/velocity.png)
 
+**Why calibrate the horizontal and vertical velocities separately?** At the lower point reading, their contributions to the flow difference are −48.07 and +40.40 mm²/s. The estimate depends on what is left after they partly cancel. A scale error of 10 parts per million (ppm) on both axes changes the estimate by 0.00099 percentage points. With opposite signs, the change is 0.01143 points. For [these same ten measurements](RING_GAIN.md), a shared scale error up to **155.32 ppm** or separate errors up to **13.52 ppm per axis** keep the estimated slowing within 1%. We have yet to measure the errors in a tank.
+
+![A shared velocity scale error partly cancels. Opposite errors on the two axes can have about 11.5 times the effect at these four placements.](r380/gain.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
