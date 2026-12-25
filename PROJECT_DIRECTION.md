@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R377 · 24 December 2026.** Without knowing the true averaging width, the fixed 0.500 mm correction keeps the error in estimated slowing below 1% for **six of nine modeled releases** across every grid shift and width from a point to a full square. All 47 direct checks passed. The bounds remain open for the 1.8 mm core and the 25° and 35° tilts. This assumes exact readings and known outlines at release. [Report and figure](docs/physics-first/RING_FIXED_TRANSFER.md) · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R376 · 24 December 2026.** At a 9 mm gap, the fixed correction for 0.500 mm squares underestimates the partner ring’s initial slowing by **at most 0.98574%**. Bounding point readings directly settles the earlier 1% question for every position of the aligned 0.500 mm grid and every common reading width from zero to 0.500 mm. This assumes exact readings and known outlines at release. [Report and figure](docs/physics-first/RING_GAP_POINT.md) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R375 · 24 December 2026.** At a 9 mm gap, all ten direct checks with a 0.500 mm correction passed. The largest underestimate of the slowing reached 0.97903% including sensitivity. The initial bound for every position and width reached 1.00533%, leaving the 1% question open until R376. [Report and figure](docs/physics-first/RING_GAP_WIDTH.md) · [Next task](SESSION_HANDOFF.md#next-task)

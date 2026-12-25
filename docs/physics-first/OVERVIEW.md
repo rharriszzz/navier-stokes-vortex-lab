@@ -116,7 +116,9 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **At 9 mm, point readings leave the least room.** The same 0.500 mm correction now underestimates the slowing. [Ten direct checks](RING_GAP_WIDTH.md) passed, with the largest underestimate reaching 0.97903% including numerical sensitivity. Our first bound reached 1.00533% because it allowed the worst full-square error and the biggest change with reading width to occur together.
 
-**Bounding point readings directly settles the 9 mm case.** In the polynomial model, increasing the reading width makes the underestimate smaller at each fixed grid position. Using point readings for the lower signed limit and full squares for the upper one gives [at most 0.98574% too little slowing](RING_GAP_POINT.md). This covers every translation of the shared 0.500 mm grid and every common width from zero through 0.500 mm, with known signed outlines and exact readings at release. [Next task](../../SESSION_HANDOFF.md#next-task)
+**Bounding point readings directly settles the 9 mm case.** In the polynomial model, increasing the reading width makes the underestimate smaller at each fixed grid position. Using point readings for the lower signed limit and full squares for the upper one gives [at most 0.98574% too little slowing](RING_GAP_POINT.md). This covers every translation of the shared 0.500 mm grid and every common width from zero through 0.500 mm, with known signed outlines and exact readings at release.
+
+**Does the fixed correction cover all nine releases?** It [keeps the error below 1% for six](RING_FIXED_TRANSFER.md) across all common reading widths and grid shifts. All 47 direct checks passed. The bounds remain open with a 1.8 mm core or a tilt of 25° or 35°. For example, with the smaller core the direct errors stay within 0.06104%, while the bound allows 1.25098%. If the actual averaging width is known, [using that width covers all nine](RING_MEAN_TRANSFER.md). [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 

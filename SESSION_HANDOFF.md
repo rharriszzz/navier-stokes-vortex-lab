@@ -1,5 +1,17 @@
 # Current session handoff
 
+**R402 · Scientific R377 · 24 December 2026 · [One correction for nine releases](docs/physics-first/RING_FIXED_TRANSFER.md)** · [Figure and measurements](docs/physics-first/RING_FIXED_TRANSFER.md#how-the-nine-releases-compare) · [Next task](#next-task)
+
+A fixed 0.500 mm correction keeps the error in the estimated initial slowing below 1% for **six of nine** modeled releases at every shift of the aligned 0.500 mm grid and every actual common width from zero through 0.500 mm. The nominal calibration, both circulation changes, the larger core and both earlier gap controls pass. **All 47 direct checks passed.** [Four point-end margins](docs/physics-first/r377/conditions.csv) remain open at the 8 mm gap, both limits for the 1.8 mm core, the upper at 25° and the lower at 35°. A wide bound alone cannot establish a miss. The [known-width result](docs/physics-first/RING_MEAN_TRANSFER.md) still covers all nine.
+
+[What is hardest to do in water?](docs/physics-first/RING_FIXED_TRANSFER.md#what-is-hardest-to-do-in-water) Check launch repeatability first when producing the flow. At 1.8 mm the area grows even as the partner slows spreading. Measuring the slowing assumes exact velocities and known outlines. Resolving width alone would leave camera noise, timing, tracer slip, wall distortion and outline location open.
+
+Added six calculation modules and one plot under physics_first, two test_ring_fixed_transfer modules, RING_FIXED_TRANSFER.md and [r377 evidence](docs/physics-first/r377/REPLAY.md). Updated both READMEs, status, overview, direction, this handoff and both logs. Verified 2,471 prior entries, 29 interruption hashes, 157 inputs, 41 result hashes and 556 targeted tests. The first replay caller exited 143 during the final tilt. No failed control or resource refusal was recorded. All 138 completed files matched and no worker remained. The unchanged replay from a fresh export matched all 26 generated files in 283.73 s, peak RSS 290,084 KiB, exit 0. [Checks and timings](docs/physics-first/r377/resources.txt) · [Request](REQUEST_LOG.md#r402--2026-12-24--scientific-r377--one-fixed-correction-across-nine-releases)
+
+No full historical suite, new release, search, noise, fitting, time evolution, pressure replay, 3D run, solver change, hardware or FEM work. No reservation or one-use allocation. Stopped at the comparison. PC/WSL2 daisy retains ownership. After verified publication use `/new` on daisy, then send **Continue**. The saved comparison separates the next three-case calculation from this one. Recommend GPT-6.3 Astra high.
+
+### Retrospective completed by R400
+
 **R400 · 24 December 2026 · [Project retrospective](PROJECT_ASSESSMENT.md)** · [Latest calculation and figure](docs/physics-first/RING_GAP_POINT.md) · [Next task](#next-task)
 
 The best experimental prospect is measuring how much a partner slows spreading. In [nine modeled releases](docs/physics-first/RING_SENSITIVITY.md) the initial area rate fell in all nine and became negative in six. At the 8 mm gap a constant-rate illustration over 20 ms gives a 2.3% difference from isolation and 0.32% shrinkage relative to release. These are measurement scales. The pair has no time history here. Keep the [requirements for sustained contraction](docs/physics-first/r291/PROTOCOL.md), the rotating-water stops and the distinction between a prepared pair and a driven column.
@@ -2376,6 +2388,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R402 · Scientific R377 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64, one registered worktree, empty stashes. Preserve the six prior local files separately across synchronization. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Synchronized at 536a292. Published start c76b29b. Verify the scoped delivery against tracking and live upstream before continuing. No merge. |
+| Runtime | Seven releases checked separately and clean replay complete. No active worker, reservation or one-use attempt. All historical stops and spent allocations stand. |
+| Next task | [Retain the signs of the single-direction changes for the three open 8 mm releases](#next-task). |
+
+### Historical R400 checkout
+
 | Field | R400 · Retrospective through scientific R376 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. |
@@ -2619,6 +2641,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can cancellation around the outlines settle the three open releases?** Do one comparison for the [1.8 mm core and the 25° and 35° tilts](docs/physics-first/r377/summary.csv), all at the 8 mm gap. Use only core_low, tilt_low and tilt_high. Keep the single K, each signed reference E, patch and half-circulation outlines, the shared aligned 0.500 mm grid, all translations, one common true width from a point through 0.500 mm and the fixed 0.500 mm correction. Keep the other six decisions unchanged.
+
+1. Verify 2,669 R339–R377 checksum entries, the 29 R374 interruption hashes and 556 targeted tests. Freeze the plan and inputs. Recover the [R377 full-square limits](docs/physics-first/r377/endpoint.csv), protected [derivative controls](docs/physics-first/r377/controls.csv), value validation and [four open margins](docs/physics-first/r377/conditions.csv). Recheck the [15 direct intervals](docs/physics-first/r377/observations.csv) for these three releases.
+2. Use the [R374 signed one-direction terms](docs/physics-first/r374/REPLAY.md#keep-the-sign-around-the-outline) at assumed index 2 only. Subtract the far response from the facing response at the same phase before taking extrema. Retain all 32 common true indices, both origins, independent projections, phase and angular charges, seam and between-knot allowances, centered mixed bound, split probes, integrated derivative checks, refinements, floors, drift and integer relabeling. Preserve the [zero-width control](docs/physics-first/r374/REPLAY.md#resolving-the-zero-width-test). Check exact sums with the [R375 outward protection](docs/physics-first/r375/REPLAY.md#rate-with-respect-to-squared-width) and R377 safeguards. Do not carry over a numerical allowance from a different release.
+3. Transfer only the polynomial from the full square. Keep one spatial allowance per side on values and separate validation costs. Apply [both strict tests](docs/physics-first/r377/REPLAY.md#the-two-strict-tests) to both margins at both ends without assuming a derivative sign. Check each of the 15 observations at its own width. Compare the old and new limits, distinguish an inconclusive bound from a measured miss, and retain all previous misses and unresolved results. Supply evidence, tests, a figure and byte replay. Stop after this comparison even if a limit remains open.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_FIXED_TRANSFER.md#what-is-hardest-to-do-in-water). Separate the question of producing a repeatable release from measuring its slowing. Explain what the new bounds change for unknown averaging width with exact readings and known outlines. Keep noise, timing, tracer slip, walls and real launch variability open.
+
+Keep disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Separate releases as needed. Stop on a failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or necessary owner decision. No new release, design, search, retuning, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new` on daisy after verified R402 publication, then send **Continue**. The nine-release comparison has reached its stop and the next task has separate checks. Recommend GPT-6.3 Astra high for this numerical comparison, xhigh for a new derivation or unresolved numerical disagreement, medium for packaging alone. Recheck availability and recommend the next model and effort at the following boundary.
+
+### Historical nine-release comparison completed by R402
 
 **Can the same full-square correction cover all nine releases?** The fixed correction passes at [7 mm](docs/physics-first/RING_SLOPE_AXES.md) and [9 mm](docs/physics-first/RING_GAP_POINT.md). Test it once across the **seven remaining releases**, all at the 8 mm gap. These are the nominal pair and the six [R366 changes](docs/physics-first/RING_MEAN_TRANSFER.md) to circulation, core size or tilt, one property at a time. The earlier nine-release result used the actual width in the correction. Now hold the assumed width at 0.500 mm as the true common width varies from zero to 0.500 mm. Cover all common shifts of the aligned 0.500 mm grid. Keep each release’s own E, patch, signed half-circulation outlines and spatial allowance, and keep the single nominal K. No new releases or retuning.
 

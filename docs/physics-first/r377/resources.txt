@@ -1,0 +1,131 @@
+Scientific R377 · Request R402 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, research/water-vortex-limits. Synchronized at
+536a292, published start c76b29b. Disk scratch, one numerical thread,
+1,536 MiB virtual memory, 420 s per command. Python 3.12.16,
+NumPy 2.5.5 and SciPy 1.17.1. Figure via Python 3.14.4, NumPy 2.3.5
+and Matplotlib 3.10.7+dfsg1.
+
+Verified 2,471 earlier entries, 29 R374 interruption hashes and 157
+immediate inputs. Preserved the plan and inputs throughout. Recovered
+34 matched estimates and both gap controls. Four of seven 8 mm releases
+and both earlier gaps pass at every shift and width. All 47 direct
+intervals pass. Both limits at the 1.8 mm core, the upper at 25 degrees
+and the lower at 35 degrees remain open at the point end.
+
+Each release used a separate process. RSS is peak resident memory in
+KiB. The address-space limit applies to each process. Elapsed times
+come from GNU time. These development checks overlap in scope with
+the complete measurement, which is reported separately.
+
+Working copy                             seconds      KiB  exit
+526 prerequisite tests                   14.57   288896     0
+Full-square endpoints                     1.02   112172     0
+Nominal derivative development           27.71   117508     0
+Seven direct comparisons                 58.57   104008     0
+Independent controls                      2.16   165160     0
+13 method tests                           0.76    88628     0
+nominal                                  43.76   120548     0
+gamma_low                                34.46   132200     0
+gamma_high                               34.89   132520     0
+core_low                                 33.24   132412     0
+core_high                                36.21   132352     0
+tilt_low                                 34.14   132196     0
+tilt_high                                33.79   132288     0
+Combine seven and two gap controls        2.21   169152     0
+Rebuild all tests at collection           2.67   169100     0
+First figure                              0.76    82776     0
+Final figure                              0.33    82300     0
+First 7 archive checks                    0.37    31244     0
+First 12 archive checks                   0.23    32092     0
+First 16 archive checks                   0.25    33356     0
+30 new tests with published table         1.23   100284     0
+556 targeted tests                       15.04   287748     0
+
+Rechecked all recorded subtotals for exact equality with their
+original reductions. The collection step now rebuilds each comparison,
+condition and transfer before combining releases. The repeated collection
+matched all 24 CSVs and controls.json. The clean replay uses the final
+code and figure.
+
+First clean export (interrupted)         seconds      KiB  exit
+526 targeted tests                       14.46   289600     0
+controls                                  2.17   166672     0
+nominal                                  43.34   120812     0
+gamma_low                                34.14   132604     0
+gamma_high                               33.99   132724     0
+core_low                                 33.62   132236     0
+core_high                                35.74   132496     0
+tilt_low                                 35.40   132404     0
+tilt_high and outer timing files were empty. The shell caller returned
+143 during tilt_high. The cause of the termination is unknown. No last
+release output, failure from a control, 420 s timeout or memory refusal
+was recorded. The cgroup OOM and OOM kill counts were zero. No worker
+remained. No managed reservation or one-use allocation applied. Kept the
+first logs and partial files on disk. The first six releases matched all
+138 intermediate files byte for byte. Rechecked the inputs and repeated
+the unchanged script from a second clean export with the same limits.
+
+Second clean export                      seconds      KiB  exit
+526 targeted tests                       14.67   290084     0
+controls                                  2.18   166812     0
+nominal                                  43.48   120608     0
+gamma_low                                33.91   132584     0
+gamma_high                               33.86   132648     0
+core_low                                 32.91   132236     0
+core_high                                35.88   132640     0
+tilt_low                                 34.41   132768     0
+tilt_high                                34.13   132444     0
+combined                                  2.27   170080     0
+figure                                    0.62    82492     0
+556 targeted tests                       15.03   289600     0
+Complete clean-copy replay              283.73   290084     0
+
+The replay used a Git archive of c76b29b plus the new R377 sources,
+tests, report and evidence. The 24 CSVs, controls.json and
+fixed_transfer.png matched byte for byte. All 556 targeted tests passed.
+The 41 hashes cover the report, plan, input list, method, replay script,
+code, plot style, tests and generated files. This timing record excludes
+itself from the list.
+
+SHA-256 checksums relative to the repository root
+5c54b194c2623d69cee011c4582094f1d863dfbf04fd39a3de9cb1e14f132627  docs/physics-first/RING_FIXED_TRANSFER.md
+c17b8cf095bad1530303968890531ee41ebf33f405ed13628c4a429384e7cafd  docs/physics-first/r377/PLAN.md
+5073c705cbd92224d62753931ea014aca282298e7f5c2f77a01c3c0bba1c00ab  docs/physics-first/r377/REPLAY.md
+a99fbea4fc28aa8eb8bf98fe1bb8c94e1d0dd6c6b647afca471e50e7640fc240  docs/physics-first/r377/charged.csv
+8de543bf3c02a9c4e292f228e4782ada9f046cc19f0201c34367edb94468b600  docs/physics-first/r377/checks.csv
+5a3b28d31bc37b4dfe234f27ba44f33e8f0969f675601ceb2c7507026a59b830  docs/physics-first/r377/comparison.csv
+42ccd9a1938445e39ff890f20ad3d3bddc81ee591b49d721b2c1c68094dd8a30  docs/physics-first/r377/conditions.csv
+dc71520726c3612d55253ab780c8c702d4b02d6a8134d9f3cc34885ea5e26b6a  docs/physics-first/r377/controls.csv
+3a050d377acd34773ec09ca6147b05107fea7c8f00314e92ae9afeb6042245dd  docs/physics-first/r377/controls.json
+c73b8d4bb8dcbea3ac4a9c79387642cd3213fe30aaadd21161208b34054c0817  docs/physics-first/r377/direct_budgets.csv
+8b5d8b005e1cc4e74d3ed79361f6481acf4205db793456e0f37ca8542e31fe62  docs/physics-first/r377/direct_rims.csv
+37346240ecae784e5c0a0396ed51fe835094dc2a238d6ac2d3beccefa151806d  docs/physics-first/r377/direct_uncertainty.csv
+04b4790f60e420ff4637291bd94c8841c930f8d08de71465f7ad9b45826097ea  docs/physics-first/r377/endpoint.csv
+84837d9681e9484fc0b547c06ebe1286d778d610e946f5ef1e9941bd4fc1953b  docs/physics-first/r377/endpoint_costs.csv
+6d92771674787ba26fea80a692f772924b0014bb5296fe1901bb8550ba4a6d25  docs/physics-first/r377/fixed_transfer.png
+3c31df811fa1aa4c66679057cf7ffac7287bf59626e17519468ef9278ec24d67  docs/physics-first/r377/inputs.sha256
+ccb7bc2e66707e6b8a5d6134f16ba60c51cabdf0c7a158e3d44c9cedc8a51352  docs/physics-first/r377/integrals.csv
+f082a0088c91c4adfc3dc395d9dbc14ab75a8e384c5ab2a0c5900011c6535197  docs/physics-first/r377/matched.csv
+a7f517fa602758afe6b37e11e69fa06706b21570e9304497714f2a093fc8564c  docs/physics-first/r377/nodes.csv
+7d6bfd0eb8249624b70a03a6ad2b149bb6c926777d0a9f51f150582f7ddfd1f3  docs/physics-first/r377/observations.csv
+ab6de0460c83b5ed37ffa4486e6b61fb0158b48a37c6de90cc2dc9faa1c06d45  docs/physics-first/r377/probes.csv
+a50fbf9ca10f7c0241ee7162db72a98385ebf06d5aa58a4f7e294fadfd0f521d  docs/physics-first/r377/refinements.csv
+09accd169392c78f9cf34eadb625805d65add7671089fd86f3c1ea156067da4a  docs/physics-first/r377/replay.sh
+649290aa67b3429c8a1e2ed4c02aa2d54dc24d123d02c6baab02583c917952bd  docs/physics-first/r377/scaling.csv
+104801af077bfd6f327a59f1275e664aaf0cfcbf07be4d690ca19c733131e8cc  docs/physics-first/r377/signed.csv
+56c26c792e1e342bc20e7c5ed381175cf9730214c74cf0a53cb29a77434c6580  docs/physics-first/r377/slopes.csv
+7ce7778a5e9fdb47819f4b988df57d2f418df326b1b723ab6ad5576e5dba4258  docs/physics-first/r377/summary.csv
+8985b8031deeff91ae176a374b2d1b44dba4682183f88d7a45e1169c76d7adf4  docs/physics-first/r377/transfer.csv
+ac58eb597610af78a7ac024802ce3822cecf58db0486e429d7c5b3d790194ff4  docs/physics-first/r377/uncertainty.csv
+948281bc58ad5c5cc2abee50bc459bd50c679bb706d86b9a0582741530620475  docs/physics-first/r377/validation.csv
+10a88a8de947b8fe354db16f58c67ee7fe1c017bf12102e09816607ecbc4630c  docs/physics-first/r377/values.csv
+45e559a60a7b3287cbc645d91c88e884afc1a65880ed608306738a9f3e289ec0  physics_first/plot_ring_fixed_transfer.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+328ec762fb1c994700eaff6e1f2457df0441c23c2132efb1d884cefffec56124  physics_first/ring_fixed_check.py
+7ed8e5c0c9d9e11d2795790e2829b6b13761b81e5957c230b1998ff618c514ea  physics_first/ring_fixed_controls.py
+13d29b20bdb8432f8edd71eb9f4a6664199aaac14a629c57824d347c8b94a704  physics_first/ring_fixed_endpoint.py
+8211a5c39a9f5b5c7c8d5e05d230cd02994ae29a9dd88e7b400db4b0b75dac6c  physics_first/ring_fixed_rate.py
+2d55b61083423ba9a7a960094dc6262e4c36561629193dcfe0be227f9b18d618  physics_first/ring_fixed_readings.py
+f17a9f6103818a5d0aa4693ac5b153bc8362fdfffd8629ef23d40a6b2f0e2f13  physics_first/ring_fixed_transfer.py
+a73f560cbfb2798074bd9a00e324de36ffa742e35e2b108e10d89c85b9bbd20f  tests/test_ring_fixed_transfer.py
+fa292084cfd4e4459637878943d3019efd315de9fbef01d2dfbcd5774ff4fbbc  tests/test_ring_fixed_transfer_archive.py
