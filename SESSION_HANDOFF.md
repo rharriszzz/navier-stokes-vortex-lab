@@ -1,5 +1,15 @@
 # Current session handoff
 
+**R400 · 24 December 2026 · [Project retrospective](PROJECT_ASSESSMENT.md)** · [Latest calculation and figure](docs/physics-first/RING_GAP_POINT.md) · [Next task](#next-task)
+
+The best experimental prospect is measuring how much a partner slows spreading. In [nine modeled releases](docs/physics-first/RING_SENSITIVITY.md) the initial area rate fell in all nine and became negative in six. At the 8 mm gap a constant-rate illustration over 20 ms gives a 2.3% difference from isolation and 0.32% shrinkage relative to release. These are measurement scales. The pair has no time history here. Keep the [requirements for sustained contraction](docs/physics-first/r291/PROTOCOL.md), the rotating-water stops and the distinction between a prepared pair and a driven column.
+
+Updated the existing local assessment through scientific R376, replaced its outdated links in both READMEs, direction, status and overview, and updated this handoff and [request record](REQUEST_LOG.md#r400--2026-12-24--project-retrospective-and-physical-prospects). Checked the saved measurements, numerical limits, arithmetic, primary experimental sources and links. No new simulation, hardware, solver work, numerical replay or historical suite. PC/WSL2 daisy retains ownership. R399 delivery was verified at 68d584c. R400 publication covers only the assessment, navigation and review records. Keep the five unrelated local changes separate.
+
+Use `/new` on daisy after verified publication, then send **Continue**. The retrospective closes the review. The [same seven-release comparison](#next-task) remains the next scientific step. Recommend GPT-6.3 Astra high.
+
+### Latest scientific result completed by R399
+
 **R399 · Scientific R376 · 24 December 2026 · Point readings settle the 9 mm case.** [Next task](#next-task) · [Report and figure](docs/physics-first/RING_GAP_POINT.md) · [Method and replay](docs/physics-first/r376/REPLAY.md)
 
 The fixed 0.500 mm square correction **passes both strict 1% tests** at the 9 mm gap. The [signed error](docs/physics-first/r376/summary.csv) is between **−0.98574% and −0.81404%** for every common translation of the aligned 0.500 mm grid and every actual square width from a point through 0.500 mm. The partner slows initial spreading by 8.28126 mm²/s. The estimate understates this effect. The area still grows. Assume exact readings and known signed half-circulation outlines at release.
@@ -2366,6 +2376,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R400 · Retrospective through scientific R376 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64, one registered worktree, empty stashes. Preserve local changes in AGENTS.md, the session protocol, both logs and this handoff. The assessment and its navigation are now in scope. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R399 delivery at 68d584c. Verify the scoped R400 documentation commit against the live upstream. No merge or transfer. |
+| Runtime | Documentation only. No outstanding scientific worker, reservation or new one-use attempt. All historical stops and spent allocations stand. |
+| Next task | [Test the fixed full-square correction on the seven existing 8 mm releases](#next-task). |
+
+### Historical R399 checkout
+
 | Field | R399 · Scientific R376 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. |
@@ -2608,7 +2628,7 @@ agent-side POV-Ray backtraces are unavailable.
 
 Keep disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Separate release commands as needed. Stop on a failed prerequisite or independent control, lost identity or resolution, unresolved contradiction, resource limit or necessary owner decision. No new design, search, noise, outline fitting, time evolution, 3D run, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
 
-Use `/new` on daisy after verified R399 delivery, then send **Continue**. The 9 mm bound and checks are saved. Recommend GPT-6.3 Astra high for this transfer, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and recommend the next effort according to the remaining work at the next boundary.
+Use `/new` on daisy after verified R400 delivery, then send **Continue**. The 9 mm bound, checks and [project retrospective](PROJECT_ASSESSMENT.md) are saved. Recommend GPT-6.3 Astra high for this transfer, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and recommend the next effort according to the remaining work at the next boundary.
 
 ### Historical direct point bound completed by R399
 

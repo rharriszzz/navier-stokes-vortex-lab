@@ -10,6 +10,8 @@ A short pulse of water from a submerged nozzle can form a loop of spinning water
 
 *We cut away a quarter of the simulated ring to show its core. Orange marks the strongest local rotation. The ring itself remained intact. The percentages compare the full cross section with its shape at release.* [How the figure was made](#about-the-figure)
 
+[Project retrospective · What would convince me that a water vortex tightened?](../../PROJECT_ASSESSMENT.md)
+
 ## The same ring gave us two answers
 
 We followed one ring for 20 milliseconds in a viscous, constant-density simulation using water properties at 20 °C. The ring started with a radius of 15 mm and a characteristic core radius of 2 mm. Its strongest rotation traveled **1.63 mm**. [Single-ring calculation](RING_EVOLUTION.md)
