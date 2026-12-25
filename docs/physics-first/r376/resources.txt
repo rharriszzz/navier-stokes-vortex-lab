@@ -1,0 +1,95 @@
+Scientific R376 · Request R399 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, research/water-vortex-limits. Fast-forward synchronization
+at d54d6b1, published start fd2a3d9. Disk scratch, one numerical thread,
+1,536 MiB address space, timeout 420 s per command. Python 3.12.16,
+NumPy 2.5.5 and SciPy 1.17.1. Figure via Python 3.14.4, NumPy 2.3.5
+and Matplotlib 3.10.7+dfsg1.
+
+Verified 2,309 entries through R375, 29 R374 interruption hashes and 115
+immediate inputs. Reconstructed the full-square endpoint, the derivative,
+the validation and prior decisions. Repeated only the four direct point
+readings at 9 mm. All six direct tables match the earlier point rows.
+Both strict margins pass for the direct point bound and every width.
+
+Two development checks are documented in REPLAY.md. The direct comparison
+now handles empty CSV fields. An additional quadratic-mode test exposed
+roundoff in the sum of the basis weights. Kept the 43 inputs, checked
+the rational identity and the error contribution separately, and checked
+all 57,344 phase knots against the constant. The 31 CSVs were unchanged
+by adding that diagnostic. All original gates and floors remain in force.
+
+No full historical suite, saved-history replay, search, new release, time
+advance, pressure or 3D study, solver change, one-use attempt or allocation.
+
+Wall seconds, peak resident KiB and exit status
+499 prerequisites                     14.24  249952  0
+Manufactured controls                   1.31  165132  0
+Prior reference checks                  1.21   92964  0
+First direct CSV comparison             4.04  105240  1
+Direct check with blank fields          4.18  105456  0
+Moment and axis checks                 45.66  233000  0
+Initial point calculation              48.29  227216  0
+10 initial method tests                 0.41   84484  1
+11 method tests with diagnostic         0.50  125852  0
+Point calculation with diagnostic      48.94  234300  0
+27 new method and archive tests         1.15  127092  0
+526 targeted tests                     14.65  289272  0
+Final figure                            0.37   83600  0
+Clean-copy 499 prerequisites           14.91  249864  0
+Clean-copy point calculation           47.85  234124  0
+Clean-copy 526 targeted tests          14.62  274580  0
+Complete clean-copy replay             78.36  274580  0
+
+The replay used an export of fd2a3d9 with the new R376 files. Regenerated
+all 31 CSVs, controls.json and gap_point.png byte for byte. Rechecked the
+47 hashes after the final method note in both copies. The manifest includes
+the report, replay, plot style, code, tests, input list and generated files.
+
+SHA-256 checksums relative to the repository root
+ad38811264c5c0da80b6fad0812ebc08d5e249169524d53ff7ca30d58f42c539  docs/physics-first/RING_GAP_POINT.md
+05f9614fe87c2ab696ffd05a264021c5579182dd09810f899dbe977532553055  docs/physics-first/r376/PLAN.md
+87969e156d72abd3c1ab9d0c83f12e69c48cbe946ba9c26b2f0a2345ac0e7ee0  docs/physics-first/r376/REPLAY.md
+920e7dd7bc3fe228aa5d29b66f451f725ae8b15ce0b1ce4ad2b1a65f68841498  docs/physics-first/r376/bounds.csv
+cf06d4fa215064ee2e54dcc2df15e5c07f26cf755e3f1e5779134e5dcedd276c  docs/physics-first/r376/budgets.csv
+0b104f2533ae225bcdc780fa959bd31b236e5e062b52fbc17a60f3ab6cde82df  docs/physics-first/r376/charges.csv
+2c5f4d3d507b38e83cb636b0e596cfa79d0e425536faf91f1b1559f50a668614  docs/physics-first/r376/coefficients.csv
+33d317b8d79c5d178aa4bdfbf8588b283af50b74e39b0e8323cadc4d7a96804e  docs/physics-first/r376/comparison.csv
+e9a243fc194707eba10a68c522e84c3a869928ec8d76e823d14d10555f90e50a  docs/physics-first/r376/components.csv
+e4915fb076767572bc48b05e554a7cfc0b958cfdcc6e7dce5cd0ee0dffc3a506  docs/physics-first/r376/conditions.csv
+22c6ec56ba2fed21e481565395de0d761635bdb43213a56720a429c4bf60df9f  docs/physics-first/r376/controls.json
+d9b7a667bdde2b1ca548d93f95a53e8b30bac4aaa7831822fd322483dbb35444  docs/physics-first/r376/direct_budgets.csv
+e3f8ff0622ebd949d4e732ea7c5c313948006f848cf28e26960bac936dd3640a  docs/physics-first/r376/direct_charged.csv
+408d75f443dbdf0a9e1481e31e21e218f658a6416f8a2880227aa1a0ad1e8785  docs/physics-first/r376/direct_nodes.csv
+c7aba882de65f6e3c5df3c86a51db6c9af30b753dc4c0cff60e29e37cb19bca7  docs/physics-first/r376/direct_observations.csv
+6177aaaf5f03f540074ac4c3fb39de5c6bbe97c415fc5aa0ac8f4668016fd8f6  docs/physics-first/r376/direct_rims.csv
+438ab3f44ee19bc78de5d83c3ad43e5920906c6a8538df8a9fdce9230a247661  docs/physics-first/r376/direct_uncertainty.csv
+64b0214e45449d78bf05f4aec1e1ef85ef66f2cb2c0ba56e8c947945d48a0a96  docs/physics-first/r376/gap_point.png
+112f2f5ca69a233c9a44575da7a6dfc12f7942219b6a7bb675672007e8e70d6d  docs/physics-first/r376/geometry.csv
+9e11f736b7226530ef9aaebb71ba4470d0a9ffc7cefe7d37442f28aca8ca2e73  docs/physics-first/r376/harmonics.csv
+f9ba36961126154001686e7865626c5962f72523deb2e170917e8a68f951ab1d  docs/physics-first/r376/inputs.sha256
+66f49022f0d8adcfcbcec18e43a7c207d8cfe0737e6fccefac6251a17b2b38df  docs/physics-first/r376/lengths.csv
+d9ceaefcd1e7ba2340f711430f29d7cfd5524bc78fe5a52a50b3fd20997d5cbd  docs/physics-first/r376/mode_charges.csv
+8ffd900e8da2f33beb57f4de0a0c6758b3eed553b1a731c7d0c76f185ed21ed0  docs/physics-first/r376/modes.csv
+aa02bc6edde275476a38a04c03881a35d2206c486fd3cf99b5fc97a790ed2f17  docs/physics-first/r376/moment_budgets.csv
+c81044689398a7ed98e7195baa58c839705472c298e539b640e2760654cefd3f  docs/physics-first/r376/moment_uncertainty.csv
+616c5c80f46298c0c3ebbc15f2309bdf9de23be655e261683e1e0f72a4641164  docs/physics-first/r376/moments.csv
+b6fb62b914c20563a6a6098eedb3ca8890cc64da88f30dbee104b02e66dc44e5  docs/physics-first/r376/parts.csv
+d2435641536edff22d11850f372a33a5229559862ba1aa58dc7864d69560daed  docs/physics-first/r376/probes.csv
+4b415537c597c3377b86271c6a8876fa89a1f1e62457eb15c371dd36caa66a3d  docs/physics-first/r376/projection.csv
+ac44b117ca4cad76e848c99b14b35569b40de63cf0a01b4ac5feae7b81b7d1f0  docs/physics-first/r376/ranges.csv
+c7de2b8875cc2c410a4f6d6f893785c54e29c8e23dae305b3374937fc0a0988d  docs/physics-first/r376/replay.sh
+be196dcb6457b3186d7d6a631988b0277ea6874fbe63826095265b1ec253b615  docs/physics-first/r376/rims.csv
+c9d9f050de3bc4698a0a7753d59d750761a0f1c0d38b46230247544915fbd265  docs/physics-first/r376/sectors.csv
+c8221743f33af13f82fb08391f4065e5768ff894785a50435070c77b1392815e  docs/physics-first/r376/summary.csv
+6e21fa0aa594917fb21471c44f8f74b118e48b480d73d070bd4e30c68a607e04  docs/physics-first/r376/uncertainty.csv
+7b61563d2ea80643b54f7898e9bd3c8abdbcc6d5b8a81ec2d1d9106d664de608  docs/physics-first/r376/validation.csv
+f4db5eb1a65f2f69df8690798a68296f382467505151bf338853553498a55c5c  docs/physics-first/r376/values.csv
+ca664d682c06e934325721f4dc4c72dbe2b136b322cc19b5b2ebc723cac29dc4  physics_first/plot_ring_gap_point.py
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+2ea6389b3732e46a3aeacc01b9079b15bf46fa644f52e9a99e67e74a1d6480b8  physics_first/ring_gap_point.py
+612d26aacbd708c343aba47c496762bc8d35452738bd35b5e67ca6b68f547c42  physics_first/ring_gap_point_axes.py
+6a562dae44ebb32961d989476b7faa3974257a206fbd476751e7750ed1a84c18  physics_first/ring_gap_point_check.py
+42469b0ba97a4b6e902acae7f8aa6f1b5d14fcd93167d45dab2de9aa114b2e7b  physics_first/ring_gap_point_control.py
+26a0a58639cb8b97d61cd25aa8d405d1734b9f96c82810d098fb0bce35f6e57d  physics_first/ring_gap_point_readings.py
+1e0c221402b03df18e52b1375de8c15afdef558f4ed8952271050fca1d3c9e84  tests/test_ring_gap_point.py
+f018ee7af10976cdca9365d2445aa185ecd883b6517c9480f5f3c8c6d7cc75b2  tests/test_ring_gap_point_archive.py

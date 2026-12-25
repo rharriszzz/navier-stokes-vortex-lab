@@ -112,7 +112,9 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **Can we use one correction even if we don’t know that width?** Yes, at the 7 mm gap. [Accounting for cancellation around the outline](RING_SLOPE_AXES.md) shows that a 0.500 mm correction covers everything from point readings to 0.500 mm squares at every grid position. The upper error bound is 0.97674%. We still assume exact square averages and known outlines.
 
-**At 9 mm, point readings leave the least room.** The same 0.500 mm correction now underestimates the slowing. [Ten direct checks](RING_GAP_WIDTH.md) passed, with the largest underestimate reaching 0.97903% including numerical sensitivity. The bound for every grid position and width reaches 1.00533%. We have yet to establish whether any placement misses. [Next task](../../SESSION_HANDOFF.md#next-task)
+**At 9 mm, point readings leave the least room.** The same 0.500 mm correction now underestimates the slowing. [Ten direct checks](RING_GAP_WIDTH.md) passed, with the largest underestimate reaching 0.97903% including numerical sensitivity. Our first bound reached 1.00533% because it allowed the worst full-square error and the biggest change with reading width to occur together.
+
+**Bounding point readings directly settles the 9 mm case.** In the polynomial model, increasing the reading width makes the underestimate smaller at each fixed grid position. Using point readings for the lower signed limit and full squares for the upper one gives [at most 0.98574% too little slowing](RING_GAP_POINT.md). This covers every translation of the shared 0.500 mm grid and every common width from zero through 0.500 mm, with known signed outlines and exact readings at release. [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
@@ -203,7 +205,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can we settle the 9 mm case with point readings?** The current bound combines two extremes that may occur at different grid positions. Calculate the error for point readings directly across all positions, keeping the full 0.500 mm correction. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can we keep the same correction for all nine releases?** The 7 and 9 mm gaps each pass with the correction for full squares. At the 8 mm gap, test that correction on the nominal pair and the six existing changes to circulation, core size or tilt, allowing any common reading width up to 0.500 mm. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

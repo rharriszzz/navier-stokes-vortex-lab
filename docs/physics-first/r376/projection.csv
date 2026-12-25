@@ -1,0 +1,5 @@
+release,side,origin,displacement,samples,maximum,degree
+gap_high,facing,peak,0.5,8192,5.684341886080802e-14,4095
+gap_high,facing,line,0.5,8192,4.263256414560601e-14,4095
+gap_high,far,peak,0.5,8192,4.263256414560601e-14,4095
+gap_high,far,line,0.5,8192,1.5987211554602254e-14,4095

@@ -4,7 +4,9 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
-**Scientific R375 · 24 December 2026.** At a 9 mm gap, all ten direct checks with a 0.500 mm correction passed. The largest underestimate of the slowing reached 0.97903% including sensitivity. The bound for every position and width reaches 1.00533%, leaving the 1% guarantee open. [Report and figure](RING_GAP_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+**Scientific R376 · 24 December 2026.** At a 9 mm gap, the fixed correction for 0.500 mm squares underestimates the partner ring’s initial slowing by **at most 0.98574%**. Bounding point readings directly settles the earlier 1% question for every position of the aligned 0.500 mm grid and every common reading width from zero to 0.500 mm. This assumes exact readings and known outlines at release. [Report and figure](RING_GAP_POINT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
+**Scientific R375 · 24 December 2026.** At a 9 mm gap, all ten direct checks with a 0.500 mm correction passed. The largest underestimate of the slowing reached 0.97903% including sensitivity. The initial bound for every position and width reached 1.00533%, leaving the 1% question open until R376. [Report and figure](RING_GAP_WIDTH.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R374 · 24 December 2026.** At the 7 mm gap, a 0.500 mm correction keeps the error in estimated slowing below 0.97674% for every actual square width from zero to 0.500 mm and every grid placement. The earlier synthetic test is resolved. [Report and figure](RING_SLOPE_AXES.md) · [Verification](r374/REPLAY.md#resolving-the-zero-width-test) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
