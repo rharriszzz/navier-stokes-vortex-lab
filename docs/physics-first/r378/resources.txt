@@ -1,0 +1,124 @@
+Scientific R378 · Request R403 · 24 December 2026 · PC/WSL2 daisy
+Linux x86_64, rharris, research/water-vortex-limits. Synchronized at
+142575f, published start 44077a5. Disk scratch, one numerical thread,
+1,536 MiB address space, 420 s per command. Python 3.12.16, NumPy 2.5.5
+and SciPy 1.17.1. Plot with Python 3.14.4, NumPy 2.3.5 and Matplotlib
+3.10.7+dfsg1. Each release ran separately at both stages.
+
+Verified the 2,669 R339–R377 entries, 29 R374 interruption hashes,
+214 frozen inputs and the 43 hashes below. Each of three releases
+reproduced 22 R377 tables and its controls before the new calculation.
+All four open limits now pass at release.
+The other six decisions stand. All 15 repeated intervals and all
+47 direct intervals in total pass. No changes to prior studies.
+
+GNU time reports elapsed seconds and peak resident memory in KiB.
+The whole replay includes the individual rows. Development checks
+overlap the final calculation. Do not add their times to the replay.
+
+Working copy                                seconds      KiB exit
+Numerical environment                          0.07    28800    0
+Plotting environment                           0.17    51032    0
+556 prerequisite tests                        14.96   288188    0
+Repeat R377 core_low                          33.75   132328    0
+Check repeated rows core_low                   0.29    91028    0
+Repeat R377 tilt_low                          35.27   132112    0
+Check repeated rows tilt_low                   0.29    91364    0
+Repeat R377 tilt_high                         34.25   132188    0
+Check repeated rows tilt_high                  0.31    91044    0
+Synthetic controls and earlier rows            6.47   160332    0
+Residuals and protected endpoints             56.11   120520    0
+Axis charges and probes                       29.01   438428    0
+Signed calculation core_low                   47.31   439688    0
+Signed calculation tilt_low                   47.90   439560    0
+Signed calculation tilt_high                  48.51   439448    0
+Combine and check                              0.61   101960    0
+First method run, two fixture mistakes         1.08   105052    1
+Check rounding with exact fractions            0.01    11588    0
+11 corrected method tests                      1.12   105616    0
+Inspect archived limits and rates              0.08    17644    0
+First 8 archive tests                          0.26    33924    0
+13 archive tests                               0.57    39332    0
+All 20 archive tests                           0.46    40156    0
+First plot                                     0.89    82700    0
+Final plot                                     0.33    82108    0
+All 587 targeted tests                        16.33   289076    0
+
+Two fixtures in the initial 11 method tests needed correction. One
+omitted the earlier radius. The other expected 0.75 after multiplying
+two summed eighths by three. With the required outward sum the exact
+scaled value is 13510798882111491/18014398509481984 and its binary64
+rounding is 0.7500000000000002. Corrected only the tests. Preserved
+the original fixture and output in local scratch. Their SHA-256 values
+are listed separately from the result manifest.
+
+First fixture file
+ce9ddda4a5aed40612d12ecb12dc5fdd6ab830fdfdaa66a4ba952a503e1c7670
+First method log
+30e06ac5a5f298dcddc69174d605ecb8c034f43edebf031d9b07520e2b420c24
+
+Fresh export of 44077a5 plus the study      seconds      KiB exit
+556 tests                                     14.79   288056    0
+controls                                       6.44   160512    0
+original-core_low                             35.18   133044    0
+original-tilt_low                             34.39   132556    0
+original-tilt_high                            34.45   132164    0
+signed-core_low                               47.13   439828    0
+signed-tilt_low                               47.18   439404    0
+signed-tilt_high                              47.21   439728    0
+combined                                       0.67   101408    0
+figure                                         0.74    82640    0
+587 tests                                     15.37   289248    0
+Entire clean replay                          283.93   439828    0
+
+All 27 generated files matched byte for byte in the clean export
+and against the working copy. The script runs all 556 prerequisites,
+then all 587 targeted tests. Both sets passed. No full historical
+suite, time evolution, pressure replay, solver, 3D run, physical
+measurement, hardware, FEM or one-use allocation.
+
+SHA-256 from the repository root, excluding this timing record
+
+355ded0d89234e68a2f199cb1d2d0fb295c7a55880eb1267ef6cb61494b08401  docs/physics-first/RING_SIGNED_TRANSFER.md
+7fafa8c60cea63a978ba6db9082faa6a73faf69f7e4c14ed9ad65ffb63cd01e0  docs/physics-first/r378/PLAN.md
+b9af849f7c9a1950270a8c6fa1136a6822312acb9ad729d5508017332befe5dc  docs/physics-first/r378/REPLAY.md
+2dbb528c7bf02e5427ce7fd0583a104ee5c4945da1f062990bd5e051e84faea2  docs/physics-first/r378/budgets.csv
+696eb66304b9b9cfed7e8934462dbffd9106426dc7428d1e6e925908a84c6ecb  docs/physics-first/r378/centered.csv
+dbeec646d541484b8633f442e2aaf8e6af9ee8752fba594760466b4fbb25f132  docs/physics-first/r378/changes.csv
+e62dfad7624fe0bd43a4aa0fdfbba2d30b95efd29820d291f8d75ffac24a345b  docs/physics-first/r378/charges.csv
+24aa750ec522bb8e812ae6e65226586812a5a92a4c50f598571d19ea5fd2c115  docs/physics-first/r378/checks.csv
+ffca30cf7494de2e11058b41588d6f9af668d515f4991f01fc31dd17ccf86fad  docs/physics-first/r378/comparison.csv
+cfcd92307802781a80136e67c6502ae5108f15273c3f634a4c31e507038a4ae5  docs/physics-first/r378/conditions.csv
+f1eede3e4603b57ef0698fd3ed3d80d6a48edf6c0276c78bf0a83ee71ebe92b9  docs/physics-first/r378/controls.json
+70e810e47a6f06729291894481e7a8d3e1b02dcbce01566d13547b69a48ca82d  docs/physics-first/r378/geometry.csv
+d8089551039ad6a9144885ca2d29af6929c1dcce6002014e0ab0742be4f58e35  docs/physics-first/r378/inputs.sha256
+50022b782555b84495465556830d93f0e9f1d7411e59f3b36d83cea1b341c530  docs/physics-first/r378/integrals.csv
+e2de922f1c97087b1b89cd11d695582c5e0f8668a8adc25d7f887cce4691c99d  docs/physics-first/r378/lengths.csv
+c8483bea0fc9a441f8437ba1bf783c70eb71396d1ad430530d535a694c915f95  docs/physics-first/r378/mode_charges.csv
+65e7d9e488af8bd19c4879d3208093e4dd95f203b92081c30417a2788cea9a94  docs/physics-first/r378/probes.csv
+49c277d89dd5a392029163fe2c710acc3944bfb0fa564f0ee9a70c2dbddd27d7  docs/physics-first/r378/ranges.csv
+0dd7d8391e7051c9c9d47ccb4375be76b283fce3271e7b93f00ab46a4054953f  docs/physics-first/r378/reconstruction.csv
+459c5634c687a0a390e557cbf6061daf34243876084bc1f0707098c9ba9f01ba  docs/physics-first/r378/recovery.csv
+5fbd2ec9d5842ea63106d1778d991bafe7247323d0bc27e699ddc867f80c81e8  docs/physics-first/r378/refinements.csv
+c3f628c3a40d238f7e435dc86ae289e993f97d8ae9880ceab4326557f9bbafcb  docs/physics-first/r378/remainder.csv
+97249c0e1c341a9d4531b9dec85736f8c4018f57db3a45c78c7221188e99ddfd  docs/physics-first/r378/replay.sh
+aaf9aedaee1fd9e6953aeabf06f0f2056259e21621111ff23bdd4ca402ea602e  docs/physics-first/r378/residual_limits.csv
+d16f2eac47618ef89f9f3b18afbf24fd28049f9818fbfd402d94662f9ea1d390  docs/physics-first/r378/sectors.csv
+8df892dc2c6418fe1dabd29d18b6b0b9f35e5175b946a4a0f6645803b203d1af  docs/physics-first/r378/sensitivity.csv
+8926ba5d314e47c51947e556e48551cb82033387d03108af1cc8a153bd0bcdc7  docs/physics-first/r378/signed.csv
+f56fcaa97254e357c9524dbf8712504b15f160a39a46346a9663f00f66b94c22  docs/physics-first/r378/signed_transfer.png
+6777451d29f429f21593514e918b3577a0b1a8e99c564bd74ff44c2f3c14c60e  docs/physics-first/r378/slopes.csv
+ebe9355dae3f5bd457f8f3b32ad9f635e5d34b7cbeae4829ca51262a35fc031d  docs/physics-first/r378/summary.csv
+8a1ae5d02c1c687c9795e1a3b9b324d03e4df9fce7bf6b1a444fd6675861ca15  docs/physics-first/r378/transfer.csv
+f012e563b6e09b41ad4eb98b1fa646651113ca6e99926efcee324e7269beb0ea  docs/physics-first/r378/uncertainty.csv
+889fa6109c241fed12a1940d8273316417c55592af3e5b55f1f3abccefcb7c88  physics_first/plot_ring_map.py
+31e7ff91ad9642fa65cb4685b06288016b18ae1fb1b8d7c1cf2fe957516e6140  physics_first/plot_ring_signed_transfer.py
+f1873bd39fc46aaa867023f746e8308b5c8c506974567d9c7c577543d056cb81  physics_first/ring_signed_axes.py
+1f1fe24457c86f32445842efd35c9c46e5ff5daf8427565f6fbdc495ca48f5d0  physics_first/ring_signed_charges.py
+87cc16bc2778425f9d8122fc896571681dce88cc8f78bf4106336d6fc7035f0e  physics_first/ring_signed_check.py
+b331102867d23906cbc55a702c0e41bc2dfebcf248f1be10f073e10dfcc2a4aa  physics_first/ring_signed_controls.py
+3266009364c6569fa439baedb6f290bcb092d58c39c36b28e8b269afc3b543a5  physics_first/ring_signed_remainder.py
+082d7ef8592887ec05c3e21bad7fc0882a1a35270b9a3a36146cbb930c2122f4  physics_first/ring_signed_transfer.py
+ae9805b4c5cbefe3c0edc782671183a435aa6aaf54e82a4a260f3dea26952f6f  physics_first/ring_signed_verify.py
+b9f331b05faa0f187dc7def34c7299ae9a8da083fb633475e72cf515529ddd0b  tests/test_ring_signed_transfer.py
+b2c2c2edd54ec62cb100d486e01439e039de9a48f41a3b73da3cb70a6841e1d3  tests/test_ring_signed_transfer_archive.py

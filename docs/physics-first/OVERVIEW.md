@@ -118,7 +118,9 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 **Bounding point readings directly settles the 9 mm case.** In the polynomial model, increasing the reading width makes the underestimate smaller at each fixed grid position. Using point readings for the lower signed limit and full squares for the upper one gives [at most 0.98574% too little slowing](RING_GAP_POINT.md). This covers every translation of the shared 0.500 mm grid and every common width from zero through 0.500 mm, with known signed outlines and exact readings at release.
 
-**Does the fixed correction cover all nine releases?** It [keeps the error below 1% for six](RING_FIXED_TRANSFER.md) across all common reading widths and grid shifts. All 47 direct checks passed. The bounds remain open with a 1.8 mm core or a tilt of 25° or 35°. For example, with the smaller core the direct errors stay within 0.06104%, while the bound allows 1.25098%. If the actual averaging width is known, [using that width covers all nine](RING_MEAN_TRANSFER.md). [Next task](../../SESSION_HANDOFF.md#next-task)
+**Does the fixed correction cover all nine releases?** Yes. The [first calculation](RING_FIXED_TRANSFER.md) covered six and left three open, even though all 47 direct checks passed. A grid shift can increase the apparent outflow on one part of an outline and decrease it on another. Adding those changes with their signs intact tightened the bound for the 1.8 mm core from 1.25098% to 0.12027%. The 25° and 35° tilts also pass.
+
+[One correction now covers all nine](RING_SIGNED_TRANSFER.md) with exact readings and known outlines, even if the common width is unknown. [Using the actual width](RING_MEAN_TRANSFER.md) also works when it is available. Both results concern the estimate of slowing at release. The paired core can still be spreading.
 
 ## How much does the release matter?
 
@@ -209,7 +211,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Can we keep the same correction for all nine releases?** The 7 and 9 mm gaps each pass with the correction for full squares. At the 8 mm gap, test that correction on the nominal pair and the six existing changes to circulation, core size or tilt, allowing any common reading width up to 0.500 mm. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**How accurate do the velocity readings need to be?** At the 9 mm gap the current bound leaves only about 0.01426 percentage points before the 1% limit. A uniform offset in velocity cancels around a closed outline. Errors that differ from point to point can add up. Use the [ten existing measurements](r375/direct_observations.csv) to bound how much these errors could change the estimated slowing. [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
