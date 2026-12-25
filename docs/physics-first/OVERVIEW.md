@@ -122,6 +122,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 [One correction now covers all nine](RING_SIGNED_TRANSFER.md) with exact readings and known outlines, even if the common width is unknown. [Using the actual width](RING_MEAN_TRANSFER.md) also works when it is available. Both results concern the estimate of slowing at release. The paired core can still be spreading.
 
+**What if the velocities are slightly wrong?** A uniform offset adds as much flow into each closed outline as it adds out. Errors that vary around the core can reinforce each other. At the [9 mm gap](RING_VELOCITY.md), keeping each component within **35.60 nm/s** of its true reading suffices for all ten estimates to stay within 1% of the initial slowing. The tightest reading already underestimates slowing by 0.9772% with exact velocities. The allowance depends on the pattern of errors and the measurement we start from.
+
+![Opposing weights on the facing and far sides. Across ten readings at four grid placements, sufficient velocity allowances range from 35.60 to 380.24 nm/s.](r379/velocity.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -211,7 +215,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How accurate do the velocity readings need to be?** At the 9 mm gap the current bound leaves only about 0.01426 percentage points before the 1% limit. A uniform offset in velocity cancels around a closed outline. Errors that differ from point to point can add up. Use the [ten existing measurements](r375/direct_observations.csv) to bound how much these errors could change the estimated slowing. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**How much would a velocity scale error matter?** A constant offset cancels, but a calibration error that multiplies the velocities can change the estimated slowing. The [next calculation](../../SESSION_HANDOFF.md#next-task) compares a single scale error across the map with different errors along the two axes, using the same ten readings at the 9 mm gap.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

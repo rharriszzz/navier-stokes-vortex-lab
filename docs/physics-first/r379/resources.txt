@@ -1,0 +1,103 @@
+Scientific R379 · Request R404 · 24 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+7a3d207. Published start ce7252d. One numerical thread, disk scratch,
+1,536 MiB address space, 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. Use the paths or overrides in replay.sh.
+
+The 2,926 R339–R378 entries, 29 R374 interruption hashes and 587 tests
+passed before freezing the plan and 108 inputs. The fresh export checked
+these and all 30 result hashes before and after the calculation. All
+seven R375 and six R376 direct tables matched. The 20 fine grids have
+the original digests. The smallest sufficient component allowance for
+the ten readings is 0.00003560 mm/s. All 40 strict inequalities pass.
+
+GNU time reports elapsed seconds, peak resident memory in KiB and exit
+status. Development runs overlap the replay. The whole replay includes
+the individual rows below it. Do not add these times together.
+
+Working copy                               seconds      KiB exit
+Numerical environment                         0.12    28632    0
+Plotting environment                          0.31    51064    0
+587 prerequisite tests                       15.44   287480    0
+Recover original tables and arrays           31.21   105872    0
+Import weight module                          0.24    79744    0
+Synthetic margin check                        0.25    80984    0
+Disk controls                                 1.87    97156    0
+Weight refinements                            4.38   104000    0
+Full comparison                              34.66   105708    0
+First 10 method tests                         0.41    87652    0
+All 17 method tests                           0.41    87868    0
+Inspect contrasts and thresholds              0.02    14320    0
+First 7 archive tests                         0.24    26420    0
+13 archive tests                              0.56    27144    0
+All 18 archive tests                          0.41    27140    0
+First figure                                  0.89    87452    0
+Final figure with exact widths                0.41    87324    0
+622 targeted tests                           16.11   288764    0
+Check table values for the report             0.02    12888    0
+
+Fresh export of ce7252d plus this study    seconds      KiB exit
+Whole clean replay                           69.00   290548    0
+587 prerequisite tests                       15.45   289856    0
+Readings, weights, checks and margins        36.87   105476    0
+Figure                                        0.78    87236    0
+622 targeted tests                           15.60   290548    0
+
+All 16 generated files matched byte for byte in the clean export and
+against the working copy. No full historical suite, new release, search,
+retuning, noise simulation, outline fitting, time evolution, 3D run,
+pressure replay, solver work, hardware, FEM or one-use allocation.
+
+Final checks after the numerical replay         seconds      KiB exit
+622 tests in the staged export                   15.89   290668    0
+First independent report check                    0.11    31116    1
+Check all eight grid coordinates                  0.01    12104    0
+Report check with the original parser             0.11    31056    0
+
+The extra report checker initially treated round-trip CSV decimals
+as exact rational numbers. The narrow z phase and wide x phase then
+differed by −5e−17 and +5e−17 from the grid fractions. Reading each
+decimal as binary64 first, exactly as in the original calculation,
+recovers 105725/131072 and 127751/131072. All eight phase coordinates,
+ten report rows, widths and new links checked. No change to any
+measurement, interval, numerical check or gate. The archive tests
+already use binary64 for the stored data and exact decimal fractions
+for the reported allowances. The original and corrected report check
+logs are retained in local scratch. Their respective SHA-256 values are
+
+65cef05b31f259565cfb759151dd323f9ae56754c58234e91fe0624aa72c56ee
+cd4935d5629e54c42abe9bb31997343ad7355c682479da76a06fb377023cfe47
+
+SHA-256 from the repository root, excluding this timing record
+
+e2ace054c840ac9417947421282fe7094b8c18b7e1f2120a1fc635113d8ec5a1  docs/physics-first/RING_VELOCITY.md
+07b047c054ca71977e98cc451db976155f735a1213a3796fd85e241d96b22d05  docs/physics-first/r379/PLAN.md
+ba085579de0fc6dd1d21c25b3b0c8cc212e8972e143b29ba84a30ec4ac665089  docs/physics-first/r379/REPLAY.md
+da0c9f79577d2693af2c24383519a6005b501b06b51af33575b3b605dc7ce640  docs/physics-first/r379/conditions.csv
+5a2c76a55291bc7cd2c8b258c0e302106e5f147f1e78ee6c03f51e78c66eafd7  docs/physics-first/r379/contrast.csv
+ad4f335e3cd455694987150f770bcac09c47a9f628b568b3af8869a7a796c002  docs/physics-first/r379/controls.json
+17d49ee49b2c70e3f100da94f4cbc0be342abe01a4507af9b8b98fd18f0fca9b  docs/physics-first/r379/disk.csv
+a2d01478b1aed90c76d3584cd4fde0f18395c40ed97a0204753b814a4de42699  docs/physics-first/r379/extrema.csv
+c053296be277fcf5f50afa27142a73bc68715f6c122be30ddac9e616eb46c481  docs/physics-first/r379/gains.csv
+17806feccb8b05c013d86cff5844980a1535639400fadd36b210ff5acfdaa9b9  docs/physics-first/r379/inputs.sha256
+ff6ee5de5aa59c3220b688eab87a9521fdd95e7b1f9c3a2cbb823d6b35074bdc  docs/physics-first/r379/moments.csv
+df28675d1ee824199411d6c62afda805f5e5b183c9a741985339e2a2788c59ef  docs/physics-first/r379/outlines.csv
+b8bf93b0b8284efd9602eb6d0e190d7d00f96543b50fc7a29412b4ecbff74f65  docs/physics-first/r379/products.csv
+d82824fde2aa8ab763b5e8d2d9b16bcb5fc33704f1eae81aec7841f5ebea85c1  docs/physics-first/r379/recovery.csv
+c1ec3b1870cf904ff17651b227ff022ab3802f571b1770e288448411b4c3722e  docs/physics-first/r379/refinements.csv
+42b714dc302290f92904c7e41d72c0d6462c400d7689c4de2dd6ca6ad658de72  docs/physics-first/r379/replay.sh
+4aec64a6597314ff3b3aa907d831fdb03db006d924da0654eee5d5bfec95edbf  docs/physics-first/r379/summary.csv
+3e3c33e3f569fabb0008258c1476376da354ce680f0e69fa657fb613e2268009  docs/physics-first/r379/uncertainty.csv
+0a6d2ccb3f354f44301a0b8697f9187195e5d31ae9a832a0ba6bfffb908e0f11  docs/physics-first/r379/velocities.csv
+0d8e5831b73401d00f24eace3ba0d28030b76d2d19937c1fa1ab3c80386ea014  docs/physics-first/r379/velocity.png
+1a0ffcee0ff8ed8841292f8df62500519bfc15baee07c849fcfc6f65ca3706dd  docs/physics-first/r379/weights.csv
+694243e5f87432792c588316653e036bbf5597794ff78cd685eca15fc84041f1  physics_first/plot_ring_velocity.py
+fa05856cb8e0ed4cdcb89e0d37d31fb5a710e38df994ab80bb169e3065c2944e  physics_first/ring_velocity_check.py
+82047fde19fe19406bbfae25354323166daf5956fe978d8941a2c75f634d62bc  physics_first/ring_velocity_controls.py
+aeaefe6e13c6a214b7b40e98e5402ee0f951014a47b1634e3c2da6a61876017e  physics_first/ring_velocity_margins.py
+adcde54f6224236a04912828cc733f42b4422a814110b4da95f2ea7d4f28d29f  physics_first/ring_velocity_readings.py
+bf09f99ffe7bebacca083ffc3507b8cea37b42d1a6a8cac8e0eb646206a89b23  physics_first/ring_velocity_sites.py
+52c855e11d2ea1e1aa528a8bb71adefedd0eaf5cf4ba4e993a9a18d3e5c7a0e6  physics_first/ring_velocity_weights.py
+9f1be4239d2206b2c6f7d77c8f382eb9981615ad49d2a96cd6ecb956f274b806  tests/test_ring_velocity.py
+944433e585def9b2f6aa708d6e35ccfa092b4998d24997164c2af7892f0b29be  tests/test_ring_velocity_archive.py
