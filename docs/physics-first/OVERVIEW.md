@@ -146,6 +146,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![Shifting both outlines down largely cancels in the difference. Moving the far outline up instead makes the changes add. On the ten fixed maps, facing down or left misses and facing up or right passes.](r384/opposite.png)
 
+**Would it help to get one outline exactly right?** A 1 µm shift of the other trace still put [40 of 80 estimates](RING_PAIRS.md) outside the 1% limit. At the lower point reading a leftward shift on the facing side makes the estimate 1.382% low. Add a downward shift on the far side and the estimate is only 0.719% low. In 58 of the 98 passes with both traces shifted, one of those shifts alone would have missed. Compare the two outlines separately when checking a measurement.
+
+![All 25 pairs of the same five outline positions at 9 mm. With the other trace fixed, facing left or down misses on every map, as does far right or up.](r385/pairs.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -235,7 +239,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Could one misplaced trace be enough to spoil the measurement?** The [next calculation](../../SESSION_HANDOFF.md#next-task) pairs the five saved positions of one outline with the five positions of the other. This includes moving just one outline and moving the two along different axes. In water, compare independent tracings on the same images. The average position can look right even when the two traces move in opposite directions.
+**Could circulation warn us about a misplaced trace?** We chose each outline to enclose half the original circulation. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks whether the flow around a shifted outline changes enough to flag a bad estimate of flow across it. In water I would compare both traces independently on the same images, starting with their relative vertical position.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
