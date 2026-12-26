@@ -138,6 +138,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![A velocity that appears to point out of a fixed outline stays tangent when the outline shears with it. The change in the estimated slowing depends on the mismatch.](r382/shear.png)
 
+**What if we trace the outlines a little off center?** Move both outlines down by 1 µm over a fixed velocity map. At the lower point reading the facing and far flows change by 0.05314 and 0.05134 mm²/s. Subtract them and only 0.00180 mm²/s remains. Even that small difference moves the central error from −0.97719% to −1.00045%. The numerical uncertainty straddles the 1% limit. [Of 40 shifts](RING_OUTLINE.md), 38 pass and two remain open. Moving the entire measurement together keeps the original estimate.
+
+![At the lower point reading, shifting both outlines alone down or left leaves the result unresolved. Shifting right or up passes.](r383/outline.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -227,7 +231,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How closely must we locate the outlines?** The calculations so far assume that we know where the outlines lie on the velocity map. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks what changes when we place them slightly to one side of their true positions.
+**Do the two outlines move together when we trace them?** Much of the change canceled when both shifted in the same direction. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks what happens when they are misplaced in opposite directions on the same velocity map. In water we could compare two independent tracings on the same images.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

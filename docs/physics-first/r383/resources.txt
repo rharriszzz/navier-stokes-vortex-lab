@@ -1,0 +1,193 @@
+Scientific R383 · Request R408 · 25 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+6fa7f60. Published start eee5622. One numerical thread, disk scratch,
+1,536 MiB address space and 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. See replay.sh for paths and overrides.
+
+Verified 3,629 R339–R382 checksum entries and 29 R374 interruption
+hashes. Passed 732 prerequisites and reproduced the 13 R375 and R376
+direct tables, 1,066 rows including the four point repeats, and all
+54 generated files from R379 to R382. Retained the 902 original weight
+addresses, 2,266 velocity pairs, 60 source digests and prior decisions.
+Froze PLAN.md and the 218 inputs before the displaced measurements.
+
+The 17 tables contain 13,070 rows. Checked 960 geometry records, 160
+manufactured circle cases, 832 divided identities, 2,400 forward
+measurements, 400 section comparisons, 200 contrasts and 300 signed
+margins. All ten original readings and all 50 shared translations
+pass. Of 40 nonzero common outline shifts, 38 pass and two remain
+open. When charged separately at both endpoints all 40 are open.
+Checked both strict tests and their reversals using exact fractions.
+
+GNU time gives elapsed seconds, maximum resident memory in KiB and
+exit status. Development checks overlap. Full replays include their
+component rows. All scratch directories are on disk.
+
+Working copy                                     seconds       KiB exit
+Numerical environment                               0.14    28,480    0
+Plotting environment                                0.29    50,896    0
+Prior and interruption hashes                       0.30     7,932    0
+732 prerequisites                                  17.77   295,176    0
+R379 readings and recovery                         34.15   105,676    0
+R379 figure                                         0.63    87,052    0
+R380 gains                                         17.37   102,624    0
+R380 figure                                         0.41    89,392    0
+R381 directions                                    21.97   102,872    0
+R381 figure                                         0.38    86,544    0
+R382 shear                                         20.91   103,640    0
+R382 figure                                         0.39    87,336    0
+218 frozen inputs                                   0.00     7,684    0
+Geometry imports                                    0.30    80,596    0
+Support and orientation preflight                   5.99   102,588    0
+First nine synthetic tests                          0.90    89,732    0
+Initial divided comparison                          2.90   102,808    1
+Inspect failed comparison, first caller             2.72   103,108    1
+Four, eight and twelve points on both splits        2.82   103,392    0
+All placements and weight refinements              50.08   115,236    0
+First circle caller                                 0.28    83,608    1
+160 manufactured cases                              4.57    93,864    0
+First point reading, both sections                 15.28   113,716    0
+All readings, first tables                         79.57   121,992    0
+First 16 method tests                               0.80    88,756    0
+Inspect numerical extrema                           0.06    15,548    0
+16 method tests after contact guard                 0.78    88,932    0
+Circles with contact guard                          4.36    93,832    0
+Final tables with extra shared checks              76.55   122,180    0
+Compare all earlier fields                          0.02    13,712    0
+First nine archive tests                            0.35    41,792    0
+14 archive tests                                    0.46    42,476    0
+First 18 archive tests                              0.53    43,108    1
+Independent reverse-margin check                    0.04    18,860    0
+18 archive tests, standard library only             0.54    43,144    0
+First figure                                        0.85    88,228    0
+Revised figure                                      0.41    87,920    0
+Figure with label read from data                    0.41    88,264    0
+17 method tests                                     1.07    88,948    0
+767 targeted tests                                 18.65   315,088    0
+Original uncertainty and paired changes             0.03    18,764    0
+Report arithmetic, first caller                     0.03    19,000    1
+Report arithmetic with signed display               0.05    24,860    0
+
+Development checks and corrections
+
+1. The first comparison of divided weights stopped at the four-point
+   Gauss check on the lower facing patch, peak origin, left displacement.
+   It compared different sets of quadrature nodes. A scratch diagnostic
+   first missed an imported helper in the local scope. Including the
+   module names gave these sums of absolute differences in mm per cell
+   of displacement. The corresponding physical changes are 1/500 as large.
+
+   Order       Separate partitions     Same partitions
+       4       2.94577599449e-7         6.10677411180e-12
+       8       6.84582319082e-12        5.98827444642e-12
+      12       6.02920588550e-12        5.98594306277e-12
+
+   Use the common split to check the algebra at identical quadrature
+   nodes. Keep the test of the physical change against separate endpoint
+   projections, and carry the largest divided discrepancy of both checks
+   including coarse quadrature into every nonzero quotient budget.
+   The original 1e-8 checks on the common identity and the physical
+   change pass. The trigonometric and spline projections agree within
+   the original 0.00002 floor. No independent disagreement remains.
+2. Corrected an undefined local variable in the first circle result
+   dictionary before any manufactured comparison returned. Both later
+   sets of 160 controls passed. Added explicit rejection of ambiguous
+   near-tangencies, checks of every shared cell and local coordinate
+   and shared contrast residuals. Fifteen tables matched the first
+   calculation byte for byte. All previous fields matched in the other
+   two. Only shared contrast, percentage residual and relative grid
+   coordinate residual columns were added.
+3. The first reverse-margin archive test compared the lower deviation
+   of the original interval with the lower deviation of its negative.
+   Negation exchanges the endpoints. Independently verified 3m−4u and
+   4l−5m on all 300 records and fixed only the test. All 18 archive
+   tests passed without site packages. No measurements changed.
+4. Inspected both figure versions. Moved the labels off the limit
+   line. Using the saved baseline for the footnote reproduced the
+   revised figure exactly. The first report checker omitted the leading
+   plus sign on positive changes. Matched the display and checked all
+   50 central errors, five intervals, four signed flow and estimate
+   rows, three R349 rates, ratios, signs, original uncertainty, decisions
+   and 24 numerical maxima.
+
+Fresh export of eee5622 plus the study           seconds       KiB exit
+732 prerequisite tests                             18.03   295,028    0
+R379 readings and recovery                         34.24   105,880    0
+R379 figure                                         0.76    87,532    0
+R380 gains                                         17.65   101,988    0
+R380 figure                                         0.41    89,380    0
+R381 direction                                     21.64   103,168    0
+R381 figure                                         0.38    86,312    0
+R382 shear                                         20.26   103,816    0
+R382 figure                                         0.38    87,128    0
+R383 translated outlines                           74.65   121,660    0
+R383 figure                                         0.42    88,124    0
+767 targeted tests                                 18.39   314,620    0
+Full replay                                       207.77   314,620    0
+
+The first export used the original report. Added the cancellation
+range over all 40 shifts and the fourfold original uncertainty to the
+report after that export. Only the report hash changed among the 33.
+
+Separate export of the staged study              seconds       KiB exit
+732 prerequisite tests                             17.74   295,352    0
+R379 readings and recovery                         37.34   105,416    0
+R379 figure                                         0.67    87,576    0
+R380 gains                                         18.02   102,732    0
+R380 figure                                         0.42    89,396    0
+R381 direction                                     21.67   103,048    0
+R381 figure                                         0.37    86,700    0
+R382 shear                                         20.29   103,932    0
+R382 figure                                         0.38    86,972    0
+R383 translated outlines                           75.13   122,104    0
+R383 figure                                         0.50    88,244    0
+767 targeted tests                                 18.58   314,952    0
+Full replay                                       211.73   314,952    0
+
+Both replays verified the checksums before and after, and matched
+all 16 R379, 10 R380, 16 R381, 12 R382 and 18 R383 generated files byte
+for byte. The staged replay used the final report and result hashes.
+The 767 targeted tests include 17 method and 18 archive tests for R383.
+
+Stopped after five offsets on the ten original observations. No full
+historical suite, new samples, release, design, search, retuning, noise
+simulation, outline fitting, time advance, 3D run, pressure replay,
+solver work, hardware, FEM, reservation or historical allocation.
+All previous stops stand. This is a measurement study on model data.
+
+SHA-256 from the repository root, excluding this timing record
+
+4ed26f83401dc284bbcf13e61d8aa5a46564c5377fec32da038cc9466066e2a2  docs/physics-first/RING_OUTLINE.md
+7acbb63f79881d8afdec406a3e9b7580ac79c7a3725013fa1e7968c32b2b7675  docs/physics-first/r383/PLAN.md
+fa6535fd96f53179576fcacbcfc5c57fe63509fb98d1a34527b1d56c97c75321  docs/physics-first/r383/REPLAY.md
+649ba555dea6df5714b25cc3499ad2ad8fdfafaa30daebb67ac6ab0ca47713fc  docs/physics-first/r383/changes.csv
+9e3c3526a53ad2f40bf64acbae416f748982093a731d4e26989e66413d636507  docs/physics-first/r383/circles.csv
+200d5e9edd5003ccc283b98ba600cb2ef28e8f76c48e32a273b719f3e8242b22  docs/physics-first/r383/conditions.csv
+3bbd6ae0fac92b663a018d3d6ff9158380cfa1bac1b5429e523b1ce9fd21fbc5  docs/physics-first/r383/forward.csv
+72b73bfcc38c20f9a95038d9c8e99cdf3cbc33d74b3bcc19a5cb9735d22d3368  docs/physics-first/r383/identities.csv
+c4bff224b1a2aa9f7178a5c385c0f660a32145c30fc3d2eb3da8a9f9cfe9629d  docs/physics-first/r383/inputs.sha256
+dfff49e8d50f6897bd2396438f76edde5c471416606d743ec04caa9a43f7773a  docs/physics-first/r383/integrals.csv
+27480e8d89cf1aed586679df610420239e08216a89e68b641140407c03397ca3  docs/physics-first/r383/moments.csv
+346a8f2dc68deea6abfddff5b44cdb53e92f1fde65b4fffb67ebc9b096696bb8  docs/physics-first/r383/outline.png
+4ae8b7f9a92a0ca74585e75eb798baa460bd132dd4d915482d39207eb3790b53  docs/physics-first/r383/projections.csv
+9e1a897a6ab4a833b35d33b1c0915b7cd0b44e90737dc5a5a00a89f0479b923f  docs/physics-first/r383/refinements.csv
+c71d6c8a47c69316362049ea48ee6a87f40c914fb323bda69f93491d278716db  docs/physics-first/r383/replay.sh
+9a91882d2fb4e5d83a6a7b7cb9efd2dd7193d71ac2c1ca34c325b30a2ef0349f  docs/physics-first/r383/response.csv
+df68894239aa6a9485f52f05267bc4f742292280f59a54d66b5782d2d867e276  docs/physics-first/r383/shared_weights.csv
+2c958ab5303dbcb84f8dad74fd93cded417e283decef0c9fcaed5557c7892c53  docs/physics-first/r383/summary.csv
+10ffe9223e8506f4e7c0d20f4b3cad9e41fc80a547cbb8252707aacb89b94234  docs/physics-first/r383/support.csv
+ad56fca8de87618986316a31ccf83f49c134c936e43509d0d8e1fbb6e0474bb0  docs/physics-first/r383/uncertainty.csv
+d87f14523cb7eac629a55aeba4c0075d7f72b9ba9c9e452a3504f743377149fe  docs/physics-first/r383/weight_costs.csv
+00845f9bccc9a34562a901229579c8fa66b6fe1f5ff28688655c3da8039af611  docs/physics-first/r383/weights.csv
+448d680166ac3af8cc5ff8b9098973d71fed1bd45f76388ff66f4ccb705ea8de  docs/physics-first/r383/windows.csv
+ef4fba07aea0d718f011ca258b97e5d1ea111c49664c76a5aa121f584141905d  physics_first/plot_ring_outline.py
+88922dd696ea2ba4d3ef955e644715ecb04a20811b22ab19d4dd708d673324d0  physics_first/ring_outline.py
+f99145a65f397977d74388162c21c51b872da883d8fd934cec06d1cfaaa7f713  physics_first/ring_outline_check.py
+3c23c8850f088ddfa069822cf05ee9ab11c8eb1b107c4da4d45a801b56841e97  physics_first/ring_outline_difference.py
+89b58134e3e51f2fbbc4390ccb5de0654351f115786acce3c35c7b8ff14b2a47  physics_first/ring_outline_forward.py
+3b31dc843e068ad440183a9ddbcb6201384ee559fb78411199317b8d9094f04f  physics_first/ring_outline_geometry.py
+1410d70b592af554a7eb5b31334c2baf920f6554c10579023bb30cf8f941ace8  physics_first/ring_outline_measure.py
+665d18dbe4e1bc7a0f779e386548527937269462aeff29098289ddf87ff2b5c3  physics_first/ring_outline_weights.py
+86d3fc0a6ddeff5557011eb6281e1605fd19d26fc594874307457d914a4009bc  tests/test_ring_outline.py
+2f79728255693d63f05b5d58cce0aaec6e37a7bf04b87f510ebf9b242908152f  tests/test_ring_outline_archive.py
