@@ -12833,3 +12833,13 @@ Stopped at this sensitivity comparison. No full historical suite, new sample, re
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at b865390 and start 68a9610 verified against the tracking and live branch tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Test the signed change in facing minus far position projected along flight, alone and alongside the signed circulation changes. Use the same maps, finite positions, groups and full numerical allowance. Check both order conventions, exact ties, smallest positive separations, simultaneous assignments and covers independently. Stop at this displacement comparison or an earlier independent stop. Use `/new` on daisy after verified publication, then send **Continue** for one task. The numerical comparison is saved and the next question adds a position measurement. Recommend GPT-6.3 Astra high. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+## R413 · 2026-12-26 · Scientific R400 — A signed displacement alongside circulation
+
+User request
+
+> continue
+
+**Started.** One bounded [handoff task](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy. R412 closed. Clean fast-forward synchronization at 6f8bc5f on research/water-vortex-limits with its configured research upstream. Verified the live tip and saved the six earlier local edits separately. Scoped publication of this start and the verified comparison. No timed continuation, transfer or merge.
+
+Check the signed change of facing minus far position along flight on the ten 9 mm maps, alone and together with the two signed changes of circulation. Preserve the five positions, both orders where allowed, the known original first where required, R395 groups, numerical terms and R399 bounds. Verify the inputs, prior tests and replay. Compare exact ties and smallest positive gaps, individual and simultaneous matches and disjoint counts. Check assignments, exclusions, matchings and covers independently. Include examples, tables, figure, tests and a clean replay. Revisit release repeatability and tracing separately. Stop at the displacement comparison or an earlier scientific, resource, ownership or permission stop. No new samples, release, design, placement search, retuning, added velocity errors, noise simulation, outline fitting, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
