@@ -12863,3 +12863,13 @@ Stopped at the displacement comparison. No full historical suite, new samples, r
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 6f8bc5f and start 0262576 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · When could an error in recording the spacing first hide the difference? On the same maps, bound one common error per tracing in its recorded spacing along flight. Establish first contact for position alone and with signed circulation, both order conventions and the original groups. Independently check the shared terms, exact boundaries, constructions and disjoint counts. Stop at first contact or an earlier independent stop. Use `/new` on daisy after verified publication, then send **Continue** for one task. The exact displacement comparison is saved and the next question introduces errors in the recorded spacing. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy, high for scientific interpretation and medium for routine packaging.
+
+## R414 · 2026-12-26 · Scientific R401 — First contact with an error in recorded spacing
+
+User request
+
+> continue
+
+**Started.** One bounded [handoff task](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy. R413 closed. Clean fast-forward synchronization at 3fe7d00 on research/water-vortex-limits with its configured research upstream and live tip confirmed. Saved and verified the six earlier local edits separately. Scoped start and delivery only. No timed continuation, transfer or merge.
+
+Find the smallest error bound on the spacing recorded for each tracing that could hide a difference between the two groups. Reuse that error on each occurrence of a tracing. Check both orders when allowed, fix the known original otherwise, and test spacing alone and alongside both signed circulation changes. Preserve the ten maps, groups, decisions, numerical terms and exclusions. Verify the inputs, prior tests and replay. Give exact boundaries, examples, all first contacts and independent bounds on simultaneous and disjoint counts, tables, a figure, tests and a clean replay. Revisit launch repeatability and measurement separately. Stop at first contact or an earlier scientific, resource, ownership or permission stop. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fitting, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
