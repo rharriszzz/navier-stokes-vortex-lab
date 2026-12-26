@@ -1,5 +1,23 @@
 # Current session handoff
 
+**R411 · Checkpoint 3 · 26 December 2026 · Scientific R388 · [Can two readings rule each other out without the true slowing?](docs/physics-first/RING_AGREEMENT.md)** · [Figure](docs/physics-first/r388/agreement.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+With a shared positive calibration, **145 of 3,000 comparisons** on the same ten maps rule out both estimates being within 1% of any positive slowing. Neither circulation difference cleared the strict tests in 87 of them. The 145 include five beyond the 140 known-effect gaps, two without a clear circulation change. [The check](docs/physics-first/RING_AGREEMENT.md) uses the absolute difference of the two positive flows divided by their sum. It needs neither calibration magnitude nor model effect. Five comparisons remain open. Of 2,850 compatible pairs, 450 had two misses against the model. Separate endpoints leave 800 open and none clearly incompatible.
+
+A further check on the [saved positions](docs/physics-first/r387/assignments.csv) showed why both signs matter. Subtract the facing-minus-far position in one tracing from that in the other. Among the 120 comparisons with a change of 2 µm in magnitude on each axis, all 60 with matching signs were incompatible and all 60 with opposite signs compatible. This is a count on the saved cases, with no inferred tolerance.
+
+[What is hardest to do in water?](docs/physics-first/RING_AGREEMENT.md#what-is-hardest-to-do-in-water) Check the same gap, tilt, circulation and core size at a common age before comparing launches. For measurement, compare both flows before calibration but retain an independent check of shared bias. Position, shape, optics, noise, calibration, timing, tracer slip, launch variation and duration remain open.
+
+Added physics_first/ring_agreement.py, ring_agreement_check.py and plot_ring_agreement.py, both test_ring_agreement modules, RING_AGREEMENT.md and [R388 evidence](docs/physics-first/r388/REPLAY.md) with plan, inputs, four tables containing 6,304 records, figure, replay script and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 5,130 earlier entries, 29 interruption hashes, 351 inputs and 15 result hashes. Checked 250 readings, 36 analytic examples, 6,000 comparisons, 24,000 corners, 18 groups, both signed margins and the intervals, scale invariance, all prior verdicts, the figure and report arithmetic. Correctly rejected an invalid positivity fixture and tested its intended tie separately. Passed 16 method tests and 14 independent standard-library checks. The [clean replay](docs/physics-first/r388/resources.txt) passed 911 prerequisite and 941 targeted tests and reproduced all 119 generated files byte for byte. The 3 sequential commands took 371.63 s combined, peak RSS 385,360 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical two-tracing comparison completed at R411 step 2
+
 **R411 · Checkpoint 2 · 26 December 2026 · Scientific R387 · [Can two tracings disagree without a warning from circulation?](docs/physics-first/RING_RETRACE.md)** · [Figure](docs/physics-first/r387/retrace.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2518,6 +2536,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 3 · Scientific R388 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 8d63238. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Uncalibrated comparison complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Compare two displaced outlines directly and test how often circulation still leaves a disagreement unresolved](#next-task). |
+
+### Historical R411 step 2 checkout
+
 | Field | R411 · Checkpoint 2 · Scientific R387 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2883,6 +2911,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How often would circulation still miss a disagreement if we compared the two outlines directly?** In [87 comparisons](docs/physics-first/RING_AGREEMENT.md) that cannot share any 1% band, neither change in circulation cleared the numerical allowance. Each displaced pair currently pays for two trips to the original outline. Test a separate, direct measurement of the difference with its own full controls and costs.
+
+1. Verify 5,496 cumulative entries, 29 R374 interruption hashes and 941 targeted tests. Freeze the plan and inputs. Recover all 119 R379–R388 generated files, ten maps, four point repeats, earlier controls, verdicts, support, geometry, calibration and charges. Keep the same 9 mm release, five saved positions, velocity addresses, readings and 0.500 mm correction.
+2. For each of the six pairs of nonzero offsets per side form a direct divided difference of the corrected tensor cubic on common split arcs, including opposite and perpendicular shifts. Account for crossings in either coordinate. Check separate and shared-cut projections, signed normal and local tangential weights, order reversal, both origins, independent curve and projection, refinements, relabeling, drift, analytic fields and exact products from the nodes. Retain full weight floors, both endpoint forward costs, node and product charges, and all comparison residuals. No subtraction of a guessed common error. Reuse the original R387 comparison for edges starting at zero and exact identity for equal positions. Preserve both earlier budgets separately.
+3. Compare the direct circulation signs, [known-effect separation](docs/physics-first/RING_RETRACE.md) and [common-value test](docs/physics-first/r388/REPLAY.md) with the earlier classifications over the same 3,000 comparisons. Keep both full reading costs in the sum, all reference intervals where relevant and strict tests in both directions. Report changes and what remains unresolved. Include worked evidence, controls, figure, independent tests and clean byte replay. Stop at this comparison to reassess.
+
+A later question is why equal-sized horizontal and vertical changes in relative position reinforce each other for matching signs and offset one another for opposite signs. Keep that explanation separate from this uncertainty check.
+
+Revisit [what is hardest in water](docs/physics-first/RING_AGREEMENT.md#what-is-hardest-to-do-in-water). Separate making the flow at the same age from checking disagreement between readings. Keep shared bias, tracing and shape errors, calibration, optics, timing, noise, tracer slip, launch variation and duration open.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical common-value comparison completed by R411 step 3
 
 **Can we show that one of two readings must miss even without knowing the true slowing?** The [two-point comparison](docs/physics-first/RING_RETRACE.md) divided by a known model effect. In a tank we could compare the two measured flows directly. Keep all 300 comparisons per map. Check the existence of any common positive effect consistent with both readings to within 1%. Treat compatibility as a necessary condition for both being accurate. It does not locate the correct trace.
 

@@ -158,6 +158,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![Large disagreements without clear circulation differences occur on all ten maps. Opposite vertical shifts at Narrow differ by 2.70 percentage points.](r387/retrace.png)
 
+**Can we compare two readings before we know the true slowing?** If both use the same positive calibration, the answer is [yes](RING_AGREEMENT.md). Take the magnitude of the difference between the two positive flow estimates and divide by their sum. This gives the smallest relative error both could meet. Even after numerical uncertainty, 145 comparisons rule out a common 1% band. In 450 others that band is possible but both readings miss the modeled slowing.
+
+![Two readings need more than 1.34% error for any common value. A second pair are almost identical and both about 2% low.](r388/agreement.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

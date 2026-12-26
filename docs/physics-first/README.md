@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R388 · 26 December 2026.** Two tracings of a single map can show that **at least one must miss the 1% goal**, even without the true slowing or the size of a common calibration. This happened in 145 of 3,000 comparisons at 9 mm. In another 450 the estimates could agree and both missed the modeled effect. [How to check the two readings](RING_AGREEMENT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R387 · 26 December 2026.** Two tracings of the same modeled velocity map at 9 mm gave estimates of slowing more than two percentage points apart in 140 comparisons. **85 of those** showed no clear circulation difference on either side. The estimates cannot both meet the 1% goal. [Example and figure](RING_RETRACE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R386 · 26 December 2026.** A circulation check gave **no clear warning in 36 of 100 misses** at the 9 mm gap. A clear change also accompanied 54 of 148 good estimates of initial slowing. This comparison uses the correct tracing on the same modeled velocity map, a reference we would need to establish in water. [Report and figure](RING_LOOP.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

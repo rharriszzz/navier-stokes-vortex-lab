@@ -1,0 +1,105 @@
+Scientific R388 · Request R411, step 3 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 8d63238.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 5,130 cumulative entries, 29 interruption hashes and 911 tests
+and checked previous clean products against this checkout. Froze PLAN.md
+and 351 inputs before comparing any readings under the new criterion.
+
+Four R388 tables, 6,304 records. Checked 36 analytic cases, 250 unscaled
+flows, 6,000 comparisons under both uncertainty models, 24,000 corners
+and 18 groups. Recovered flows and loop differences from the original
+nodes in a standard-library audit. Kept the signs, both strict tests,
+common scale and order controls and the zero crossing in the error range.
+Inspected the figure. Checked example rounding and totals from the tables.
+
+The first method test put a radius of 99/4 on the reading 99 to test a
+tie in the overlap criterion. That input violates strict positivity
+and was correctly rejected first. Kept the rejection as a separate
+assertion. Put the same radius on the reading 100 for the intended tie.
+The same method and independent controls passed. There was no change
+to any scientific calculation or allocation.
+
+As a follow-up check, subtract the facing-minus-far position of the
+first tracing from that of the second. All 2,290 comparisons with an
+absolute vertical change of at most 1 µm are compatible. A further
+120 comparisons have 2 µm absolute changes on each axis. All 60 with
+matching signs are incompatible and all 60 with opposite signs are
+compatible. All five open cases compare assignments 4 and 23. These
+paired counts on the fixed set give no continuous threshold.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.12     7,968    0
+911 prerequisite tests                                 22.88   357,624    0
+351 input hashes                                        0.01     7,804    0
+Complete calculation and controls                       3.90   110,772    0
+Counts, examples and limits                             0.11    47,264    0
+First method tests with invalid fixture                 0.31    83,332    1
+All 16 method tests                                     0.31    82,816    0
+All 14 standard-library checks                          1.57    61,876    0
+All 941 targeted tests                                 24.65   377,944    0
+Two interval examples                                   0.55    92,756    0
+Report and figure arithmetic                            0.11    47,876    0
+Finite displacement patterns                            0.07    34,200    0
+All relative shifts by verdict                          0.08    34,724    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           117.26   357,140    0
+  911                                                  23.09   357,140    0
+  r379                                                 33.64   106,172    0
+  r379 figure                                           0.57    87,676    0
+  r380                                                 17.21   102,816    0
+  r380 figure                                           0.40    89,356    0
+  r381                                                 21.18   102,984    0
+  r381 figure                                           0.36    86,648    0
+  r382                                                 19.83   104,072    0
+  r382 figure                                           0.37    87,036    0
+Replay traces                                         179.73   122,448    0
+  r383                                                 73.96   122,448    0
+  r383 figure                                           0.48    88,348    0
+  r384                                                 30.60   111,912    0
+  r384 figure                                           0.39    89,056    0
+  r385                                                 34.62   119,764    0
+  r385 figure                                           0.35    86,820    0
+  r386                                                 38.39   120,452    0
+  r386 figure                                           0.33    84,624    0
+Replay comparisons                                     74.64   385,360    0
+  r387                                                 45.32   124,672    0
+  r387 figure                                           0.43    90,300    0
+  r388                                                  3.30   111,120    0
+  r388 figure                                           0.38    92,560    0
+  941                                                  24.67   385,360    0
+
+The 3 sequential replay commands took 371.63 s in total, peak RSS
+385,360 KiB. Passed 911 prerequisite and 941 targeted tests. All
+119 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+8f00077ae9101bce4a406560e652205e4f29dbf4be3ad71b07aae6b340eec162  docs/physics-first/RING_AGREEMENT.md
+77de42bdb5019d48791c95674bf12c737a51398ca126d35ecab3096c12d4b0ae  docs/physics-first/r388/PLAN.md
+4045a0c011be8a525ac442055f70a58cc26d4d241b6ac3a77c3b78ca7f141651  docs/physics-first/r388/REPLAY.md
+5b2bb0df362699fb252f4fd2393f4b9a4735192c2cba3bc2ca7d9a434ff3fe5b  docs/physics-first/r388/agreement.png
+c1a993bf03acbe90b2013b78f944f91c1703a1237699dc3c84333a3ad83af2d7  docs/physics-first/r388/comparisons.csv
+2d8c8d24617989ba716bf0c9343cb8c39d6375ae5da789f0d2f92cd25aacbe1d  docs/physics-first/r388/examples.csv
+8a8b65f1995e32f93bc2d72aaeebb11e5ee3cdd88dc7da130c48627815fd7752  docs/physics-first/r388/inputs.sha256
+76be06b17290a95a6f4e1f920715596f27addd654fd12e269ae8d2d98f985d12  docs/physics-first/r388/readings.csv
+f05ead734c47a392de26e907ee49d1f2eba5eb2b39599cf6c60063812457daed  docs/physics-first/r388/replay.sh
+67116de38e70a920a39a8681623140549dc00d33e5fac73439e9f9d82167abca  docs/physics-first/r388/summary.csv
+3e3c4027e3a2555cba4b057acd4c1ef2a659d1c9e52420a7aad2f1653748ada1  physics_first/plot_ring_agreement.py
+69d8a3b725d49637d015b06dae1e43e06fc811f208ad1d51510eefc30b83ac1a  physics_first/ring_agreement.py
+2b2cb76eea44765cdddcdaab7672badc36b136d59ca5d23787fe85dfc0f44f97  physics_first/ring_agreement_check.py
+137b9150e77a50ac00dd5a4325bbe0fdaa5b3bfe130d93cbc5310ae896934b41  tests/test_ring_agreement.py
+af37fb0a78f05cf370fb6f9a8975a36ae4e979988462c37f2b9b1d9866e389f5  tests/test_ring_agreement_archive.py
