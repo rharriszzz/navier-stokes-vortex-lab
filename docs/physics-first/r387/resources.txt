@@ -1,0 +1,110 @@
+Scientific R387 · Request R411, step 2 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 8aa653f.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See phases.sh for paths and REPLAY.md for commands.
+
+Verified 4,780 cumulative entries, 29 R374 interruption hashes and
+878 tests, and matched the previous clean replay against this checkout.
+Froze PLAN.md and 328 inputs before calculating the new comparisons.
+
+The eight R387 tables contain 10,442 records. Checked both traversal
+signs, 320 manufactured cases, 1,600 projections, 1,600 path triangles,
+400 signed section comparisons, 500 assignments in both budgets, ten
+scale rows, 6,000 comparisons and 12 summary rows. Recovered the earlier
+comparisons with the original trace and checked 96,000 signed scale and
+flow corners. Verified the report and figure values against the tables.
+
+During development the first table writer gave both the common-arc
+value and its discrepancy the keyword 'common'. Python raised TypeError
+while preparing the first section, before any output was written.
+Gave the residuals separate names ending in _error and checked R386
+signs by assignment instead of by a row offset. Rebuilt all tables.
+This repeatable calculation used no one-use allocation. There was no
+failed scientific control or resource refusal. Inspected both figures
+and printed the full width 0.46875 mm in place of a rounded label.
+
+The report check initially used nearest rounding on a printed upper
+allowance. The fourfold far allowance 0.00080137599... rounds outward
+to 0.000802 mm²/s. Checked both printed allowances by rounding up,
+the signed changes to nearest, and all decisions at full precision.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.11     8,032    0
+878 prerequisite tests                                 20.64   341,088    0
+328 input hashes                                        0.01     7,916    0
+Table keyword collision                                12.41   109,652    1
+Complete calculation and controls                      45.50   124,432    0
+Case counts, examples and extrema                       0.08    30,628    0
+15 new method tests                                     0.32    83,420    0
+First seven archive checks                              0.87    56,748    0
+All 18 standard-library checks                          2.74    58,796    0
+All 911 targeted tests                                 24.33   356,348    0
+First figure                                            0.55    89,872    0
+Figure with exact averaging widths                      0.36    89,996    0
+Nearest rounding on outward allowance                   0.07    36,228    1
+Report and figure values                                0.07    36,224    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           117.38   339,728    0
+  878                                                  20.87   339,728    0
+  r379                                                 36.06   105,340    0
+  r379 figure                                           0.74    87,560    0
+  r380                                                 17.08   102,840    0
+  r380 figure                                           0.40    89,476    0
+  r381                                                 21.15   103,096    0
+  r381 figure                                           0.36    86,532    0
+  r382                                                 19.78   103,804    0
+  r382 figure                                           0.37    87,136    0
+Replay traces                                         178.30   121,964    0
+  r383                                                 73.02   121,964    0
+  r383 figure                                           0.48    88,640    0
+  r384                                                 30.30   111,768    0
+  r384 figure                                           0.40    89,132    0
+  r385                                                 34.34   119,516    0
+  r385 figure                                           0.34    86,752    0
+  r386                                                 38.49   120,596    0
+  r386 figure                                           0.33    84,784    0
+Replay comparisons                                     69.40   356,868    0
+  r387                                                 45.43   124,604    0
+  r387 figure                                           0.44    90,096    0
+  911                                                  23.04   356,868    0
+
+The 3 sequential replay commands took 365.08 s in total, peak RSS
+356,868 KiB. Passed 878 prerequisite and 911 targeted tests. All
+114 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+72734cb80772b460ca5de13701b221f277ef407ce3851e4aaf06b4a85f8115c7  docs/physics-first/RING_RETRACE.md
+c59c04a82967c0f7abed9ac22c6bf30dcbfdc42572891f52ceecdf47b886e78c  docs/physics-first/r387/PLAN.md
+7c264a1fb2a0975ac3f080469664f4737c7f2bc0f85dbc643fd8392283123b9c  docs/physics-first/r387/REPLAY.md
+e468a0c9a6b6d5f09fdf7717ae109d51be62bdf1ad0336d62886b65c99bfc639  docs/physics-first/r387/assignments.csv
+a0bd006d718891da8292fb7c9e08102a5edca88940339248618be461243dea3d  docs/physics-first/r387/circles.csv
+4055935a9087541548f647f37dc9b1190d3ed2854454240aaae99dde4d2801b9  docs/physics-first/r387/comparisons.csv
+fc5c5582a581ad759ac1cfb34256fb3f65b757cd15d743318f337aa21c0d9d2b  docs/physics-first/r387/inputs.sha256
+4fc8f1d1357427afc38d36e1a7202c733ebdea13fb2d08a062e2162b89c4570e  docs/physics-first/r387/phases.sh
+dda5daac3ae80169b013af54e948b5bb4e49e22f4ee2eba3d0c32bd4f960520f  docs/physics-first/r387/projections.csv
+ba96708c3074fbbcc1a1406623c41b2d3302ddf592a2a91577a3575395451736  docs/physics-first/r387/replay.sh
+6bad85e057d4a3b8826426aa8de5d0d9455232b0e4ab0984120290e73d440ea0  docs/physics-first/r387/retrace.png
+f18206e01328ca604af471d834cd1d4d66327dbc352e716781a16d69950c6585  docs/physics-first/r387/scales.csv
+9a98fc0b2136b5513f9135a19c6697dd372bff1c7a0b40b449b4fc6e1dff1558  docs/physics-first/r387/sections.csv
+c4e7578c48d9a9186f4f519c5caeed0488c6f89436c2a599aec096da6ffb7df5  docs/physics-first/r387/summary.csv
+4becffda55d192866950ae6be74ce4e0a6d05ae0f4947c5d6e73e2653eb27208  docs/physics-first/r387/triangles.csv
+21c11a2f7ed1a0a198ef4ea3a718a7cf155c66892fc86332256cb3343f68d22c  physics_first/plot_ring_retrace.py
+e2dd316bbf7e6de708061416f882a50efd34ebf68ee133bc855d5aa427921982  physics_first/ring_retrace.py
+ab0c44190e18beca8fad32696733ef9259d14804562152ad67c1054cbaf08462  physics_first/ring_retrace_check.py
+dba2dc97b90782886a4edc4c99255f0617b7245e90c97c6d2c643eeb0169e05b  physics_first/ring_retrace_controls.py
+4f47b8ea5ed6f6d736716de67aa3483edad5c595ac5b41bbf1ca4f880737ec0b  physics_first/ring_retrace_forward.py
+f0e96e2e7cb97dca53720e403279bef7b48dc236c61ad85f086d684e2b341505  tests/test_ring_retrace.py
+2d7f5816dc0cf8ebf4ebf5256c3840d01b071ae169b08d7ddbd1b7ea992dab0e  tests/test_ring_retrace_archive.py

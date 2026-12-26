@@ -154,6 +154,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![In 250 modeled estimates, a circulation change accompanies both misses and passes. Moving one trace down misses with no clear change at the Lower point reading.](r386/loop.png)
 
+**What if we lack a correct tracing?** Compare two readings of the same map. In [85 comparisons](RING_RETRACE.md), neither circulation difference cleared the strict test even though the slowing estimates were more than two percentage points apart. Both estimates cannot lie inside the same ±1% band. On one map, reversing two vertical shifts changed the estimate from 8.0914 to 8.3150 mm²/s.
+
+![Large disagreements without clear circulation differences occur on all ten maps. Opposite vertical shifts at Narrow differ by 2.70 percentage points.](r387/retrace.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
