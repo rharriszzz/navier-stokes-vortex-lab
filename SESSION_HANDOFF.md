@@ -1,5 +1,21 @@
 # Current session handoff
 
+**R411 · Checkpoint 1 · 26 December 2026 · Scientific R386 · [Can circulation warn us about a misplaced outline?](docs/physics-first/RING_LOOP.md)** · [Figure](docs/physics-first/r386/loop.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+In [250 comparisons](docs/physics-first/r386/pairs.csv) on ten modeled 9 mm maps, **36 of 100 misses** at 1% of the initial slowing gave no resolved circulation change on either side. A change also stood out in 54 of 148 passes and one of the two open estimates. With one trace moved, 20 of 40 misses gave no clear warning. Paired charges resolve 27 of 80 individual shifts, including four increases. Allowing unrelated numerical errors at the endpoints resolves none. Correct traces already differ from the ideal 1,800 mm²/s by more than 0.153 mm²/s in magnitude. Every 1 µm move changed the sampled circulation by less than 0.001248 mm²/s. The ideal integral at constant boundary vorticity has zero first variation under translation.
+
+[What is hardest to do in water?](docs/physics-first/RING_LOOP.md#what-is-hardest-to-do-in-water) For production, check repeatability of the gap, tilt, circulation and core size at a common age. Area still grows at 9 mm. For measurement, check the two trace positions independently on the same images, especially their relative vertical position. The comparison assumes a correct tracing is available. Actual errors in position and shape, calibration, noise, timing, tracer slip, walls, launch variation and duration remain open.
+
+Added physics_first/ring_loop.py, ring_loop_check.py, ring_loop_controls.py, ring_loop_forward.py, plot_ring_loop.py, tests/test_ring_loop.py and test_ring_loop_archive.py, RING_LOOP.md and [R386 evidence](docs/physics-first/r386/REPLAY.md) with plan, inputs, 11 tables containing 4,674 records, figure, script and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Preserved the six earlier local edits separately.
+
+Verified 4,454 earlier entries, 29 interruption hashes, 302 inputs and 24 result hashes. Recovered the 13 direct tables and both sets of 250 decisions. Checked eight orientation and ideal boundary records, 160 analytic cases, 2,400 forward integrals, 400 projections and common arcs, 100 divided records, 600 forward budgets, 300 strict sign tests with their reverses, 500 pair comparisons, the figure and report. Passed 18 method and 17 standard-library archive tests. The [clean replay](docs/physics-first/r386/resources.txt) passed 843 prerequisite and 878 targeted tests and reproduced all 105 generated files byte for byte in 320.41 s, peak RSS 342,084 KiB, exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical all 25 outline pairs completed by R410
+
 **R410 · Scientific R385 · 26 December 2026 · [Can one misplaced outline spoil the measurement?](docs/physics-first/RING_PAIRS.md)** · [Figure](docs/physics-first/r385/pairs.png) · [Next task](#next-task)
 
 Yes. Shifting one trace by 1 µm put **40 of 80 estimates** outside 1% of the partner’s initial slowing. Facing left or down alone and far right or up alone missed on every map. The vertical move determined the decision for all 80 shifts on different axes. Across [all 25 pairs on ten maps](docs/physics-first/r385/pairs.csv), 148 pass, 100 miss and the two earlier equal shifts remain unresolved. In 58 passes a second shift hid a miss from one trace alone. In another 30, a change greater than one percentage point offset the original underestimate. Wider numerical charges still resolve 17 single-trace misses.
@@ -2486,6 +2502,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 1 · Scientific R386 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication b45f4ba. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Circulation comparison complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Compare two tracings directly on each of the ten saved maps](#next-task). |
+
+### Historical R410 checkout
+
 | Field | R410 · Scientific R385 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2831,6 +2857,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**When two tracings disagree, can circulation tell them apart?** A tank observer lacks the correct outline used by the [first circulation check](docs/physics-first/RING_LOOP.md). Compare two tracings of the same map directly, without using either as ground truth. Keep the 25 existing assignments per map. Does an acceptable estimate and a miss ever give no resolved difference in either circulation? How far apart can the two estimates of slowing be in that case?
+
+1. Verify 4,780 cumulative entries, 29 R374 interruption hashes and 878 targeted tests. Freeze a plan and inputs. Recover the [ten readings](docs/physics-first/r375/direct_observations.csv), point repeats, 105 R379–R386 generated files, exact signed weights, [R385 outcomes](docs/physics-first/r385/summary.csv) and [R386 budgets](docs/physics-first/r386/uncertainty.csv). Keep the original release, phase, velocities, true widths, 0.500 mm correction, reference, K and E and all floors.
+2. For each observation take all 300 unordered pairs of distinct assignments. Test each section's ten unordered differences independently by signed products at common node addresses, direct interpolation on split arcs, velocity subtraction on their union, both projections, origins, reversed subtraction, additive closure and manufactured controls with even terms. Verify identical sides exactly and retain the two uncertainty models. In the paired model add the full R386 change costs through the original trace on a moving side. In the separate model use both full endpoint charges. Keep all new discrepancies. Require both strict sign tests in both directions. Recover the comparisons with the original assignment. An unresolved sign is no proof of equality.
+3. Cross-tabulate the two earlier verdicts against detectable circulation differences. Keep open cases. Check the signed difference in estimated slowing with the original scale, reference limits and section costs. Include the strict test for a separation greater than two percentage points, which alone would preclude both estimates meeting 1%. Explain which checks need knowledge of the underlying effect or a correct tracing. Show examples from the saved maps, independent tests, figure and clean byte replay. No fitted cutoff, new sampling or position changes. Stop at that comparison to reassess.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_LOOP.md#what-is-hardest-to-do-in-water). Separate producing a repeatable release from judging two readings on the same images. Leave actual outline and shape errors, shared bias, calibration, noise, timing, tracer slip, wall optics, launch variation and duration open.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical flow around the traces completed by R411 step 1
 
 **Could a circulation check warn us about a misplaced outline?** The [25 pairs](docs/physics-first/RING_PAIRS.md) show why a good estimate of slowing cannot validate the two tracings. Each original curve encloses half the release circulation. Test whether measuring the flow **around** a translated curve can flag a bad estimate of flow **across** it. Use only the five existing positions on each side and ten existing 9 mm maps.
 

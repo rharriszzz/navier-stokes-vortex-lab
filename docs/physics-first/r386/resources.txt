@@ -1,0 +1,95 @@
+Scientific R386 · Request R411, step 1 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, published start b45f4ba. Disk scratch, one numerical thread,
+1,536 MiB address space, 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. See replay.sh for paths and overrides.
+
+4,454 earlier entries and 29 interruption hashes verified. A clean
+R385 replay passed 803 and 843 tests, reproduced the 13 direct tables
+and matched 93 generated files. Froze PLAN.md and 302 input hashes
+before the new comparison.
+
+The eleven R386 tables contain 4,674 records. Checked both traversals
+and ideal normal closure eight ways, 160 manufactured examples, 2,400
+direct integrals, 400 signed products and common-arc differences, 600
+forward charges, 100 divided records, 100 budgets, 100 loop readings,
+300 strict tests including reverse signs, 500 pairs and six summaries.
+Recovered the two open estimates at Lower and the full saved R385
+responses, margins and verdicts. Inspected the figure. Verified report
+values and examples against the tables. No independent control failure
+or resource refusal.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Totals include component checks. The archive tests use Python -S.
+
+Working copy and prior replay                        seconds       KiB exit
+Numerical environment                                   0.12    28,472    0
+Plot environment                                        0.22    50,788    0
+Earlier and interruption hashes                         0.34     7,756    0
+R385 replay on clean export                           281.63   333,716    0
+Frozen inputs                                           0.01     8,004    0
+All R386 tables and controls                           38.72   120,424    0
+Inventory and examples                                  0.05    15,972    0
+18 new method checks                                    0.33    85,720    0
+Initial eight archive tests                             0.41    41,272    0
+All 17 archive tests                                    0.74    44,092    0
+Plot                                                    0.84    85,036    0
+878 targeted tests                                     21.53   340,188    0
+Report arithmetic                                       0.02    14,924    0
+
+Fresh export of staged science files                seconds       KiB exit
+Complete replay                                       320.41   342,084    0
+  843                                                  20.69   333,484    0
+  r379                                                 33.92   105,700    0
+  r379 figure                                           0.83    87,468    0
+  r380                                                 18.36   102,664    0
+  r380 figure                                           0.43    89,172    0
+  r381                                                 21.77   102,852    0
+  r381 figure                                           0.36    86,696    0
+  r382                                                 20.15   104,264    0
+  r382 figure                                           0.40    87,020    0
+  r383                                                 75.90   121,804    0
+  r383 figure                                           0.41    88,032    0
+  r384                                                 30.77   112,504    0
+  r384 figure                                           0.39    89,024    0
+  r385                                                 34.89   119,308    0
+  r385 figure                                           0.35    86,784    0
+  r386                                                 38.69   120,264    0
+  r386 figure                                           0.34    84,752    0
+  878                                                  21.05   342,084    0
+
+Passed 843 prerequisite and 878 targeted tests. All 105 generated files
+matched byte for byte on the recorded stack. The R379 comparison also
+reproduced all seven R375 and six R376 direct tables. Hashes verified
+before and after. The resource record itself is outside its own hash
+list. No full historical suite, new samples, fitting, noise simulation,
+time advance, pressure replay, solver work, hardware, FEM or historical
+allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+92f66e0508e01222eff232e94f3520d41e27601013e762024864c8297dd4ecbc  docs/physics-first/RING_LOOP.md
+d422ff19fe3a77aec869a01d8a27b6f5d51f409e4bfe026ecf9cd1cc31a6a66b  docs/physics-first/r386/PLAN.md
+c134d9ec06c6a9d6cfbe9ce5c9eda2ac7c5558127643643fa342447fe5953d0f  docs/physics-first/r386/REPLAY.md
+3a296276e384aee60b279e8cfec771d35b4f599e7684fe8093a85a5836a7e465  docs/physics-first/r386/changes.csv
+706bd4d032587100baded138a06bc1a0f170328ea781381c8f14afe824da3b33  docs/physics-first/r386/circles.csv
+40788e7f3278ea2e7519284fcd150340ccf30b36b52b2d7fba134cd93573be25  docs/physics-first/r386/conditions.csv
+bbf24041b4695ad3c0fa9a3753c97a4819612a547abd30831be4c37c3a942f1b  docs/physics-first/r386/divided.csv
+c2082a2c3dca14fd4ad1d93beda1c9282c8a5da12207abdfa53244064225b414  docs/physics-first/r386/forward.csv
+3e5df76c0fe06f4cbb5164ef2ef399d3b6ff4194150b283371d6420728587524  docs/physics-first/r386/inputs.sha256
+ff4d1d1a9e7a98b42aa4486a6516c9c7ed7427b6fbf0f26619cbb82b29310eff  docs/physics-first/r386/loop.png
+92cf227dc32d0e81903c3976e6fcd7ef052a5685f6fba37227608b098823ad6e  docs/physics-first/r386/loops.csv
+d999d9fd4c7d129b96958389256eaefc7b7c9dfb53dedee19f7e676505ff7c84  docs/physics-first/r386/pairs.csv
+d3873659ec026bd1d46b53f576551c32f24741da8474471263e36439015e5e19  docs/physics-first/r386/products.csv
+e73c744cd132de36b23ad3091048d87ee77972e95168ad4fd8ec4aa1c13d64e0  docs/physics-first/r386/reference.csv
+14d9a17c3bed27208a70bcc00f14880eb1068edd341a17820a4892d49bd2a794  docs/physics-first/r386/replay.sh
+d5c26893fb2fa484e6645d8fc4a597a3c9c666578e1f9b71cc325f8871b11650  docs/physics-first/r386/summary.csv
+0da42136654d520bc36066b564170351e0593460ab29f5475497819f9b83cd0d  docs/physics-first/r386/uncertainty.csv
+390406b7c651dc3d8678a52d91fa1192650def90e8f5e525b382ba10df6f8665  physics_first/plot_ring_loop.py
+4548ea2d20751caf8d8f12c2d63cf2fa5c1c78a30e01abe94cd68c1c78673eaa  physics_first/ring_loop.py
+500df93cdcbd134434cf634634287ea1dc2e20d46cdd31bf2aa871e122efe3f6  physics_first/ring_loop_check.py
+57f15e20d6f25e18da548d32f5a3cb0bfecbf18da0de50e9415515afbdc428e7  physics_first/ring_loop_controls.py
+ddffbb74f8f966ff560c6b146f3f986c9cb5f2063c4d6b69343e4f7d6d2ec0a1  physics_first/ring_loop_forward.py
+7e53adc4e739e6f010bc0811b277c7a462888b3ca464740689844d78fb0bd46d  tests/test_ring_loop.py
+850c2ad1d127cd83f1c0746628637d9a5f37c7c850bcd9efa8ac588ed20efed8  tests/test_ring_loop_archive.py

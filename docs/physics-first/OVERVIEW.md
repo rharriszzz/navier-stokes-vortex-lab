@@ -150,6 +150,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![All 25 pairs of the same five outline positions at 9 mm. With the other trace fixed, facing left or down misses on every map, as does far right or up.](r385/pairs.png)
 
+**Could the flow around a trace tell us when it is misplaced?** Moving the trace a little trades one strip of water for another. On the ideal boundary both strips have the same local rotation to first order. This makes the [circulation check](RING_LOOP.md) insensitive to small shifts. On the sampled maps, 36 of 100 misses showed no clear change in circulation, and 54 of 148 passes showed one. Even this comparison assumes we know the correct tracing.
+
+![In 250 modeled estimates, a circulation change accompanies both misses and passes. Moving one trace down misses with no clear change at the Lower point reading.](r386/loop.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

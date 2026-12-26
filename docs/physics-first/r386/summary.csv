@@ -1,0 +1,7 @@
+model,decision,total,both_fixed,neither,moved_neither,one,both,either
+paired,pass,148,10,94,84,49,5,54
+paired,fail,100,0,36,36,54,10,64
+paired,unresolved,2,0,1,1,0,1,1
+separate,pass,41,10,41,31,0,0,0
+separate,fail,35,0,35,35,0,0,0
+separate,unresolved,174,0,174,174,0,0,0
