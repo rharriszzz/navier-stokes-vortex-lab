@@ -166,6 +166,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![Direct comparison reduces the number with no clear circulation warning from 87 to 30. Similar differences in slowing can produce different circulation warnings.](r389/secant.png)
 
+**Why do vertical tracing errors matter more?** A shift of 1 µm up advances the trace 0.866 µm along the ring's flight direction. The same shift right advances it only 0.500 µm. A [circular-core calculation](RING_FLIGHT.md) predicts the right direction for all 2,820 nonzero predictions, without a fit. Charging endpoints separately leaves 1,400 signs open. The prediction misses the difference between the two sides. Even when both tracings move together, their effects may fail to cancel. Where horizontal and vertical shifts nearly canceled, [120 measured changes](r390/comparisons.csv) ranged from 76% to 141% of the predicted magnitude.
+
+![The two sections swirl in opposite directions but share the same flight axis. The facing response is larger than predicted on every single shift, and the far response smaller.](r390/flight.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

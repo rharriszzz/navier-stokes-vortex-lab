@@ -1,5 +1,25 @@
 # Current session handoff
 
+**R411 · Checkpoint 5 · 26 December 2026 · Scientific R390 · [Why does a vertical tracing error matter more?](docs/physics-first/RING_FLIGHT.md)** · [Figure](docs/physics-first/r390/flight.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+At the 9 mm release, the [circular approximation](docs/physics-first/RING_FLIGHT.md) gives a response of 60 mm/s along flight. A vertical tracing error projects about 1.73 times as far along flight as a horizontal one of the same size. All 2,820 nonzero predictions got the direction of the change in slowing right. The size differed clearly in 2,339. Of the 180 predicted cancellations, 140 left a clear change. In all 40 facing moves the observed magnitude exceeded the prediction, and in all 40 far moves it fell short. No parameter was fitted.
+
+The paired comparison through the original tracing also resolved all 2,820 signs. Charging the endpoints separately left 1,400 of those signs unresolved and agreed in the other 1,420 cases.
+
+The smallest clear [flow change](docs/physics-first/r390/comparisons.csv) among nonzero predictions stayed more than 0.00556 mm²/s from zero after the direct allowance. In the group closest to cancellation, the central changes were 76% to 141% of the prediction. These ratios refer to tracing sensitivity.
+
+[What is hardest to do in water?](docs/physics-first/RING_FLIGHT.md#what-is-hardest-to-do-in-water) Check the ring radius and tilt at a common age as well as gap, core size and circulation. For measurement, compare where both outlines lie along the flight direction and keep their average position too. The circular approximation cannot attribute remaining changes to partner influence, curvature variation, shape or sampling. Real tracing errors, calibration, noise, timing, tracer slip, optics, launch variation and duration remain open.
+
+Added physics_first/ring_flight.py, ring_flight_check.py, ring_flight_controls.py, plot_ring_flight.py, both test_ring_flight modules, RING_FLIGHT.md and [R390 evidence](docs/physics-first/r390/REPLAY.md) with plan, inputs, six tables containing 3,671 records, diagram, replay script and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 5,887 earlier entries, 29 interruption hashes, 393 inputs and 18 result hashes. Checked both frames, 192 analytic examples, 200 section changes, 250 assignments, 3,000 comparisons, three sets of numerical allowances, original labels, independent signs and radical enclosures, the figure and report arithmetic. Passed 15 method tests and 13 independent standard-library checks. The [clean replay](docs/physics-first/r390/resources.txt) passed 972 prerequisite and 1,000 targeted tests and reproduced all 137 generated files byte for byte. The 3 sequential commands took 471.91 s combined, peak RSS 403,900 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical direct outline comparison completed at R411 step 4
+
 **R411 · Checkpoint 4 · 26 December 2026 · Scientific R389 · [Does comparing the two tracings directly help?](docs/physics-first/RING_SECANT.md)** · [Figure](docs/physics-first/r389/secant.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2554,6 +2574,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 5 · Scientific R390 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 7aa1d09. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Flight-direction comparison complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Separate the parts of the tracing response that reverse or stay the same when a shift reverses](#next-task). |
+
+### Historical R411 step 4 checkout
+
 | Field | R411 · Checkpoint 4 · Scientific R389 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2939,6 +2969,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Why can a common shift change the answer?** The [flight-direction prediction](docs/physics-first/RING_FLIGHT.md) expects cancellation in 180 comparisons, but the flow change was clear in 140 of them. Does most of the discrepancy reverse when the tracing shift reverses? How closely does the measured response point along flight?
+
+1. Verify 6,298 prior entries, 29 R374 interruption hashes and 1,000 targeted tests. Freeze the plan and inputs. Recover 137 R379–R390 products, the ten maps, repeated points, both signed sections and all five positions. Retain the 9 mm release, sampling, 0.500 mm correction, support, all numerical allowances, labels and controls.
+2. For each side and axis separate the response into half the difference of the positive and negative moves and half their sum relative to the original. Use full costs on the [direct opposite-position differences](docs/physics-first/r389/sections.csv) and both original-position changes. Keep X = far minus facing outward flow. Derive exactly how its change depends on the mean and difference of the two shifts and the terms unchanged by reversing a shift. Express the two signed response vectors in the nominal flight and perpendicular directions. Compare with [60 mm/s and zero](docs/physics-first/r390/REPLAY.md). Treat these as finite differences on the recorded axes, with no new displacement or fitted derivative.
+3. Rebuild all 250 assignments and all 3,000 differences. Examine the 180 predicted cancellations, both contributions, their signs and the full numerical costs. Preserve exact zeros, strict tests in both directions, independent path and node checks, quadrature controls and earlier decisions. Distinguish physical evidence from an arithmetic identity. Supply a worked example, figure, tables, independent tests and clean byte replay. Stop at this comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_FLIGHT.md#what-is-hardest-to-do-in-water). Separate release geometry and repeatability at the same age from measuring the relative and shared errors of the two tracings. Leave attribution to the partner, variation in cylindrical radius, shape, sampling and finite shifts open unless independently resolved.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical flight-direction prediction completed by R411 step 5
 
 **Can the ring's own swirl explain why moving a trace changes the estimate of slowing?** At the same 9 mm release, [opposite vertical shifts](docs/physics-first/RING_SECANT.md#a-warning-on-one-map-none-on-another) give nearly the same change in slowing on two point maps even though their circulation warnings differ. In [the preceding comparison](docs/physics-first/RING_AGREEMENT.md), changes of 2 µm on each axis in the relative position gave 60 incompatibilities for matching signs and 60 compatible pairs for opposite signs. Test a physical prediction with no fitted coefficient.
 
