@@ -1,5 +1,25 @@
 # Current session handoff
 
+**R411 · Checkpoint 11 · 26 December 2026 · Scientific R396 · [Can the same two circulation changes fit opposite decisions?](docs/physics-first/RING_AMBIGUITY.md)** · [Figure](docs/physics-first/r396/ambiguity.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+The [two signed circulation changes](docs/physics-first/RING_AMBIGUITY.md) distinguish the exact centers of all 146 incompatible pairs from all 1,023 pairs with two accurate estimates. Using magnitudes alone gives 71 exact matches, all on the same map with the same individual moves and one reversed. With the original numerical allowances the magnitudes give 1,026 same-map overlaps and the signs remove 432 of them.
+
+The 594 remaining same-map overlaps involve 89 incompatible and 241 accurate pairs. Of the overlaps, 411 share positive area and 183 share a line or point. There are [82 disjoint conflicts](docs/physics-first/r396/certificates.csv). This limits a guarantee of correct classification over the full intervals, without any condition that larger changes must trigger warnings. It does not count wrong central classifications. Across maps a common rule encounters 4,332 signed overlaps. In the known-original test the same-map count falls from 54 to 49 when signs are kept.
+
+At Narrow with point readings, changes of (+300,+50) µm²/s lie in the intervals of both the incompatible pair 9 to 21 and the accurate pair 18 to 12. The individual section moves are different. The allowance is applied to each reported reading separately.
+
+[What is hardest to do in water?](docs/physics-first/RING_AMBIGUITY.md#what-is-hardest-to-do-in-water) Check whether the gap, tilt, circulation and core profiles repeat at the same age. Keep signed changes in consistent order, the shared velocities and tracing positions. A common allowed reading need not result from one set of numerical errors on the same map. Actual calibration, timing, image distortion, shape errors, sampling, tracer slip, noise, launch repeatability and duration remain open.
+
+Added physics_first/ring_ambiguity.py, ring_ambiguity_check.py, plot_ring_ambiguity.py, both test_ring_ambiguity modules, RING_AMBIGUITY.md and [R396 evidence](docs/physics-first/r396/REPLAY.md) with plan, inputs, five tables containing 9,975 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 8,740 earlier entries, 29 interruption hashes, 540 inputs and 16 result hashes. Checked 1,936 small interval combinations, 200 edges, 250 assignments, 3,000 comparisons, 163,158 candidate links, 6,921 common readings, 96 matchings and covers, all orientation flags and earlier labels, samples, figure and report. Passed 12 method tests and ten independent standard-library checks. The [clean replay](docs/physics-first/r396/resources.txt) passed 1,138 prerequisite and 1,160 targeted tests and reproduced all 207 generated files byte for byte. The 4 sequential commands took 650.85 s combined, peak RSS 588,712 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical ordering of circulation magnitudes completed at R411 step 10
+
 **R411 · Checkpoint 10 · 26 December 2026 · Scientific R395 · [Can larger circulation changes identify a serious disagreement?](docs/physics-first/RING_ORDER.md)** · [Figure](docs/physics-first/r395/order.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2674,6 +2694,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 11 · Scientific R396 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication eaddb6a. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Comparison of signed and unsigned intervals complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Can one consistent set of numerical terms on the same map make two readings agree?](#next-task). |
+
+### Historical R411 step 10 checkout
+
 | Field | R411 · Checkpoint 10 · Scientific R395 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3119,6 +3149,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can one consistent set of numerical terms on a single map make two circulation changes coincide?** With signed changes, the [separate intervals](docs/physics-first/RING_AMBIGUITY.md) overlap in 594 comparisons on one map and 49 with the known original. Test that ambiguity with the same numerical terms for every reuse of a slope, position or edge. Keep the separate-interval result intact.
+
+1. Verify 9,296 earlier entries, 29 R374 interruption hashes and 1,160 targeted tests. Freeze the plan and inputs. Reproduce 207 R379–R396 files and the 13 direct tables. Keep the same 9 mm release, ten maps, point repeats, grid, 0.500 mm pitch and correction, signed traversals, origins, five positions and all earlier controls. Recover the two R395 groups and all R396 same-map outcomes.
+2. Represent each section change as a signed linear combination of the two original slope components, four position remainders and its R387 edge residual with the R394 costs. Bind one allowance to each term on a given section and map. Reverse the residual with the edge. Require exact recovery of every signed center and entire marginal cost before comparing changes. Test equality by subtracting coefficient vectors first and then summing absolute costs. For both signs on the pair as a whole, and independently for magnitudes, check common inputs against the unsimplified expressions. Keep the original orientation fixed in the known-reference test. Include exact identities, strict separation, touching limits and the cases from Narrow.
+3. Count which separate overlaps can be excluded with this sharing. Verify explicit allowances giving a common value for the rest and strict margins for exclusions. Include totals by map, individual cases, independent arithmetic checks, figure and clean replay. Preserve earlier verdicts. The allowances describe an algebraic model of numerical dependence. No new velocity error, noise realization or physically attainable discrepancy is implied. Stop at this sharing comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_AMBIGUITY.md#what-is-hardest-to-do-in-water). Keep repeatability of the release separate from distinguishing two ways of tracing the outlines on the same frame. Do not infer equipment tolerances or experimental probabilities.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical interval comparison completed by R411 step 11
 
 **Could signed circulation differences distinguish the two groups within their numerical intervals?** The [ordering comparison](docs/physics-first/RING_ORDER.md) rules out perfect separation by any warning that stays in force as either magnitude grows. Drop that restriction. Ask whether two changes measured to their recorded precision could be consistent with either an incompatible pair or an accurate pair. How much does keeping signs help?
 

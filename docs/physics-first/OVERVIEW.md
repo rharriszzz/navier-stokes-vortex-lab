@@ -194,6 +194,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two accurate readings have larger changes on both sides than a pair of incompatible readings. At least 279 accurate pairs must also be flagged if the rule can vary by map.](r395/order.png)
 
+**Do the signs resolve the ambiguity?** Across incompatible and accurate pairs of tracings the [two signed changes](RING_AMBIGUITY.md) never match exactly. But 594 comparisons on the same map have intervals that permit a common input. This prevents a guarantee over the full intervals. The next question is whether the measurements could agree if repeated positions and slopes on one map have the same errors.
+
+![Two pairs with identical circulation magnitudes have different signs. Two other pairs can give the same signed reading within their numerical allowances.](r396/ambiguity.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
