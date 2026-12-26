@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R397 · 26 December 2026.** [Reusing the same numerical terms](docs/physics-first/RING_CONSISTENT.md) rules out 217 of 594 apparent matches between incompatible and accurate pairs of tracings. The remaining 377 have exact solutions one comparison at a time. Keep the signed displacement and common velocity data with each reading. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R396 · 26 December 2026.** [Keeping the signs](docs/physics-first/RING_AMBIGUITY.md) separates all 71 exact matches in circulation magnitudes between incompatible and accurate pairs. Allowing for numerical uncertainty still leaves 594 same-map overlaps. A rule based only on the two changes cannot guarantee the correct decision over each entire interval. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R395 · 26 December 2026.** [Large circulation changes](docs/physics-first/RING_ORDER.md) can accompany two accurate tracings. Any warning based on the two magnitudes that stays on as either grows must flag **at least 279 accurate pairs** to catch all 146 incompatible pairs. A common rule for all ten maps raises the lower bound to 474. · [Next task](SESSION_HANDOFF.md#next-task)

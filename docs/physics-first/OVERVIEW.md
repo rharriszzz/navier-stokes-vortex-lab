@@ -198,6 +198,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two pairs with identical circulation magnitudes have different signs. Two other pairs can give the same signed reading within their numerical allowances.](r396/ambiguity.png)
 
+**Can the same error explain both readings?** On a given map, two outline moves with the same displacement use exactly the same linear response. [Identifying those shared terms](RING_CONSISTENT.md) rules out 217 of the 594 signed matches. Individual solutions for the other 377 leave open which matches on a single map could hold at the same time.
+
+![Two apparent matches on the Narrow point map. One is excluded after accounting for common slopes. The other remains possible.](r397/consistent.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

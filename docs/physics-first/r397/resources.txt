@@ -1,0 +1,113 @@
+Scientific R397 · Request R411, step 12 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint fc6b126.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 9,296 earlier entries, 29 interruption hashes and 1,160
+prerequisite tests. Rechecked the previous clean products. Froze
+the plan and 557 inputs. Verified all vertices for 1,458 small
+examples and checked strict separation, exact ties and reversal.
+
+Rebuilt all 200 edges, 250 assignments and 3,000 comparisons. Verified
+each center and full cost, all 16,305 same-map comparisons of opposite
+groups, 1,080 links, 1,479 orientations, 44 matchings and covers.
+Five tables with 2,967 records. Independent sparse arithmetic used
+opposite corners and exact interpolation for feasible witnesses.
+Inspected both panels and checked the numbers, all example labels
+and every link after sharing just the two slopes. One feasible
+orientation for each signed link. The smallest positive gap in a
+previously overlapping signed comparison is above 3.672 µm²/s.
+No change to the earlier decisions or marginal uncertainties.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.32     7,816    0
+1,160 prerequisite tests                               38.32   588,384    0
+557 input hashes                                        0.03     7,796    0
+11 method tests including 1,458 boxes                   0.55    83,136    0
+Test agreement with shared terms                        1.83   109,188    0
+Reuse, cancellations and margins                        0.40    43,532    0
+Check Narrow examples                                   0.12    43,100    0
+11 independent standard-library checks                  1.58    76,616    0
+All 1,182 targeted tests                               40.20   594,216    0
+Two examples and ten maps                               0.59    87,312    0
+Figure, examples and all slope-only sets                0.13    43,884    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           135.85   588,576    0
+  1160                                                 38.36   588,576    0
+  r379                                                 36.41   104,980    0
+  r379 figure                                           0.57    87,744    0
+  r380                                                 17.28   103,060    0
+  r380 figure                                           0.40    89,340    0
+  r381                                                 21.14   103,264    0
+  r381 figure                                           0.38    86,464    0
+  r382                                                 19.81   103,960    0
+  r382 figure                                           0.37    87,188    0
+Replay traces                                         179.27   122,064    0
+  r383                                                 73.41   122,064    0
+  r383 figure                                           0.48    88,300    0
+  r384                                                 30.39   112,064    0
+  r384 figure                                           0.39    88,976    0
+  r385                                                 34.43   118,852    0
+  r385 figure                                           0.36    86,792    0
+  r386                                                 38.39   120,076    0
+  r386 figure                                           0.34    84,776    0
+Replay comparisons                                    222.34   169,652    0
+  r387                                                 45.41   124,620    0
+  r387 figure                                           0.43    90,320    0
+  r388                                                  3.29   111,188    0
+  r388 figure                                           0.38    93,652    0
+  r389                                                 92.62   155,940    0
+  r389 figure                                           0.36    86,540    0
+  r390                                                  1.39    96,832    0
+  r390 figure                                           0.33    85,596    0
+  r391                                                  2.10   103,420    0
+  r391 figure                                           0.36    85,876    0
+  r392                                                 25.08   130,544    0
+  r392 figure                                           0.38    89,764    0
+  r393                                                 48.57   169,652    0
+  r393 figure                                           0.38    89,300    0
+Replay response                                       115.79   594,608    0
+  r394                                                 69.03   233,004    0
+  r394 figure                                           0.50    88,496    0
+  r395                                                  1.43   107,852    0
+  r395 figure                                           0.36    88,744    0
+  r396                                                  1.76   105,988    0
+  r396 figure                                           0.39    93,016    0
+  r397                                                  1.86   109,508    0
+  r397 figure                                           0.37    87,276    0
+  1182                                                 39.05   594,608    0
+
+The 4 sequential replay commands took 653.25 s in total, peak RSS
+594,608 KiB. Passed 1,160 prerequisite and 1,182 targeted tests. All
+213 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+58bcbcf23d54423e1bcbc3ffb82b54a76ce6f7b3ce5be1ab487fb9424bcbd40c  docs/physics-first/RING_CONSISTENT.md
+5d5a731cf58a67d52e3c4294bb22e1344f33d12a6e0893ad2e4a15deacd38e40  docs/physics-first/r397/PLAN.md
+63881f73763f7dbaeba7cc0fd2c8674a7016734c973bc74e9dc9cc7234323f4f  docs/physics-first/r397/REPLAY.md
+58b0dfd01be2115f157f49f52e070e82db5ceca0bf26ad138bb2830174dafbc2  docs/physics-first/r397/certificates.csv
+e0dd4ace24dfac0d94fcee50eb22b6c4e8bc58ebe0d65950689801a160035973  docs/physics-first/r397/consistent.png
+2fe142aea049ded9fea21ab2a800b1f413c3e473be82433c18f5aebd731b4ec6  docs/physics-first/r397/inputs.sha256
+cfe24e8158d9bd3d16618bc1bf8da8268abb7496b6edcd1f52a2d696eba3ee61  docs/physics-first/r397/links.csv
+7cee83cf4169e1154b4ca6e2a5b919166d5819aab5a497ad559d2c0c06511dc0  docs/physics-first/r397/orientations.csv
+0d3c2aa377241699d980019f1eae9ecfcc9022f628e18585a3f85bb8e13478e9  docs/physics-first/r397/replay.sh
+0992e14c78cbfabf23a1eb9897adba5a14c22eaef57e7dc9c9cf22b497db0354  docs/physics-first/r397/summary.csv
+1dbecba3409cb8fa0f68c9645ce0c3dad168baf4ec152310d3ab771f7052970e  docs/physics-first/r397/terms.csv
+e0ffb0c3ba5321f9adbec8b98254ecd217feafe66cb22a7615a19287a35c44c0  physics_first/plot_ring_consistent.py
+6fec7e6e0c669e971142cb49a1289fd48143a12a34bff98dc70f37d47eda5898  physics_first/ring_consistent.py
+afe02c6533c559a0a132a3c8da94add849d06e6a01debf40864f2ec87140e2bb  physics_first/ring_consistent_check.py
+01920ed85063c9949abaa3a7ed41422afe87c9b9817f0ee6a83049339505e835  tests/test_ring_consistent.py
+30743f14f246af19257ed0fb67b7000a9a86e717419eb27fadc62e54a4696c4f  tests/test_ring_consistent_archive.py

@@ -1,5 +1,23 @@
 # Current session handoff
 
+**R411 · Checkpoint 12 · 26 December 2026 · Scientific R397 · [Can reused terms have one consistent value?](docs/physics-first/RING_CONSISTENT.md)** · [Figure](docs/physics-first/r397/consistent.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+With one value for every [reused numerical term](docs/physics-first/RING_CONSISTENT.md), 217 of 594 apparent signed matches between incompatible and accurate pairs disappear. The same 217 are excluded just by sharing the slopes. The other 377 have exact common readings in this algebraic model. They involve 72 of 146 incompatible and 208 of 1,023 accurate pairs. Of the 377, 329 occur on the three Narrow maps and none on the two Upper maps. For magnitudes the count falls from 1,026 to 547. For a known original all 49 signed and all 54 magnitude matches remain possible.
+
+On the Narrow point map the earlier (+300,+50) µm²/s example fails under sharing. The two facing displacements are identical. The 20.326 µm²/s difference has only 8.795 µm²/s available to close it. Compare the same incompatible tracings 9 to 21 with the accurate 3 to 12 instead and both allow (+256.139,+0.563) µm²/s after rounding. We can choose [68 disjoint signed links](docs/physics-first/r397/certificates.csv) individually. This leaves open which links can occur together.
+
+[What is hardest to do in water?](docs/physics-first/RING_CONSISTENT.md#what-is-hardest-to-do-in-water) Establish whether the gap, tilt, circulation and core profiles repeat at matched ages. Keep the common velocities and signed outline displacements to establish which errors can cancel. No physically realized field error or launch repeatability follows. Timing, calibration, shape changes, image distortion, sampling, noise, tracer slip and duration remain open.
+
+Added physics_first/ring_consistent.py, ring_consistent_check.py, plot_ring_consistent.py, both test_ring_consistent modules, RING_CONSISTENT.md and [R397 evidence](docs/physics-first/r397/REPLAY.md) with plan, inputs, five tables containing 2,967 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept six earlier local edits separate.
+
+Verified 9,296 earlier entries, 29 interruption hashes, 557 inputs and 16 result hashes. Recovered the original centers and costs on 200 section edges, 250 assignments and 3,000 pairs. Checked 16,305 same-map comparisons, 1,080 links, 1,479 orientations, 44 matchings and covers, all signs, examples and figure values. Passed 11 method tests with 1,458 small boxes and 11 independent standard-library checks. Each surviving signed link has exactly one relative orientation. The [clean replay](docs/physics-first/r397/resources.txt) passed 1,160 prerequisite and 1,182 targeted tests and reproduced all 213 generated files byte for byte. The 4 sequential commands took 653.25 s combined, peak RSS 594,608 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical signed intervals completed at R411 step 11
+
 **R411 · Checkpoint 11 · 26 December 2026 · Scientific R396 · [Can the same two circulation changes fit opposite decisions?](docs/physics-first/RING_AMBIGUITY.md)** · [Figure](docs/physics-first/r396/ambiguity.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2694,6 +2712,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 12 · Scientific R397 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication fc6b126. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Comparison of reused numerical terms complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Which matches can hold together on the same map?](#next-task). |
+
+### Historical R411 step 11 checkout
+
 | Field | R411 · Checkpoint 11 · Scientific R396 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3149,6 +3177,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Which matches can hold together on the same map?** The [377 signed matches](docs/physics-first/RING_CONSISTENT.md) between incompatible and accurate pairs each have a consistent solution. They might require different values of the same term. On one map, which pairs of matches can coexist? How many disjoint matches can be demonstrated at once?
+
+1. Verify 9,869 earlier entries, 29 R374 interruption hashes and 1,182 targeted tests. Freeze the comparison and inputs. Reproduce 213 R379–R397 products and 13 direct tables. Keep the same 9 mm release, ten maps and point repeats, grid, 0.500 mm pitch and correction, origins, five positions, signed traversals, earlier groups, marginal costs and controls. Recover the 377 signed links, and separately the 49 with a known original. Verify the unique feasible relative orientation of each.
+2. Take every two distinct signed links in one problem and map. Impose both equalities with a single shared set of R397 numerical terms for the entire section. Do this for each side. Use exact arithmetic. For example, enforce one linear equality inside the fourfold bounds and find the two extrema of the other by ordering their coefficient ratios. Check the result independently by projecting onto directions normal to each generator of the two-dimensional range. Include dependent equations, repeated or fixed sides, sign reversal, boundary ties and shared endpoints. Verify concrete common values by substitution and give strict separating inequalities for exclusions.
+3. Count joint cases and exclusions by map and distinguish links with four distinct records. Give certified lower and upper bounds on the number of disjoint signed matches that can hold together, with explicit common numerical terms and a verified matching for the lower bound. Use pairwise exclusions where useful to improve the upper bound. Pairwise feasibility alone cannot establish joint feasibility of larger sets. Report any remaining gap. Include examples, tables, figure, independent checks and clean replay. Keep the separate-interval guarantees and all scientific decisions intact. Stop at this simultaneous comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_CONSISTENT.md#what-is-hardest-to-do-in-water). Separate repeating the launch from interpreting multiple tracings on one velocity map. Even consistent numerical discrepancies need not correspond to an attainable velocity field or an experimental error.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical comparison of reused numerical terms completed by R411 step 12
 
 **Can one consistent set of numerical terms on a single map make two circulation changes coincide?** With signed changes, the [separate intervals](docs/physics-first/RING_AMBIGUITY.md) overlap in 594 comparisons on one map and 49 with the known original. Test that ambiguity with the same numerical terms for every reuse of a slope, position or edge. Keep the separate-interval result intact.
 
