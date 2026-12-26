@@ -1,0 +1,17 @@
+group,label,total,old_neither,old_one,old_both,neither,one,both,gained,lost,maps_neither
+original,pass,148,94,49,5,13,52,83,81,0,10
+original,fail,100,36,54,10,3,46,51,33,0,3
+original,unresolved,2,1,0,1,0,0,2,1,0,0
+comparisons,all,3000,1250,1450,300,97,1231,1672,1153,0,8
+outcomes,pass_pass,1023,505,444,74,29,463,531,476,0,8
+outcomes,pass_fail,1480,545,771,164,52,534,894,493,0,8
+outcomes,pass_unresolved,26,5,10,11,0,9,17,5,0,0
+outcomes,fail_fail,450,192,215,43,15,215,220,177,0,6
+outcomes,fail_unresolved,20,3,10,7,1,10,9,2,0,1
+outcomes,unresolved_unresolved,1,0,0,1,0,0,1,0,0,0
+two_points,above,142,28,83,31,0,35,107,28,0,0
+two_points,below,2852,1221,1364,267,97,1194,1561,1124,0,8
+two_points,unresolved,6,1,3,2,0,2,4,1,0,0
+band,incompatible,146,30,83,33,0,37,109,30,0,0
+band,compatible,2850,1219,1364,267,97,1192,1561,1122,0,8
+band,open,4,1,3,0,0,2,2,1,0,0

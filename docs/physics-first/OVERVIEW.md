@@ -186,6 +186,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The term from curvature within grid cells is larger than the term from crossings. One pair at Narrow has a negative change under the full calculation.](r393/remainder.png)
 
+**Does detecting a smaller circulation change help?** A more precise [calculation around the outlines](RING_SIGNAL.md) finds a change in all 146 pairs where the two estimates cannot both be within 1% of any common slowing. It also finds one in 994 of 1,023 pairs where both estimates are accurate. In the closest of those 146 cases, the warning is about 0.044 parts per million of the nominal circulation. Its numerical resolution depends on using the same velocities for both tracings.
+
+![Circulation changes in nearly all pairs, even when both estimates are accurate. The two downward moves both miss the accuracy goal but only one has a clear change.](r394/signal.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

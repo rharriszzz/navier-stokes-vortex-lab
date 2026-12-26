@@ -1,0 +1,134 @@
+Scientific R394 · Request R411, step 9 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 7fbae7b.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 7,681 earlier entries, 29 interruption hashes and 1,088
+prerequisite tests. Rechecked all previous clean products. Froze the
+plan and 493 input hashes before comparing circulation. Checked known
+analytic responses before the maps and measured both sides at Lower
+with point readings before the complete comparison.
+
+Fourteen tables with 15,348 records. Checked 336 manufactured responses,
+13,068 regenerated geometry records, 10,400 forward and node components,
+40 derivative and 160 curvature costs, 80 individual moves, 200 section
+changes, 250 assignments, 3,000 comparisons, 48,000 scale combinations
+and 12,000 common-value corners. Checked interior zeros, ties, ordering,
+earlier budgets and labels. Inspected the figure and checked the printed
+numbers against the tables. No scientific control or limit changed.
+
+The first archive audit omitted a coefficient lookup argument. Corrected
+the helper and all seven checks passed. The first extended audit expected
+paired and separate accuracy labels to match. Those published decisions
+differ in 2,731 of the 3,000 pairs. Verified that paired decisions match
+all prior paired and direct records and the separate decisions match all
+separate records. Added the separate outcomes column and rechecked every
+other field against the first run, with no differences. Both test errors
+are included in the timings. No original publication, numerical cost,
+sample, decision or control changed. No managed or one-use allocation.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.24     7,980    0
+1,088 prerequisite tests                               34.76   490,760    0
+493 input hashes                                        0.02     7,812    0
+336 disk responses and both orientations                5.44    97,268    0
+Full Lower point, geometry and budgets                 11.87   134,496    0
+First pass, all ten maps                               69.66   232,532    0
+16 method tests                                         0.50    86,156    0
+Sign counts, clearances and reversals                   0.11    40,800    0
+First archive run, missing key argument                 0.43    70,636    1
+7 archive tests with corrected key                      0.89    86,788    0
+First 13, labels from different budgets                 2.48   142,012    1
+Check which outcomes can differ                         0.12    48,380    0
+All ten maps with both sets of labels                  69.56   232,564    0
+Confirm only new column differs                         0.05    15,412    0
+All 13 standard-library checks                          2.16   149,304    0
+Circulation warning and cancellation                    0.58    88,180    0
+All 1,117 targeted tests                               36.81   527,728    0
+Counts and component ranges                             0.10    29,104    0
+Report, figure and printed limits                       0.12    43,336    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           129.04   491,184    0
+  1088                                                 34.68   491,184    0
+  r379                                                 33.62   105,744    0
+  r379 figure                                           0.63    87,692    0
+  r380                                                 17.10   102,912    0
+  r380 figure                                           0.40    89,080    0
+  r381                                                 21.07   102,928    0
+  r381 figure                                           0.38    86,600    0
+  r382                                                 19.89   104,392    0
+  r382 figure                                           0.38    86,808    0
+Replay traces                                         179.37   121,648    0
+  r383                                                 73.39   121,648    0
+  r383 figure                                           0.48    88,592    0
+  r384                                                 30.40   111,992    0
+  r384 figure                                           0.40    89,024    0
+  r385                                                 34.55   119,424    0
+  r385 figure                                           0.35    86,784    0
+  r386                                                 38.61   120,088    0
+  r386 figure                                           0.33    84,756    0
+Replay comparisons                                    222.08   169,908    0
+  r387                                                 45.24   124,740    0
+  r387 figure                                           0.44    90,312    0
+  r388                                                  3.33   111,424    0
+  r388 figure                                           0.37    93,820    0
+  r389                                                 92.90   156,416    0
+  r389 figure                                           0.34    86,228    0
+  r390                                                  1.38    96,960    0
+  r390 figure                                           0.34    85,716    0
+  r391                                                  2.07   103,744    0
+  r391 figure                                           0.35    85,948    0
+  r392                                                 25.17   130,044    0
+  r392 figure                                           0.39    88,876    0
+  r393                                                 48.37   169,908    0
+  r393 figure                                           0.38    90,464    0
+Replay response                                       107.80   527,960    0
+  r394                                                 69.08   233,168    0
+  r394 figure                                           0.50    88,360    0
+  1117                                                 37.43   527,960    0
+
+The 4 sequential replay commands took 638.29 s in total, peak RSS
+527,960 KiB. Passed 1,088 prerequisite and 1,117 targeted tests. All
+194 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+f5db8724119ee15a380774fd3c02c2bf2f7e55bca1cfc305a4f9519eac8df906  docs/physics-first/RING_SIGNAL.md
+643892c7e7c836ff0aa80ccf58adf8d8181186e29dcbeb0252ca7d5ec3aed78a  docs/physics-first/r394/PLAN.md
+7e0027c1752ee0e33ad6cf54f4b3a9c0fbbbf2024ea1addb2fc862b7f878ec61  docs/physics-first/r394/REPLAY.md
+8c3e9804285ba14bb0c849e28739bcf4a63911f776a89828d894d3437efc12e0  docs/physics-first/r394/assignments.csv
+6d6a7ae1b55f877c3275c8cfd5810e07b2ddc3c195286b69edc1a46514052ef8  docs/physics-first/r394/changes.csv
+951da0370546fd3e2825303c5232b926d1c17fa37e169173061a4adbc259e251  docs/physics-first/r394/circles.csv
+c370f8f78eba2fcdd4bc9e75516673efddb45e10f9f576527e3511531cc661b9  docs/physics-first/r394/comparisons.csv
+e5998e49faa275bb19dfc8015dac6f2b214026c23271299bd3b73d5ffd69c853  docs/physics-first/r394/forward.csv
+9dc1c38f5366890635a5858edc6dbc3ccf8839b4ee952b68ce7e697a54315281  docs/physics-first/r394/geometry.csv
+82ed44ca7276ffbed232c2d264119d4ad51c23ec93aa1267a680bfa771bd59a9  docs/physics-first/r394/inputs.sha256
+5334db7f4880adf3ecd71b59c96133bdc9cc017d63aa863648c9fbe48c4b5ce9  docs/physics-first/r394/moves.csv
+79df8894f6319394012a8f2d3c3a54ee479b4169894cd31ae7aff5105ac4a45f  docs/physics-first/r394/replay.sh
+191eec18a40a4cd45a794462d2072295ff9dd3b0959ccac805ab8f6f8a3ae097  docs/physics-first/r394/sections.csv
+e024d9f66e01dad16662f5b09bfeb9e35cee976da71eb527850a888b07f36f78  docs/physics-first/r394/signal.png
+d6f85981c02ef30411c36ccdb1f7df07f10d3a15d0ce9a25a5dc2b17c11fb3be  docs/physics-first/r394/slope_changes.csv
+14034f497fe684ff74a4eb121b5e70b334f4a5fef7e868c6200d7dec843dc408  docs/physics-first/r394/slope_forward.csv
+f255f276d52dc49b509167aa58ceb1f7b3c3c60d7e15251fdfa2ad0168522ab2  docs/physics-first/r394/slope_uncertainty.csv
+6007e6b87ae1c9490abe8b3ad78c5c09d8e19eaa8e53b66762ba890bf0a00c58  docs/physics-first/r394/summary.csv
+8392b112c0f6a409fafbdf1ee9995b60d18a68aca22594a897953590fafabd68  docs/physics-first/r394/transitions.csv
+09a3791ba4dabefff79cab7ff4229b94760aecb6d00b4834490e19e7942d0f91  docs/physics-first/r394/uncertainty.csv
+8c9e1132c598bb9f5e7eedb1d16839a83558379e24e515b058d5b37086b1e2be  physics_first/plot_ring_signal.py
+e62f4a932325dc32d83856cfa1279de78881fda1ab3c1d7a92cb6421c36f8c07  physics_first/ring_signal.py
+9eb9d4a6dfc20e1b33700567fca905bbb8abca421f9484b9db434b3a4f1602a1  physics_first/ring_signal_check.py
+5d94a7724f998b4b8639ef75aa8e2d51c5dfa1958a257b428267736e460f120e  physics_first/ring_signal_compare.py
+72413a6d2f5b6cec803ccbadd7e033441de9c34674d0069408028de91d3f473f  physics_first/ring_signal_measure.py
+04b5c3682865b2a6e124f297bd9454e69157b82d078c30a0ed44398ac82f5702  tests/test_ring_signal.py
+e30dfc5871cc1989a9c0a77eab2b23cd74553ece3ff71bb784fa083c9e85263c  tests/test_ring_signal_archive.py

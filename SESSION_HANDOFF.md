@@ -1,5 +1,25 @@
 # Current session handoff
 
+**R411 · Checkpoint 9 · 26 December 2026 · Scientific R394 · [When does circulation warn us about a disagreement in slowing?](docs/physics-first/RING_SIGNAL.md)** · [Figure](docs/physics-first/r394/signal.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+The [full circulation calculation](docs/physics-first/RING_SIGNAL.md) resolves a change on at least one outline in all 146 pairs of tracings that cannot both meet the 1% goal for any common slowing. It also resolves one in 994 of the 1,023 pairs where both estimates are accurate against the modeled effect. Of 97 pairs without a clear change, 15 have two misses.
+
+All 30 [earlier incompatible pairs](docs/physics-first/RING_SECANT.md) with neither change clear now have a clear change. One more pair moves from open to incompatible. Of all 3,000 comparisons, 2,850 allow a common slowing and four remain open. The modeled two-point test gives 142 above, 2,852 below and six open. No original verdict or cost was overwritten.
+
+With the original tracing as a reference, three of 100 misses have no clear circulation warning. All three move only the facing outline down 1 µm at Narrow. The part beyond the linear prediction is negative in all 80 individual moves. In 15 moves the local slope and the complete change have clear opposite signs. At Lower with point readings a downward move of the facing trace gives +42.7 µm²/s from the slope and −272.3 µm²/s for the full change.
+
+[What is hardest to do in water?](docs/physics-first/RING_SIGNAL.md#what-is-hardest-to-do-in-water) Check launch repeatability at matched ages for gap, tilt, core profile and circulation jointly. At the 9 mm release the weakest clear warning in an incompatible pair is about 0.044 parts per million of the reference circulation. It depends on reusing exactly the same velocities. Keep both positions and the signed flow across each outline. Actual sampling, shape error, calibration, image distortion, tracer slip, timing, noise and duration remain open.
+
+Added physics_first/ring_signal.py, ring_signal_measure.py, ring_signal_compare.py, ring_signal_check.py, plot_ring_signal.py, both test_ring_signal modules, RING_SIGNAL.md and [R394 evidence](docs/physics-first/r394/REPLAY.md) with plan, inputs, 14 tables containing 15,348 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 7,681 earlier entries, 29 interruption hashes, 493 inputs and 27 result hashes. Checked 336 manufactured responses, 13,068 geometry records, 10,400 component evaluations, 200 section edges, 250 assignments, 3,000 comparisons, 48,000 scale combinations, 12,000 ratio corners, numerical costs, earlier decisions, figure and report. Corrected a missing argument in a test helper and an audit that compared labels from different budgets. Recorded both sets, which differ for 2,731 pairs, and checked every existing field stayed identical. Passed 16 method tests and 13 independent standard-library checks. The [clean replay](docs/physics-first/r394/resources.txt) passed 1,088 prerequisite and 1,117 targeted tests and reproduced all 194 generated files byte for byte. The 4 sequential commands took 638.29 s combined, peak RSS 527,960 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical finite remainder calculation completed at R411 step 8
+
 **R411 · Checkpoint 8 · 26 December 2026 · Scientific R393 · [Can the response bend enough to change the predicted sign?](docs/physics-first/RING_REMAINDER.md)** · [Figure](docs/physics-first/r393/remainder.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2636,6 +2656,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 9 · Scientific R394 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 7fbae7b. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Comparison of circulation warnings and the two tests of slowing complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Can larger circulation changes distinguish incompatible pairs from accurate ones?](#next-task). |
+
+### Historical R411 step 8 checkout
+
 | Field | R411 · Checkpoint 8 · Scientific R393 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3061,6 +3091,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can larger circulation changes distinguish incompatible pairs from accurate ones?** The [full calculation](docs/physics-first/RING_SIGNAL.md) resolves a change in all 146 incompatible pairs but also in 994 of 1,023 pairs that both pass. Test whether the sizes of the two changes could separate the groups. Consider any rule that keeps a warning in force when either absolute circulation difference increases with the other fixed. This includes a threshold on the larger change or on either side separately. Do not fit a cutoff.
+
+1. Verify 8,201 earlier entries, 29 R374 interruption hashes and 1,117 targeted tests. Freeze the plan and inputs. Reproduce 194 R379–R394 products, 13 direct tables and all controls. Recover all 200 edges, 250 assignments and 3,000 comparisons with their earlier decisions and full costs on the same ten maps. Keep the 9 mm release, 0.500 mm pitch and correction, the five recorded positions and both signed sections.
+2. Compare each incompatible pair with each pair of accurate estimates. If the good pair has at least as large a change on both sides, requiring a warning for the incompatible pair forces one for that good pair. Test central values and strict fourfold intervals. Treat an identical unordered edge reused on the same map as an exact tie. Distinguish guaranteed ordering from possible ordering. Check the counts of distinct pairs on each side of this comparison, including the lower limit on warnings among good pairs if every incompatible pair must be flagged. First allow a separate rule per map, then ask about a common rule. Distinguish ordering of the observations from ordering of their numerical bounds.
+3. Check the same question with the known original reference among the moved passes and misses. Keep the two open decisions and the ten unchanged originals separate. Include exact examples, uncertainty, independent order and identity checks, figure, tables and clean replay. Explain what remains possible with signed readings or other evidence. Stop at this ordering comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_SIGNAL.md#what-is-hardest-to-do-in-water). Keep launch repeatability and the challenge of locating the two outlines on one velocity image separate. Avoid estimating an experimental probability, a device tolerance or a fitted warning rule.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical full circulation comparison completed by R411 step 9
 
 **When does circulation warn us about a disagreement in slowing?** Use the [complete change](docs/physics-first/RING_REMAINDER.md) to test circulation around each section and the two tests of flow across them. Previously 30 of 145 incompatible pairs had [no clear circulation change](docs/physics-first/RING_SECANT.md). The answer may depend on how well we resolve a small change on a fixed map.
 

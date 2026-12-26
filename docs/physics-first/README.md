@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R394 · 26 December 2026.** [Circulation changes](RING_SIGNAL.md) in all 146 pairs of tracings that cannot both meet the 1% goal. It also changes in **994 of 1,023 pairs where both estimates are accurate**. Resolving a tiny difference on one map says little about which tracing to trust. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R393 · 26 December 2026.** The local slope gives the sign of the change in all **3,000 comparisons** of two tracings. [Integrating the full remainder](RING_REMAINDER.md) resolves the 40 signs that were unclear from the endpoint calculation. This holds for the recorded 1 µm moves on the ten reconstructed maps. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R392 · 26 December 2026.** The [difference between the two sides](RING_TANGENT.md) persists as the tracing error tends to zero. The slope at the original outlines predicts the sign of all 2,960 clear changes. Another 40 moves have clear local predictions while the measured changes stay uncertain. · [Next task](../../SESSION_HANDOFF.md#next-task)
