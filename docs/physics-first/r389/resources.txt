@@ -1,0 +1,117 @@
+Scientific R389 · Request R411, step 4 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint b293152.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 5,496 cumulative entries, 29 interruption hashes and 941 tests
+and matched earlier clean products against this checkout. Froze PLAN.md
+and 367 inputs before computing the new direct divided differences.
+
+Ten tables, 11,790 records. Verified 192 analytic cases, 5,412 direct
+weight rows, 48 divided vectors, 1,248 identities, 1,248 refinement
+rows, 288 moment controls, 96 weight budgets, 240 section costs, 3,000
+two-tracing decisions and 18 groups. Recovered the nodal products and
+all charges on the same 902 addresses and 2,266 velocity pairs. Checked
+48,000 signed reference corners and 12,000 sum/difference corners, with
+an interior zero where needed. Inspected the figure and verified its
+counts and limits, unit conversion, printed allowances and examples.
+No failed scientific control, resource refusal or one-use allocation.
+
+Of the 1,023 comparisons with two passing estimates, a clear change
+in at least one circulation occurs in 518 under the direct costs, up
+from 380 through the original. Among the 450 with two misses, a
+change is clear in 258, up from 233. These counts check interpretation.
+
+The largest native-cut discrepancy in the coefficient change was
+6.89734e-9 mm for the facing 3 to 4 comparison at Narrow with the
+four-point Gauss rule. The eight-point and final rules each stayed
+below 1.35e-13 mm. Kept the entire coarse discrepancy after division
+in the direct charge. All 1,248 checks met the original 1e-8 mm gate.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.13     7,848    0
+941 prerequisite tests                                 24.27   377,816    0
+367 input hashes                                        0.01     8,076    0
+Checks on both polynomial flows                         7.19    99,980    0
+First six direct divided differences                   10.70   114,212    0
+Complete direct calculation and controls               92.44   156,072    0
+14 method checks                                        0.31    83,952    0
+First six standard-library geometry checks              0.19    45,292    0
+Counts, examples and extrema                            0.06    25,592    0
+All 17 standard-library checks                          1.82    70,764    0
+All 972 targeted tests                                 26.07   395,308    0
+Circulation intervals and counts                        0.41    86,320    0
+Report and figure arithmetic                            0.08    32,100    0
+Circulation changes when both estimates pass            0.06    23,484    0
+Native and shared cuts by refinement                    0.05    20,172    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           123.14   378,048    0
+  941                                                  25.57   378,048    0
+  r379                                                 36.28   105,444    0
+  r379 figure                                           0.77    87,156    0
+  r380                                                 17.22   102,852    0
+  r380 figure                                           0.40    89,568    0
+  r381                                                 21.30   103,172    0
+  r381 figure                                           0.36    86,612    0
+  r382                                                 20.14   103,880    0
+  r382 figure                                           0.39    87,180    0
+Replay traces                                         178.72   122,272    0
+  r383                                                 73.05   122,272    0
+  r383 figure                                           0.47    88,492    0
+  r384                                                 30.50   112,200    0
+  r384 figure                                           0.40    89,048    0
+  r385                                                 34.31   119,740    0
+  r385 figure                                           0.36    86,840    0
+  r386                                                 38.61   120,424    0
+  r386 figure                                           0.34    84,756    0
+Replay comparisons                                    169.28   395,524    0
+  r387                                                 45.32   125,020    0
+  r387 figure                                           0.44    90,332    0
+  r388                                                  3.32   111,152    0
+  r388 figure                                           0.38    93,716    0
+  r389                                                 92.49   155,972    0
+  r389 figure                                           0.35    86,380    0
+  972                                                  26.37   395,524    0
+
+The 3 sequential replay commands took 471.14 s in total, peak RSS
+395,524 KiB. Passed 941 prerequisite and 972 targeted tests. All
+130 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+f8b76707bf43e29c04614e197eed8ccbb94f25d308bfe80f5c752e83ba3af81f  docs/physics-first/RING_SECANT.md
+04977efc3519d8974a434a9106045c00703f4926d121ff207bc21bf6c3ef091d  docs/physics-first/r389/PLAN.md
+ab8505171c7ea622b5cd26293b46a4a81d3a4edd5518092d022e826f1a39df54  docs/physics-first/r389/REPLAY.md
+6fb1783db34cf04e03d1878fe145bdd8876be3c06ee83321d2dddc6db4c9bcdc  docs/physics-first/r389/circles.csv
+0c89c47b55e209f67ad6d0270112cca83d13bcb7bfcc6e68cb878671363f5387  docs/physics-first/r389/comparisons.csv
+ea2de4e7ef66c3f643bf16f375b500a5769372d8ee5cf75246323eea221cf245  docs/physics-first/r389/identities.csv
+88cc44ea8cd4284c79fbaac376bf1266d8fbefce9b39d4f4e3e9e5fd8fbec422  docs/physics-first/r389/inputs.sha256
+206ff929cec385668bb060a810fa6f1ba26a5b44d58a92a502ac7ea5fb618155  docs/physics-first/r389/moments.csv
+92620c3af7e9b91c3134f090e33dc1b3ba197da3bd8c5dfac1a1c74e8ecb0f64  docs/physics-first/r389/radii.csv
+4e359b094e52ab25b4b79bed5cc9902d5ba443670ad8aa69109af2ce64f38a39  docs/physics-first/r389/refinements.csv
+ede32a9637597f071e54e561f8e1f5d8f8f553176a2d66bed1d4e72180dbf033  docs/physics-first/r389/replay.sh
+e85bf8c4ffede38d1661098224d88df94e034bb4dc5a49927f87d1830f923ba6  docs/physics-first/r389/secant.png
+0e43f62dc06a6b61f11f9061537c7e804b2913ca8b159bc357651fcba92629b3  docs/physics-first/r389/sections.csv
+ee382ff893ab2f92ff287930ff1fdffed6ba4e821a9615bbb00ea0e69bc6c48d  docs/physics-first/r389/summary.csv
+4cdc61fc995cf280b16b555b462468a17cb4aa2bb5c9f78517b44c97a75bc911  docs/physics-first/r389/weight_costs.csv
+8f3035701336289a5c0a0fc0ab476720c59e10f4b63eeb07ef314370f5dd9698  docs/physics-first/r389/weights.csv
+a79c70b26c5e392f043d2b0c0491ee687e2da3d62ed18caa346065c256f8f7f4  physics_first/plot_ring_secant.py
+8a00ebf00b2a6f6cd674e71d314f834687b24e9ebc77e27768afd79aa23e8acb  physics_first/ring_secant.py
+9f1bb016f7ea6bea9a1215d9188277954cd8602118f2f47789798ac411a311e1  physics_first/ring_secant_check.py
+986e0d784124003d36d22dde45539cec910babe37316c4a28d1f61e3420fa985  physics_first/ring_secant_compare.py
+d2beeaaca39104ec913201f5db57a0859390c6a9116ba9245d64f834c0e794c9  physics_first/ring_secant_controls.py
+82d8ef51542b46211fbb9a45ce6fd0ed071d2e1cd9b6db9110f4b2fe44076a3e  physics_first/ring_secant_weights.py
+7c3533acaeb7e2011ea097337c7121dfe5856c26a23da708fc4b9943845a11f4  tests/test_ring_secant.py
+97e41d96af3ef4735c913ff12a5757cc9c7e24c5d96ef9e1aaff81b624befb2c  tests/test_ring_secant_archive.py

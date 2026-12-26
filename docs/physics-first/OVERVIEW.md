@@ -162,6 +162,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![Two readings need more than 1.34% error for any common value. A second pair are almost identical and both about 2% low.](r388/agreement.png)
 
+**How much can we learn by comparing the two tracings directly?** The previous calculation charged for a comparison with the original outline that could enter twice. [Using the two outlines directly](RING_SECANT.md) reveals a circulation change in 57 more of the 145 pairs that cannot share a 1% band. That leaves 30 without a clear change. Two tracings can still give very different estimates of slowing. Conversely, in [518 comparisons](r389/comparisons.csv) a clear circulation change occurs even though both estimates pass.
+
+![Direct comparison reduces the number with no clear circulation warning from 87 to 30. Similar differences in slowing can produce different circulation warnings.](r389/secant.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

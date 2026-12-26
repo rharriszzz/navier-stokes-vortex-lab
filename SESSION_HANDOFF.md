@@ -1,5 +1,23 @@
 # Current session handoff
 
+**R411 · Checkpoint 4 · 26 December 2026 · Scientific R389 · [Does comparing the two tracings directly help?](docs/physics-first/RING_SECANT.md)** · [Figure](docs/physics-first/r389/secant.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+[Directly comparing the displaced outlines](docs/physics-first/RING_SECANT.md) revealed a circulation change in **57 more of the 145 pairs** whose estimates of slowing cannot both meet a common 1% goal. The count with neither change clear fell from 87 to 30, spanning five of the ten maps. At Lower with point readings two estimates still differed by more than 2.69 percentage points after uncertainty, without a clear circulation change. Both tests of slowing retained all 3,000 classifications. The direct check kept both endpoint forward costs, weight floors and earlier comparison residuals. It changed the numerical resolution of circulation while leaving all readings unchanged.
+
+Circulation can also change when both estimates are accurate. In [518 of 1,023 comparisons](docs/physics-first/r389/comparisons.csv) with two passes against the modeled slowing, at least one circulation change was clear, up from 380 through the original. A circulation warning alone cannot show that one estimate must miss.
+
+[What is hardest to do in water?](docs/physics-first/RING_SECANT.md#what-is-hardest-to-do-in-water) Check gap, tilt, circulation and core size across launches at a common age. Compare signed positions and flows across both outlines on each map. A clear change in circulation cannot select the better tracing. Keep bias, shape and tracing errors, optics, noise, calibration, timing, tracer slip, launch variation and duration open.
+
+Added physics_first/ring_secant.py, ring_secant_check.py, ring_secant_compare.py, ring_secant_controls.py, ring_secant_weights.py and plot_ring_secant.py, both test_ring_secant modules, RING_SECANT.md and [R389 evidence](docs/physics-first/r389/REPLAY.md) with plan, inputs, ten tables containing 11,790 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 5,496 earlier entries, 29 interruption hashes, 367 inputs and 24 result hashes. Checked 192 analytic examples, 48 direct vectors and all 5,412 node rows, 1,248 projection identities and refinements each, 288 moment controls, 240 section calculations, 3,000 comparisons, 60,000 signed corners, the figure and report arithmetic. Passed 14 method tests and 17 standard-library checks. The [clean replay](docs/physics-first/r389/resources.txt) passed 941 prerequisite and 972 targeted tests and reproduced all 130 generated files byte for byte. The 3 sequential commands took 471.14 s combined, peak RSS 395,524 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical unknown-effect comparison completed at R411 step 3
+
 **R411 · Checkpoint 3 · 26 December 2026 · Scientific R388 · [Can two readings rule each other out without the true slowing?](docs/physics-first/RING_AGREEMENT.md)** · [Figure](docs/physics-first/r388/agreement.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2536,6 +2554,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 4 · Scientific R389 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication b293152. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Direct secants complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Test a prediction from the flight direction, curvature and circulation for why a tracing shift alters the flow](#next-task). |
+
+### Historical R411 step 3 checkout
+
 | Field | R411 · Checkpoint 3 · Scientific R388 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2911,6 +2939,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can the ring's own swirl explain why moving a trace changes the estimate of slowing?** At the same 9 mm release, [opposite vertical shifts](docs/physics-first/RING_SECANT.md#a-warning-on-one-map-none-on-another) give nearly the same change in slowing on two point maps even though their circulation warnings differ. In [the preceding comparison](docs/physics-first/RING_AGREEMENT.md), changes of 2 µm on each axis in the relative position gave 60 incompatibilities for matching signs and 60 compatible pairs for opposite signs. Test a physical prediction with no fitted coefficient.
+
+1. Verify 5,887 prior entries, 29 R374 interruption hashes and 972 tests. Freeze the plan and inputs. Recover 130 R379–R389 products, all ten velocity maps, four point repeats, both signed sections, the five positions, original controls, intervals and verdicts. Keep every earlier measurement and uncertainty calculation.
+2. Use the [left ring orientation](physics_first/ring_strain.py) and [section signs](docs/physics-first/r386/REPLAY.md). Derive the in-plane divergence of the axisymmetric self field from incompressibility. On a circular core with uniform tangential speed at its boundary, approximate the cylindrical radius in that divergence by the ring radius. Derive the first-order outward-flow change from translating the enclosed area, then the difference between the two sections. Use the 15 mm radius, 30° tilt and 1,800 mm²/s enclosed circulation. Check projection signs, units, cancellations, independent angular integration and manufactured controls. Distinguish local radial direction, which flips across the ring, from the common direction of flight.
+3. Check the prediction for both sections, all individual moves, the 250 readings relative to the original and all 3,000 same-map comparisons. Retain signs, exact ties, full numerical costs for the measured differences and strict tests. Compare signed patterns as well as magnitudes. Show what this explains about matching and opposing signs, what it misses and which assumptions remain unverified. Do not transfer any numerical guarantee to a model approximation. Supply worked examples, evidence, figure, independent reconstruction, tests and clean byte replay. Stop at the finite comparison.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_SECANT.md#what-is-hardest-to-do-in-water). Separate the actual release and its repeatability from the sensitivity to locating two sections. Keep the partner field, curvature variation across a core, shape, sampling, timing, optics, calibration, noise, tracer slip and duration distinct.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical direct secant calculation completed by R411 step 4
 
 **How often would circulation still miss a disagreement if we compared the two outlines directly?** In [87 comparisons](docs/physics-first/RING_AGREEMENT.md) that cannot share any 1% band, neither change in circulation cleared the numerical allowance. Each displaced pair currently pays for two trips to the original outline. Test a separate, direct measurement of the difference with its own full controls and costs.
 

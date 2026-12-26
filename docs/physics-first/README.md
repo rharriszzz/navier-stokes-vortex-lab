@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R389 · 26 December 2026.** Comparing two displaced outlines directly revealed a circulation change in **57 more pairs of tracings**. Of 145 pairs whose slowing estimates cannot both meet the 1% goal, 30 still showed no clear circulation change. One of those pairs gave estimates nearly 2.70 percentage points apart. [Why the decision changes](RING_SECANT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R388 · 26 December 2026.** Two tracings of a single map can show that **at least one must miss the 1% goal**, even without the true slowing or the size of a common calibration. This happened in 145 of 3,000 comparisons at 9 mm. In another 450 the estimates could agree and both missed the modeled effect. [How to check the two readings](RING_AGREEMENT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R387 · 26 December 2026.** Two tracings of the same modeled velocity map at 9 mm gave estimates of slowing more than two percentage points apart in 140 comparisons. **85 of those** showed no clear circulation difference on either side. The estimates cannot both meet the 1% goal. [Example and figure](RING_RETRACE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
