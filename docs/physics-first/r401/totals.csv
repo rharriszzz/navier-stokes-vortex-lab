@@ -1,0 +1,5 @@
+problem,measurement,maps,compared,eligible,with_contact,first_maps,h_x,h_z,h_um,first_individual,first_separate,first_joint_links,first_joint_disjoint,first_disjoint_at_max_links,first_links_at_max_disjoint,own_individual,own_separate,own_joint_links,own_joint_disjoint,own_disjoint_at_max_links,own_links_at_max_disjoint
+pairs,position,10,14925,14925,10,10,0,1,0.216506351,96,20,96,20,20,96,96,20,96,20,20,96
+pairs,combined,10,14925,377,8,3,0,1,0.216506351,3,3,3,3,3,3,17,16,11,10,10,11
+original,position,10,1380,1380,10,10,-2,2,0.183012702,76,20,76,20,20,76,76,20,76,20,20,76
+original,combined,10,1380,49,8,3,2,0,0.250000000,3,3,3,3,3,3,16,16,16,16,16,16

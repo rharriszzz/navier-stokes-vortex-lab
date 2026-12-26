@@ -1,0 +1,168 @@
+Scientific R401 · Request R414 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+3fe7d00. Published start 9a5825a. Disk scratch on ext4. One numerical
+thread, 1,536 MiB address space and 420 s per command. Numerical
+Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4,
+NumPy 2.3.5, Matplotlib 3.10.7+dfsg1. See ../r387/phases.sh for
+paths and REPLAY.md for commands. GNU time reports elapsed seconds,
+peak RSS in KiB and exit code. Phase totals include their components.
+
+Verified 11,712 earlier entries and 29 R374 interruption hashes.
+Bound the plan and 634 inputs before comparison. A clean export
+at 9a5825a reran all four phases through R400 and passed the
+1,266 prerequisites. The counts below give the test totals at the
+start and end of each complete replay.
+
+Prior clean replay phase                     seconds      KiB RSS  exit
+Maps                                          141.80      632,536     0
+Traces                                        187.28      122,068     0
+Comparisons                                   229.48      169,636     0
+Response                                      144.13      640,672     0
+Total                                         702.69      640,672     0
+237 products plus 13 direct tables. Tests [1238, 1266].
+
+Working copy                                 seconds      KiB RSS  exit
+11,712 earlier and 29 partial hashes            0.83        8,084     0
+634 inputs                                      0.03        8,000     0
+Initial method tests                            0.46       85,780     1
+16 method tests after correction                0.40       85,912     0
+All first contacts and bounds                   3.65      109,956     0
+First 8 independent tests with -S               1.04       75,092     0
+Check orders, gaps and examples                 0.30       29,960     0
+First plot for review                           0.52       88,716     0
+All 16 independent tests with -S                1.16       81,416     0
+Second plot for review                          0.59       88,188     0
+Final plot                                      0.39       88,248     0
+1,298 targeted tests                           46.40      677,944     0
+12,363 cumulative and 29 partial hashes         0.55        8,104     0
+
+A new method test for the R399 example incorrectly fixed the common
+reading at 3h when changing the error at tracing 13. This shared error
+cancels in the difference but shifts both readings. Before the data
+comparison, corrected the test to check the two readings separately
+at 2h, 3h and 4h. No method, input, independent check or limit changed.
+
+Recovered the R395 groups, R397 signs, R398 and R399 assignments,
+exclusions and all R400 readings, levels, gaps and links. Checked
+3,250 movements, 16,305 comparisons, 426 circulation links, 205
+first contacts, 97 matchings and covers, 40 summaries and four totals.
+Independently checked the extrema at the corners of the error box,
+the exact and rounded values and all simultaneous constructions.
+Regrouped the readings after substitution. Verified the first R399
+match, reversed orders, common endpoints, missing links and all 11
+two-link conflicts at first contact. Checked all ten report rows
+against the archived records and inspected the figure. Five tables
+with 16,651 records and one figure. Prior decisions and charges stand.
+
+Interrupted ordinary maps replay             seconds      KiB RSS  exit
+1,266 prerequisite tests                       44.92      641,052     0
+R379                                           36.82      105,068     0
+R379 figure                                     0.66       87,608     0
+R380                                           17.61      102,620     0
+R380 figure                                     0.42       89,656     0
+R381, interrupted                               6.30      103,028     1
+
+The first maps caller on the staged science export ended with status
+143 during R381. Its outer timing file was empty. Elapsed time and
+peak RSS for the whole invocation are unknown. R381 wrote one console
+line, no table and no diagnostic. The cause is unknown. No observed
+failed control, timeout, cgroup memory or process limit event or
+remaining replay worker. Preserved the partial files separately.
+No reservation or one-use allocation was involved.
+
+Rechecked the hashes and repeated maps in a fresh output directory
+on the same export with the same limits. The 26 products, 13 direct
+tables and 36 available R379–R381 console lines matched the repeat.
+The SHA-256 of the single interrupted R381 console line was
+22631b948761641a2d89933f75de3e8437cf4045efbc0d4580b0e44e97daae7d.
+The completed replay below excludes the interrupted invocation.
+
+Fresh export of the staged science files
+
+Command                                      seconds      KiB RSS  exit
+Maps                                          142.40      641,136     0
+  1266                                         45.03      641,136     0
+  r379                                         34.24      105,764     0
+  r379 figure                                   0.77       87,524     0
+  r380                                         17.68      102,740     0
+  r380 figure                                   0.41       89,420     0
+  r381                                         21.58      102,960     0
+  r381 figure                                   0.37       86,556     0
+  r382                                         20.37      104,040     0
+  r382 figure                                   0.38       86,980     0
+Traces                                        184.45      122,056     0
+  r383                                         75.36      122,056     0
+  r383 figure                                   0.50       88,356     0
+  r384                                         30.67      111,952     0
+  r384 figure                                   0.41       88,912     0
+  r385                                         35.26      119,500     0
+  r385 figure                                   0.37       86,700     0
+  r386                                         39.92      120,340     0
+  r386 figure                                   0.36       84,820     0
+Comparisons                                   230.81      170,068     0
+  r387                                         46.26      125,064     0
+  r387 figure                                   0.46       90,528     0
+  r388                                          3.35      111,244     0
+  r388 figure                                   0.38       92,588     0
+  r389                                         98.00      156,032     0
+  r389 figure                                   0.36       86,360     0
+  r390                                          1.43       96,752     0
+  r390 figure                                   0.35       85,564     0
+  r391                                          2.13      103,508     0
+  r391 figure                                   0.37       85,764     0
+  r392                                         25.54      130,208     0
+  r392 figure                                   0.40       89,940     0
+  r393                                         49.73      170,068     0
+  r393 figure                                   0.39       89,580     0
+Response                                      147.84      678,380     0
+  r394                                         71.45      233,724     0
+  r394 figure                                   0.55       88,248     0
+  r395                                          1.48      108,028     0
+  r395 figure                                   0.38       88,772     0
+  r396                                          1.80      105,968     0
+  r396 figure                                   0.41       92,984     0
+  r397                                          1.95      109,776     0
+  r397 figure                                   0.38       87,540     0
+  r398                                          3.07      109,524     0
+  r398 figure                                   0.41       87,768     0
+  r399                                         10.45      110,356     0
+  r399 figure                                   0.42       88,608     0
+  r400                                          3.39      110,468     0
+  r400 figure                                   0.42       92,260     0
+  r401                                          3.70      110,660     0
+  r401 figure                                   0.44       88,224     0
+  1298                                         45.62      678,380     0
+Total                                         705.50      678,380     0
+243 products plus 13 direct tables. Tests [1266, 1298].
+
+All four commands exited 0. All generated files matched byte for byte.
+Verified the 11,712 earlier entries, 29 R374 interruption hashes, 634
+inputs and 17 result hashes before and after each completed phase.
+The staged science tree had 12,363 cumulative entries plus the 29
+interruption hashes. This record is outside its own digest list.
+
+No full historical suite, new samples, release, design, placement
+search, retuning, added velocity error, simulated noise, fitted
+outline, evolution, 3D, pressure replay, solver change or qualification,
+hardware, FEM or historical allocation. No active scientific worker,
+reservation or one-use attempt. Earlier stops stand.
+
+SHA-256 of report, plan, inputs, replay, code, tests and evidence
+
+98180d1bff4c8a9d9552c65b6a1bb966c3544739ecf66b37b3aeed7303451fee  docs/physics-first/RING_CONTACT.md
+f2ff7655c0a67a238906ab433a3a85ed73f3e4f91b3673a7fa29263241b535b8  docs/physics-first/r401/PLAN.md
+fa6338372624cc2dabddf22676037fa146b7485a0d25ce59ba5b59cc6436a718  docs/physics-first/r401/REPLAY.md
+e004c68326acb9ec13f055f67bde1bcce3ab09c0f3405cb0552d7af8d4b64483  docs/physics-first/r401/bounds.csv
+78e82d1f2d296a033c267893885933943cdfbe3833174b71402cac2d31717802  docs/physics-first/r401/contact.png
+f5d3b23d060bd5fe697f3a17f4f889064df8f4c4673a63ba82366aaf757b4806  docs/physics-first/r401/contacts.csv
+0d34eef589101704487c0c76e9847cd82be97a6d574e2368e7238b94dabf9002  docs/physics-first/r401/inputs.sha256
+1fe7e7a4d5503290bc82708c6200af66061e8e726f96edb2d948c69365b130b9  docs/physics-first/r401/replay.sh
+46963371caf2271e0f62e623cfb0f4ee7d1cd8a9f414a242f53cb4b20f9b89a6  docs/physics-first/r401/summary.csv
+d1f8ce32b58d4d2bb7d8f57c3b92c5b32deeda6ecb31d76ccbb4f294dd978b93  docs/physics-first/r401/thresholds.csv
+b1c05bafa5ff5a536fff21de4e6ffffe83eeef826b11191b2e0fa9810122ba99  docs/physics-first/r401/totals.csv
+ffb349b2ffb2f85f62a6c1efcbac058587db5ec23ad1b34314b0abcf2624583d  physics_first/plot_ring_contact.py
+ea72c2db297c53dd00b20e8626f80978e26809e8838a852aec30aabafdaa93f4  physics_first/ring_contact.py
+7e676d9e95fdcafc40f5b4463f23daacd9024a64b5c5579ec40702fb2f9d478a  physics_first/ring_contact_check.py
+c7969114c6d27534a71342b976f5127ffafebafd79e8e0e5bd7782eab606bf9b  physics_first/ring_contact_inputs.py
+3d410ea4ecc84cde784b79c1a17ddc39c713dba63d6cd4c9c367b8eab0d9a267  tests/test_ring_contact.py
+2063dee6f24c516e073bacf20a59f8b545bc97bb5f4de4b7ec8e9f0fb7a9e29e  tests/test_ring_contact_archive.py

@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R401 · 26 December 2026.** An [error in recorded spacing](RING_CONTACT.md) of about **0.2165 µm per tracing** can hide the difference between incompatible and accurate pairs. At this first overlap, requiring both circulation changes to agree cuts 96 possible matches to three on the ten modeled maps. With a known original the combined readings first match at 0.2500 µm. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R400 · 26 December 2026.** [The change in outline spacing along flight](RING_SEPARATION.md) distinguishes all **377 possible circulation matches** between incompatible and accurate pairs. The closest gap is 0.866 µm on the ten modeled maps. This result assumes exact positions from five choices. Two estimates can still be wrong together. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R399 · 26 December 2026.** [Half the numerical allowance](RING_ALLOWANCE.md) permits **44 disjoint matches** between incompatible and accurate pairs of tracings. All 44 come from the Narrow grid placement. Across the ten modeled maps the first match appears just above 11.09% of the allowance. Reaching 66 disjoint matches takes just over 91.61%. · [Next task](../../SESSION_HANDOFF.md#next-task)

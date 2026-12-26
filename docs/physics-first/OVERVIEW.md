@@ -214,6 +214,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The extra downward step on the facing side gives 0.866 µm of separation. With a known original, a negative displacement distinguishes the misses from the passes among the resolved cases.](r400/separation.png)
 
+**Could recording error hide that difference?** Each tracing supplies one spacing between the facing and far outlines along flight. Compare two tracings and the two recording errors can add. Compare that change with another and four errors can add. The [first overlap](RING_CONTACT.md) occurs at √3/8 µm per tracing, about 0.2165 µm. At that bound the two groups can give the same spacing change in 96 comparisons. Requiring both signed circulation changes to agree leaves just three, the same four tracings at three widths on the Narrow grid. We changed only the saved numbers. Locating the outlines in water is a separate problem.
+
+![On one modeled map, four errors of about 0.2165 µm make the two recorded changes equal. The first match with circulation occurs later on the Wide and Lower grids and never on Upper.](r401/contact.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
