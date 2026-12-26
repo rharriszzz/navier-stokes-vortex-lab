@@ -190,6 +190,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Circulation changes in nearly all pairs, even when both estimates are accurate. The two downward moves both miss the accuracy goal but only one has a clear change.](r394/signal.png)
 
+**Could we use just the sizes of the circulation changes?** On every map some accurate pairs give larger changes on both outlines than an incompatible pair. Any [warning that stays on as either magnitude grows](RING_ORDER.md) must flag at least 279 of 1,023 accurate pairs to catch all 146 incompatible pairs, even if the rule can differ by map. A common rule has a lower bound of 474. These limits include the numerical costs. Keep both signs and positions.
+
+![Two accurate readings have larger changes on both sides than a pair of incompatible readings. At least 279 accurate pairs must also be flagged if the rule can vary by map.](r395/order.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

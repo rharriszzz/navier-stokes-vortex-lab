@@ -1,0 +1,109 @@
+Scientific R395 · Request R411, step 10 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 8e8eb8c.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 8,201 earlier entries, 29 interruption hashes and 1,117
+prerequisite tests. Rechecked the previous clean outputs. Froze the plan
+and 521 inputs before testing order. Compared maximum disjoint counts
+to exhaustive enumeration on all 512 three-by-three graphs. Recovered
+all changes and decisions before computing the order tables.
+
+Six tables with 5,071 records. Checked 200 section edges, 250 assignments,
+3,000 comparisons, all 149,358 candidate links for the two-tracing test
+and 13,800 for the original-reference test. Verified 72 matchings and
+equal-size covers and all 24 examples, memberships, orders, degrees and
+counts using separate integer comparisons. Inspected figure and checked
+numbers, intervals and unit conversions. No change to numerical gates,
+earlier measurements or labels. No fitted warning rule.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.25     8,028    0
+1,117 prerequisite tests                               36.65   527,696    0
+521 inputs and frozen plan                              0.02     8,020    0
+12 method tests, 512 small graphs                       0.89    82,532    0
+All 3,250 signed input records                          1.17   104,172    0
+Orders and disjoint conflicts                           1.36   107,844    0
+Examples and clearances                                 0.04    25,440    0
+9 independent standard-library tests                    1.03    83,104    0
+All 1,138 targeted tests                               37.84   558,952    0
+Magnitudes and forced counts                            0.56    89,076    0
+Reported numbers and figure                             0.08    27,056    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           133.23   527,764    0
+  1117                                                 37.34   527,764    0
+  r379                                                 33.59   105,756    0
+  r379 figure                                           0.58    87,452    0
+  r380                                                 18.68   103,080    0
+  r380 figure                                           0.41    89,404    0
+  r381                                                 21.14   102,872    0
+  r381 figure                                           0.37    86,736    0
+  r382                                                 19.75   104,120    0
+  r382 figure                                           0.38    87,052    0
+Replay traces                                         179.18   121,908    0
+  r383                                                 73.11   121,908    0
+  r383 figure                                           0.47    88,444    0
+  r384                                                 30.50   111,952    0
+  r384 figure                                           0.39    89,060    0
+  r385                                                 34.28   119,488    0
+  r385 figure                                           0.35    86,796    0
+  r386                                                 38.80   120,180    0
+  r386 figure                                           0.34    84,776    0
+Replay comparisons                                    222.84   169,896    0
+  r387                                                 46.73   124,836    0
+  r387 figure                                           0.45    90,420    0
+  r388                                                  3.36   111,196    0
+  r388 figure                                           0.37    92,780    0
+  r389                                                 92.35   156,480    0
+  r389 figure                                           0.35    87,344    0
+  r390                                                  1.40    96,696    0
+  r390 figure                                           0.34    85,160    0
+  r391                                                  2.10   103,336    0
+  r391 figure                                           0.35    85,812    0
+  r392                                                 25.09   130,316    0
+  r392 figure                                           0.37    88,816    0
+  r393                                                 48.13   169,896    0
+  r393 figure                                           0.38    89,612    0
+Replay response                                       109.29   558,556    0
+  r394                                                 68.92   232,884    0
+  r394 figure                                           0.49    88,420    0
+  r395                                                  1.42   108,316    0
+  r395 figure                                           0.35    88,852    0
+  1138                                                 37.24   558,556    0
+
+The 4 sequential replay commands took 644.54 s in total, peak RSS
+558,556 KiB. Passed 1,117 prerequisite and 1,138 targeted tests. All
+201 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+a7e78934865b0ee0ae52c854a13cbd157c71eb0a48dbe0c588d834c6e98013dd  docs/physics-first/RING_ORDER.md
+97758184420cd448be7627a1b3b1296b4894592d46b2026dc81aeeeca2c9bfe4  docs/physics-first/r395/PLAN.md
+13680a5eafbd90dcb915b4807d0543e31a84c91104c852371895259b725395cf  docs/physics-first/r395/REPLAY.md
+8e6a8bda4c1535fca046a4e83072bb696279a46eef9d6a9d286acaf461cd97a1  docs/physics-first/r395/certificates.csv
+7dc4ee709d8de50f8d83d9d8e142dd51e18b01d16778acb03dc2d79473dbc135  docs/physics-first/r395/degrees.csv
+02f92221aa14f05f94e470b6617e5e2b0d4c511c02cc1103537c0b8e5918e557  docs/physics-first/r395/examples.csv
+e162004e9ad43e4e4af05e913a85dc83d66dc71b6fab95a649abd436afe75ea4  docs/physics-first/r395/inputs.sha256
+0d6f76948fa45303444d6d47a50cf82e220196448ae1ef5cbfdb5085fdd3c97a  docs/physics-first/r395/order.png
+f8894df083effe067d444f37532cad374509be709c6d265a3e51c01e6a039132  docs/physics-first/r395/orders.csv
+c6b47dae1ddff0a9b338a821c3f44f920de6d6b28883ec335b5d304544878b09  docs/physics-first/r395/readings.csv
+0ce163f9754cd1403d86c527f442c8190a6ed52897a25e90314a656b92973df5  docs/physics-first/r395/replay.sh
+248a031351be121d0adafafd80525b355b1e980d6bce31b99a530c086091de9d  docs/physics-first/r395/summary.csv
+a851c9adb59326f5962aa72995b8526cb64acadde12e826cb207b35813689472  physics_first/plot_ring_order.py
+c2f014cbd55765bbc8f414953988023acceb68fb9cb6fcbcd6b537bc10955923  physics_first/ring_order.py
+8ad95bbe32bc58d53b16916c5ae7ed6a975a4154dd3ee8169de0e8c37c8d9c3a  physics_first/ring_order_check.py
+667b6cd358d3c583c4a815ef67ff071be9375b5aed482baf1387148d47d2fb1f  physics_first/ring_order_inputs.py
+27db1dd93687854247c865e72d279e9585c94947f0f687f0f4a818bfb058eaa8  tests/test_ring_order.py
+7930156e7e20fbc1c67e118c66125089ff340924d5f709ce118b26ca130db4d6  tests/test_ring_order_archive.py
