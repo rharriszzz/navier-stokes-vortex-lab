@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R393 · 26 December 2026.** The local slope gives the sign of the change in all **3,000 comparisons** of two tracings. [Integrating the full remainder](docs/physics-first/RING_REMAINDER.md) resolves the 40 signs that were unclear from the endpoint calculation. This holds for the recorded 1 µm moves on the ten reconstructed maps. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R392 · 26 December 2026.** The [difference between the two sides](docs/physics-first/RING_TANGENT.md) persists as the tracing error tends to zero. The slope at the original outlines predicts the sign of all 2,960 clear changes. Another 40 moves have clear local predictions while the measured changes stay uncertain. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R391 · 26 December 2026.** Even a tracing error shared by both outlines can change the estimate of slowing. On all ten velocity maps the facing outline responded more strongly than the far outline. In **140 of 180 comparisons** with unchanged spacing, the part that reversed with the move was clearly larger than the part that stayed the same. [Why the two sides do not cancel](docs/physics-first/RING_PARITY.md) · [Next task](SESSION_HANDOFF.md#next-task)

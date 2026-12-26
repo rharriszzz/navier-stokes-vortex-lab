@@ -1,5 +1,27 @@
 # Current session handoff
 
+**R411 · Checkpoint 8 · 26 December 2026 · Scientific R393 · [Can the response bend enough to change the predicted sign?](docs/physics-first/RING_REMAINDER.md)** · [Figure](docs/physics-first/r393/remainder.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+The [full remainder](docs/physics-first/RING_REMAINDER.md) cannot overturn any of the 3,000 signs predicted from the local slopes on the ten velocity maps. With four times both numerical costs, the smallest excess of the linear contribution over the rest is above 41.37 µm²/s. The largest upper bound on the magnitude of the remainder is below 14.02 µm²/s. This independent calculation resolves the 40 changes that the endpoint comparison left open. We retain both results.
+
+On the Narrow map with point readings, moving both traces from 1 µm left to 1 µm below the original gives −200.484 µm²/s before calibration. Integrating the derivative and curvature puts the change between −359.3 and −41.6 µm²/s with outward rounding. The previous interval included zero. The direction of change does not decide accuracy.
+
+In all [80 single moves](docs/physics-first/r393/moves.csv), curvature inside cells contributes more to the remainder than the changes of slope at grid lines. With the additional check against endpoint integrals, the remainder itself has a clear sign in 74 moves. The six open cases are vertical moves on the facing section at Narrow. Averaging opposite changes cancels the linear term and gives a clear sign in 37 of 40 cases.
+
+[What is hardest to do in water?](docs/physics-first/RING_REMAINDER.md#what-is-hardest-to-do-in-water) Check whether the release geometry, core size and circulation repeat at a common age. Keep a common position reference when tracing both sections. Grid crossings belong to the reconstruction. The same velocity readings made these small changes accessible. Tracer sampling, optical distortion, timing, shape errors, noise, calibration, launch variation and duration remain open.
+
+Added physics_first/ring_remainder.py and the ring_remainder_check, compare, controls, measure and weights modules, plot_ring_remainder.py, both test_ring_remainder modules, RING_REMAINDER.md and [R393 evidence](docs/physics-first/r393/REPLAY.md) with plan, inputs, 16 tables containing 23,185 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 7,189 earlier entries, 29 interruption hashes, 461 inputs and 31 result hashes. Checked 192 manufactured cases, 832 projection identities, 7,216 node rows, 8,320 forward component evaluations, 80 moves, 40 opposing averages, 200 section changes, 250 assignments, 3,000 comparisons, the 40 open endpoint changes, every charge, prior labels, strict tests, figure and report. Passed 16 method tests and 15 independent standard-library checks.
+
+The first clean traces command ended with shell status 143 during the R384 replay. All 18 R383 products matched. The R384 timer recorded 20.08 s, 109,504 KiB, exit 1 without diagnostic or output tables. Its last console rows are classifications. The outer timing file was empty. No cause was established. No reported numerical or independent control failure, timeout, memory event, remaining worker, reservation or one-use run. Preserved the partial logs and products in scratch and checked the worker state and all input and result hashes before repeating this ordinary verification in a fresh directory with the same limits. The repeated calculations matched all 75 console rows from the two interrupted phase components. The [clean replay](docs/physics-first/r393/resources.txt) passed 1,057 prerequisite and 1,088 targeted tests and reproduced all 179 generated files byte for byte. The 3 sequential commands took 563.84 s combined, peak RSS 491,208 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical translation derivative completed at R411 step 7
+
 **R411 · Checkpoint 7 · 26 December 2026 · Scientific R392 · [What happens as the tracing error tends to zero?](docs/physics-first/RING_TANGENT.md)** · [Figure](docs/physics-first/r392/tangent.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2614,6 +2636,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 8 · Scientific R393 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 38b9d90. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Finite remainder comparison complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Recheck the circulation warning and the two accuracy tests using the full changes](#next-task). |
+
+### Historical R411 step 7 checkout
+
 | Field | R411 · Checkpoint 7 · Scientific R392 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3029,6 +3061,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**When does circulation warn us about a disagreement in slowing?** Use the [complete change](docs/physics-first/RING_REMAINDER.md) to test circulation around each section and the two tests of flow across them. Previously 30 of 145 incompatible pairs had [no clear circulation change](docs/physics-first/RING_SECANT.md). The answer may depend on how well we resolve a small change on a fixed map.
+
+1. Verify 7,681 earlier entries, 29 R374 interruption hashes and 1,088 targeted tests. Freeze the plan and inputs. Recover the 179 R379–R393 products and earlier controls. Use only the same original and four translated positions, 9 mm gap, ten maps, point repeats, 0.500 mm pitch and fixed correction, native grids, origins and both signed sections.
+2. Recover each circulation difference from the zero-shift derivative and the full curvature and crossing terms. Check both orientations by rotating the velocity, integrating along the original tangent directly and testing manufactured fields. Check against the earlier signed changes. Keep the full charges for each derivative and remainder, forward and node calculations, quadrature, support, drift, discrepancies and rounding. Retain all original costs and labels.
+3. Use the full flow changes to recheck the common positive 1% test and the two-point test against the modeled effect. Preserve the absolute reading costs, scale and ratio corners, interior zeros and unresolved ties. Cross-check all 200 section changes, 250 assignments and 3,000 comparisons. Count warnings among incompatible pairs, passes and misses. Revisit the earlier examples and distinguish a resolvable change from useful evidence of a bad tracing. Include tables, figure, independent tests and clean replay. Stop at the comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_REMAINDER.md#what-is-hardest-to-do-in-water). Keep launch repeatability separate from the precision of two measurements on a single frame. Check the size of a circulation change against the scale of the reading and the assumptions required to resolve it. Avoid inferring a camera tolerance or experimental probability.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical calculation of the full remainder completed by R411 step 8
 
 **How much does the response bend over each 1 µm move?** The [local slope](docs/physics-first/RING_TANGENT.md) predicts a sign even in 40 comparisons with unresolved changes. Account for the finite remainder directly. A corrected cubic is continuous at grid lines, but the derivative normal to a line can jump. Separate this effect from ordinary curvature within cells. Work only with the recorded original and four displaced positions.
 

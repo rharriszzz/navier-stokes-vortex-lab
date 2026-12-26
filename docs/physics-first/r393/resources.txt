@@ -1,0 +1,139 @@
+Scientific R393 · Request R411, step 8 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 38b9d90.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 7,189 earlier entries, 29 interruption hashes and 1,057
+prerequisite tests. Rechecked the earlier clean products. Froze PLAN.md
+and 461 inputs before calculating the two parts of the finite remainder.
+Verified both signs of the change of slope, analytic smooth examples,
+isolated tangencies and knot contacts before applying to Lower and then
+all ten maps.
+
+Sixteen tables with 23,185 entries. Checked 192 manufactured cases,
+832 projection identities, 7,216 node rows, 8,320 forward component
+evaluations, 80 moves, 40 opposing averages, 200 section changes, 250
+assignments, 3,000 comparisons, the 40 open endpoint changes, every
+charge, prior labels and all strict tests. Checked the plotted values,
+units and rounding against the records. Inspected the figure.
+
+The least fourfold clearance of a slope magnitude over its remainder
+was above 41.37 µm²/s, at Narrow with point readings, pair 12 to 24.
+The least clearance of the reconstructed change from zero was above
+41.68 µm²/s, pair 6 to 18 there. Each is a joint numerical check on
+a particular interpolant. The separate original endpoint calculation
+remains open in 40 comparisons. Accuracy classifications unchanged.
+
+The first clean traces command ended with status 143 partway through
+R384. The outer timing record was empty, so elapsed time and peak
+RSS for that invocation are unknown. R383 took 73.62 s, 122,100 KiB,
+exit 0 and its plot 0.50 s, 88,404 KiB, exit 0. All 18 files matched.
+R384 recorded 20.08 s, 109,504 KiB, exit 1, no diagnostic or tables.
+No observed control failure, timeout, memory limit event or remaining
+worker. Cause unknown. Preserved partial results separately. Checked
+the hashes again and repeated the ordinary clean replay with a fresh
+destination and unchanged limits. All 50 earlier R383 and 25 earlier
+R384 console rows matched the repeat. No one-use attempt. Phase times
+below cover the completed replay only.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.20     7,924    0
+1,057 prerequisite tests                               29.08   442,076    0
+461 input hashes                                        0.02     7,928    0
+192 smooth and discontinuous-slope controls             4.50    95,420    0
+Lower, all angles, origins and projections              8.00   117,800    0
+Full two-section Lower point check                      8.24   120,044    0
+Triangular integrals and finite changes                48.24   170,404    0
+16 method tests                                         4.14    98,084    0
+Components, signs, gaps and examples                    0.20    40,704    0
+First 7 standard-library tests                          0.73    76,468    0
+All 15 standard-library tests                           1.85    91,280    0
+All 1,088 targeted tests                               34.73   490,812    0
+Curvature and endpoint example                          0.58    88,576    0
+Figure and report arithmetic                            0.14    40,092    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           127.70   441,352    0
+  1057                                                 29.91   441,352    0
+  r379                                                 36.34   105,624    0
+  r379 figure                                           0.76    87,360    0
+  r380                                                 17.45   103,012    0
+  r380 figure                                           0.40    89,500    0
+  r381                                                 21.29   103,316    0
+  r381 figure                                           0.36    86,576    0
+  r382                                                 20.00   104,116    0
+  r382 figure                                           0.37    87,036    0
+Replay traces                                         179.90   121,820    0
+  r383                                                 73.72   121,820    0
+  r383 figure                                           0.48    88,544    0
+  r384                                                 30.44   112,120    0
+  r384 figure                                           0.39    88,944    0
+  r385                                                 34.78   119,572    0
+  r385 figure                                           0.35    86,788    0
+  r386                                                 38.60   120,344    0
+  r386 figure                                           0.33    84,832    0
+Replay comparisons                                    256.24   491,208    0
+  r387                                                 45.13   124,872    0
+  r387 figure                                           0.44    90,348    0
+  r388                                                  3.34   111,136    0
+  r388 figure                                           0.37    92,548    0
+  r389                                                 92.63   156,340    0
+  r389 figure                                           0.35    86,956    0
+  r390                                                  1.38    97,028    0
+  r390 figure                                           0.34    85,512    0
+  r391                                                  2.10   103,812    0
+  r391 figure                                           0.35    85,416    0
+  r392                                                 25.04   130,252    0
+  r392 figure                                           0.38    88,948    0
+  r393                                                 48.37   169,196    0
+  r393 figure                                           0.38    90,576    0
+  1088                                                 34.76   491,208    0
+
+The 3 sequential replay commands took 563.84 s in total, peak RSS
+491,208 KiB. Passed 1,057 prerequisite and 1,088 targeted tests. All
+179 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+27defa0fb085acf5fc3970c5d23088a3f4dd4919dd56b37ca5a506339e5b075b  docs/physics-first/RING_REMAINDER.md
+8f903133440371b223d55e19c97430b0867064e5a63fd8cfac74a6acd40759ce  docs/physics-first/r393/PLAN.md
+9b6aab360cec3a25048ba44b69ece837a6232311704614ca072f5781bf9805f5  docs/physics-first/r393/REPLAY.md
+a1d0ab3dee4eb7755146e7c675100bec0b1c003bd5c123c1ee213f74b2eef0ea  docs/physics-first/r393/assignments.csv
+cf4582aae7b5a995cfe614fbd4754f43eb5d4349e21b2215a9b6c12b0236a06d  docs/physics-first/r393/changes.csv
+f7238091885c475aa8d6947666cfd039bbf23259fc6a1ab8e321175fa95d0e39  docs/physics-first/r393/circles.csv
+98c10d1aafe6a26e19b4db3562d7bf8651f99ffa2244765de4a881fe29176e91  docs/physics-first/r393/comparisons.csv
+962e6eb61297ac863723efbbf0575b8bda904d05979b7b8f173da2c1839494e1  docs/physics-first/r393/even.csv
+8da6b891093798f09178bba933c629f34e60519962e4181bb1f068b0f919bd5e  docs/physics-first/r393/forward.csv
+350b64cfcedb97f8aa09b650d37b66a5f7d61492c43ad435990377cb89017ed4  docs/physics-first/r393/identities.csv
+c3872381103cbb28811438dfab69a774390df1c94a5187ca24a0611af51fead3  docs/physics-first/r393/inputs.sha256
+f19e2d7ec0e1f441db87d113d1f42865e1849225dfa08d389bc32d22a147e5ad  docs/physics-first/r393/moments.csv
+3b71fd63b21b408564368c6acf75ed895881797bab391b104f3da0083bc521e6  docs/physics-first/r393/moves.csv
+2df3e31aad1785907576786514c496be31a5e7f6d0ef0c7ed7fb7b0859f8a3d8  docs/physics-first/r393/radii.csv
+cf67db1e30ee715b89fd27ee501232b6e5d7d33e32a4d199aa45f6483ef16716  docs/physics-first/r393/refinements.csv
+8353bb4a11d532324fc37302098f9bbd9330c1d36e5a8d2b44a1b32dea2f9e54  docs/physics-first/r393/remainder.png
+079ea18bbf5290e1a00969c4ea9f5d2cd578c08c2cb8019aaf303228f360054b  docs/physics-first/r393/replay.sh
+e0344b81148b2834cb77e2aefced943c2f1aaa0cae719696e3623dd44a85cf35  docs/physics-first/r393/sections.csv
+c798844dd090857340c5d9b5d4b80de35a60522692c66f05134c393bac5c22a5  docs/physics-first/r393/summary.csv
+4b56c6ccf7e3c80a6e75f7c916f26c131c6c81b6bae0f3fde0aac6717e6341e9  docs/physics-first/r393/uncertainty.csv
+07f932897fba80f22afcd9081ed3e30c82df8808f0caf85254ce188bb66c1431  docs/physics-first/r393/weight_costs.csv
+141b296b825b4c88aaf26f0ba0118ec82d76bb21f699e02f37fa324cc43db660  docs/physics-first/r393/weights.csv
+d0cd1a06cbb0e0560cbb55d1a7ae5dd5e9a4589f2137d34e2642f6acaac991bc  physics_first/plot_ring_remainder.py
+a20a847b9f385af94cbf65442fe7f77efdf10104819fc506d8a879e6aaf8fa1f  physics_first/ring_remainder.py
+1fb0d9b46622ebc3c81fff39fcd69415e27c79e71870816016ac773b267b52ec  physics_first/ring_remainder_check.py
+86270faad3e601505f8c6ba4874d6c721ffa46108c0019e86f8b0e8d6d257d34  physics_first/ring_remainder_compare.py
+0df5880c4e1b99bef29d594f68456cadbcf186b80b4561f6c78008431c72c884  physics_first/ring_remainder_controls.py
+9e8deb63ac41e9e6710c2d0fbfc0082aec547ae47cb3337be91858e66bf1d8be  physics_first/ring_remainder_measure.py
+8985f064116e5ba643036b38003fc21d74b88510190f58007de5924221524d8c  physics_first/ring_remainder_weights.py
+59ab1b17c6332763cce59feaf764041f7ec228a19d73761ad1af2a93e8ace5b1  tests/test_ring_remainder.py
+56536739795eb2830304242344a4108c18ca59f115826b2e51c3f14edf7c48b3  tests/test_ring_remainder_archive.py

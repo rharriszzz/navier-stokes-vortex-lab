@@ -182,6 +182,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The relative slope along flight exceeds 60 on all ten maps. A finite measurement consistent with zero has a clear negative local prediction.](r392/tangent.png)
 
+**Can the response bend enough to reverse the sign?** On all 3,000 comparisons the linear contribution stays larger than the entire [departure from the slope](RING_REMAINDER.md), including the cost of checking both terms. This gives a clear sign for the 40 changes where the earlier endpoint comparison was inconclusive. For each individual 1 µm move the main contribution to the departure came from curvature inside cells. The smaller contribution from crossing grid lines depends on how we reconstruct velocity. We still need to check how often a circulation measurement could warn of a misplaced trace.
+
+![The term from curvature within grid cells is larger than the term from crossings. One pair at Narrow has a negative change under the full calculation.](r393/remainder.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
