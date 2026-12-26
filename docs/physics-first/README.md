@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R384 · 26 December 2026.** At a 9 mm gap, moving the two outlines 1 µm each in opposite directions pushed **20 of 40 estimates** outside 1% of the partner’s initial slowing. Moving the facing outline left or down and the far outline the other way gave all 20 misses. Reversing both directions gave 20 passes. The tracings moved over the same velocity maps at release. [Report and figure](RING_OPPOSITE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R383 · 25 December 2026.** At the 9 mm gap, moving both outlines by 1 µm on a fixed velocity map leaves **38 of 40 shifts** within 1% of the partner’s initial slowing. Moving left or down at the lower point reading leaves the result unresolved. Moving the whole measurement together preserves every reading. [Report and figure](RING_OUTLINE.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R382 · 25 December 2026.** A horizontal shear of the grid, sampling windows, outlines and velocities together preserves the net outward flow across each outline. With fixed positions, adding up to **±0.6378 parts per million** of vertical velocity to horizontal velocity keeps all ten modeled estimates at 9 mm within 1% of the initial slowing at release. [Report and figure](RING_SHEAR.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

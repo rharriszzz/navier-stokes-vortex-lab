@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 25 December 2026*
+*Water vortex research · 26 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -142,6 +142,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![At the lower point reading, shifting both outlines alone down or left leaves the result unresolved. Shifting right or up passes.](r383/outline.png)
 
+**What if the two traces move opposite ways?** Keep the facing outline 1 µm down and move the far one 1 µm up. Subtracting a negative change now adds to the positive one. At the same lower point reading, the difference changes by 0.10447 mm²/s and the estimate is 2.32639% low. Across all ten maps, [opposite shifts](RING_OPPOSITE.md) change the estimate about 37 to 58 times as much as equal shifts. All 20 left and down assignments miss the 1% target. The 20 reversed assignments pass because the unshifted estimates were already low.
+
+![Shifting both outlines down largely cancels in the difference. Moving the far outline up instead makes the changes add. On the ten fixed maps, facing down or left misses and facing up or right passes.](r384/opposite.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -231,7 +235,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Do the two outlines move together when we trace them?** Much of the change canceled when both shifted in the same direction. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks what happens when they are misplaced in opposite directions on the same velocity map. In water we could compare two independent tracings on the same images.
+**Could one misplaced trace be enough to spoil the measurement?** The [next calculation](../../SESSION_HANDOFF.md#next-task) pairs the five saved positions of one outline with the five positions of the other. This includes moving just one outline and moving the two along different axes. In water, compare independent tracings on the same images. The average position can look right even when the two traces move in opposite directions.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
