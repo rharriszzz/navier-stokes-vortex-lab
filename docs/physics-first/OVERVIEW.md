@@ -170,6 +170,12 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![The two sections swirl in opposite directions but share the same flight axis. The facing response is larger than predicted on every single shift, and the far response smaller.](r390/flight.png)
 
+**Why does a common tracing shift matter?** The two sides of the same ring respond differently. Along flight the difference between the responses ranges from 2.35 to 2.42 mm/s across the ten maps. Among the [180 comparisons with fixed relative position](r391/common.csv), the part that reversed with the shift dominated in all 140 clear cases. In the other 40, horizontal and vertical changes partly canceled. [A worked example with both traces moving 1 µm](RING_PARITY.md) shows why it helps to record a common position reference as well as spacing.
+
+All 180 [equal shifts](r390/comparisons.csv) gave central changes below 0.048 percentage points of the modeled slowing. In 133 comparisons both readings passed, in 40 both missed and in seven at least one was open. No equal move took a confirmed pass to a confirmed miss on these maps.
+
+![The two outlines respond differently on each map. Moving both up and then reversing that move changes the sign of most of the response.](r391/parity.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

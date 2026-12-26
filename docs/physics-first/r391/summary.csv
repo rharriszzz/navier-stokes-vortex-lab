@@ -1,0 +1,10 @@
+model,group,total,both,observed_only,restored_only,neither
+direct,relative,2820,2820,0,0,0
+direct,common,180,140,0,0,40
+direct,all,3000,2960,0,0,40
+paired,relative,2820,2820,0,0,0
+paired,common,180,140,0,0,40
+paired,all,3000,2960,0,0,40
+separate,relative,2820,200,1220,0,1400
+separate,common,180,0,0,0,180
+separate,all,3000,200,1220,0,1580
