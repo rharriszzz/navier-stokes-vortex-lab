@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R400 · 26 December 2026.** [The change in outline spacing along flight](docs/physics-first/RING_SEPARATION.md) distinguishes all **377 possible circulation matches** between incompatible and accurate pairs. The closest gap is 0.866 µm on the ten modeled maps. This result assumes exact positions from five choices. Two estimates can still be wrong together. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R399 · 26 December 2026.** [Half the numerical allowance](docs/physics-first/RING_ALLOWANCE.md) permits **44 disjoint matches** between incompatible and accurate pairs of tracings. All 44 come from the Narrow grid placement. Across the ten modeled maps the first match appears just above 11.09% of the allowance. Reaching 66 disjoint matches takes just over 91.61%. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R398 · 26 December 2026.** [Checking all tracings together](docs/physics-first/RING_COEXIST.md) gives a maximum of 66 disjoint matches between incompatible and accurate pairs, summed over the ten maps. The same numerical values must work for every match on a map. Two Wide maps show why agreement two at a time is insufficient. · [Next task](SESSION_HANDOFF.md#next-task)

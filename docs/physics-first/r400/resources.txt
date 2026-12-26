@@ -1,0 +1,131 @@
+Scientific R400 · Request R413 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+6f8bc5f. Published start 0262576. Disk scratch on ext4. One numerical
+thread, 1,536 MiB address space and 420 s per command. Numerical
+Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4,
+NumPy 2.3.5, Matplotlib 3.10.7+dfsg1. See ../r387/phases.sh for
+paths and REPLAY.md for commands. GNU time reports elapsed seconds,
+peak RSS in KiB and exit code. Phase totals include their components.
+
+Verified 11,079 earlier entries, 29 R374 interruption hashes and
+1,238 prerequisite tests. Bound the plan and 615 inputs before the
+comparison. A clean export at 0262576 reproduced the 230 R379–R399
+products and 13 direct tables. All four commands exited 0.
+
+Prior clean replay phase                      seconds      KiB RSS  exit
+Maps                                           139.50       610,992     0
+Traces                                         186.40       122,068     0
+Comparisons                                    230.95       169,560     0
+Response                                       137.68       632,728     0
+Total                                          694.53       632,728     0
+
+Working copy                                   seconds      KiB RSS  exit
+Archive and interruption hashes                  1.01         7,980     0
+1,238 prerequisite tests                        44.31       632,072     0
+615 inputs                                       0.03         7,756     0
+13 method tests                                  0.44        83,680     0
+Displacement comparison                          3.23       109,736     0
+First 11 independent tests with -S               1.98        75,588     0
+All 15 independent tests with -S                 2.36        76,016     0
+Final figure                                     0.47        92,180     0
+1,266 targeted tests                            46.67       640,900     0
+
+Checked both R387 coordinate sets, both R390 section frames, 3,250
+movements and exact flight coefficients. Rebuilt the R395 groups,
+five R397 and nine R398 tables and the R399 endpoints. Independently
+verified all 16,305 comparisons, 426 feasible circulation links and
+their sign choices, 280 position levels, 465 gap counts, 134 matchings
+and covers and 22 summary rows. Regrouped the readings by substitution
+at all 37 full-range products and all 824 R399 products. The inherited
+checks verify the strict exclusions and all 98,594 admissible subsets.
+Inspected the figure and checked the displayed examples, both closest
+gaps, 109 order differences and the unclassified cases. No decision,
+charge or stop changed. Six tables with 4,577 rows and one figure.
+
+Fresh export of the staged science files
+
+Command                                      seconds      KiB RSS  exit
+Clean maps                                    143.93       632,636     0
+  1238                                         43.19       632,636     0
+  r379                                         37.30       105,700     0
+  r379 figure                                   0.63        87,384     0
+  r380                                         17.71       102,624     0
+  r380 figure                                   0.44        89,524     0
+  r381                                         21.92       102,992     0
+  r381 figure                                   0.38        86,596     0
+  r382                                         20.63       104,116     0
+  r382 figure                                   0.40        87,100     0
+Clean traces                                  187.68       121,912     0
+  r383                                         76.84       121,912     0
+  r383 figure                                   0.51        88,588     0
+  r384                                         31.56       111,832     0
+  r384 figure                                   0.43        88,936     0
+  r385                                         35.91       119,636     0
+  r385 figure                                   0.38        86,884     0
+  r386                                         40.28       120,040     0
+  r386 figure                                   0.37        84,724     0
+Clean comparisons                             232.48       169,220     0
+  r387                                         46.83       124,636     0
+  r387 figure                                   0.51        90,316     0
+  r388                                          3.43       111,028     0
+  r388 figure                                   0.40        92,872     0
+  r389                                         97.89       155,788     0
+  r389 figure                                   0.37        86,396     0
+  r390                                          1.44        96,652     0
+  r390 figure                                   0.36        85,428     0
+  r391                                          2.18       103,268     0
+  r391 figure                                   0.37        86,032     0
+  r392                                         25.94       129,832     0
+  r392 figure                                   0.42        89,824     0
+  r393                                         50.39       169,220     0
+  r393 figure                                   0.41        88,404     0
+Clean response                                144.97       641,216     0
+  r394                                         72.97       232,652     0
+  r394 figure                                   0.52        88,452     0
+  r395                                          1.49       108,080     0
+  r395 figure                                   0.39        88,864     0
+  r396                                          1.85       105,732     0
+  r396 figure                                   0.41        91,996     0
+  r397                                          1.94       109,232     0
+  r397 figure                                   0.41        87,512     0
+  r398                                          3.12       109,768     0
+  r398 figure                                   0.40        87,544     0
+  r399                                         10.45       110,396     0
+  r399 figure                                   0.42        88,776     0
+  r400                                          3.40       110,424     0
+  r400 figure                                   0.42        92,268     0
+  1266                                         45.39       641,216     0
+All four commands exited 0. Total 709.06 s, peak RSS 641,216 KiB.
+Matched 237 products and 13 direct tables. Tests 1238 and 1266.
+
+The 11,079 earlier entries, 29 R374 interruption hashes, 615 inputs
+and 18 result hashes matched before and after each phase. Verified
+11,712 cumulative entries and the 29 interruption hashes in the Git
+tree. This resource record is outside its own digest list.
+
+No full historical suite, new samples, release, design, placement
+search, retuning, added velocity error, simulated noise, fitted
+outline, evolution, 3D, pressure replay, solver change or qualification,
+hardware, FEM or historical allocation. No active scientific worker,
+reservation or one-use attempt. Earlier stops stand.
+
+SHA-256 of report, plan, inputs, replay, code, tests and evidence
+
+7a17dc5de22ca0f4aebff39db6672c7dd7ec6c26448ea020ae44950cdfc05e47  docs/physics-first/RING_SEPARATION.md
+21199c7e07fb8efb9230ed5ff78e1f541d579a5c4ff117d8e20ad92b6ebf5d78  docs/physics-first/r400/PLAN.md
+0fa09aafae4536ac17215ccf000f64cbf870f3c43afa9f25683017b1f4818fd6  docs/physics-first/r400/REPLAY.md
+b893158f199a366783037f79a0eef3c2c16180479b6d50e0610621cdb2003f3b  docs/physics-first/r400/bounds.csv
+008be965bc504fe6af9e4fc32f69ed82233607781e8a75c01a454d65784a8168  docs/physics-first/r400/gaps.csv
+36d5782802c0af400d1772beb248dfc5103506b634db22acceda0ad7c62cddac  docs/physics-first/r400/inputs.sha256
+eab941920a1e8d3a693364fbba8380b1cb4d91841047f43eb70dcc0870c3cf0b  docs/physics-first/r400/levels.csv
+42c1a9a15ac0a23801fc62b1bc05916795d6da5d57805a8c7682c914d2073113  docs/physics-first/r400/links.csv
+4f6ed99c4c9dabff740e298da9a86a93a2524b16f96dbcea10f169ca5e75c691  docs/physics-first/r400/readings.csv
+0755bf969e65d8315cf235a09464bca989a3afd2a8b05d141e2674db2f7dc145  docs/physics-first/r400/replay.sh
+daf47720fb33a1eff69429cbaab5204d9ced14021452073d47edaa7490713200  docs/physics-first/r400/separation.png
+1a02fca397160dd48c34bdea50544cbb3c1c1b86bb79a5c90ac280b026736eb7  docs/physics-first/r400/summary.csv
+f5c86806ee4c647ec9906652be20bf04868b659c84da561c0976de2e34ea8d64  physics_first/plot_ring_separation.py
+2a05d077076ab1b5ac635782fb9bf6c79378dd89dbe52214a01ed90963419a51  physics_first/ring_separation.py
+8955123847f377290575370c2a7764ccf170be854f04228889a5fa3e7a50caae  physics_first/ring_separation_check.py
+1dc810c65ee5adaadf81df0bd13c20edd24c98c298de1ea820c8bb0c262f3292  physics_first/ring_separation_inputs.py
+2cfdfcaeca2683658f1455f018efb224b8268062725c733a557f73f5ed46a4fa  tests/test_ring_separation.py
+14e8d47dcc03b492af1c6aeb4cbfec35fa5e33d4bbfa23552e0ab3ee134a9832  tests/test_ring_separation_archive.py

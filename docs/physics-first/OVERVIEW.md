@@ -210,6 +210,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Five levels of the numerical allowance permit zero, 29, 44, 59 and 66 disjoint matches across ten maps. Only the Wide maps add to this count in the last quarter.](r399/allowance.png)
 
+**What if we also keep track of where each outline moved?** On the same image, compare the movement of the facing outline along flight with that of the far outline. The largest absolute difference among 1,023 pairs with two accurate estimates is 1.732 µm. The smallest among 146 pairs that cannot share a 1% band is 2.598 µm. Both values are rounded. [This one measurement](RING_SEPARATION.md) separates every one of the 377 possible circulation matches. The result assumes exact positions from five choices. An unchanged spacing still leaves 40 pairs with two misses.
+
+![The extra downward step on the facing side gives 0.866 µm of separation. With a known original, a negative displacement distinguishes the misses from the passes among the resolved cases.](r400/separation.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -299,7 +303,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Would recording the change in separation help?** Circulation alone can leave us with conflicting answers. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks whether the change in relative position along the [flight direction](RING_FLIGHT.md) distinguishes those cases. In water I would record the positions of both outlines on the same images, keeping their common displacement as well as the distance between them.
+**How precisely must we record the spacing to tell these cases apart?** Each tracing contributes to several comparisons. An error in its recorded spacing can cancel or reinforce another one. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks when those errors could first hide a difference on the same ten maps. In water I would retain both signed outline positions, a common reference and the velocity data from the same image.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
