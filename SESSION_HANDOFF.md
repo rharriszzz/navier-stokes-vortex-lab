@@ -1,5 +1,25 @@
 # Current session handoff
 
+**R411 · Checkpoint 7 · 26 December 2026 · Scientific R392 · [What happens as the tracing error tends to zero?](docs/physics-first/RING_TANGENT.md)** · [Figure](docs/physics-first/r392/tangent.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+At the 9 mm release, the [derivative at the original outlines](docs/physics-first/RING_TANGENT.md) shows that the unequal responses persist as the tracing shift tends to zero. Along flight the common response ranges from 2.35 to 2.42 mm/s and the relative response from 60.07 to 60.54 mm/s. All ten relative slopes clearly exceed the circular estimate of 60. Five of the corresponding finite measurements clearly exceed it. Both common and relative perpendicular responses are positive on every map.
+
+Per unit distance along flight, changing separation at fixed midpoint has about 25 times the effect of moving both outlines together. Across all ten maps the ratio lies between 23.8 and 27.0 after allowing for uncertainty in both slopes.
+
+The slope predicts a sign in [all 3,000 comparisons](docs/physics-first/r392/comparisons.csv). It matches all 2,960 clear finite changes. The other 40 finite changes remain open even though their central values have the predicted sign. The largest central discrepancy was below 0.0000072 mm²/s. With four times both direct numerical allowances the largest upper bound was below 0.000786 mm²/s. The local prediction alone does not bound the error from extending it to a finite move.
+
+[What is hardest to do in water?](docs/physics-first/RING_TANGENT.md#what-is-hardest-to-do-in-water) Reproduce geometry, circulation and core profiles at matched ages. Compare common and differential positions along flight. The derivative uses a fixed velocity reconstruction. Launch variation, the partner's contribution, sampling and averaging, actual tracing errors, calibration, timing, optics, tracer slip, noise and duration remain open.
+
+Added physics_first/ring_tangent.py, ring_tangent_weights.py, ring_tangent_compare.py, ring_tangent_check.py, plot_ring_tangent.py, both test_ring_tangent modules, RING_TANGENT.md and [R392 evidence](docs/physics-first/r392/REPLAY.md) with plan, inputs, 15 tables containing 8,752 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local files separate.
+
+Verified 6,729 earlier entries, 29 interruption hashes, 432 inputs and 28 result hashes. Checked 64 analytic disk controls, a discontinuous slope, two derivative identities, spline and forward paths, 1,804 weight rows, 2,080 component integrations, 160 vector entries, 200 section changes, 250 assignments, 3,000 comparisons, all numerical costs, earlier labels, figure and report. Passed 16 method tests and 15 independent standard-library checks. The [clean replay](docs/physics-first/r392/resources.txt) passed 1,026 prerequisite and 1,057 targeted tests and reproduced all 162 generated files byte for byte. The 3 sequential commands took 506.29 s combined, peak RSS 441,996 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical finite response to common shifts completed at R411 step 6
+
 **R411 · Checkpoint 6 · 26 December 2026 · Scientific R391 · [Why can a common tracing shift change the answer?](docs/physics-first/RING_PARITY.md)** · [Figure](docs/physics-first/r391/parity.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2594,6 +2614,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 7 · Scientific R392 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 62653a7. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Translation derivative comparison complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [Measure the departure from the local slope over each saved 1 µm move](#next-task). |
+
+### Historical R411 step 6 checkout
+
 | Field | R411 · Checkpoint 6 · Scientific R391 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -2999,6 +3029,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How much does the response bend over each 1 µm move?** The [local slope](docs/physics-first/RING_TANGENT.md) predicts a sign even in 40 comparisons with unresolved changes. Account for the finite remainder directly. A corrected cubic is continuous at grid lines, but the derivative normal to a line can jump. Separate this effect from ordinary curvature within cells. Work only with the recorded original and four displaced positions.
+
+1. Verify 7,189 prior entries, 29 R374 interruption hashes and 1,057 targeted tests. Freeze the plan and inputs. Recover 162 R379–R392 products and all original controls. Retain the 9 mm release, ten maps, point repeats, 0.500 mm pitch and correction, native grid, both signed sections, both origins, all earlier measurements and costs.
+2. For each signed step t in cell coordinates, decompose N(t) − N(0) − t N′(0) exactly. Integrate the piecewise cubic second derivative with the triangular Taylor weight, including a separate term for the change of first derivative across each crossed line. Check zero crossings of the grid displacement, both signs, cells at the seam, tangencies on analytic controls, both orientations, drift and affine moments. Preserve full support and numerical floors. Recover the full remainder independently by endpoint and derivative projections, exact node differences, Cartesian spline and forward evaluation. Compare in physical units and retain the effects of any amplification by division.
+3. Compare each component with the full remainder and with the unchanged part of the finite response. Check reconstruction on 200 section changes, 250 assignments and 3,000 comparisons. Report what the split says about the 40 open cases. Keep all original uncertainty calculations and classifications, all strict tests and unresolved cases. Any new estimate must have its own complete numerical charges. No replacement of a finite verdict with a prediction. Supply worked examples, figure, tables, independent tests and clean replay. Stop at the finite remainder comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_TANGENT.md#what-is-hardest-to-do-in-water). Keep production repeatability at a common age distinct from separating tracing offsets and interpolation effects on a single velocity map. Distinguish the mathematical grid contribution from any property of real water.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical translation derivative completed by R411 step 7
 
 **Does the difference between the two sides persist for arbitrarily small tracing shifts?** The [finite comparison](docs/physics-first/RING_PARITY.md) found unequal responses on all ten maps. Calculate the derivative at zero shift of the same measured net flow on the two original outlines. Hold time and the interpolated velocity field fixed as the outline translates.
 

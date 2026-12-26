@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R392 · 26 December 2026.** The [difference between the two sides](RING_TANGENT.md) persists as the tracing error tends to zero. The slope at the original outlines predicts the sign of all 2,960 clear changes. Another 40 moves have clear local predictions while the measured changes stay uncertain. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R391 · 26 December 2026.** Even a tracing error shared by both outlines can change the estimate of slowing. On all ten velocity maps the facing outline responded more strongly than the far outline. In **140 of 180 comparisons** with unchanged spacing, the part that reversed with the move was clearly larger than the part that stayed the same. [Why the two sides do not cancel](RING_PARITY.md) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R390 · 26 December 2026.** A tracing shift along the ring's direction of flight changes the flow across the outline. A circular approximation predicts the sign of the change in slowing in **all 2,820 comparisons where it predicts a change**. It underestimates the response on the facing side and overestimates it on the far side for each single move. [Why vertical shifts matter more](RING_FLIGHT.md) · [Next task](../../SESSION_HANDOFF.md#next-task)

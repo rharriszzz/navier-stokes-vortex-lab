@@ -176,6 +176,12 @@ All 180 [equal shifts](r390/comparisons.csv) gave central changes below 0.048 pe
 
 ![The two outlines respond differently on each map. Moving both up and then reversing that move changes the sign of most of the response.](r391/parity.png)
 
+**What if the tracing error is extremely small?** The two outlines already have [different responses at zero shift](RING_TANGENT.md). Along flight the relative response exceeds the circular prediction of 60 mm/s on all ten reconstructed maps. The corresponding finite measurement over 1 µm clears 60 on five maps. The local slope predicts a sign for every one of 3,000 changes. It agrees with all 2,960 clear changes. The [40 open measurements](r392/comparisons.csv) still need a separate check of the departure from a straight line over the full move.
+
+Per unit distance along flight, changing separation at fixed midpoint has about 25 times the effect of moving both outlines together. Across all ten maps the ratio lies between 23.8 and 27.0 after allowing for uncertainty in both slopes.
+
+![The relative slope along flight exceeds 60 on all ten maps. A finite measurement consistent with zero has a clear negative local prediction.](r392/tangent.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
