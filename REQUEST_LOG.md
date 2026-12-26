@@ -12895,3 +12895,13 @@ Stopped at the first-contact comparison. No full historical suite, new samples, 
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 3fe7d00 and start 9a5825a verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Would reusing a saved outline change the first match? Give each facing and far position one error of magnitude at most h/2 on its map. Reuse it in all tracings of that position. Compare with the present bounds, keeping the same records, signed circulation model and both order conventions. Verify the first contacts, simultaneous and disjoint counts and exclusions independently. Stop at this comparison or an earlier independent stop. After verified R414 publication use `/new` on daisy, then send **Continue** for one task. The first spacing comparison is saved and the next task changes which errors are shared. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+## R415 · 2026-12-26 · Scientific R402 — Reusing saved outline coordinates
+
+User request
+
+> continue
+
+**Started.** One bounded [handoff task](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy. R414 closed. Verified the six prior local edits and saved them separately. Clean fast-forward synchronization at 567d74c on research/water-vortex-limits with its configured upstream and live tip confirmed. Scoped start and delivery only. No unattended interval, transfer or merge.
+
+Find when a recording error can first hide the difference between groups if each facing and far position has one saved coordinate on its map. Allow h/2 either way on each coordinate and equate the original errors when the original is known. Preserve the ten maps, decisions, exclusions and shared numerical terms. Verify the inputs, prior tests and replay. Compare spacing alone and with both signed circulation changes for each allowed order. Check the exact thresholds, all first ties, assignments, exclusions, simultaneous and disjoint counts and inclusion in R401 independently. Give examples, tables, figure, tests and a clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or an earlier scientific, resource, ownership or permission stop. No new sample, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
