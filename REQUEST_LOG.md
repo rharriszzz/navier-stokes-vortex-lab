@@ -12455,3 +12455,11 @@ Stopped at the ten observations. No full historical suite, new release, design, 
 After verified publication use `/new` on daisy, then send **Continue**. The direction comparison is saved. The [next task](SESSION_HANDOFF.md#next-task) compares a horizontal shear of velocity alone with the same shear of the full measurement. Check both signs, coordinate identities, strict bounds, independent controls and clean replay. Stop after these ten readings or at an independent stop. Recommend GPT-6.3 Astra high, xhigh if a new numerical method is needed or independent checks disagree, medium for packaging alone. Recheck effort and availability then.
 
 **R406 publication checks.** The staged export passed 696 tests and matched all 42 regenerated files. Verified 3,413 cumulative entries and the 29 interruption hashes, 102 local links and anchors, the report arithmetic, file scope, whitespace, lifecycle records and single next task. A trial restoration confirmed all six earlier local files and modes, including the prior evidence before adding the local R406 note.
+
+## R407 · 2026-12-25 · Scientific R382 — Horizontal shear at the 9 mm gap
+
+User request
+
+> continue
+
+**Started.** Follow the [handoff](SESSION_HANDOFF.md#next-task) on daisy for one comparison. Apply a common horizontal shear to the reported velocities alone and then to the entire measurement on the ten existing 9 mm readings. Retain the four placements, known signed outlines at release, native grid and sampling widths, 0.500 mm correction, K and E. Recover the earlier evidence and decisions. Derive and check the two signed flux changes, the coordinate transformation and the distinction from circulation. Bound both signs with the two strict tests on each margin. Supply independent forward and manufactured checks, evidence, tests, figure and clean byte replay. Separate production of the release from measuring its initial slowing. Stop at these ten readings or earlier at an independent stop. No new release, design, search, retuning, simulated noise, outline fit, time evolution, 3D, pressure replay, solver work, hardware, FEM, historical allocation or transfer. Scoped start and delivery on the configured research upstream. Preserve the six earlier local edits separately.
