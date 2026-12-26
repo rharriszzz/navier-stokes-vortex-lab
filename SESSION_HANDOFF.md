@@ -1,5 +1,23 @@
 # Current session handoff
 
+**R411 · Checkpoint 13 · 26 December 2026 · Scientific R398 · [Which circulation matches can hold at the same time?](docs/physics-first/RING_COEXIST.md)** · [Figure](docs/physics-first/r398/coexist.png) · [Next task](#next-task)
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+For [one consistent assignment per map](docs/physics-first/RING_COEXIST.md), the largest number of disjoint matches between incompatible and accurate pairs of tracings sums to **66** over the ten maps. The individual limit was 68. Each match forces a decision error for one of the two records if only the two signed circulation changes are available. The count is a worst case in the numerical model. There are zero exact signed matches at the centers. Counting repeated records gives a separate maximum of 274 links, down from 377. Those two maxima can require different assignments. With a known original all 49 links, including 37 disjoint, can coexist on their respective maps.
+
+Of 18,135 same-map two-link comparisons, 11,251 can coexist. On the Wide point map three matches can hold two at a time but their combined difference stays above 7.903 µm²/s. Four [strict exclusions](docs/physics-first/r398/exclusions.csv) reduce the disjoint limit from four to three on each of two Wide maps. [Constructions and covers](docs/physics-first/r398/bounds.csv) meet on every map.
+
+[What is hardest to do in water?](docs/physics-first/RING_COEXIST.md#what-is-hardest-to-do-in-water) Match the gap, tilt, circulation and core profiles at the same age across launches. For measurement, keep the signed displacements and common velocity data for all tracings. Joint numerical possibilities imply no physical velocity error or experimental frequency. Timing, calibration, sampling, optical distortion, shape changes, noise, tracer slip, launch repeatability and duration remain open.
+
+Added physics_first/ring_coexist.py, ring_coexist_inputs.py, ring_coexist_sets.py, ring_coexist_check.py, plot_ring_coexist.py, both test_ring_coexist modules, RING_COEXIST.md and [R398 evidence](docs/physics-first/r398/REPLAY.md) with plan, inputs, nine tables containing 20,297 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept six earlier local edits separate.
+
+Verified 9,869 earlier entries, 29 interruption hashes, 574 inputs and 22 result hashes. Checked 972 small cases and all 1,024 graphs on five vertices. Rebuilt R397 and both groups, 647 conditional intervals, 18,297 two-link cases, 108 families, 94 matchings and covers and 572 common readings. Independently checked all subsets, four three-way exclusions, direct substitutions, examples, plot and minority counts. Passed 15 method and 13 independent standard-library tests. The [clean replay](docs/physics-first/r398/resources.txt) passed 1,182 prerequisite and 1,210 targeted tests and reproduced all 223 generated files byte for byte. The 4 sequential commands took 658.49 s combined, peak RSS 611,008 KiB, all exit 0. [Request and outcomes](REQUEST_LOG.md#r411--2026-12-26--four-hours-of-related-comparisons-starting-with-circulation)
+
+No full historical suite, new samples, release, design, placement search, retuning, added velocity error, simulated noise, fitted outline, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. Earlier stops stand. PC/WSL2 daisy retains ownership. No transfer or merge.
+
+### Historical shared numerical terms completed at R411 step 12
+
 **R411 · Checkpoint 12 · 26 December 2026 · Scientific R397 · [Can reused terms have one consistent value?](docs/physics-first/RING_CONSISTENT.md)** · [Figure](docs/physics-first/r397/consistent.png) · [Next task](#next-task)
 
 R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
@@ -2712,6 +2730,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R411 · Checkpoint 13 · Scientific R398 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R410 delivery at 6744560 and R411 start b45f4ba. Preceding publication 659a2fd. Verify scoped delivery against tracking and live tips. No merge. |
+| Runtime | Simultaneous comparison of signed changes complete. Timed R411 remains open through checkpoint review. Target 2026-12-26T21:00:17Z. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | [How much numerical allowance is needed for simultaneous signed matches?](#next-task). |
+
+### Historical R411 step 12 checkout
+
 | Field | R411 · Checkpoint 12 · Scientific R397 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3177,6 +3205,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How much numerical allowance is needed for simultaneous signed matches?** [The full numerical ranges](docs/physics-first/RING_COEXIST.md) permit 66 disjoint matches summed over the maps. The centers give zero. Establish which coincidences require most of the range. Use the same model as R397–R398. This is a diagnostic inside the accepted bounds. Keep all original uncertainty charges, verdicts and acceptance criteria unchanged.
+
+1. Verify 10,465 earlier entries, 29 R374 interruption hashes and 1,210 targeted tests. Freeze the comparison and inputs. Reproduce 223 R379–R398 products and 13 direct tables. Keep the 9 mm release, ten maps, point repeats, origins, five positions, 0.500 mm pitch and correction, signed traversals and earlier controls. Reconstruct both R395 groups, R397 signed orientations and every R398 full-range result.
+2. For each map and problem separately, use nested boxes with radii 0, 1, 2, 3 and 4 times the R397 term costs, without changing any classifications. Keep residuals and closed boundaries. Test individual links against their exact minimum factors. Give simultaneous lower bounds by direct substitution and upper bounds by certified exclusions and covers. Reuse larger-box exclusions. Never reject a family because a construction with fixed residuals failed. Give exact numbers where bounds meet, otherwise preserve the gap. For arbitrary tracings allow a simultaneous reversal and for the known original preserve subtraction order.
+3. Compare the maximum number of matches and the maximum with no repeated record, distinguishing the assignments. Verify monotonicity, exact central and full-range endpoints and all certificates independently. Interpret each count only under the specified dependence model. Include a figure, example on one map, tables, tests and a clean replay. Stop at the sensitivity comparison.
+
+Revisit [what is hardest in water](docs/physics-first/RING_COEXIST.md#what-is-hardest-to-do-in-water). Separate checking launch repeatability from checking whether measured changes identify tracing disagreements. A fraction of a numerical bound is neither a probability nor an equipment tolerance.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at failed prerequisites or independent controls, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R411 is open on daisy. Original target 2026-12-26T21:00:17Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active so the same owner and original target carry through each step. Recommend GPT-6.3 Astra high, xhigh for a new derivation or unresolved numerical disagreement, medium for routine packaging alone. Recheck availability and effort then.
+
+### Historical simultaneous comparison completed by R411 step 13
 
 **Which matches can hold together on the same map?** The [377 signed matches](docs/physics-first/RING_CONSISTENT.md) between incompatible and accurate pairs each have a consistent solution. They might require different values of the same term. On one map, which pairs of matches can coexist? How many disjoint matches can be demonstrated at once?
 

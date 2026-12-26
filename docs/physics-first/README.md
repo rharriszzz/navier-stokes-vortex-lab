@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R398 · 26 December 2026.** [Checking all tracings together](RING_COEXIST.md) gives a maximum of 66 disjoint matches between incompatible and accurate pairs, summed over the ten maps. The same numerical values must work for every match on a map. Two Wide maps show why agreement two at a time is insufficient. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R397 · 26 December 2026.** [Reusing the same numerical terms](RING_CONSISTENT.md) rules out 217 of 594 apparent matches between incompatible and accurate pairs of tracings. The remaining 377 have exact solutions one comparison at a time. Keep the signed displacement and common velocity data with each reading. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R396 · 26 December 2026.** [Keeping the signs](RING_AMBIGUITY.md) separates all 71 exact matches in circulation magnitudes between incompatible and accurate pairs. Allowing for numerical uncertainty still leaves 594 same-map overlaps. A rule based only on the two changes cannot guarantee the correct decision over each entire interval. · [Next task](../../SESSION_HANDOFF.md#next-task)

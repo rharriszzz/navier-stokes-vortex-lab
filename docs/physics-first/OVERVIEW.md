@@ -202,6 +202,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two apparent matches on the Narrow point map. One is excluded after accounting for common slopes. The other remains possible.](r397/consistent.png)
 
+**Can the same readings give opposite answers on one map?** The [simultaneous comparison](RING_COEXIST.md) permits 66 disjoint matches between incompatible and accurate pairs of tracings, summed over ten maps with one set of numerical terms per map. Three proposed matches on the Wide point map can hold two at a time, yet their combination leaves a strict gap of more than 7.903 µm²/s. At the central values there are no signed matches.
+
+![One map can give three matches that work in pairs and fail together. The disjoint maximum falls from four to three on two maps.](r398/coexist.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

@@ -1,0 +1,129 @@
+Scientific R398 · Request R411, step 13 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits, synchronized at
+6744560, start b45f4ba, verified preceding checkpoint 659a2fd.
+Disk scratch, one numerical thread, 1,536 MiB address space, 420 s
+per command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh for paths and REPLAY.md for commands.
+
+Verified 9,869 earlier entries, 29 interruption hashes and 1,182
+prerequisite tests. Rechecked the previous clean products. Froze the
+plan and 574 inputs. Enumerated 972 small cases and 1,024 graphs of
+five vertices. Checked exact and near ties, degenerate ranges, reverse
+orders, disjoint and repeated records, assignment and cut certificates.
+
+Rebuilt all five R397 tables and both signed groups. Checked 127 scalar
+equations, 647 two-equation ranges with 537 assignments and 110 strict
+separations, 18,297 two-link cases, four strict triple exclusions, 108
+families, 94 matching and cover certificates, 572 common readings.
+Nine tables with 20,297 records. The independent checks generated
+98,600 pairwise and 98,594 jointly feasible subsets over the 40 section
+problems. No unresolved family. Inspected the plot and verified both
+panels, all worked examples and totals. As an additional check, group
+the signed readings with their allowed reversals in each joint product.
+Counting the smaller label group at each common reading gives exactly
+the disjoint count in every product. Earlier decisions unchanged.
+
+GNU time gives elapsed seconds, peak RSS in KiB and exit status.
+Phase totals include their listed components. Archive tests use -S.
+
+Working copy                                         seconds       KiB exit
+Earlier and interruption hashes                         0.36     7,860    0
+1,182 prerequisite tests                               39.38   594,316    0
+574 input hashes                                        0.03     7,996    0
+11 tests of ranges and graphs                           0.38    83,208    0
+Equation counts and pairwise candidates                 2.14   109,476    0
+Candidate memberships and capacities                    1.88   109,688    0
+Independent terms and coefficients                      1.85   109,640    0
+Joint solutions and strict triple cuts                  3.02   109,620    0
+All 15 method tests                                     0.37    82,980    0
+Full comparison of simultaneous matches                 3.51   109,496    0
+Check Wide conditions and two objectives                0.09    28,656    0
+First eight archive checks                              0.69    52,544    0
+All 13 independent archive tests                        0.53    52,632    0
+All 1,210 targeted tests                               40.32   610,740    0
+Figure data and subset counts                           0.09    26,040    0
+Wide example and all map maxima                         0.60    87,648    0
+Numbers, signs and minority counts                      0.12    31,740    0
+
+Fresh export of staged science files                seconds       KiB exit
+Replay maps                                           134.09   594,252    0
+  1182                                                 39.30   594,252    0
+  r379                                                 33.61   105,704    0
+  r379 figure                                           0.77    87,476    0
+  r380                                                 17.26   102,768    0
+  r380 figure                                           0.43    89,456    0
+  r381                                                 21.00   103,064    0
+  r381 figure                                           0.36    86,532    0
+  r382                                                 19.84   104,236    0
+  r382 figure                                           0.36    87,196    0
+Replay traces                                         179.76   121,592    0
+  r383                                                 73.77   121,592    0
+  r383 figure                                           0.51    88,404    0
+  r384                                                 30.44   111,996    0
+  r384 figure                                           0.39    89,112    0
+  r385                                                 34.39   119,424    0
+  r385 figure                                           0.35    87,020    0
+  r386                                                 38.40   120,044    0
+  r386 figure                                           0.33    84,588    0
+Replay comparisons                                    223.39   169,892    0
+  r387                                                 46.59   124,700    0
+  r387 figure                                           0.44    90,336    0
+  r388                                                  3.30   111,300    0
+  r388 figure                                           0.37    93,732    0
+  r389                                                 92.58   156,168    0
+  r389 figure                                           0.35    87,464    0
+  r390                                                  1.38    96,720    0
+  r390 figure                                           0.34    85,552    0
+  r391                                                  2.07   103,332    0
+  r391 figure                                           0.35    85,660    0
+  r392                                                 25.17   130,456    0
+  r392 figure                                           0.38    88,952    0
+  r393                                                 48.38   169,892    0
+  r393 figure                                           0.39    88,428    0
+Replay response                                       121.25   611,008    0
+  r394                                                 69.67   232,452    0
+  r394 figure                                           0.50    88,472    0
+  r395                                                  1.42   107,980    0
+  r395 figure                                           0.36    88,808    0
+  r396                                                  1.78   105,952    0
+  r396 figure                                           0.40    91,916    0
+  r397                                                  2.04   109,384    0
+  r397 figure                                           0.43    87,520    0
+  r398                                                  3.01   109,336    0
+  r398 figure                                           0.39    87,736    0
+  1210                                                 40.11   611,008    0
+
+The 4 sequential replay commands took 658.49 s in total, peak RSS
+611,008 KiB. Passed 1,182 prerequisite and 1,210 targeted tests. All
+223 generated files matched byte for byte on the recorded stack.
+The R379 comparison also reproduced all seven R375 and six R376 direct
+tables. Verified all hashes before and after each phase. The resource
+record itself is outside its hash list. No full historical suite,
+new sampling, outline fitting, simulated noise, time advance, pressure
+replay, solver work, hardware, FEM or historical allocation.
+
+SHA-256 of the scoped report, plan, inputs, replay, code, tests and evidence
+
+61242eb83529c9919dc7d4e75467adf4dc59bbc9e9564dab7a29382e487a4810  docs/physics-first/RING_COEXIST.md
+22ebbdf36e13919b52e4481efb4884c2d8fde361d19b5918e385b781e71783ce  docs/physics-first/r398/PLAN.md
+d186b436363cc9744d31d1af6f2da4cc6a38a992118cd3783ac599500cbfbc8d  docs/physics-first/r398/REPLAY.md
+e5e46844baf54f98ada7066542e30002e86fc4f239aa9eebbe6581c6d97982a7  docs/physics-first/r398/bounds.csv
+d4eebeb42288187263cd66251ce3d2d0980f66b7f0073222a13c2963f5fcfe8e  docs/physics-first/r398/coexist.png
+3caa66b8426e2127a64780af5fd4f8e4260acea5c4edeefd2af48dca4e1d6e26  docs/physics-first/r398/equations.csv
+d144599f24e462c285907198525ae57fdaf39c037f895ff9d46816dd8fd7ea13  docs/physics-first/r398/exclusions.csv
+f1401786fc2ba8767578dd4950c886dddb2f2c12cc6bc96525d7b6cd585602e7  docs/physics-first/r398/families.csv
+94e8ae8da9f8222fb53ddfc72c043ff5a03287e3c9e89d21fbbc1255c61ae540  docs/physics-first/r398/inputs.sha256
+41aec8ba85c9f52057b68065ec36b966cb17de2e01c2c6a403ab9a68bd09eb8d  docs/physics-first/r398/links.csv
+8a430bb6bbcfd144fc3535c2e4b76709f2cefedae58e60dad9b3b7e77e1a96c4  docs/physics-first/r398/pairs.csv
+28e82fe1e03d0781d66a5ac6888bfb5ff64301f24b29feed2f449e1caeeec7b1  docs/physics-first/r398/ranges.csv
+d69275c696c2c2b9d32621a8e7a782d896e37075cae77c98934fc1e34ca7720c  docs/physics-first/r398/readings.csv
+dd4f16f38a870a6fab943be2e69c056cebac5ed8c1dfee447c9ac96213807503  docs/physics-first/r398/replay.sh
+e34f1a14428ec0112a7505322fac2a3529d2fd536c5181791c55ab3f06540e99  docs/physics-first/r398/summary.csv
+7d997005d8a3fe315cb2ae2fc6344e09fc1d785d5276850f4a4c63f62cf09804  physics_first/plot_ring_coexist.py
+b994cec98fa25eb83365c4d36bdefa04c1e85fc5584a116b4d9078b00c9d46fb  physics_first/ring_coexist.py
+b30af623df4bd07049365229b60271597462ea1298aa63eaf853b66884b04ea9  physics_first/ring_coexist_check.py
+200e4198c460940d775687c22e88aa51e72a6ebc9f023a47f8262ccdd46d9e33  physics_first/ring_coexist_inputs.py
+b73813529d15a67444b0df9fa1c569b01f05981083ab4d98c5da829d8c1d9a50  physics_first/ring_coexist_sets.py
+2ceb8c3a4a4834b5b72bfa732610e5ccfb69558f0ae0f9389f406ab06580592b  tests/test_ring_coexist.py
+53499d7a9a36d268b7694429853db4f95dbede07373a07d928468cf10cd41343  tests/test_ring_coexist_archive.py
