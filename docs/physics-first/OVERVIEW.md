@@ -206,6 +206,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![One map can give three matches that work in pairs and fail together. The disjoint maximum falls from four to three on two maps.](r398/coexist.png)
 
+**Does the ambiguity require the full numerical allowance?** At a quarter of the allowance we can already get 29 disjoint matches. [At half we get 44](RING_ALLOWANCE.md), all on the three maps at the Narrow grid placement. In the first match the far outline starts in different places in the two comparisons. The signed changes in circulation can agree even though only one pair gives two accurate estimates of the slowing.
+
+![Five levels of the numerical allowance permit zero, 29, 44, 59 and 66 disjoint matches across ten maps. Only the Wide maps add to this count in the last quarter.](r399/allowance.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -295,7 +299,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Could circulation warn us about a misplaced trace?** We chose each outline to enclose half the original circulation. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks whether the flow around a shifted outline changes enough to flag a bad estimate of flow across it. In water I would compare both traces independently on the same images, starting with their relative vertical position.
+**Would recording the change in separation help?** Circulation alone can leave us with conflicting answers. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks whether the change in relative position along the [flight direction](RING_FLIGHT.md) distinguishes those cases. In water I would record the positions of both outlines on the same images, keeping their common displacement as well as the distance between them.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
