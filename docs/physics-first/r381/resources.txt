@@ -1,0 +1,123 @@
+Scientific R381 · Request R406 · 25 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+bdcdf8b. Published start 421cb4d. Disk scratch, one numerical thread,
+1,536 MiB address space and 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. See replay.sh for paths and overrides.
+
+Verified 3,224 R339–R380 checksum entries, 29 R374 interruption hashes
+and 657 prerequisite tests before freezing the plan and 161 inputs.
+Recovered all 13 R375 and R376 direct tables with 1,066 rows including
+ten observations and the four repeated points. Recovered 902 weights,
+2,266 node readings, 60 source digests and the R380 scale decisions.
+
+The 15 R381 tables have 1,652 rows. Checked both loop orientations,
+160 component products, 40 projections, 480 refinement comparisons,
+12 manufactured circle readings, 400 rotations of the velocities,
+200 changes in the estimate and 80 rotations of the whole measurement.
+All 40 strict inequalities pass at the reported radii. Checked the
+next step on both margins and solved for the open cutoffs separately.
+For these ten readings, a common direction error of ±0.3305 µrad is
+sufficient. Turning the whole measurement preserves both integrals.
+
+GNU time reports elapsed seconds, maximum resident memory in KiB and
+exit status. The full replay includes its component rows. Development
+checks overlap in scope. The two exports used fresh disk directories.
+
+Working copy                                  seconds      KiB exit
+Prior and interruption hashes                    0.28     7960    0
+Numerical environment                            0.12    28656    0
+Plotting environment                             0.25    50836    0
+657 prerequisite tests                          16.23   298848    0
+R379 readings and recovery                      38.13   104856    0
+R379 figure                                      0.73    87316    0
+R380 gains and decisions                        17.79   102480    0
+R380 figure                                      0.42    89544    0
+Direct circulation signs and ratios              0.02    12648    0
+Circles and trigonometric controls               0.44    86608    0
+R381 ten direction responses and bounds         21.85   102536    0
+Output inventory and extrema                     0.01    12900    0
+21 method tests                                  0.54    87364    0
+First 9 archive tests                            0.41    25932    0
+17 archive tests                                 0.40    26316    0
+Initial 695 targeted tests                      16.67   292752    0
+First figure                                     0.58    86592    0
+Revised figure                                   0.37    86148    0
+Report arithmetic                                0.03    19152    0
+First clean replay with 695 tests              112.06   291792    0
+Independent cutoff calculation                   0.03    12488    0
+18 archive tests including cutoffs               0.43    26448    0
+Report and method check against tables           0.02    13088    0
+
+The first shell invocation of the archive tests exited 1 before
+launch. The caller had omitted the scratch environment. The command
+measure archive1 "$wp" -S -m unittest -v tests.test_ring_direction_archive
+stopped at "wp: unbound variable". No process, timing file, numerical
+import, worker or reservation. Elapsed time and counters unavailable.
+Checked the caller and loaded the environment. Nine tests ran successfully.
+The local record corrects the initial count of eight to nine. Its SHA-256
+is 8ea0d8418bd5c08679d7fad2029c0bcaec563ad46ac06d2aef427c3610d3445d.
+
+The first clean replay matched all 42 files. Added the independent
+quadratic and inverse tangent check to the archive suite, documented it
+and repeated the entire replay. No scientific inputs, results, controls
+or acceptance limits changed. Inspected the figure. A separate report
+check confirmed the ten rows, three signed examples, all three R349
+rate rows, five strict limits, the coefficient ratio and quoted maxima.
+
+Fresh export of 421cb4d plus this study       seconds      KiB exit
+657 prerequisite tests                          16.08   289712    0
+R379 readings and recovery                      34.80   106008    0
+R379 figure                                      0.56    87644    0
+R380 gains and decisions                        17.72   102872    0
+R380 figure                                      0.44    89364    0
+R381 directions and decisions                   21.86   103116    0
+R381 figure                                      0.37    86652    0
+696 targeted tests                              17.00   292248    0
+Full final replay                              109.21   292248    0
+
+The final replay matched all 16 R379, 10 R380 and 16 R381 generated
+files byte for byte, including the three figures. Verified the 3,224
+earlier entries, 29 interruption hashes, 161 inputs and 28 result hashes
+before and after. The 696 targeted tests include 21 R381 method and
+18 R381 archive tests. The latter also ran with the standard library alone.
+
+A separate staged export passed all 696 tests in 16.93 s, peak RSS
+291,968 KiB, exit 0. Compared all 42 generated files again. Verified
+3,413 cumulative entries and the separate 29 R374 interruption hashes.
+
+Stopped after the ten readings at four recorded placements. No full
+historical suite, new release, design, search, retuning, simulated noise,
+fitting, time evolution, 3D, pressure replay, solver work, hardware, FEM,
+reservation or historical allocation. Real calibration remains open.
+
+SHA-256 from the repository root, excluding this timing record
+
+adde5afb5d13776b3b76c18d4c72f632d0b6386354e7b50085dc8d2820d629a7  docs/physics-first/RING_DIRECTION.md
+9f74852d37bcebbf7ae33b9e166246247773ef41b418ddc5c8910e307fa669c0  docs/physics-first/r381/PLAN.md
+b8761343a7ed46a69ffe863964dddb60b776c983baf735c8f56957a697ea60f5  docs/physics-first/r381/REPLAY.md
+8777065c98a86947bc05ec1bb938ea420fff047b5c50088c1c30d853504d9561  docs/physics-first/r381/angles.csv
+1f2809ed2a1d89610c7f6053a572fefc98aeb51e6fc98a525ca9bd70f70063d7  docs/physics-first/r381/changes.csv
+ade38cb94c2e1e3d8ae2066fc20096d2e5180c0ba3c51bbd8d21a3fad3651493  docs/physics-first/r381/charges.csv
+3f66ed674fc3aeb8480eba0de60b1cbf57355f1ce8434fb801cbe6c322941ca5  docs/physics-first/r381/circles.csv
+6a9fb7acd8243359b8160fa09e2f149c1692cb09db9074709ad732dd2c2a4bf6  docs/physics-first/r381/conditions.csv
+3c9dc20acabe7076500aab722c687a6c78b2e62a100390cea8450531ce2a76fb  docs/physics-first/r381/coordinates.csv
+f597751b21c6038abe5095a806bb568972df4eff8b6bf8a93b3185994637d2a5  docs/physics-first/r381/direction.png
+988b9c5eca79edde02cb2c98b638d57a5fde953b8fc5dccb0a9e039b88533f0e  docs/physics-first/r381/forward.csv
+64a7b3a47b389e570140999518af39e18fa74b911a3ec40f295898672b31d904  docs/physics-first/r381/inputs.sha256
+02b67e164db8fc7231ba7ac22d9f5d6ca5659adcb493a7662dbb1bea77a22d6a  docs/physics-first/r381/products.csv
+cb27f978fef06984bff879e3b51049848a7f91cbc189cb7c41ad60c45de1e9ee  docs/physics-first/r381/projections.csv
+3256f4e0ae83a3eb8147fc235f419a17961f95879f87d676a9b5c4bfae59c889  docs/physics-first/r381/refinements.csv
+623b77229870e732dafee278c122d67c4884527616d72ba475f155a9e1abf150  docs/physics-first/r381/replay.sh
+9c1c01a42ec1a5571d9ad629dea88e356bdc10a11de88383e004a379b1b5905f  docs/physics-first/r381/response.csv
+968c3f65a0e908ddf38906c83295a7d666d5f5b504ab0172f7a3da4c588ec43f  docs/physics-first/r381/rotations.csv
+44ce89c146fbeb23c2ae4338cc3de6dcf1bfaf7c4c8c5b2ab0614c54c6f44a2f  docs/physics-first/r381/shifts.csv
+301e89b15772011e9c81350199a9fd3acf63b84efff057f883a318eec4fbf59d  docs/physics-first/r381/summary.csv
+e612b30d5c2a7fc7c444dbd81d4e201c93b1e0601f8498acebd73ab92b60f789  docs/physics-first/r381/uncertainty.csv
+1b83fa566ce59148a4346235c99e4434e804b10b61979c3a4e640a158752686d  physics_first/plot_ring_direction.py
+c74eae19684604f91666b13be2082e95369d59d1e1eb53c8c9c14440704823e0  physics_first/ring_direction.py
+77d85142ee0bd17498e73f3df14cbd2257af22e50a39cf96d680f6ab221f7d8b  physics_first/ring_direction_bounds.py
+36963443b7bf849327377faa62bf805600764b909d2cb63f58275f54439d1609  physics_first/ring_direction_check.py
+1e3c971d05b3dc383b0cef919b84a875d2d13dd2a2fdd1ab5386baed1f05c921  physics_first/ring_direction_forward.py
+fa42d2668031316ef390caf93245f4208536eb1e40f0873bab5dcc3d218e4f98  tests/test_ring_direction.py
+0b732029b52cbf9f5ce5b3f3ec6fabcabbb87211b6ad825a2dece3a7b938de73  tests/test_ring_direction_archive.py

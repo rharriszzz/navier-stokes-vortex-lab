@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 24 December 2026*
+*Water vortex research · 25 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -130,6 +130,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![A shared velocity scale error partly cancels. Opposite errors on the two axes can have about 11.5 times the effect at these four placements.](r380/gain.png)
 
+**What if every velocity arrow turns by the same small angle?** The water swirls in opposite directions on the facing and far sides of one ring. A direction error can make one side appear to gain outward flow and the other to lose it. The two effects add when we subtract. At the lower point reading the combined circulation is about 472 times the magnitude of the outward flow difference. With fixed outlines and grid, [±0.3305 microradians](RING_DIRECTION.md) keeps all ten estimates within 1% of the initial slowing. Rotating the whole measurement together leaves the flows unchanged.
+
+![At a 9 mm gap, turning the velocity arrows alone changes the two outward flows in opposite directions. The lower point reading sets the sufficient bound for the ten measurements.](r381/direction.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -219,7 +223,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How much would a velocity scale error matter?** A constant offset cancels, but a calibration error that multiplies the velocities can change the estimated slowing. The [next calculation](../../SESSION_HANDOFF.md#next-task) compares a single scale error across the map with different errors along the two axes, using the same ten readings at the 9 mm gap.
+**What changes when the same calibration affects both the image and the velocities?** A slight skew can make vertical motion look partly horizontal. The [next calculation](../../SESSION_HANDOFF.md#next-task) will compare that error in the velocity arrows alone with the same skew applied to the grid and outlines as well. Keep the ten modeled readings at the 9 mm gap.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
