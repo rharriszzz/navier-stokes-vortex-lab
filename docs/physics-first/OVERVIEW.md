@@ -134,6 +134,10 @@ At half circulation the largest error in the eight other releases was **0.938% o
 
 ![At a 9 mm gap, turning the velocity arrows alone changes the two outward flows in opposite directions. The lower point reading sets the sufficient bound for the ten measurements.](r381/direction.png)
 
+**Does a skewed image cause the same problem?** Suppose a bead moves straight down along a vertical line. If the line and the bead’s path appear to slant together, the bead still follows the line. A [horizontal shear of the whole measurement](RING_SHEAR.md) preserves the net outward flow. If only the velocities shear, adding up to **±0.6378 parts per million** of vertical speed to horizontal speed keeps the ten estimates within 1%. In a filled tank, I would compare the slant of a reference line with the slant recovered from a known motion along it.
+
+![A velocity that appears to point out of a fixed outline stays tangent when the outline shears with it. The change in the estimated slowing depends on the mismatch.](r382/shear.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -223,7 +227,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**What changes when the same calibration affects both the image and the velocities?** A slight skew can make vertical motion look partly horizontal. The [next calculation](../../SESSION_HANDOFF.md#next-task) will compare that error in the velocity arrows alone with the same skew applied to the grid and outlines as well. Keep the ten modeled readings at the 9 mm gap.
+**How closely must we locate the outlines?** The calculations so far assume that we know where the outlines lie on the velocity map. The [next calculation](../../SESSION_HANDOFF.md#next-task) checks what changes when we place them slightly to one side of their true positions.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

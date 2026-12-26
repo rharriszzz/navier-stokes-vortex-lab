@@ -1,0 +1,128 @@
+Scientific R382 · Request R407 · 25 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+aed4678. Published start f712452. Disk scratch, one numerical thread,
+1,536 MiB address space and 420 s per command. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4, NumPy 2.3.5,
+Matplotlib 3.10.7+dfsg1. See replay.sh for paths and overrides.
+
+Verified 3,413 R339–R381 checksum entries and 29 R374 interruption hashes.
+Passed 696 prerequisites before freezing the plan and 191 inputs.
+Recovered the seven R375 and six R376 direct tables with all 1,066 rows
+including the four repeated points. Recovered 902 weights, 2,266 node
+pairs, 60 source digests and the R379–R381 bounds and decisions.
+
+The 11 new tables contain 1,524 records. Checked 80 signed products,
+40 projections, 600 comparisons with the reversed R381 horizontal term,
+24 manufactured integrations, 800 section integrals and 400 changes
+in the estimate. The shared horizontal shear preserves each outward
+flow exactly on the original data. With velocities alone, ±0.6378 ppm
+suffices for all ten estimates. All 40 strict inequalities pass at
+the reported bounds and for the shared shear. Verified both signs,
+each excluded equality and each next step independently.
+
+GNU time reports elapsed seconds, maximum resident memory in KiB and
+exit status. Development checks overlap in scope. Each full replay
+includes its component rows. All scratch directories are on disk.
+
+Working copy                                   seconds      KiB exit
+Prior and interruption hashes                     0.28     8132    0
+Numerical environment                             0.12    28508    0
+Plotting environment                              0.27    50820    0
+696 prerequisite tests                           16.92   292832    0
+R379 readings and recovery                       34.71   105620    0
+R379 figure                                       0.68    87508    0
+R380 gains and decisions                         18.00   102764    0
+R380 figure                                       0.44    89356    0
+R381 directions and decisions                    21.93   103044    0
+R381 figure                                       0.43    86676    0
+Manufactured contours and averaging windows       1.33    92020    0
+R382 shear and signed changes                    20.38   103584    0
+Initial output inventory and extrema              0.04    14832    0
+First 19 method tests                             0.68    93008    0
+R382 with the additional metric check            20.63   103616    0
+Compare all earlier columns of the 11 tables      0.02    16384    0
+19 method tests                                   0.67    92896    0
+First 5 archive tests                             0.40    26164    0
+First 13 archive tests                            0.43    26348    0
+17 archive tests                                  0.46    26996    0
+732 targeted tests                               17.79   295484    0
+First figure                                      0.62    87120    0
+Revised figure                                    0.40    87308    0
+Numerical maxima and strict margins               0.07    14532    0
+Report examples and ratios                        0.10    14968    0
+Check report against the tables                   0.04    16200    0
+Include all shared circulation comparisons        0.06    16412    0
+17 archive tests with standard library only       0.50    26956    0
+
+Added the physical dot product in sheared coordinates as a separate
+control. Nine tables matched the first calculation byte for byte.
+All earlier columns of the 24 circle and 800 section records matched.
+Only metric_loop and metric_error were added. Inspected the revised
+figure after separating its labels. Checked the shell syntax, the ten
+reported bounds, three signed examples, three R349 rates, the limiting
+budget, first open cutoff, response ratios and numerical maxima.
+
+Fresh export of f712452 plus the study         seconds      KiB exit
+696 prerequisite tests                           16.97   291988    0
+R379 readings and recovery                       36.82   105376    0
+R379 figure                                       0.77    87156    0
+R380 gains and decisions                         18.22   103112    0
+R380 figure                                       0.41    89460    0
+R381 directions and decisions                    21.48   102996    0
+R381 figure                                       0.38    86508    0
+R382 shear and decisions                         20.04   104116    0
+R382 figure                                       0.37    87128    0
+732 targeted tests                               17.64   296264    0
+Full replay                                     133.70   296264    0
+
+Separate staged export                         seconds      KiB exit
+696 prerequisite tests                           17.03   292912    0
+R379 readings and recovery                       37.13   105744    0
+R379 figure                                       0.75    87376    0
+R380 gains and decisions                         17.75   102432    0
+R380 figure                                       0.43    89468    0
+R381 directions and decisions                    22.06   103136    0
+R381 figure                                       0.40    86544    0
+R382 shear and decisions                         20.44   103696    0
+R382 figure                                       0.39    86940    0
+732 targeted tests                               17.51   308652    0
+Full replay                                     134.42   308652    0
+
+The replay checks 3,413 earlier entries, 29 R374 interruption hashes,
+191 inputs and 25 result hashes before and after. It matched all 16
+R379, 10 R380, 16 R381 and 12 R382 generated files byte for byte,
+including four figures. The 732 targeted tests include the 19 R382
+method tests and 17 archive tests.
+
+Stopped after the ten readings at four placements. No full historical
+suite, new release, design, search, retuning, simulated noise, outline
+fit, time advance, 3D, pressure replay, solver work, hardware, FEM,
+reservation or historical allocation. Calibration in water remains open.
+
+SHA-256 from the repository root, excluding this timing record
+
+b0fc521fa834959c6e5da0c8f22050c00170104c83056de3fc1d27f4db3747b7  docs/physics-first/RING_SHEAR.md
+192748cdb1e8ccfa6ee5b1019b3a88b74eabecd6122c4ac880c4701eb6bce53d  docs/physics-first/r382/PLAN.md
+aff1fd9737c83c9c6fdeb9111b81d91b1d13a817143d896960c3c2b60bd4df7d  docs/physics-first/r382/REPLAY.md
+2e420e0843d3f67b4a503c937fa2b831783bb87e11d05c84566ca205d9696d1c  docs/physics-first/r382/changes.csv
+7778fe5810f83fd00926e5f8fe54180a2319e00ba5d43e89a4178283a2246099  docs/physics-first/r382/circles.csv
+e7c138e2dd4aa0d8d3efe3e1b727f6ab75124d2e7ffed2950150f811f4379fbe  docs/physics-first/r382/conditions.csv
+468c7a222f325148e40bca824fc50cd702a54abccced82be33ed6965699403d1  docs/physics-first/r382/forward.csv
+43165d1a73e4df41d421c752e1dc4638940a577446a48fe4b5d6ae8c3b21c4d3  docs/physics-first/r382/inputs.sha256
+c882f60afe79840fad0f2a3f7c247c3d2153470075acbafbac6566a5b68aaf00  docs/physics-first/r382/integrals.csv
+c494134c422742eecda568130cadf90cd427b1ef3fa5d2e92870fa8314d7abfa  docs/physics-first/r382/products.csv
+74f3db01101029eec0a3e42688389ce4084de0391fd378b9e3ac05107d9f9db5  docs/physics-first/r382/projections.csv
+d296f08042602e4b0e3d2f5b4fe20133fd819f03c9075bd016068497fba0306b  docs/physics-first/r382/replay.sh
+85e276e1cb4d673309985da60b3db33ee4d847cb059419cc7cbd7590c98d3e8c  docs/physics-first/r382/response.csv
+5c9ac6d0bfcf497580867a861314c69bf4d9a00c222926d2b132b9cc8a3d4c83  docs/physics-first/r382/shear.png
+1f770ec6696b647de1b41686347b607ca53d4e83e2f4a0ab22fa287e0e753cf9  docs/physics-first/r382/shifts.csv
+fba542731ce10e92cf8f16367257bddc29c4c169c82494418d24b5c7801c70ce  docs/physics-first/r382/summary.csv
+9a944c5c8ccd803bd4f63afbf97c51b4146f2d3f3f53a526eeb9c41f7a34bf41  docs/physics-first/r382/uncertainty.csv
+90e5c0f560772cb72259b314bfc9a5ddb63593052a6761e4d7076e410cd7bd25  physics_first/plot_ring_shear.py
+5d0a664003858ad0e76cb989b1813f1efe542a759af314d47c0439e4cc750d06  physics_first/ring_shear.py
+1b7f6d8818ce290f9bcd8d59a98d5f54e9fc5958108b419624f878046b2241e2  physics_first/ring_shear_check.py
+e9db2d343fe3db4b36de440a1134591ab631326075e379fae1bac1c5a70847f6  physics_first/ring_shear_controls.py
+c9f06db6ac9f7579e9b21747a116fafaa8b4d42132dc1a9d871b24d992c8dbe3  physics_first/ring_shear_forward.py
+3b03920b0f150979aa9fbf0bda5d3f65d2cdf222fc1270257417c5c0c6f02530  physics_first/ring_shear_inputs.py
+bd8b7a9138ee93069a8252cd3ebc4fe86053c49468f7cacb72ebb4ef0dfdcd4e  tests/test_ring_shear.py
+d143cb6ba5b5eebeb3d55cfa4e90fb103834379d027ecf2482a7eed09d9ef8a8  tests/test_ring_shear_archive.py
