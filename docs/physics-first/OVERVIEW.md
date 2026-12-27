@@ -250,6 +250,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The two Wide readings can land in the same rounding interval for three ranges of image increments.](r409/display.png)
 
+**Can we tell the two Wide records apart by eye?** On the facing side one arrow goes down and left and one goes down and right. [Keeping that horizontal direction](RING_ARROWS.md) separates the two even though the displayed movements and signed circulation changes can agree. Direction alone still misses a problem on Narrow. Both facing arrows there point up. The difference is how far they go.
+
+![Arrows showing the change of tracing on Wide and Narrow. On Wide the horizontal directions differ. On Narrow one vertical distance is twice the other.](r410/arrows.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

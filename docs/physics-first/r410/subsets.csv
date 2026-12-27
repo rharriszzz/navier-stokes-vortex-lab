@@ -1,0 +1,17 @@
+mask,keep,size,drop
+0,none,0,
+1,fx,1,0
+2,fz,1,0
+3,fx fz,2,2 1
+4,bx,1,0
+5,fx bx,2,4 1
+6,fz bx,2,4 2
+7,fx fz bx,3,6 5 3
+8,bz,1,0
+9,fx bz,2,8 1
+10,fz bz,2,8 2
+11,fx fz bz,3,10 9 3
+12,bx bz,2,8 4
+13,fx bx bz,3,12 9 5
+14,fz bx bz,3,12 10 6
+15,fx fz bx bz,4,14 13 11 7

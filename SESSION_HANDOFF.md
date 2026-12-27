@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R421 · Checkpoint 4 · Scientific R410 · 27 December 2026** · [Which way did the outline move?](docs/physics-first/RING_ARROWS.md) · [Figure](docs/physics-first/r410/arrows.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**At tenths, retaining left, still or right on both sides separates all 14,925 opposite-group pair comparisons.** The facing direction removes ten of the 19 remaining matches. The far direction removes nine different ones. With both signed circulation changes required, only the three Wide cases remain before adding directions. The facing horizontal sign alone resolves them. With a known original and tenths one direction on each side suffices even without circulation. At hundredths both groups stay distinct for either reference.
+
+Without sizes even all four directions leave 66 pair comparisons. Three retain signed circulation links on Narrow. In [15 → 23 against 0 → 23](docs/physics-first/r410/REPLAY.md#what-the-shared-directions-hide) both facing arrows go up and both far arrows down. The facing vertical moves are 2 and 1 µm. In **all 66** cases the incompatible pair has a vertical move of 2 µm on at least one side and the accurate pair has none above 1 µm. The signs survive every allowed grid. The amount recorded need not. Against a known original all four signs suffice without sizes, or both facing signs and the far vertical one when circulation must agree.
+
+[What is hardest to do in water?](docs/physics-first/RING_ARROWS.md#what-is-hardest-to-do-in-water) For production, check gap, tilt, circulation and core profiles at a common age over launches. For measurement, keep horizontal and vertical changes and check how the recording process handles known vertical moves of one and two units. Check reference drift before independent redrawing. Shape, optics, calibration, sampling, timing, noise, tracer motion, launch variation and duration remain open. This comparison gives no experimental tolerance or failure rate.
+
+Added physics_first/ring_arrows.py, ring_arrows_inputs.py, ring_arrows_check.py, ring_arrows_query.py, plot_ring_arrows.py, both test_ring_arrows modules, [RING_ARROWS.md](docs/physics-first/RING_ARROWS.md) and [R410 evidence](docs/physics-first/r410/REPLAY.md) with plan, inputs, six tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local edits and standing-question additions separate.
+
+Verified 18,358 earlier entries, 29 R374 interruption hashes, the R409 export and 824 inputs. Recovered all seven R409 tables, 31,230 orders and 426 signed links. Checked all 625 movements on each of 300 patterns, all 16 direction selections on 132 scopes, all 187 examples after dropping a necessary sign and all 44 exact windows. The six tables contain 5,880 data rows. The 1,831 other pairs, two open readings and ten originals stay out of the groups.
+
+Passed 19 method and reader tests, ten independent archive tests and seven separate observer tests. Grouped the raw movements independently and checked every minimal selection. Compared the reader on all 2,112 selections plus 80 fixed-increment controls. A local comparison requested the figure before plotting. Checked the six CSVs separately, then all seven files after plotting. Inspected the figure and verified the report tables and six documented reader commands. A local text check assumed numeric order for the four alternatives grouped by facing direction. Checked the lists for identical membership and multiplicity. No scientific gate changed.
+
+The [clean replay](docs/physics-first/r410/resources.txt) passed 1,556 prerequisite and 1,585 targeted tests. All 317 R379–R410 products and 13 direct tables matched byte for byte. The 5 sequential phases took 1166.83 s combined, peak RSS 1,076,656 KiB, all exit 0. Verified 19 result hashes, 19,201 cumulative entries and 29 interruption hashes, including 1,688 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication a1abfee verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r410/REPLAY.md) · [Evidence](docs/physics-first/r410/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 3 handoff
+
 **R421 · Checkpoint 3 · Scientific R409 · 27 December 2026** · [Can one decimal place hide a disagreement?](docs/physics-first/RING_DISPLAY.md) · [Figure](docs/physics-first/r409/display.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3042,6 +3070,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 4 · Scientific R410 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R421 start da2abe8 and preceding publication a1abfee. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Direction subsets with both decimal controls checked. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R421 step 3 checkout
+
 | Field | R421 checkpoint 3 · Scientific R409 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3643,6 +3681,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would one yes-or-no question about vertical distance resolve what directions miss?** All [66 pairs with identical directions](docs/physics-first/r410/REPLAY.md#what-the-shared-directions-hide) compare a vertical move of 2 µm on at least one side with moves of at most 1 µm. An observer sees saved coordinates. Try the midpoint, 1.5 µm, on the vertical differences of the saved marks. Find when a simple check can distinguish the groups and when the marks can hide the difference.
+
+1. Verify 19,201 earlier entries, 29 R374 interruption hashes and the R410 replay. In this uninterrupted run recheck published inputs, science files and results against the preceding verified clean export byte for byte. Otherwise reproduce it first. Bind a plan and inputs. Recover all six R410 tables with the earlier groups, orders, signed links, assignments, exclusions and controls. Preserve the ten 9 mm maps, five positions, placements, widths, both origins, point repeats, 0.500 mm pitch and correction, traversals, support, decisions, numerical allowances and residuals. Keep the 1,831 other pairs, two open readings and ten unchanged references outside the groups.
+2. Keep g = 0 and [the same image grid](docs/physics-first/r410/REPLAY.md#why-the-sign-survives), 0 < δ ≤ 1 µm, one increment, one phase per axis fixed across the map, coordinate ties up and reuse of the original. Keep all four movement signs without displaying the projections. Add one flag for whether **either** absolute saved vertical movement exceeds 1.5 µm. Compare separate flags on the two sides and check the alternative that includes equality at 1.5 µm. Use the flags without signs and the true movements as controls. Reverse all signed readings together only for pairs. As before, compare within each map with and without signed circulation agreement and keep the original-known case separate. Each order stands alone. No labels or true errors as warning inputs.
+3. Determine when two records can still agree on the retained information. Give exact image increment and phase ranges, including boundary ties and zero offsets. Report the largest interval starting at zero with separation for every grid, whether it includes its upper endpoint, and any later returns to separation. Include the Narrow example. Distinguish orders, comparisons and missing links, per map and overall. Prove coverage down to arbitrarily small increments. Independently regroup raw marked positions and verify signs, magnitudes, cutoff decisions and endpoints. Include worked examples, tables, figure, tests and a clean replay with 1,585 prerequisite tests, 317 earlier products, 13 direct tables and new evidence. Stop at this fixed 1.5 µm comparison.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_ARROWS.md#what-is-hardest-to-do-in-water). Separate repeating launch conditions at a common age from recognizing the size of a change in the outlines on the same image. Check drift, information lost when recording and independent redrawing separately. The 1.5 µm midpoint tests these five modeled positions only. No equipment tolerance or experimental probability follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 3 task
 
 **Can we keep enough information by recording which way the outlines moved?** In the [Wide example](docs/physics-first/RING_DISPLAY.md) the horizontal directions on the facing side are opposite, even when the final displays and both signed circulation changes agree. Could recording left, still or right on that side prevent all such matches? Can directions on the two axes replace some of the numerical readings?
 

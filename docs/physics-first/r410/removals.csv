@@ -1,0 +1,188 @@
+problem,case,width_mm,measurement,readout,mask,removed,smaller,example_order,geometry,different,circulation_link,products,windows
+pairs,lower,0.0,position,tenths,1,fx,0,1216,1216,1,,,1 2 3 4
+pairs,lower,0.0,combined,directions,8,bz,0,171,171,8,1,1/1,
+pairs,lower,0.5,position,tenths,5,fx,4,3766,1216,1,,,1 2 3 4
+pairs,lower,0.5,position,tenths,5,bx,1,3067,2533,4,,,5 6 7 8
+pairs,lower,0.5,combined,directions,8,bz,0,2407,2351,8,1,1/1,
+pairs,upper,0.0,position,tenths,5,fx,4,6916,1216,1,,,1 2 3 4
+pairs,upper,0.0,position,tenths,5,bx,1,6217,2533,4,,,5 6 7 8
+pairs,upper,0.5,position,tenths,5,fx,4,9856,1216,1,,,1 2 3 4
+pairs,upper,0.5,position,tenths,5,bx,1,9157,2533,4,,,5 6 7 8
+pairs,narrow,0.0,position,tenths,5,fx,4,13006,1216,1,,,1 2 3 4
+pairs,narrow,0.0,position,tenths,5,bx,1,12307,2533,4,,,5 6 7 8
+pairs,narrow,0.1875,position,tenths,5,fx,4,16156,1216,1,,,1 2 3 4
+pairs,narrow,0.1875,position,tenths,5,bx,1,15457,2533,4,,,5 6 7 8
+pairs,narrow,0.5,position,tenths,5,fx,4,19096,1216,1,,,1 2 3 4
+pairs,narrow,0.5,position,tenths,5,bx,1,18397,2533,4,,,5 6 7 8
+pairs,wide,0.0,position,tenths,5,fx,4,22246,1216,1,8,2/1,1 2 3 4
+pairs,wide,0.0,position,tenths,5,bx,1,21547,2533,4,,,5 6 7 8
+pairs,wide,0.0,combined,directions,3,fx,2,21195,435,1,4,1/1 3/1,
+pairs,wide,0.0,combined,directions,3,fz,1,20898,222,2,1,1/1 2/1,
+pairs,wide,0.0,combined,tenths,1,fx,0,22246,1216,1,8,2/1,1 2 3 4
+pairs,wide,0.46875,position,tenths,5,fx,4,25396,1216,1,8,2/1,1 2 3 4
+pairs,wide,0.46875,position,tenths,5,bx,1,24697,2533,4,,,5 6 7 8
+pairs,wide,0.46875,combined,directions,3,fx,2,24345,435,1,4,1/1 3/1,
+pairs,wide,0.46875,combined,directions,3,fz,1,24048,222,2,1,1/1 2/1,
+pairs,wide,0.46875,combined,tenths,1,fx,0,25396,1216,1,8,2/1,1 2 3 4
+pairs,wide,0.5,position,tenths,5,fx,4,28336,1216,1,6,3/1,1 2 3 4
+pairs,wide,0.5,position,tenths,5,bx,1,27637,2533,4,,,5 6 7 8
+pairs,wide,0.5,combined,directions,1,fx,0,27184,366,3,1,1/1,
+pairs,wide,0.5,combined,tenths,1,fx,0,28336,1216,1,6,3/1,1 2 3 4
+pairs,all,,position,tenths,5,fx,4,1216,1216,1,,,1 2 3 4
+pairs,all,,position,tenths,5,bx,1,3067,2533,4,,,5 6 7 8
+pairs,all,,combined,tenths,1,fx,0,22246,1216,1,8,2/1,1 2 3 4
+original,lower,0.0,position,directions,15,fx,14,29856,3156,1,,,
+original,lower,0.0,position,directions,15,fz,13,29860,3160,2,,,
+original,lower,0.0,position,directions,15,bx,11,29851,3151,4,,,
+original,lower,0.0,position,directions,15,bz,7,29864,3164,8,1,1/1,
+original,lower,0.0,position,tenths,5,fx,4,29922,3222,3,,,21 22 23 24 25 26
+original,lower,0.0,position,tenths,5,bx,1,29916,3216,12,,,9 10 11 12 13 14
+original,lower,0.0,position,tenths,6,fz,4,29922,3222,3,,,21 22 23 24 25 26
+original,lower,0.0,position,tenths,6,bx,2,29916,3216,12,,,9 10 11 12 13 14
+original,lower,0.0,position,tenths,9,fx,8,29922,3222,3,,,21 22 23 24 25 26
+original,lower,0.0,position,tenths,9,bz,1,29916,3216,12,,,9 10 11 12 13 14
+original,lower,0.0,position,tenths,10,fz,8,29922,3222,3,,,21 22 23 24 25 26
+original,lower,0.0,position,tenths,10,bz,2,29916,3216,12,,,9 10 11 12 13 14
+original,lower,0.0,combined,directions,8,bz,0,29864,3164,8,1,1/1,
+original,lower,0.5,position,directions,15,fx,14,29977,3156,1,,,
+original,lower,0.5,position,directions,15,fz,13,29982,3160,2,,,
+original,lower,0.5,position,directions,15,bx,11,29971,3151,4,,,
+original,lower,0.5,position,directions,15,bz,7,29986,3164,8,1,1/1,
+original,lower,0.5,position,tenths,5,fx,4,30054,3222,3,,,21 22 23 24 25 26
+original,lower,0.5,position,tenths,5,bx,1,30047,3216,12,,,9 10 11 12 13 14
+original,lower,0.5,position,tenths,6,fz,4,30054,3222,3,,,21 22 23 24 25 26
+original,lower,0.5,position,tenths,6,bx,2,30047,3216,12,,,9 10 11 12 13 14
+original,lower,0.5,position,tenths,9,fx,8,30054,3222,3,,,21 22 23 24 25 26
+original,lower,0.5,position,tenths,9,bz,1,30047,3216,12,,,9 10 11 12 13 14
+original,lower,0.5,position,tenths,10,fz,8,30054,3222,3,,,21 22 23 24 25 26
+original,lower,0.5,position,tenths,10,bz,2,30047,3216,12,,,9 10 11 12 13 14
+original,lower,0.5,combined,directions,8,bz,0,29986,3164,8,1,1/1,
+original,upper,0.0,position,directions,15,fx,14,30117,3156,1,,,
+original,upper,0.0,position,directions,15,fz,13,30122,3160,2,,,
+original,upper,0.0,position,directions,15,bx,11,30111,3151,4,,,
+original,upper,0.0,position,directions,15,bz,7,30126,3164,8,,,
+original,upper,0.0,position,tenths,5,fx,4,30194,3222,3,,,21 22 23 24 25 26
+original,upper,0.0,position,tenths,5,bx,1,30187,3216,12,,,9 10 11 12 13 14
+original,upper,0.0,position,tenths,6,fz,4,30194,3222,3,,,21 22 23 24 25 26
+original,upper,0.0,position,tenths,6,bx,2,30187,3216,12,,,9 10 11 12 13 14
+original,upper,0.0,position,tenths,9,fx,8,30194,3222,3,,,21 22 23 24 25 26
+original,upper,0.0,position,tenths,9,bz,1,30187,3216,12,,,9 10 11 12 13 14
+original,upper,0.0,position,tenths,10,fz,8,30194,3222,3,,,21 22 23 24 25 26
+original,upper,0.0,position,tenths,10,bz,2,30187,3216,12,,,9 10 11 12 13 14
+original,upper,0.5,position,directions,15,fx,14,30257,3156,1,,,
+original,upper,0.5,position,directions,15,fz,13,30262,3160,2,,,
+original,upper,0.5,position,directions,15,bx,11,30251,3151,4,,,
+original,upper,0.5,position,directions,15,bz,7,30266,3164,8,,,
+original,upper,0.5,position,tenths,5,fx,4,30334,3222,3,,,21 22 23 24 25 26
+original,upper,0.5,position,tenths,5,bx,1,30327,3216,12,,,9 10 11 12 13 14
+original,upper,0.5,position,tenths,6,fz,4,30334,3222,3,,,21 22 23 24 25 26
+original,upper,0.5,position,tenths,6,bx,2,30327,3216,12,,,9 10 11 12 13 14
+original,upper,0.5,position,tenths,9,fx,8,30334,3222,3,,,21 22 23 24 25 26
+original,upper,0.5,position,tenths,9,bz,1,30327,3216,12,,,9 10 11 12 13 14
+original,upper,0.5,position,tenths,10,fz,8,30334,3222,3,,,21 22 23 24 25 26
+original,upper,0.5,position,tenths,10,bz,2,30327,3216,12,,,9 10 11 12 13 14
+original,narrow,0.0,position,directions,15,fx,14,30397,3156,1,,,
+original,narrow,0.0,position,directions,15,fz,13,30402,3160,2,,,
+original,narrow,0.0,position,directions,15,bx,11,30391,3151,4,,,
+original,narrow,0.0,position,directions,15,bz,7,30406,3164,8,,,
+original,narrow,0.0,position,tenths,5,fx,4,30474,3222,3,,,21 22 23 24 25 26
+original,narrow,0.0,position,tenths,5,bx,1,30467,3216,12,,,9 10 11 12 13 14
+original,narrow,0.0,position,tenths,6,fz,4,30474,3222,3,,,21 22 23 24 25 26
+original,narrow,0.0,position,tenths,6,bx,2,30467,3216,12,,,9 10 11 12 13 14
+original,narrow,0.0,position,tenths,9,fx,8,30474,3222,3,,,21 22 23 24 25 26
+original,narrow,0.0,position,tenths,9,bz,1,30467,3216,12,,,9 10 11 12 13 14
+original,narrow,0.0,position,tenths,10,fz,8,30474,3222,3,,,21 22 23 24 25 26
+original,narrow,0.0,position,tenths,10,bz,2,30467,3216,12,,,9 10 11 12 13 14
+original,narrow,0.0,combined,directions,6,fz,4,30489,3235,2,7,1/1,
+original,narrow,0.0,combined,directions,6,bx,2,30392,3152,12,1,1/1,
+original,narrow,0.0,combined,directions,10,fz,8,30489,3235,2,7,1/1,
+original,narrow,0.0,combined,directions,10,bz,2,30392,3152,12,1,1/1,
+original,narrow,0.1875,position,directions,15,fx,14,30537,3156,1,,,
+original,narrow,0.1875,position,directions,15,fz,13,30542,3160,2,,,
+original,narrow,0.1875,position,directions,15,bx,11,30531,3151,4,,,
+original,narrow,0.1875,position,directions,15,bz,7,30546,3164,8,,,
+original,narrow,0.1875,position,tenths,5,fx,4,30614,3222,3,,,21 22 23 24 25 26
+original,narrow,0.1875,position,tenths,5,bx,1,30607,3216,12,,,9 10 11 12 13 14
+original,narrow,0.1875,position,tenths,6,fz,4,30614,3222,3,,,21 22 23 24 25 26
+original,narrow,0.1875,position,tenths,6,bx,2,30607,3216,12,,,9 10 11 12 13 14
+original,narrow,0.1875,position,tenths,9,fx,8,30614,3222,3,,,21 22 23 24 25 26
+original,narrow,0.1875,position,tenths,9,bz,1,30607,3216,12,,,9 10 11 12 13 14
+original,narrow,0.1875,position,tenths,10,fz,8,30614,3222,3,,,21 22 23 24 25 26
+original,narrow,0.1875,position,tenths,10,bz,2,30607,3216,12,,,9 10 11 12 13 14
+original,narrow,0.1875,combined,directions,6,fz,4,30629,3235,2,7,1/1,
+original,narrow,0.1875,combined,directions,6,bx,2,30532,3152,12,1,1/1,
+original,narrow,0.1875,combined,directions,10,fz,8,30629,3235,2,7,1/1,
+original,narrow,0.1875,combined,directions,10,bz,2,30532,3152,12,1,1/1,
+original,narrow,0.5,position,directions,15,fx,14,30677,3156,1,,,
+original,narrow,0.5,position,directions,15,fz,13,30682,3160,2,,,
+original,narrow,0.5,position,directions,15,bx,11,30671,3151,4,,,
+original,narrow,0.5,position,directions,15,bz,7,30686,3164,8,,,
+original,narrow,0.5,position,tenths,5,fx,4,30754,3222,3,,,21 22 23 24 25 26
+original,narrow,0.5,position,tenths,5,bx,1,30747,3216,12,,,9 10 11 12 13 14
+original,narrow,0.5,position,tenths,6,fz,4,30754,3222,3,,,21 22 23 24 25 26
+original,narrow,0.5,position,tenths,6,bx,2,30747,3216,12,,,9 10 11 12 13 14
+original,narrow,0.5,position,tenths,9,fx,8,30754,3222,3,,,21 22 23 24 25 26
+original,narrow,0.5,position,tenths,9,bz,1,30747,3216,12,,,9 10 11 12 13 14
+original,narrow,0.5,position,tenths,10,fz,8,30754,3222,3,,,21 22 23 24 25 26
+original,narrow,0.5,position,tenths,10,bz,2,30747,3216,12,,,9 10 11 12 13 14
+original,narrow,0.5,combined,directions,6,fz,4,30769,3235,2,7,1/1,
+original,narrow,0.5,combined,directions,6,bx,2,30672,3152,12,1,1/1,
+original,narrow,0.5,combined,directions,10,fz,8,30769,3235,2,7,1/1,
+original,narrow,0.5,combined,directions,10,bz,2,30672,3152,12,1,1/1,
+original,wide,0.0,position,directions,15,fx,14,30817,3156,1,,,
+original,wide,0.0,position,directions,15,fz,13,30822,3160,2,1,1/1,
+original,wide,0.0,position,directions,15,bx,11,30811,3151,4,,,
+original,wide,0.0,position,directions,15,bz,7,30826,3164,8,,,
+original,wide,0.0,position,tenths,5,fx,4,30894,3222,3,,,21 22 23 24 25 26
+original,wide,0.0,position,tenths,5,bx,1,30887,3216,12,,,9 10 11 12 13 14
+original,wide,0.0,position,tenths,6,fz,4,30894,3222,3,,,21 22 23 24 25 26
+original,wide,0.0,position,tenths,6,bx,2,30887,3216,12,,,9 10 11 12 13 14
+original,wide,0.0,position,tenths,9,fx,8,30894,3222,3,,,21 22 23 24 25 26
+original,wide,0.0,position,tenths,9,bz,1,30887,3216,12,,,9 10 11 12 13 14
+original,wide,0.0,position,tenths,10,fz,8,30894,3222,3,,,21 22 23 24 25 26
+original,wide,0.0,position,tenths,10,bz,2,30887,3216,12,,,9 10 11 12 13 14
+original,wide,0.0,combined,directions,3,fx,2,30843,3178,1,3,1/1,
+original,wide,0.0,combined,directions,3,fz,1,30822,3160,2,1,1/1,
+original,wide,0.46875,position,directions,15,fx,14,30957,3156,1,,,
+original,wide,0.46875,position,directions,15,fz,13,30962,3160,2,1,1/1,
+original,wide,0.46875,position,directions,15,bx,11,30951,3151,4,,,
+original,wide,0.46875,position,directions,15,bz,7,30966,3164,8,,,
+original,wide,0.46875,position,tenths,5,fx,4,31034,3222,3,,,21 22 23 24 25 26
+original,wide,0.46875,position,tenths,5,bx,1,31027,3216,12,,,9 10 11 12 13 14
+original,wide,0.46875,position,tenths,6,fz,4,31034,3222,3,,,21 22 23 24 25 26
+original,wide,0.46875,position,tenths,6,bx,2,31027,3216,12,,,9 10 11 12 13 14
+original,wide,0.46875,position,tenths,9,fx,8,31034,3222,3,,,21 22 23 24 25 26
+original,wide,0.46875,position,tenths,9,bz,1,31027,3216,12,,,9 10 11 12 13 14
+original,wide,0.46875,position,tenths,10,fz,8,31034,3222,3,,,21 22 23 24 25 26
+original,wide,0.46875,position,tenths,10,bz,2,31027,3216,12,,,9 10 11 12 13 14
+original,wide,0.46875,combined,directions,3,fx,2,30983,3178,1,3,1/1,
+original,wide,0.46875,combined,directions,3,fz,1,30962,3160,2,1,1/1,
+original,wide,0.5,position,directions,15,fx,14,31097,3156,1,,,
+original,wide,0.5,position,directions,15,fz,13,31102,3160,2,1,1/1,
+original,wide,0.5,position,directions,15,bx,11,31091,3151,4,,,
+original,wide,0.5,position,directions,15,bz,7,31106,3164,8,,,
+original,wide,0.5,position,tenths,5,fx,4,31174,3222,3,,,21 22 23 24 25 26
+original,wide,0.5,position,tenths,5,bx,1,31167,3216,12,,,9 10 11 12 13 14
+original,wide,0.5,position,tenths,6,fz,4,31174,3222,3,,,21 22 23 24 25 26
+original,wide,0.5,position,tenths,6,bx,2,31167,3216,12,,,9 10 11 12 13 14
+original,wide,0.5,position,tenths,9,fx,8,31174,3222,3,,,21 22 23 24 25 26
+original,wide,0.5,position,tenths,9,bz,1,31167,3216,12,,,9 10 11 12 13 14
+original,wide,0.5,position,tenths,10,fz,8,31174,3222,3,,,21 22 23 24 25 26
+original,wide,0.5,position,tenths,10,bz,2,31167,3216,12,,,9 10 11 12 13 14
+original,wide,0.5,combined,directions,3,fx,2,31123,3178,1,3,1/1,
+original,wide,0.5,combined,directions,3,fz,1,31102,3160,2,1,1/1,
+original,all,,position,directions,15,fx,14,29856,3156,1,,,
+original,all,,position,directions,15,fz,13,29860,3160,2,,,
+original,all,,position,directions,15,bx,11,29851,3151,4,,,
+original,all,,position,directions,15,bz,7,29864,3164,8,1,1/1,
+original,all,,position,tenths,5,fx,4,29922,3222,3,,,21 22 23 24 25 26
+original,all,,position,tenths,5,bx,1,29916,3216,12,,,9 10 11 12 13 14
+original,all,,position,tenths,6,fz,4,29922,3222,3,,,21 22 23 24 25 26
+original,all,,position,tenths,6,bx,2,29916,3216,12,,,9 10 11 12 13 14
+original,all,,position,tenths,9,fx,8,29922,3222,3,,,21 22 23 24 25 26
+original,all,,position,tenths,9,bz,1,29916,3216,12,,,9 10 11 12 13 14
+original,all,,position,tenths,10,fz,8,29922,3222,3,,,21 22 23 24 25 26
+original,all,,position,tenths,10,bz,2,29916,3216,12,,,9 10 11 12 13 14
+original,all,,combined,directions,11,fx,10,30843,3178,1,3,1/1,
+original,all,,combined,directions,11,fz,9,30489,3235,2,7,1/1,
+original,all,,combined,directions,11,bz,3,29864,3164,8,1,1/1,

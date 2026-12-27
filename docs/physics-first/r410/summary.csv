@@ -1,0 +1,2113 @@
+problem,case,width_mm,measurement,readout,mask,keep,orders,comparisons,alerts,accurate,maps,status,minimal,example_order
+pairs,lower,0.0,position,directions,0,none,2340,1170,15,78,1,match,0,1
+pairs,lower,0.0,position,directions,1,fx,852,580,15,78,1,match,0,1
+pairs,lower,0.0,position,directions,2,fz,636,598,15,78,1,match,0,16
+pairs,lower,0.0,position,directions,3,fx fz,169,169,15,39,1,match,0,16
+pairs,lower,0.0,position,directions,4,bx,834,578,15,78,1,match,0,3
+pairs,lower,0.0,position,directions,5,fx bx,290,230,15,65,1,match,0,3
+pairs,lower,0.0,position,directions,6,fz bx,217,203,15,41,1,match,0,16
+pairs,lower,0.0,position,directions,7,fx fz bx,60,60,15,22,1,match,0,16
+pairs,lower,0.0,position,directions,8,bz,684,650,15,78,1,match,0,4
+pairs,lower,0.0,position,directions,9,fx bz,231,217,15,43,1,match,0,4
+pairs,lower,0.0,position,directions,10,fz bz,105,105,15,45,1,match,0,22
+pairs,lower,0.0,position,directions,11,fx fz bz,23,23,9,11,1,match,0,22
+pairs,lower,0.0,position,directions,12,bx bz,239,239,15,51,1,match,0,4
+pairs,lower,0.0,position,directions,13,fx bx bz,86,86,15,31,1,match,0,4
+pairs,lower,0.0,position,directions,14,fz bx bz,33,33,15,16,1,match,0,22
+pairs,lower,0.0,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,22
+pairs,lower,0.0,position,tenths,0,none,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,1,fx,0,0,0,0,0,separated,1,
+pairs,lower,0.0,position,tenths,2,fz,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,4,bx,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,6,fz bx,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,8,bz,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,10,fz bz,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,12,bx bz,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,1216
+pairs,lower,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,0,none,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,1,fx,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,2,fz,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,3,fx fz,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,4,bx,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,5,fx bx,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,6,fz bx,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,7,fx fz bx,9,9,5,8,1,match,0,171
+pairs,lower,0.0,combined,directions,8,bz,0,0,0,0,0,separated,1,
+pairs,lower,0.0,combined,directions,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,directions,0,none,2940,1470,14,105,1,match,0,2341
+pairs,lower,0.5,position,directions,1,fx,1036,735,14,105,1,match,0,2341
+pairs,lower,0.5,position,directions,2,fz,859,813,14,105,1,match,0,2357
+pairs,lower,0.5,position,directions,3,fx fz,271,271,14,63,1,match,0,2357
+pairs,lower,0.5,position,directions,4,bx,1036,735,14,105,1,match,0,2343
+pairs,lower,0.5,position,directions,5,fx bx,340,272,14,81,1,match,0,2343
+pairs,lower,0.5,position,directions,6,fz bx,285,269,14,56,1,match,0,2357
+pairs,lower,0.5,position,directions,7,fx fz bx,91,91,14,35,1,match,0,2357
+pairs,lower,0.5,position,directions,8,bz,859,813,14,105,1,match,0,2344
+pairs,lower,0.5,position,directions,9,fx bz,285,269,14,56,1,match,0,2344
+pairs,lower,0.5,position,directions,10,fz bz,122,122,14,56,1,match,0,2366
+pairs,lower,0.5,position,directions,11,fx fz bz,31,31,14,16,1,match,0,2366
+pairs,lower,0.5,position,directions,12,bx bz,271,271,14,63,1,match,0,2344
+pairs,lower,0.5,position,directions,13,fx bx bz,91,91,14,35,1,match,0,2344
+pairs,lower,0.5,position,directions,14,fz bx bz,31,31,14,16,1,match,0,2366
+pairs,lower,0.5,position,directions,15,fx fz bx bz,6,6,6,3,1,match,0,2366
+pairs,lower,0.5,position,tenths,0,none,2,2,2,2,1,match,0,3067
+pairs,lower,0.5,position,tenths,1,fx,1,1,1,1,1,match,0,3067
+pairs,lower,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,3067
+pairs,lower,0.5,position,tenths,3,fx fz,1,1,1,1,1,match,0,3067
+pairs,lower,0.5,position,tenths,4,bx,1,1,1,1,1,match,0,3766
+pairs,lower,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,lower,0.5,position,tenths,6,fz bx,1,1,1,1,1,match,0,3766
+pairs,lower,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,3067
+pairs,lower,0.5,position,tenths,9,fx bz,1,1,1,1,1,match,0,3067
+pairs,lower,0.5,position,tenths,10,fz bz,2,2,2,2,1,match,0,3067
+pairs,lower,0.5,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,3067
+pairs,lower,0.5,position,tenths,12,bx bz,1,1,1,1,1,match,0,3766
+pairs,lower,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,3766
+pairs,lower,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,0,none,17,17,12,14,1,match,0,2407
+pairs,lower,0.5,combined,directions,1,fx,17,17,12,14,1,match,0,2407
+pairs,lower,0.5,combined,directions,2,fz,16,16,12,13,1,match,0,2407
+pairs,lower,0.5,combined,directions,3,fx fz,16,16,12,13,1,match,0,2407
+pairs,lower,0.5,combined,directions,4,bx,17,17,12,14,1,match,0,2407
+pairs,lower,0.5,combined,directions,5,fx bx,17,17,12,14,1,match,0,2407
+pairs,lower,0.5,combined,directions,6,fz bx,16,16,12,13,1,match,0,2407
+pairs,lower,0.5,combined,directions,7,fx fz bx,16,16,12,13,1,match,0,2407
+pairs,lower,0.5,combined,directions,8,bz,0,0,0,0,0,separated,1,
+pairs,lower,0.5,combined,directions,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,lower,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,lower,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,directions,0,none,3150,1575,15,105,1,match,0,5281
+pairs,upper,0.0,position,directions,1,fx,1122,778,15,105,1,match,0,5281
+pairs,upper,0.0,position,directions,2,fz,918,872,15,105,1,match,0,5297
+pairs,upper,0.0,position,directions,3,fx fz,294,294,15,63,1,match,0,5297
+pairs,upper,0.0,position,directions,4,bx,1122,778,15,105,1,match,0,5283
+pairs,upper,0.0,position,directions,5,fx bx,374,289,15,81,1,match,0,5283
+pairs,upper,0.0,position,directions,6,fz bx,312,296,15,56,1,match,0,5297
+pairs,upper,0.0,position,directions,7,fx fz bx,103,103,15,35,1,match,0,5297
+pairs,upper,0.0,position,directions,8,bz,918,872,15,105,1,match,0,5284
+pairs,upper,0.0,position,directions,9,fx bz,312,296,15,56,1,match,0,5284
+pairs,upper,0.0,position,directions,10,fz bz,128,128,15,56,1,match,0,5306
+pairs,upper,0.0,position,directions,11,fx fz bz,33,33,15,16,1,match,0,5306
+pairs,upper,0.0,position,directions,12,bx bz,294,294,15,63,1,match,0,5284
+pairs,upper,0.0,position,directions,13,fx bx bz,103,103,15,35,1,match,0,5284
+pairs,upper,0.0,position,directions,14,fz bx bz,33,33,15,16,1,match,0,5306
+pairs,upper,0.0,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,5306
+pairs,upper,0.0,position,tenths,0,none,2,2,2,2,1,match,0,6217
+pairs,upper,0.0,position,tenths,1,fx,1,1,1,1,1,match,0,6217
+pairs,upper,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,6217
+pairs,upper,0.0,position,tenths,3,fx fz,1,1,1,1,1,match,0,6217
+pairs,upper,0.0,position,tenths,4,bx,1,1,1,1,1,match,0,6916
+pairs,upper,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,upper,0.0,position,tenths,6,fz bx,1,1,1,1,1,match,0,6916
+pairs,upper,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,6217
+pairs,upper,0.0,position,tenths,9,fx bz,1,1,1,1,1,match,0,6217
+pairs,upper,0.0,position,tenths,10,fz bz,2,2,2,2,1,match,0,6217
+pairs,upper,0.0,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,6217
+pairs,upper,0.0,position,tenths,12,bx bz,1,1,1,1,1,match,0,6916
+pairs,upper,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,6916
+pairs,upper,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,upper,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.0,combined,directions,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,position,directions,0,none,2940,1470,14,105,1,match,0,8431
+pairs,upper,0.5,position,directions,1,fx,1036,735,14,105,1,match,0,8431
+pairs,upper,0.5,position,directions,2,fz,859,813,14,105,1,match,0,8447
+pairs,upper,0.5,position,directions,3,fx fz,271,271,14,63,1,match,0,8447
+pairs,upper,0.5,position,directions,4,bx,1036,735,14,105,1,match,0,8433
+pairs,upper,0.5,position,directions,5,fx bx,340,272,14,81,1,match,0,8433
+pairs,upper,0.5,position,directions,6,fz bx,285,269,14,56,1,match,0,8447
+pairs,upper,0.5,position,directions,7,fx fz bx,91,91,14,35,1,match,0,8447
+pairs,upper,0.5,position,directions,8,bz,859,813,14,105,1,match,0,8434
+pairs,upper,0.5,position,directions,9,fx bz,285,269,14,56,1,match,0,8434
+pairs,upper,0.5,position,directions,10,fz bz,122,122,14,56,1,match,0,8456
+pairs,upper,0.5,position,directions,11,fx fz bz,31,31,14,16,1,match,0,8456
+pairs,upper,0.5,position,directions,12,bx bz,271,271,14,63,1,match,0,8434
+pairs,upper,0.5,position,directions,13,fx bx bz,91,91,14,35,1,match,0,8434
+pairs,upper,0.5,position,directions,14,fz bx bz,31,31,14,16,1,match,0,8456
+pairs,upper,0.5,position,directions,15,fx fz bx bz,6,6,6,3,1,match,0,8456
+pairs,upper,0.5,position,tenths,0,none,2,2,2,2,1,match,0,9157
+pairs,upper,0.5,position,tenths,1,fx,1,1,1,1,1,match,0,9157
+pairs,upper,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,9157
+pairs,upper,0.5,position,tenths,3,fx fz,1,1,1,1,1,match,0,9157
+pairs,upper,0.5,position,tenths,4,bx,1,1,1,1,1,match,0,9856
+pairs,upper,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,upper,0.5,position,tenths,6,fz bx,1,1,1,1,1,match,0,9856
+pairs,upper,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,9157
+pairs,upper,0.5,position,tenths,9,fx bz,1,1,1,1,1,match,0,9157
+pairs,upper,0.5,position,tenths,10,fz bz,2,2,2,2,1,match,0,9157
+pairs,upper,0.5,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,9157
+pairs,upper,0.5,position,tenths,12,bx bz,1,1,1,1,1,match,0,9856
+pairs,upper,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,9856
+pairs,upper,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,upper,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,upper,0.5,combined,directions,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,0,none,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,1,fx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,2,fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,4,bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,8,bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,no link,0,
+pairs,upper,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+pairs,narrow,0.0,position,directions,0,none,3150,1575,15,105,1,match,0,11371
+pairs,narrow,0.0,position,directions,1,fx,1122,778,15,105,1,match,0,11371
+pairs,narrow,0.0,position,directions,2,fz,918,872,15,105,1,match,0,11387
+pairs,narrow,0.0,position,directions,3,fx fz,294,294,15,63,1,match,0,11387
+pairs,narrow,0.0,position,directions,4,bx,1122,778,15,105,1,match,0,11373
+pairs,narrow,0.0,position,directions,5,fx bx,374,289,15,81,1,match,0,11373
+pairs,narrow,0.0,position,directions,6,fz bx,312,296,15,56,1,match,0,11387
+pairs,narrow,0.0,position,directions,7,fx fz bx,103,103,15,35,1,match,0,11387
+pairs,narrow,0.0,position,directions,8,bz,918,872,15,105,1,match,0,11374
+pairs,narrow,0.0,position,directions,9,fx bz,312,296,15,56,1,match,0,11374
+pairs,narrow,0.0,position,directions,10,fz bz,128,128,15,56,1,match,0,11396
+pairs,narrow,0.0,position,directions,11,fx fz bz,33,33,15,16,1,match,0,11396
+pairs,narrow,0.0,position,directions,12,bx bz,294,294,15,63,1,match,0,11374
+pairs,narrow,0.0,position,directions,13,fx bx bz,103,103,15,35,1,match,0,11374
+pairs,narrow,0.0,position,directions,14,fz bx bz,33,33,15,16,1,match,0,11396
+pairs,narrow,0.0,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,11396
+pairs,narrow,0.0,position,tenths,0,none,2,2,2,2,1,match,0,12307
+pairs,narrow,0.0,position,tenths,1,fx,1,1,1,1,1,match,0,12307
+pairs,narrow,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,12307
+pairs,narrow,0.0,position,tenths,3,fx fz,1,1,1,1,1,match,0,12307
+pairs,narrow,0.0,position,tenths,4,bx,1,1,1,1,1,match,0,13006
+pairs,narrow,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,narrow,0.0,position,tenths,6,fz bx,1,1,1,1,1,match,0,13006
+pairs,narrow,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,12307
+pairs,narrow,0.0,position,tenths,9,fx bz,1,1,1,1,1,match,0,12307
+pairs,narrow,0.0,position,tenths,10,fz bz,2,2,2,2,1,match,0,12307
+pairs,narrow,0.0,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,12307
+pairs,narrow,0.0,position,tenths,12,bx bz,1,1,1,1,1,match,0,13006
+pairs,narrow,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,13006
+pairs,narrow,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,directions,0,none,112,112,15,58,1,match,0,11373
+pairs,narrow,0.0,combined,directions,1,fx,112,112,15,58,1,match,0,11373
+pairs,narrow,0.0,combined,directions,2,fz,71,71,15,34,1,match,0,11387
+pairs,narrow,0.0,combined,directions,3,fx fz,71,71,15,34,1,match,0,11387
+pairs,narrow,0.0,combined,directions,4,bx,19,19,8,16,1,match,0,11373
+pairs,narrow,0.0,combined,directions,5,fx bx,19,19,8,16,1,match,0,11373
+pairs,narrow,0.0,combined,directions,6,fz bx,13,13,8,11,1,match,0,11387
+pairs,narrow,0.0,combined,directions,7,fx fz bx,13,13,8,11,1,match,0,11387
+pairs,narrow,0.0,combined,directions,8,bz,15,15,8,13,1,match,0,11400
+pairs,narrow,0.0,combined,directions,9,fx bz,15,15,8,13,1,match,0,11400
+pairs,narrow,0.0,combined,directions,10,fz bz,6,6,6,5,1,match,0,11631
+pairs,narrow,0.0,combined,directions,11,fx fz bz,6,6,6,5,1,match,0,11631
+pairs,narrow,0.0,combined,directions,12,bx bz,2,2,2,2,1,match,0,11579
+pairs,narrow,0.0,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,11579
+pairs,narrow,0.0,combined,directions,14,fz bx bz,1,1,1,1,1,match,0,13285
+pairs,narrow,0.0,combined,directions,15,fx fz bx bz,1,1,1,1,1,match,0,13285
+pairs,narrow,0.0,combined,tenths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,directions,0,none,3150,1575,15,105,1,match,0,14521
+pairs,narrow,0.1875,position,directions,1,fx,1122,778,15,105,1,match,0,14521
+pairs,narrow,0.1875,position,directions,2,fz,918,872,15,105,1,match,0,14537
+pairs,narrow,0.1875,position,directions,3,fx fz,294,294,15,63,1,match,0,14537
+pairs,narrow,0.1875,position,directions,4,bx,1122,778,15,105,1,match,0,14523
+pairs,narrow,0.1875,position,directions,5,fx bx,374,289,15,81,1,match,0,14523
+pairs,narrow,0.1875,position,directions,6,fz bx,312,296,15,56,1,match,0,14537
+pairs,narrow,0.1875,position,directions,7,fx fz bx,103,103,15,35,1,match,0,14537
+pairs,narrow,0.1875,position,directions,8,bz,918,872,15,105,1,match,0,14524
+pairs,narrow,0.1875,position,directions,9,fx bz,312,296,15,56,1,match,0,14524
+pairs,narrow,0.1875,position,directions,10,fz bz,128,128,15,56,1,match,0,14546
+pairs,narrow,0.1875,position,directions,11,fx fz bz,33,33,15,16,1,match,0,14546
+pairs,narrow,0.1875,position,directions,12,bx bz,294,294,15,63,1,match,0,14524
+pairs,narrow,0.1875,position,directions,13,fx bx bz,103,103,15,35,1,match,0,14524
+pairs,narrow,0.1875,position,directions,14,fz bx bz,33,33,15,16,1,match,0,14546
+pairs,narrow,0.1875,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,14546
+pairs,narrow,0.1875,position,tenths,0,none,2,2,2,2,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,1,fx,1,1,1,1,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,2,fz,2,2,2,2,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,3,fx fz,1,1,1,1,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,4,bx,1,1,1,1,1,match,0,16156
+pairs,narrow,0.1875,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,narrow,0.1875,position,tenths,6,fz bx,1,1,1,1,1,match,0,16156
+pairs,narrow,0.1875,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,tenths,8,bz,2,2,2,2,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,9,fx bz,1,1,1,1,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,10,fz bz,2,2,2,2,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,15457
+pairs,narrow,0.1875,position,tenths,12,bx bz,1,1,1,1,1,match,0,16156
+pairs,narrow,0.1875,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,16156
+pairs,narrow,0.1875,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.1875,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,directions,0,none,112,112,15,58,1,match,0,14523
+pairs,narrow,0.1875,combined,directions,1,fx,112,112,15,58,1,match,0,14523
+pairs,narrow,0.1875,combined,directions,2,fz,71,71,15,34,1,match,0,14537
+pairs,narrow,0.1875,combined,directions,3,fx fz,71,71,15,34,1,match,0,14537
+pairs,narrow,0.1875,combined,directions,4,bx,19,19,8,16,1,match,0,14523
+pairs,narrow,0.1875,combined,directions,5,fx bx,19,19,8,16,1,match,0,14523
+pairs,narrow,0.1875,combined,directions,6,fz bx,13,13,8,11,1,match,0,14537
+pairs,narrow,0.1875,combined,directions,7,fx fz bx,13,13,8,11,1,match,0,14537
+pairs,narrow,0.1875,combined,directions,8,bz,15,15,8,13,1,match,0,14550
+pairs,narrow,0.1875,combined,directions,9,fx bz,15,15,8,13,1,match,0,14550
+pairs,narrow,0.1875,combined,directions,10,fz bz,6,6,6,5,1,match,0,14781
+pairs,narrow,0.1875,combined,directions,11,fx fz bz,6,6,6,5,1,match,0,14781
+pairs,narrow,0.1875,combined,directions,12,bx bz,2,2,2,2,1,match,0,14729
+pairs,narrow,0.1875,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,14729
+pairs,narrow,0.1875,combined,directions,14,fz bx bz,1,1,1,1,1,match,0,16435
+pairs,narrow,0.1875,combined,directions,15,fx fz bx bz,1,1,1,1,1,match,0,16435
+pairs,narrow,0.1875,combined,tenths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.1875,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.1875,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.1875,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,directions,0,none,2940,1470,14,105,1,match,0,17671
+pairs,narrow,0.5,position,directions,1,fx,1036,735,14,105,1,match,0,17671
+pairs,narrow,0.5,position,directions,2,fz,859,813,14,105,1,match,0,17687
+pairs,narrow,0.5,position,directions,3,fx fz,271,271,14,63,1,match,0,17687
+pairs,narrow,0.5,position,directions,4,bx,1036,735,14,105,1,match,0,17673
+pairs,narrow,0.5,position,directions,5,fx bx,340,272,14,81,1,match,0,17673
+pairs,narrow,0.5,position,directions,6,fz bx,285,269,14,56,1,match,0,17687
+pairs,narrow,0.5,position,directions,7,fx fz bx,91,91,14,35,1,match,0,17687
+pairs,narrow,0.5,position,directions,8,bz,859,813,14,105,1,match,0,17674
+pairs,narrow,0.5,position,directions,9,fx bz,285,269,14,56,1,match,0,17674
+pairs,narrow,0.5,position,directions,10,fz bz,122,122,14,56,1,match,0,17696
+pairs,narrow,0.5,position,directions,11,fx fz bz,31,31,14,16,1,match,0,17696
+pairs,narrow,0.5,position,directions,12,bx bz,271,271,14,63,1,match,0,17674
+pairs,narrow,0.5,position,directions,13,fx bx bz,91,91,14,35,1,match,0,17674
+pairs,narrow,0.5,position,directions,14,fz bx bz,31,31,14,16,1,match,0,17696
+pairs,narrow,0.5,position,directions,15,fx fz bx bz,6,6,6,3,1,match,0,17696
+pairs,narrow,0.5,position,tenths,0,none,2,2,2,2,1,match,0,18397
+pairs,narrow,0.5,position,tenths,1,fx,1,1,1,1,1,match,0,18397
+pairs,narrow,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,18397
+pairs,narrow,0.5,position,tenths,3,fx fz,1,1,1,1,1,match,0,18397
+pairs,narrow,0.5,position,tenths,4,bx,1,1,1,1,1,match,0,19096
+pairs,narrow,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,narrow,0.5,position,tenths,6,fz bx,1,1,1,1,1,match,0,19096
+pairs,narrow,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,18397
+pairs,narrow,0.5,position,tenths,9,fx bz,1,1,1,1,1,match,0,18397
+pairs,narrow,0.5,position,tenths,10,fz bz,2,2,2,2,1,match,0,18397
+pairs,narrow,0.5,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,18397
+pairs,narrow,0.5,position,tenths,12,bx bz,1,1,1,1,1,match,0,19096
+pairs,narrow,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,19096
+pairs,narrow,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,directions,0,none,105,105,14,58,1,match,0,17673
+pairs,narrow,0.5,combined,directions,1,fx,105,105,14,58,1,match,0,17673
+pairs,narrow,0.5,combined,directions,2,fz,64,64,14,34,1,match,0,17687
+pairs,narrow,0.5,combined,directions,3,fx fz,64,64,14,34,1,match,0,17687
+pairs,narrow,0.5,combined,directions,4,bx,17,17,7,16,1,match,0,17673
+pairs,narrow,0.5,combined,directions,5,fx bx,17,17,7,16,1,match,0,17673
+pairs,narrow,0.5,combined,directions,6,fz bx,11,11,7,11,1,match,0,17687
+pairs,narrow,0.5,combined,directions,7,fx fz bx,11,11,7,11,1,match,0,17687
+pairs,narrow,0.5,combined,directions,8,bz,14,14,7,13,1,match,0,17700
+pairs,narrow,0.5,combined,directions,9,fx bz,14,14,7,13,1,match,0,17700
+pairs,narrow,0.5,combined,directions,10,fz bz,5,5,5,5,1,match,0,18177
+pairs,narrow,0.5,combined,directions,11,fx fz bz,5,5,5,5,1,match,0,18177
+pairs,narrow,0.5,combined,directions,12,bx bz,2,2,2,2,1,match,0,17879
+pairs,narrow,0.5,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,17879
+pairs,narrow,0.5,combined,directions,14,fz bx bz,1,1,1,1,1,match,0,19375
+pairs,narrow,0.5,combined,directions,15,fx fz bx bz,1,1,1,1,1,match,0,19375
+pairs,narrow,0.5,combined,tenths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,narrow,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,narrow,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,directions,0,none,3150,1575,15,105,1,match,0,20611
+pairs,wide,0.0,position,directions,1,fx,1122,778,15,105,1,match,0,20611
+pairs,wide,0.0,position,directions,2,fz,918,872,15,105,1,match,0,20627
+pairs,wide,0.0,position,directions,3,fx fz,294,294,15,63,1,match,0,20627
+pairs,wide,0.0,position,directions,4,bx,1122,778,15,105,1,match,0,20613
+pairs,wide,0.0,position,directions,5,fx bx,374,289,15,81,1,match,0,20613
+pairs,wide,0.0,position,directions,6,fz bx,312,296,15,56,1,match,0,20627
+pairs,wide,0.0,position,directions,7,fx fz bx,103,103,15,35,1,match,0,20627
+pairs,wide,0.0,position,directions,8,bz,918,872,15,105,1,match,0,20614
+pairs,wide,0.0,position,directions,9,fx bz,312,296,15,56,1,match,0,20614
+pairs,wide,0.0,position,directions,10,fz bz,128,128,15,56,1,match,0,20636
+pairs,wide,0.0,position,directions,11,fx fz bz,33,33,15,16,1,match,0,20636
+pairs,wide,0.0,position,directions,12,bx bz,294,294,15,63,1,match,0,20614
+pairs,wide,0.0,position,directions,13,fx bx bz,103,103,15,35,1,match,0,20614
+pairs,wide,0.0,position,directions,14,fz bx bz,33,33,15,16,1,match,0,20636
+pairs,wide,0.0,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,20636
+pairs,wide,0.0,position,tenths,0,none,2,2,2,2,1,match,0,21547
+pairs,wide,0.0,position,tenths,1,fx,1,1,1,1,1,match,0,21547
+pairs,wide,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,21547
+pairs,wide,0.0,position,tenths,3,fx fz,1,1,1,1,1,match,0,21547
+pairs,wide,0.0,position,tenths,4,bx,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,wide,0.0,position,tenths,6,fz bx,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,21547
+pairs,wide,0.0,position,tenths,9,fx bz,1,1,1,1,1,match,0,21547
+pairs,wide,0.0,position,tenths,10,fz bz,2,2,2,2,1,match,0,21547
+pairs,wide,0.0,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,21547
+pairs,wide,0.0,position,tenths,12,bx bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,directions,0,none,8,8,4,4,1,match,0,20898
+pairs,wide,0.0,combined,directions,1,fx,2,2,1,2,1,match,0,20898
+pairs,wide,0.0,combined,directions,2,fz,3,3,3,2,1,match,0,21195
+pairs,wide,0.0,combined,directions,3,fx fz,0,0,0,0,0,separated,1,
+pairs,wide,0.0,combined,directions,4,bx,8,8,4,4,1,match,0,20898
+pairs,wide,0.0,combined,directions,5,fx bx,2,2,1,2,1,match,0,20898
+pairs,wide,0.0,combined,directions,6,fz bx,3,3,3,2,1,match,0,21195
+pairs,wide,0.0,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,directions,8,bz,8,8,4,4,1,match,0,20898
+pairs,wide,0.0,combined,directions,9,fx bz,2,2,1,2,1,match,0,20898
+pairs,wide,0.0,combined,directions,10,fz bz,3,3,3,2,1,match,0,21195
+pairs,wide,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,directions,12,bx bz,8,8,4,4,1,match,0,20898
+pairs,wide,0.0,combined,directions,13,fx bx bz,2,2,1,2,1,match,0,20898
+pairs,wide,0.0,combined,directions,14,fz bx bz,3,3,3,2,1,match,0,21195
+pairs,wide,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,0,none,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,1,
+pairs,wide,0.0,combined,tenths,2,fz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,4,bx,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,6,fz bx,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,8,bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,10,fz bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,12,bx bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,tenths,14,fz bx bz,1,1,1,1,1,match,0,22246
+pairs,wide,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,directions,0,none,3150,1575,15,105,1,match,0,23761
+pairs,wide,0.46875,position,directions,1,fx,1122,778,15,105,1,match,0,23761
+pairs,wide,0.46875,position,directions,2,fz,918,872,15,105,1,match,0,23777
+pairs,wide,0.46875,position,directions,3,fx fz,294,294,15,63,1,match,0,23777
+pairs,wide,0.46875,position,directions,4,bx,1122,778,15,105,1,match,0,23763
+pairs,wide,0.46875,position,directions,5,fx bx,374,289,15,81,1,match,0,23763
+pairs,wide,0.46875,position,directions,6,fz bx,312,296,15,56,1,match,0,23777
+pairs,wide,0.46875,position,directions,7,fx fz bx,103,103,15,35,1,match,0,23777
+pairs,wide,0.46875,position,directions,8,bz,918,872,15,105,1,match,0,23764
+pairs,wide,0.46875,position,directions,9,fx bz,312,296,15,56,1,match,0,23764
+pairs,wide,0.46875,position,directions,10,fz bz,128,128,15,56,1,match,0,23786
+pairs,wide,0.46875,position,directions,11,fx fz bz,33,33,15,16,1,match,0,23786
+pairs,wide,0.46875,position,directions,12,bx bz,294,294,15,63,1,match,0,23764
+pairs,wide,0.46875,position,directions,13,fx bx bz,103,103,15,35,1,match,0,23764
+pairs,wide,0.46875,position,directions,14,fz bx bz,33,33,15,16,1,match,0,23786
+pairs,wide,0.46875,position,directions,15,fx fz bx bz,7,7,7,3,1,match,0,23786
+pairs,wide,0.46875,position,tenths,0,none,2,2,2,2,1,match,0,24697
+pairs,wide,0.46875,position,tenths,1,fx,1,1,1,1,1,match,0,24697
+pairs,wide,0.46875,position,tenths,2,fz,2,2,2,2,1,match,0,24697
+pairs,wide,0.46875,position,tenths,3,fx fz,1,1,1,1,1,match,0,24697
+pairs,wide,0.46875,position,tenths,4,bx,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,wide,0.46875,position,tenths,6,fz bx,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,tenths,8,bz,2,2,2,2,1,match,0,24697
+pairs,wide,0.46875,position,tenths,9,fx bz,1,1,1,1,1,match,0,24697
+pairs,wide,0.46875,position,tenths,10,fz bz,2,2,2,2,1,match,0,24697
+pairs,wide,0.46875,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,24697
+pairs,wide,0.46875,position,tenths,12,bx bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.46875,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,directions,0,none,8,8,4,4,1,match,0,24048
+pairs,wide,0.46875,combined,directions,1,fx,2,2,1,2,1,match,0,24048
+pairs,wide,0.46875,combined,directions,2,fz,3,3,3,2,1,match,0,24345
+pairs,wide,0.46875,combined,directions,3,fx fz,0,0,0,0,0,separated,1,
+pairs,wide,0.46875,combined,directions,4,bx,8,8,4,4,1,match,0,24048
+pairs,wide,0.46875,combined,directions,5,fx bx,2,2,1,2,1,match,0,24048
+pairs,wide,0.46875,combined,directions,6,fz bx,3,3,3,2,1,match,0,24345
+pairs,wide,0.46875,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,directions,8,bz,8,8,4,4,1,match,0,24048
+pairs,wide,0.46875,combined,directions,9,fx bz,2,2,1,2,1,match,0,24048
+pairs,wide,0.46875,combined,directions,10,fz bz,3,3,3,2,1,match,0,24345
+pairs,wide,0.46875,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,directions,12,bx bz,8,8,4,4,1,match,0,24048
+pairs,wide,0.46875,combined,directions,13,fx bx bz,2,2,1,2,1,match,0,24048
+pairs,wide,0.46875,combined,directions,14,fz bx bz,3,3,3,2,1,match,0,24345
+pairs,wide,0.46875,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,0,none,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,1,fx,0,0,0,0,0,separated,1,
+pairs,wide,0.46875,combined,tenths,2,fz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,4,bx,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,6,fz bx,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,8,bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,10,fz bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,12,bx bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,tenths,14,fz bx bz,1,1,1,1,1,match,0,25396
+pairs,wide,0.46875,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.46875,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.46875,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,directions,0,none,2940,1470,14,105,1,match,0,26911
+pairs,wide,0.5,position,directions,1,fx,1036,735,14,105,1,match,0,26911
+pairs,wide,0.5,position,directions,2,fz,859,813,14,105,1,match,0,26927
+pairs,wide,0.5,position,directions,3,fx fz,271,271,14,63,1,match,0,26927
+pairs,wide,0.5,position,directions,4,bx,1036,735,14,105,1,match,0,26913
+pairs,wide,0.5,position,directions,5,fx bx,340,272,14,81,1,match,0,26913
+pairs,wide,0.5,position,directions,6,fz bx,285,269,14,56,1,match,0,26927
+pairs,wide,0.5,position,directions,7,fx fz bx,91,91,14,35,1,match,0,26927
+pairs,wide,0.5,position,directions,8,bz,859,813,14,105,1,match,0,26914
+pairs,wide,0.5,position,directions,9,fx bz,285,269,14,56,1,match,0,26914
+pairs,wide,0.5,position,directions,10,fz bz,122,122,14,56,1,match,0,26936
+pairs,wide,0.5,position,directions,11,fx fz bz,31,31,14,16,1,match,0,26936
+pairs,wide,0.5,position,directions,12,bx bz,271,271,14,63,1,match,0,26914
+pairs,wide,0.5,position,directions,13,fx bx bz,91,91,14,35,1,match,0,26914
+pairs,wide,0.5,position,directions,14,fz bx bz,31,31,14,16,1,match,0,26936
+pairs,wide,0.5,position,directions,15,fx fz bx bz,6,6,6,3,1,match,0,26936
+pairs,wide,0.5,position,tenths,0,none,2,2,2,2,1,match,0,27637
+pairs,wide,0.5,position,tenths,1,fx,1,1,1,1,1,match,0,27637
+pairs,wide,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,27637
+pairs,wide,0.5,position,tenths,3,fx fz,1,1,1,1,1,match,0,27637
+pairs,wide,0.5,position,tenths,4,bx,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,wide,0.5,position,tenths,6,fz bx,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,27637
+pairs,wide,0.5,position,tenths,9,fx bz,1,1,1,1,1,match,0,27637
+pairs,wide,0.5,position,tenths,10,fz bz,2,2,2,2,1,match,0,27637
+pairs,wide,0.5,position,tenths,11,fx fz bz,1,1,1,1,1,match,0,27637
+pairs,wide,0.5,position,tenths,12,bx bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,tenths,14,fz bx bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,0,none,6,6,3,4,1,match,0,27184
+pairs,wide,0.5,combined,directions,1,fx,0,0,0,0,0,separated,1,
+pairs,wide,0.5,combined,directions,2,fz,3,3,3,2,1,match,0,27285
+pairs,wide,0.5,combined,directions,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,4,bx,6,6,3,4,1,match,0,27184
+pairs,wide,0.5,combined,directions,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,6,fz bx,3,3,3,2,1,match,0,27285
+pairs,wide,0.5,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,8,bz,6,6,3,4,1,match,0,27184
+pairs,wide,0.5,combined,directions,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,10,fz bz,3,3,3,2,1,match,0,27285
+pairs,wide,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,12,bx bz,6,6,3,4,1,match,0,27184
+pairs,wide,0.5,combined,directions,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,directions,14,fz bx bz,3,3,3,2,1,match,0,27285
+pairs,wide,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,0,none,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,1,
+pairs,wide,0.5,combined,tenths,2,fz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,4,bx,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,6,fz bx,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,8,bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,10,fz bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,12,bx bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,tenths,14,fz bx bz,1,1,1,1,1,match,0,28336
+pairs,wide,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,wide,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,wide,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,directions,0,none,29850,14925,146,1023,10,match,0,1
+pairs,all,,position,directions,1,fx,10606,7410,146,1023,10,match,0,1
+pairs,all,,position,directions,2,fz,8662,8210,146,1023,10,match,0,16
+pairs,all,,position,directions,3,fx fz,2723,2723,146,606,10,match,0,16
+pairs,all,,position,directions,4,bx,10588,7408,146,1023,10,match,0,3
+pairs,all,,position,directions,5,fx bx,3520,2763,146,794,10,match,0,3
+pairs,all,,position,directions,6,fz bx,2917,2759,146,545,10,match,0,16
+pairs,all,,position,directions,7,fx fz bx,939,939,146,337,10,match,0,16
+pairs,all,,position,directions,8,bz,8710,8262,146,1023,10,match,0,4
+pairs,all,,position,directions,9,fx bz,2931,2773,146,547,10,match,0,4
+pairs,all,,position,directions,10,fz bz,1233,1233,146,549,10,match,0,22
+pairs,all,,position,directions,11,fx fz bz,312,312,140,155,10,match,0,22
+pairs,all,,position,directions,12,bx bz,2793,2793,146,618,10,match,0,4
+pairs,all,,position,directions,13,fx bx bz,965,965,146,346,10,match,0,4
+pairs,all,,position,directions,14,fz bx bz,322,322,146,160,10,match,0,22
+pairs,all,,position,directions,15,fx fz bx bz,66,66,66,30,10,match,0,22
+pairs,all,,position,tenths,0,none,19,19,19,19,10,match,0,1216
+pairs,all,,position,tenths,1,fx,9,9,9,9,9,match,0,3067
+pairs,all,,position,tenths,2,fz,19,19,19,19,10,match,0,1216
+pairs,all,,position,tenths,3,fx fz,9,9,9,9,9,match,0,3067
+pairs,all,,position,tenths,4,bx,10,10,10,10,10,match,0,1216
+pairs,all,,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+pairs,all,,position,tenths,6,fz bx,10,10,10,10,10,match,0,1216
+pairs,all,,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,all,,position,tenths,8,bz,19,19,19,19,10,match,0,1216
+pairs,all,,position,tenths,9,fx bz,9,9,9,9,9,match,0,3067
+pairs,all,,position,tenths,10,fz bz,19,19,19,19,10,match,0,1216
+pairs,all,,position,tenths,11,fx fz bz,9,9,9,9,9,match,0,3067
+pairs,all,,position,tenths,12,bx bz,10,10,10,10,10,match,0,1216
+pairs,all,,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,tenths,14,fz bx bz,10,10,10,10,10,match,0,1216
+pairs,all,,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,all,,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,directions,0,none,377,377,72,208,8,match,0,171
+pairs,all,,combined,directions,1,fx,359,359,63,200,7,match,0,171
+pairs,all,,combined,directions,2,fz,240,240,70,129,8,match,0,171
+pairs,all,,combined,directions,3,fx fz,231,231,61,123,5,match,0,171
+pairs,all,,combined,directions,4,bx,103,103,51,82,8,match,0,171
+pairs,all,,combined,directions,5,fx bx,85,85,42,74,7,match,0,171
+pairs,all,,combined,directions,6,fz bx,71,71,49,60,8,match,0,171
+pairs,all,,combined,directions,7,fx fz bx,62,62,40,54,5,match,0,171
+pairs,all,,combined,directions,8,bz,66,66,34,51,6,match,0,11400
+pairs,all,,combined,directions,9,fx bz,48,48,25,43,5,match,0,11400
+pairs,all,,combined,directions,10,fz bz,26,26,26,21,6,match,0,11631
+pairs,all,,combined,directions,11,fx fz bz,17,17,17,15,3,match,0,11631
+pairs,all,,combined,directions,12,bx bz,28,28,17,18,6,match,0,11579
+pairs,all,,combined,directions,13,fx bx bz,10,10,8,10,5,match,0,11579
+pairs,all,,combined,directions,14,fz bx bz,12,12,12,9,6,match,0,13285
+pairs,all,,combined,directions,15,fx fz bx bz,3,3,3,3,3,match,0,13285
+pairs,all,,combined,tenths,0,none,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,1,fx,0,0,0,0,0,separated,1,
+pairs,all,,combined,tenths,2,fz,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,4,bx,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,6,fz bx,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,8,bz,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,10,fz bz,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,12,bx bz,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,tenths,14,fz bx bz,3,3,3,3,3,match,0,22246
+pairs,all,,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+pairs,all,,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+pairs,all,,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,directions,0,none,120,120,10,12,1,match,0,29851
+original,lower,0.0,position,directions,1,fx,49,49,10,12,1,match,0,29851
+original,lower,0.0,position,directions,2,fz,42,42,6,7,1,match,0,29851
+original,lower,0.0,position,directions,3,fx fz,11,11,6,7,1,match,0,29851
+original,lower,0.0,position,directions,4,bx,51,51,10,12,1,match,0,29856
+original,lower,0.0,position,directions,5,fx bx,20,20,9,10,1,match,0,29860
+original,lower,0.0,position,directions,6,fz bx,18,18,6,5,1,match,0,29856
+original,lower,0.0,position,directions,7,fx fz bx,5,5,4,4,1,match,0,29864
+original,lower,0.0,position,directions,8,bz,46,46,10,8,1,match,0,29851
+original,lower,0.0,position,directions,9,fx bz,18,18,6,5,1,match,0,29851
+original,lower,0.0,position,directions,10,fz bz,12,12,3,4,1,match,0,29851
+original,lower,0.0,position,directions,11,fx fz bz,1,1,1,1,1,match,0,29851
+original,lower,0.0,position,directions,12,bx bz,17,17,10,8,1,match,0,29856
+original,lower,0.0,position,directions,13,fx bx bz,7,7,6,5,1,match,0,29860
+original,lower,0.0,position,directions,14,fz bx bz,3,3,3,2,1,match,0,29856
+original,lower,0.0,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,lower,0.0,position,tenths,0,none,4,4,2,4,1,match,0,29916
+original,lower,0.0,position,tenths,1,fx,1,1,1,1,1,match,0,29916
+original,lower,0.0,position,tenths,2,fz,1,1,1,1,1,match,0,29916
+original,lower,0.0,position,tenths,3,fx fz,1,1,1,1,1,match,0,29916
+original,lower,0.0,position,tenths,4,bx,1,1,1,1,1,match,0,29922
+original,lower,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,lower,0.0,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,lower,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,tenths,8,bz,1,1,1,1,1,match,0,29922
+original,lower,0.0,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,lower,0.0,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,lower,0.0,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,tenths,12,bx bz,1,1,1,1,1,match,0,29922
+original,lower,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,0,none,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,1,fx,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,2,fz,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,3,fx fz,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,4,bx,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,5,fx bx,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,6,fz bx,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,7,fx fz bx,3,3,3,3,1,match,0,29864
+original,lower,0.0,combined,directions,8,bz,0,0,0,0,0,separated,1,
+original,lower,0.0,combined,directions,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,directions,0,none,140,140,10,14,1,match,0,29971
+original,lower,0.5,position,directions,1,fx,58,58,10,14,1,match,0,29971
+original,lower,0.5,position,directions,2,fz,52,52,10,9,1,match,0,29971
+original,lower,0.5,position,directions,3,fx fz,18,18,10,9,1,match,0,29971
+original,lower,0.5,position,directions,4,bx,58,58,10,14,1,match,0,29977
+original,lower,0.5,position,directions,5,fx bx,23,23,9,11,1,match,0,29982
+original,lower,0.5,position,directions,6,fz bx,20,20,8,6,1,match,0,29977
+original,lower,0.5,position,directions,7,fx fz bx,7,7,6,5,1,match,0,29986
+original,lower,0.5,position,directions,8,bz,52,52,10,9,1,match,0,29971
+original,lower,0.5,position,directions,9,fx bz,20,20,8,6,1,match,0,29971
+original,lower,0.5,position,directions,10,fz bz,15,15,3,5,1,match,0,29971
+original,lower,0.5,position,directions,11,fx fz bz,3,3,3,2,1,match,0,29971
+original,lower,0.5,position,directions,12,bx bz,18,18,10,9,1,match,0,29977
+original,lower,0.5,position,directions,13,fx bx bz,7,7,6,5,1,match,0,29982
+original,lower,0.5,position,directions,14,fz bx bz,3,3,3,2,1,match,0,29977
+original,lower,0.5,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,lower,0.5,position,tenths,0,none,6,6,2,6,1,match,0,30047
+original,lower,0.5,position,tenths,1,fx,2,2,2,2,1,match,0,30047
+original,lower,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,30047
+original,lower,0.5,position,tenths,3,fx fz,2,2,2,2,1,match,0,30047
+original,lower,0.5,position,tenths,4,bx,2,2,2,2,1,match,0,30054
+original,lower,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,lower,0.5,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,lower,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,30054
+original,lower,0.5,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,lower,0.5,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,lower,0.5,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,tenths,12,bx bz,2,2,2,2,1,match,0,30054
+original,lower,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,0,none,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,1,fx,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,2,fz,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,3,fx fz,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,4,bx,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,5,fx bx,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,6,fz bx,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,7,fx fz bx,4,4,4,4,1,match,0,29986
+original,lower,0.5,combined,directions,8,bz,0,0,0,0,0,separated,1,
+original,lower,0.5,combined,directions,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,lower,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,lower,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,directions,0,none,140,140,10,14,1,match,0,30111
+original,upper,0.0,position,directions,1,fx,58,58,10,14,1,match,0,30111
+original,upper,0.0,position,directions,2,fz,52,52,10,9,1,match,0,30111
+original,upper,0.0,position,directions,3,fx fz,18,18,10,9,1,match,0,30111
+original,upper,0.0,position,directions,4,bx,58,58,10,14,1,match,0,30117
+original,upper,0.0,position,directions,5,fx bx,23,23,9,11,1,match,0,30122
+original,upper,0.0,position,directions,6,fz bx,20,20,8,6,1,match,0,30117
+original,upper,0.0,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30126
+original,upper,0.0,position,directions,8,bz,52,52,10,9,1,match,0,30111
+original,upper,0.0,position,directions,9,fx bz,20,20,8,6,1,match,0,30111
+original,upper,0.0,position,directions,10,fz bz,15,15,3,5,1,match,0,30111
+original,upper,0.0,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30111
+original,upper,0.0,position,directions,12,bx bz,18,18,10,9,1,match,0,30117
+original,upper,0.0,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30122
+original,upper,0.0,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30117
+original,upper,0.0,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,upper,0.0,position,tenths,0,none,6,6,2,6,1,match,0,30187
+original,upper,0.0,position,tenths,1,fx,2,2,2,2,1,match,0,30187
+original,upper,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,30187
+original,upper,0.0,position,tenths,3,fx fz,2,2,2,2,1,match,0,30187
+original,upper,0.0,position,tenths,4,bx,2,2,2,2,1,match,0,30194
+original,upper,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,upper,0.0,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,upper,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,30194
+original,upper,0.0,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,upper,0.0,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,upper,0.0,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,tenths,12,bx bz,2,2,2,2,1,match,0,30194
+original,upper,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,upper,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.0,combined,directions,0,none,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,0,none,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,0,none,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,position,directions,0,none,140,140,10,14,1,match,0,30251
+original,upper,0.5,position,directions,1,fx,58,58,10,14,1,match,0,30251
+original,upper,0.5,position,directions,2,fz,52,52,10,9,1,match,0,30251
+original,upper,0.5,position,directions,3,fx fz,18,18,10,9,1,match,0,30251
+original,upper,0.5,position,directions,4,bx,58,58,10,14,1,match,0,30257
+original,upper,0.5,position,directions,5,fx bx,23,23,9,11,1,match,0,30262
+original,upper,0.5,position,directions,6,fz bx,20,20,8,6,1,match,0,30257
+original,upper,0.5,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30266
+original,upper,0.5,position,directions,8,bz,52,52,10,9,1,match,0,30251
+original,upper,0.5,position,directions,9,fx bz,20,20,8,6,1,match,0,30251
+original,upper,0.5,position,directions,10,fz bz,15,15,3,5,1,match,0,30251
+original,upper,0.5,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30251
+original,upper,0.5,position,directions,12,bx bz,18,18,10,9,1,match,0,30257
+original,upper,0.5,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30262
+original,upper,0.5,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30257
+original,upper,0.5,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,upper,0.5,position,tenths,0,none,6,6,2,6,1,match,0,30327
+original,upper,0.5,position,tenths,1,fx,2,2,2,2,1,match,0,30327
+original,upper,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,30327
+original,upper,0.5,position,tenths,3,fx fz,2,2,2,2,1,match,0,30327
+original,upper,0.5,position,tenths,4,bx,2,2,2,2,1,match,0,30334
+original,upper,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,upper,0.5,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,upper,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,30334
+original,upper,0.5,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,upper,0.5,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,upper,0.5,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,tenths,12,bx bz,2,2,2,2,1,match,0,30334
+original,upper,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,upper,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,upper,0.5,combined,directions,0,none,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,0,none,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,0,none,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,1,fx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,2,fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,4,bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,8,bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,no link,0,
+original,upper,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,no link,0,
+original,narrow,0.0,position,directions,0,none,140,140,10,14,1,match,0,30391
+original,narrow,0.0,position,directions,1,fx,58,58,10,14,1,match,0,30391
+original,narrow,0.0,position,directions,2,fz,52,52,10,9,1,match,0,30391
+original,narrow,0.0,position,directions,3,fx fz,18,18,10,9,1,match,0,30391
+original,narrow,0.0,position,directions,4,bx,58,58,10,14,1,match,0,30397
+original,narrow,0.0,position,directions,5,fx bx,23,23,9,11,1,match,0,30402
+original,narrow,0.0,position,directions,6,fz bx,20,20,8,6,1,match,0,30397
+original,narrow,0.0,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30406
+original,narrow,0.0,position,directions,8,bz,52,52,10,9,1,match,0,30391
+original,narrow,0.0,position,directions,9,fx bz,20,20,8,6,1,match,0,30391
+original,narrow,0.0,position,directions,10,fz bz,15,15,3,5,1,match,0,30391
+original,narrow,0.0,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30391
+original,narrow,0.0,position,directions,12,bx bz,18,18,10,9,1,match,0,30397
+original,narrow,0.0,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30402
+original,narrow,0.0,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30397
+original,narrow,0.0,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,tenths,0,none,6,6,2,6,1,match,0,30467
+original,narrow,0.0,position,tenths,1,fx,2,2,2,2,1,match,0,30467
+original,narrow,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,30467
+original,narrow,0.0,position,tenths,3,fx fz,2,2,2,2,1,match,0,30467
+original,narrow,0.0,position,tenths,4,bx,2,2,2,2,1,match,0,30474
+original,narrow,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,30474
+original,narrow,0.0,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,tenths,12,bx bz,2,2,2,2,1,match,0,30474
+original,narrow,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,directions,0,none,10,10,8,6,1,match,0,30392
+original,narrow,0.0,combined,directions,1,fx,10,10,8,6,1,match,0,30392
+original,narrow,0.0,combined,directions,2,fz,6,6,6,6,1,match,0,30392
+original,narrow,0.0,combined,directions,3,fx fz,6,6,6,6,1,match,0,30392
+original,narrow,0.0,combined,directions,4,bx,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,5,fx bx,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.0,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,directions,8,bz,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,9,fx bz,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,directions,12,bx bz,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,13,fx bx bz,1,1,1,1,1,match,0,30489
+original,narrow,0.0,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,directions,0,none,140,140,10,14,1,match,0,30531
+original,narrow,0.1875,position,directions,1,fx,58,58,10,14,1,match,0,30531
+original,narrow,0.1875,position,directions,2,fz,52,52,10,9,1,match,0,30531
+original,narrow,0.1875,position,directions,3,fx fz,18,18,10,9,1,match,0,30531
+original,narrow,0.1875,position,directions,4,bx,58,58,10,14,1,match,0,30537
+original,narrow,0.1875,position,directions,5,fx bx,23,23,9,11,1,match,0,30542
+original,narrow,0.1875,position,directions,6,fz bx,20,20,8,6,1,match,0,30537
+original,narrow,0.1875,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30546
+original,narrow,0.1875,position,directions,8,bz,52,52,10,9,1,match,0,30531
+original,narrow,0.1875,position,directions,9,fx bz,20,20,8,6,1,match,0,30531
+original,narrow,0.1875,position,directions,10,fz bz,15,15,3,5,1,match,0,30531
+original,narrow,0.1875,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30531
+original,narrow,0.1875,position,directions,12,bx bz,18,18,10,9,1,match,0,30537
+original,narrow,0.1875,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30542
+original,narrow,0.1875,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30537
+original,narrow,0.1875,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,tenths,0,none,6,6,2,6,1,match,0,30607
+original,narrow,0.1875,position,tenths,1,fx,2,2,2,2,1,match,0,30607
+original,narrow,0.1875,position,tenths,2,fz,2,2,2,2,1,match,0,30607
+original,narrow,0.1875,position,tenths,3,fx fz,2,2,2,2,1,match,0,30607
+original,narrow,0.1875,position,tenths,4,bx,2,2,2,2,1,match,0,30614
+original,narrow,0.1875,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,tenths,8,bz,2,2,2,2,1,match,0,30614
+original,narrow,0.1875,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,tenths,12,bx bz,2,2,2,2,1,match,0,30614
+original,narrow,0.1875,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.1875,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,directions,0,none,10,10,8,6,1,match,0,30532
+original,narrow,0.1875,combined,directions,1,fx,10,10,8,6,1,match,0,30532
+original,narrow,0.1875,combined,directions,2,fz,6,6,6,6,1,match,0,30532
+original,narrow,0.1875,combined,directions,3,fx fz,6,6,6,6,1,match,0,30532
+original,narrow,0.1875,combined,directions,4,bx,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,5,fx bx,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.1875,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,directions,8,bz,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,9,fx bz,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.1875,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,directions,12,bx bz,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,13,fx bx bz,1,1,1,1,1,match,0,30629
+original,narrow,0.1875,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.1875,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.1875,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.1875,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,directions,0,none,140,140,10,14,1,match,0,30671
+original,narrow,0.5,position,directions,1,fx,58,58,10,14,1,match,0,30671
+original,narrow,0.5,position,directions,2,fz,52,52,10,9,1,match,0,30671
+original,narrow,0.5,position,directions,3,fx fz,18,18,10,9,1,match,0,30671
+original,narrow,0.5,position,directions,4,bx,58,58,10,14,1,match,0,30677
+original,narrow,0.5,position,directions,5,fx bx,23,23,9,11,1,match,0,30682
+original,narrow,0.5,position,directions,6,fz bx,20,20,8,6,1,match,0,30677
+original,narrow,0.5,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30686
+original,narrow,0.5,position,directions,8,bz,52,52,10,9,1,match,0,30671
+original,narrow,0.5,position,directions,9,fx bz,20,20,8,6,1,match,0,30671
+original,narrow,0.5,position,directions,10,fz bz,15,15,3,5,1,match,0,30671
+original,narrow,0.5,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30671
+original,narrow,0.5,position,directions,12,bx bz,18,18,10,9,1,match,0,30677
+original,narrow,0.5,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30682
+original,narrow,0.5,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30677
+original,narrow,0.5,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,tenths,0,none,6,6,2,6,1,match,0,30747
+original,narrow,0.5,position,tenths,1,fx,2,2,2,2,1,match,0,30747
+original,narrow,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,30747
+original,narrow,0.5,position,tenths,3,fx fz,2,2,2,2,1,match,0,30747
+original,narrow,0.5,position,tenths,4,bx,2,2,2,2,1,match,0,30754
+original,narrow,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,30754
+original,narrow,0.5,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,tenths,12,bx bz,2,2,2,2,1,match,0,30754
+original,narrow,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,directions,0,none,10,10,8,6,1,match,0,30672
+original,narrow,0.5,combined,directions,1,fx,10,10,8,6,1,match,0,30672
+original,narrow,0.5,combined,directions,2,fz,6,6,6,6,1,match,0,30672
+original,narrow,0.5,combined,directions,3,fx fz,6,6,6,6,1,match,0,30672
+original,narrow,0.5,combined,directions,4,bx,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,5,fx bx,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,6,fz bx,0,0,0,0,0,separated,1,
+original,narrow,0.5,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,directions,8,bz,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,9,fx bz,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,10,fz bz,0,0,0,0,0,separated,1,
+original,narrow,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,directions,12,bx bz,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,13,fx bx bz,1,1,1,1,1,match,0,30769
+original,narrow,0.5,combined,directions,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,narrow,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,narrow,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,directions,0,none,140,140,10,14,1,match,0,30811
+original,wide,0.0,position,directions,1,fx,58,58,10,14,1,match,0,30811
+original,wide,0.0,position,directions,2,fz,52,52,10,9,1,match,0,30811
+original,wide,0.0,position,directions,3,fx fz,18,18,10,9,1,match,0,30811
+original,wide,0.0,position,directions,4,bx,58,58,10,14,1,match,0,30817
+original,wide,0.0,position,directions,5,fx bx,23,23,9,11,1,match,0,30822
+original,wide,0.0,position,directions,6,fz bx,20,20,8,6,1,match,0,30817
+original,wide,0.0,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30826
+original,wide,0.0,position,directions,8,bz,52,52,10,9,1,match,0,30811
+original,wide,0.0,position,directions,9,fx bz,20,20,8,6,1,match,0,30811
+original,wide,0.0,position,directions,10,fz bz,15,15,3,5,1,match,0,30811
+original,wide,0.0,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30811
+original,wide,0.0,position,directions,12,bx bz,18,18,10,9,1,match,0,30817
+original,wide,0.0,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30822
+original,wide,0.0,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30817
+original,wide,0.0,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,wide,0.0,position,tenths,0,none,6,6,2,6,1,match,0,30887
+original,wide,0.0,position,tenths,1,fx,2,2,2,2,1,match,0,30887
+original,wide,0.0,position,tenths,2,fz,2,2,2,2,1,match,0,30887
+original,wide,0.0,position,tenths,3,fx fz,2,2,2,2,1,match,0,30887
+original,wide,0.0,position,tenths,4,bx,2,2,2,2,1,match,0,30894
+original,wide,0.0,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,wide,0.0,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,wide,0.0,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,tenths,8,bz,2,2,2,2,1,match,0,30894
+original,wide,0.0,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,wide,0.0,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,wide,0.0,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,tenths,12,bx bz,2,2,2,2,1,match,0,30894
+original,wide,0.0,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.0,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,directions,0,none,4,4,4,4,1,match,0,30822
+original,wide,0.0,combined,directions,1,fx,2,2,2,2,1,match,0,30822
+original,wide,0.0,combined,directions,2,fz,2,2,2,2,1,match,0,30843
+original,wide,0.0,combined,directions,3,fx fz,0,0,0,0,0,separated,1,
+original,wide,0.0,combined,directions,4,bx,4,4,4,4,1,match,0,30822
+original,wide,0.0,combined,directions,5,fx bx,2,2,2,2,1,match,0,30822
+original,wide,0.0,combined,directions,6,fz bx,2,2,2,2,1,match,0,30843
+original,wide,0.0,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,directions,8,bz,4,4,4,4,1,match,0,30822
+original,wide,0.0,combined,directions,9,fx bz,2,2,2,2,1,match,0,30822
+original,wide,0.0,combined,directions,10,fz bz,2,2,2,2,1,match,0,30843
+original,wide,0.0,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,directions,12,bx bz,4,4,4,4,1,match,0,30822
+original,wide,0.0,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,30822
+original,wide,0.0,combined,directions,14,fz bx bz,2,2,2,2,1,match,0,30843
+original,wide,0.0,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.0,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.0,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.0,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,directions,0,none,140,140,10,14,1,match,0,30951
+original,wide,0.46875,position,directions,1,fx,58,58,10,14,1,match,0,30951
+original,wide,0.46875,position,directions,2,fz,52,52,10,9,1,match,0,30951
+original,wide,0.46875,position,directions,3,fx fz,18,18,10,9,1,match,0,30951
+original,wide,0.46875,position,directions,4,bx,58,58,10,14,1,match,0,30957
+original,wide,0.46875,position,directions,5,fx bx,23,23,9,11,1,match,0,30962
+original,wide,0.46875,position,directions,6,fz bx,20,20,8,6,1,match,0,30957
+original,wide,0.46875,position,directions,7,fx fz bx,7,7,6,5,1,match,0,30966
+original,wide,0.46875,position,directions,8,bz,52,52,10,9,1,match,0,30951
+original,wide,0.46875,position,directions,9,fx bz,20,20,8,6,1,match,0,30951
+original,wide,0.46875,position,directions,10,fz bz,15,15,3,5,1,match,0,30951
+original,wide,0.46875,position,directions,11,fx fz bz,3,3,3,2,1,match,0,30951
+original,wide,0.46875,position,directions,12,bx bz,18,18,10,9,1,match,0,30957
+original,wide,0.46875,position,directions,13,fx bx bz,7,7,6,5,1,match,0,30962
+original,wide,0.46875,position,directions,14,fz bx bz,3,3,3,2,1,match,0,30957
+original,wide,0.46875,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,tenths,0,none,6,6,2,6,1,match,0,31027
+original,wide,0.46875,position,tenths,1,fx,2,2,2,2,1,match,0,31027
+original,wide,0.46875,position,tenths,2,fz,2,2,2,2,1,match,0,31027
+original,wide,0.46875,position,tenths,3,fx fz,2,2,2,2,1,match,0,31027
+original,wide,0.46875,position,tenths,4,bx,2,2,2,2,1,match,0,31034
+original,wide,0.46875,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,tenths,8,bz,2,2,2,2,1,match,0,31034
+original,wide,0.46875,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,tenths,12,bx bz,2,2,2,2,1,match,0,31034
+original,wide,0.46875,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.46875,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,directions,0,none,4,4,4,4,1,match,0,30962
+original,wide,0.46875,combined,directions,1,fx,2,2,2,2,1,match,0,30962
+original,wide,0.46875,combined,directions,2,fz,2,2,2,2,1,match,0,30983
+original,wide,0.46875,combined,directions,3,fx fz,0,0,0,0,0,separated,1,
+original,wide,0.46875,combined,directions,4,bx,4,4,4,4,1,match,0,30962
+original,wide,0.46875,combined,directions,5,fx bx,2,2,2,2,1,match,0,30962
+original,wide,0.46875,combined,directions,6,fz bx,2,2,2,2,1,match,0,30983
+original,wide,0.46875,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,directions,8,bz,4,4,4,4,1,match,0,30962
+original,wide,0.46875,combined,directions,9,fx bz,2,2,2,2,1,match,0,30962
+original,wide,0.46875,combined,directions,10,fz bz,2,2,2,2,1,match,0,30983
+original,wide,0.46875,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,directions,12,bx bz,4,4,4,4,1,match,0,30962
+original,wide,0.46875,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,30962
+original,wide,0.46875,combined,directions,14,fz bx bz,2,2,2,2,1,match,0,30983
+original,wide,0.46875,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.46875,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.46875,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.46875,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,directions,0,none,140,140,10,14,1,match,0,31091
+original,wide,0.5,position,directions,1,fx,58,58,10,14,1,match,0,31091
+original,wide,0.5,position,directions,2,fz,52,52,10,9,1,match,0,31091
+original,wide,0.5,position,directions,3,fx fz,18,18,10,9,1,match,0,31091
+original,wide,0.5,position,directions,4,bx,58,58,10,14,1,match,0,31097
+original,wide,0.5,position,directions,5,fx bx,23,23,9,11,1,match,0,31102
+original,wide,0.5,position,directions,6,fz bx,20,20,8,6,1,match,0,31097
+original,wide,0.5,position,directions,7,fx fz bx,7,7,6,5,1,match,0,31106
+original,wide,0.5,position,directions,8,bz,52,52,10,9,1,match,0,31091
+original,wide,0.5,position,directions,9,fx bz,20,20,8,6,1,match,0,31091
+original,wide,0.5,position,directions,10,fz bz,15,15,3,5,1,match,0,31091
+original,wide,0.5,position,directions,11,fx fz bz,3,3,3,2,1,match,0,31091
+original,wide,0.5,position,directions,12,bx bz,18,18,10,9,1,match,0,31097
+original,wide,0.5,position,directions,13,fx bx bz,7,7,6,5,1,match,0,31102
+original,wide,0.5,position,directions,14,fz bx bz,3,3,3,2,1,match,0,31097
+original,wide,0.5,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,wide,0.5,position,tenths,0,none,6,6,2,6,1,match,0,31167
+original,wide,0.5,position,tenths,1,fx,2,2,2,2,1,match,0,31167
+original,wide,0.5,position,tenths,2,fz,2,2,2,2,1,match,0,31167
+original,wide,0.5,position,tenths,3,fx fz,2,2,2,2,1,match,0,31167
+original,wide,0.5,position,tenths,4,bx,2,2,2,2,1,match,0,31174
+original,wide,0.5,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,wide,0.5,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,wide,0.5,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,tenths,8,bz,2,2,2,2,1,match,0,31174
+original,wide,0.5,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,wide,0.5,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,wide,0.5,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,tenths,12,bx bz,2,2,2,2,1,match,0,31174
+original,wide,0.5,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.5,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,directions,0,none,4,4,4,4,1,match,0,31102
+original,wide,0.5,combined,directions,1,fx,2,2,2,2,1,match,0,31102
+original,wide,0.5,combined,directions,2,fz,2,2,2,2,1,match,0,31123
+original,wide,0.5,combined,directions,3,fx fz,0,0,0,0,0,separated,1,
+original,wide,0.5,combined,directions,4,bx,4,4,4,4,1,match,0,31102
+original,wide,0.5,combined,directions,5,fx bx,2,2,2,2,1,match,0,31102
+original,wide,0.5,combined,directions,6,fz bx,2,2,2,2,1,match,0,31123
+original,wide,0.5,combined,directions,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,directions,8,bz,4,4,4,4,1,match,0,31102
+original,wide,0.5,combined,directions,9,fx bz,2,2,2,2,1,match,0,31102
+original,wide,0.5,combined,directions,10,fz bz,2,2,2,2,1,match,0,31123
+original,wide,0.5,combined,directions,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,directions,12,bx bz,4,4,4,4,1,match,0,31102
+original,wide,0.5,combined,directions,13,fx bx bz,2,2,2,2,1,match,0,31102
+original,wide,0.5,combined,directions,14,fz bx bz,2,2,2,2,1,match,0,31123
+original,wide,0.5,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.5,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,wide,0.5,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,wide,0.5,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,all,,position,directions,0,none,1380,1380,100,138,10,match,0,29851
+original,all,,position,directions,1,fx,571,571,100,138,10,match,0,29851
+original,all,,position,directions,2,fz,510,510,96,88,10,match,0,29851
+original,all,,position,directions,3,fx fz,173,173,96,88,10,match,0,29851
+original,all,,position,directions,4,bx,573,573,100,138,10,match,0,29856
+original,all,,position,directions,5,fx bx,227,227,90,109,10,match,0,29860
+original,all,,position,directions,6,fz bx,198,198,78,59,10,match,0,29856
+original,all,,position,directions,7,fx fz bx,68,68,58,49,10,match,0,29864
+original,all,,position,directions,8,bz,514,514,100,89,10,match,0,29851
+original,all,,position,directions,9,fx bz,198,198,78,59,10,match,0,29851
+original,all,,position,directions,10,fz bz,147,147,30,49,10,match,0,29851
+original,all,,position,directions,11,fx fz bz,28,28,28,19,10,match,0,29851
+original,all,,position,directions,12,bx bz,179,179,100,89,10,match,0,29856
+original,all,,position,directions,13,fx bx bz,70,70,60,50,10,match,0,29860
+original,all,,position,directions,14,fz bx bz,30,30,30,20,10,match,0,29856
+original,all,,position,directions,15,fx fz bx bz,0,0,0,0,0,separated,1,
+original,all,,position,tenths,0,none,58,58,20,58,10,match,0,29916
+original,all,,position,tenths,1,fx,19,19,19,19,10,match,0,29916
+original,all,,position,tenths,2,fz,19,19,19,19,10,match,0,29916
+original,all,,position,tenths,3,fx fz,19,19,19,19,10,match,0,29916
+original,all,,position,tenths,4,bx,19,19,19,19,10,match,0,29922
+original,all,,position,tenths,5,fx bx,0,0,0,0,0,separated,1,
+original,all,,position,tenths,6,fz bx,0,0,0,0,0,separated,1,
+original,all,,position,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,all,,position,tenths,8,bz,19,19,19,19,10,match,0,29922
+original,all,,position,tenths,9,fx bz,0,0,0,0,0,separated,1,
+original,all,,position,tenths,10,fz bz,0,0,0,0,0,separated,1,
+original,all,,position,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,all,,position,tenths,12,bx bz,19,19,19,19,10,match,0,29922
+original,all,,position,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,all,,position,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,all,,position,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,0,none,0,0,0,0,0,separated,1,
+original,all,,position,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,all,,position,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,directions,0,none,49,49,43,37,8,match,0,29864
+original,all,,combined,directions,1,fx,43,43,37,31,8,match,0,29864
+original,all,,combined,directions,2,fz,31,31,31,31,8,match,0,29864
+original,all,,combined,directions,3,fx fz,25,25,25,25,5,match,0,29864
+original,all,,combined,directions,4,bx,22,22,22,22,8,match,0,29864
+original,all,,combined,directions,5,fx bx,16,16,16,16,8,match,0,29864
+original,all,,combined,directions,6,fz bx,13,13,13,13,5,match,0,29864
+original,all,,combined,directions,7,fx fz bx,7,7,7,7,2,match,0,29864
+original,all,,combined,directions,8,bz,15,15,15,15,6,match,0,30489
+original,all,,combined,directions,9,fx bz,9,9,9,9,6,match,0,30489
+original,all,,combined,directions,10,fz bz,6,6,6,6,3,match,0,30843
+original,all,,combined,directions,11,fx fz bz,0,0,0,0,0,separated,1,
+original,all,,combined,directions,12,bx bz,15,15,15,15,6,match,0,30489
+original,all,,combined,directions,13,fx bx bz,9,9,9,9,6,match,0,30489
+original,all,,combined,directions,14,fz bx bz,6,6,6,6,3,match,0,30843
+original,all,,combined,directions,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,0,none,0,0,0,0,0,separated,1,
+original,all,,combined,tenths,1,fx,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,2,fz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,3,fx fz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,4,bx,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,5,fx bx,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,6,fz bx,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,8,bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,9,fx bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,10,fz bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,12,bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,tenths,15,fx fz bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,0,none,0,0,0,0,0,separated,1,
+original,all,,combined,hundredths,1,fx,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,2,fz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,3,fx fz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,4,bx,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,5,fx bx,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,6,fz bx,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,7,fx fz bx,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,8,bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,9,fx bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,10,fz bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,11,fx fz bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,12,bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,13,fx bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,14,fz bx bz,0,0,0,0,0,separated,0,
+original,all,,combined,hundredths,15,fx fz bx bz,0,0,0,0,0,separated,0,
