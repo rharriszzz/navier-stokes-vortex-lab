@@ -1,0 +1,99 @@
+problem,case,width_mm,measurement,first,first_order,second,second_order,opposed,circulation_products,possible
+pairs,lower,0.0,position,1,both,2,both,,,1
+pairs,lower,0.5,position,1,both,2,both,,,1
+pairs,lower,0.5,position,1,both,3,both,,,1
+pairs,lower,0.5,position,2,both,3,both,,,1
+pairs,lower,0.5,combined,1,same,2,same,,1/2,1
+pairs,lower,0.5,combined,1,same,3,same,,1/2,1
+pairs,lower,0.5,combined,2,same,3,same,,1/2,1
+pairs,upper,0.0,position,1,both,2,both,,,1
+pairs,upper,0.0,position,1,both,3,both,,,1
+pairs,upper,0.0,position,2,both,3,both,,,1
+pairs,upper,0.5,position,1,both,2,both,,,1
+pairs,upper,0.5,position,1,both,3,both,,,1
+pairs,upper,0.5,position,2,both,3,both,,,1
+pairs,narrow,0.0,position,1,both,2,both,,,1
+pairs,narrow,0.0,position,1,both,3,both,,,1
+pairs,narrow,0.0,position,2,both,3,both,,,1
+pairs,narrow,0.1875,position,1,both,2,both,,,1
+pairs,narrow,0.1875,position,1,both,3,both,,,1
+pairs,narrow,0.1875,position,2,both,3,both,,,1
+pairs,narrow,0.5,position,1,both,2,both,,,1
+pairs,narrow,0.5,position,1,both,3,both,,,1
+pairs,narrow,0.5,position,2,both,3,both,,,1
+pairs,wide,0.0,position,1,both,2,both,,,1
+pairs,wide,0.0,position,1,both,3,both,,,1
+pairs,wide,0.0,position,2,both,3,both,,,1
+pairs,wide,0.46875,position,1,both,2,both,,,1
+pairs,wide,0.46875,position,1,both,3,both,,,1
+pairs,wide,0.46875,position,2,both,3,both,,,1
+pairs,wide,0.5,position,1,both,2,both,,,1
+pairs,wide,0.5,position,1,both,3,both,,,1
+pairs,wide,0.5,position,2,both,3,both,,,1
+original,lower,0.0,position,1,same,2,same,,,1
+original,lower,0.0,combined,1,same,2,same,,1/1,1
+original,lower,0.0,combined,1,same,3,same,,1/1,1
+original,lower,0.0,combined,2,same,3,same,,1/1,1
+original,lower,0.5,position,1,same,2,same,,,1
+original,lower,0.5,position,1,same,3,same,u2 v1,,0
+original,lower,0.5,position,1,same,4,same,v1 v4,,0
+original,lower,0.5,position,2,same,3,same,u2 u3,,0
+original,lower,0.5,position,2,same,4,same,u3 v4,,0
+original,lower,0.5,position,3,same,4,same,,,1
+original,lower,0.5,combined,1,same,2,same,,1/1,1
+original,lower,0.5,combined,1,same,3,same,,1/1,1
+original,lower,0.5,combined,1,same,4,same,,1/1,1
+original,lower,0.5,combined,2,same,3,same,,1/1,1
+original,lower,0.5,combined,2,same,4,same,,1/1,1
+original,lower,0.5,combined,3,same,4,same,,1/1,1
+original,upper,0.0,position,1,same,2,same,,,1
+original,upper,0.0,position,1,same,3,same,u2 v1,,0
+original,upper,0.0,position,1,same,4,same,v1 v4,,0
+original,upper,0.0,position,2,same,3,same,u2 u3,,0
+original,upper,0.0,position,2,same,4,same,u3 v4,,0
+original,upper,0.0,position,3,same,4,same,,,1
+original,upper,0.5,position,1,same,2,same,,,1
+original,upper,0.5,position,1,same,3,same,u2 v1,,0
+original,upper,0.5,position,1,same,4,same,v1 v4,,0
+original,upper,0.5,position,2,same,3,same,u2 u3,,0
+original,upper,0.5,position,2,same,4,same,u3 v4,,0
+original,upper,0.5,position,3,same,4,same,,,1
+original,narrow,0.0,position,1,same,2,same,,,1
+original,narrow,0.0,position,1,same,3,same,u2 v1,,0
+original,narrow,0.0,position,1,same,4,same,v1 v4,,0
+original,narrow,0.0,position,2,same,3,same,u2 u3,,0
+original,narrow,0.0,position,2,same,4,same,u3 v4,,0
+original,narrow,0.0,position,3,same,4,same,,,1
+original,narrow,0.1875,position,1,same,2,same,,,1
+original,narrow,0.1875,position,1,same,3,same,u2 v1,,0
+original,narrow,0.1875,position,1,same,4,same,v1 v4,,0
+original,narrow,0.1875,position,2,same,3,same,u2 u3,,0
+original,narrow,0.1875,position,2,same,4,same,u3 v4,,0
+original,narrow,0.1875,position,3,same,4,same,,,1
+original,narrow,0.5,position,1,same,2,same,,,1
+original,narrow,0.5,position,1,same,3,same,u2 v1,,0
+original,narrow,0.5,position,1,same,4,same,v1 v4,,0
+original,narrow,0.5,position,2,same,3,same,u2 u3,,0
+original,narrow,0.5,position,2,same,4,same,u3 v4,,0
+original,narrow,0.5,position,3,same,4,same,,,1
+original,wide,0.0,position,1,same,2,same,,,1
+original,wide,0.0,position,1,same,3,same,u2 v1,,0
+original,wide,0.0,position,1,same,4,same,v1 v4,,0
+original,wide,0.0,position,2,same,3,same,u2 u3,,0
+original,wide,0.0,position,2,same,4,same,u3 v4,,0
+original,wide,0.0,position,3,same,4,same,,,1
+original,wide,0.0,combined,1,same,2,same,,1/1,1
+original,wide,0.46875,position,1,same,2,same,,,1
+original,wide,0.46875,position,1,same,3,same,u2 v1,,0
+original,wide,0.46875,position,1,same,4,same,v1 v4,,0
+original,wide,0.46875,position,2,same,3,same,u2 u3,,0
+original,wide,0.46875,position,2,same,4,same,u3 v4,,0
+original,wide,0.46875,position,3,same,4,same,,,1
+original,wide,0.46875,combined,1,same,2,same,,1/1,1
+original,wide,0.5,position,1,same,2,same,,,1
+original,wide,0.5,position,1,same,3,same,u2 v1,,0
+original,wide,0.5,position,1,same,4,same,v1 v4,,0
+original,wide,0.5,position,2,same,3,same,u2 u3,,0
+original,wide,0.5,position,2,same,4,same,u3 v4,,0
+original,wide,0.5,position,3,same,4,same,,,1
+original,wide,0.5,combined,1,same,2,same,,1/1,1

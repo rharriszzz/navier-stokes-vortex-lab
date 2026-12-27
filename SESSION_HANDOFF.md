@@ -1,5 +1,29 @@
 # Current session handoff
 
+**R415 · Scientific R402 · 26 December 2026** · [Does reusing a saved outline change which tracings match first?](docs/physics-first/RING_REUSE.md) · [Figure](docs/physics-first/r402/reuse.png) · [Next task](#next-task)
+
+**Reusing each saved outline coordinate raises the first spacing bound from 0.2165 to 0.3333 µm** between incompatible and accurate pairs when both signed circulation changes must agree. The first match now compares 17 → 21 with 0 → 23 on each Narrow map. Six errors of 1/6 µm can close a 1 µm gap. In the [previous example](docs/physics-first/RING_REUSE.md#why-a-larger-gap-closes-first) the far movement cancels. That match now needs √3/2 µm of allowed spacing error. Of 377 signed links, 335 need more error and 42 keep the same bound. For spacing alone the first bound moves to 1/4 µm with 29 matches together, ten disjoint.
+
+With a known original the first bounds stay at (√3 − 1)/4 µm for spacing alone and 1/4 µm with circulation. At the first spacing bound [38 individual matches reduce to 20 together and ten disjoint](docs/physics-first/r402/REPLAY.md#why-38-becomes-20). On nine maps the two groups need opposite coordinate errors. Requiring circulation at each map's own first combined bound gives ten disjoint pair matches and 16 disjoint known-original matches across maps. Neither Upper map admits a circulation match. The 1,831 other pairs and two unresolved known-original readings remain outside the groups.
+
+[What is hardest to do in water?](docs/physics-first/RING_REUSE.md#what-is-hardest-to-do-in-water) For production, compare the gap, tilt, circulation and core profiles across launches at the same age. The area still grows at 9 mm. For measurement, keep both signed positions, the identity of each outline and a common reference with the velocities. Compare repeat recordings of fixed outlines separately from independent redrawings. Recording and tracing errors, shape changes, calibration, timing, sampling, optics, noise, tracer slip, launch variation and duration remain unmeasured here. No camera tolerance or failure frequency follows.
+
+Added physics_first/ring_reuse.py, ring_reuse_inputs.py, ring_reuse_check.py, plot_ring_reuse.py, tests/test_ring_reuse.py, tests/test_ring_reuse_archive.py, RING_REUSE.md and [R402 evidence](docs/physics-first/r402/REPLAY.md) with the plan, input hashes, eight tables of 16,863 records, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local edits separate and added the new evidence to the local standing questions.
+
+Verified 12,363 earlier entries, 29 R374 interruption hashes and 652 inputs. A clean export of start aef36d9 passed 1,298 prerequisites and reproduced all 243 R379–R401 products and 13 direct tables. All 15 method tests and 17 independent standard-library checks passed. Recovered 205 earlier first contacts. Checked 16,305 comparisons in 31,230 orders, 426 signed circulation links, 93 new first contacts, 98 compatibility rows and 106 matchings and covers. Regrouped readings for all 48,128 corner and circulation choices. Checked 24 report and proof rows against the records and inspected the figure.
+
+The [clean replay](docs/physics-first/r402/resources.txt) passed 1,298 prerequisite and 1,330 targeted tests and matched all 252 R379–R402 products plus 13 direct tables byte for byte. Four sequential phases took 719.70 s combined, peak RSS 716,236 KiB, all exit 0. Verified 20 result hashes, 13,035 cumulative entries and the 29 interruption hashes.
+
+Stopped at the comparison of reused coordinates. No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. All earlier stops stand.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 567d74c and R415 start aef36d9 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
+
+[Request and outcome](REQUEST_LOG.md#r415--2026-12-26--scientific-r402--reusing-saved-outline-coordinates) · [Bounds by group](docs/physics-first/r402/support.csv) · [First contacts](docs/physics-first/r402/contacts.csv) · [Assignments and covers](docs/physics-first/r402/bounds.csv)
+
+After verified R415 publication use `/new` on daisy, then send **Continue** for one task. The scalar comparison is saved and the next task tests two separate movements. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+### Historical R414 handoff
+
 **R414 · Scientific R401 · 26 December 2026** · [How much recording error can hide a tracing disagreement?](docs/physics-first/RING_CONTACT.md) · [Figure](docs/physics-first/r401/contact.png) · [Next task](#next-task)
 
 **A spacing error of about 0.2165 µm per tracing can hide the difference between incompatible and accurate pairs.** Below √3/8 µm the groups stay separate on all ten modeled 9 mm maps. At that bound [96 matches](docs/physics-first/r401/totals.csv) can hold with one assignment per map, 20 without reusing records. Requiring both signed circulation changes to agree leaves just three, all disjoint. These use [the same four tracings](docs/physics-first/RING_CONTACT.md#how-four-errors-close-one-gap) on the three Narrow maps. With a known original, a miss and a pass first match at (√3 − 1)/4 µm for spacing alone and 0.2500 µm with circulation. At those bounds the counts are 76 and three, respectively. Neither Upper map has a circulation match.
@@ -2828,6 +2852,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R415 completed · Scientific R402 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier local edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R414 delivery 567d74c and R415 start aef36d9. Verify delivery against tracking and live tips. No merge. |
+| Runtime | One comparison of reused coordinates complete. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | Use `/new`, then `Continue` on daisy. [Would keeping the two movements separate help?](#next-task) |
+
+### Historical R414 checkout
+
 | Field | R414 completed · Scientific R401 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3345,6 +3379,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would keeping the two movements separate help?** In the [new first match on Narrow](docs/physics-first/r402/REPLAY.md#the-new-match-on-narrow), one facing outline goes from down to up and the other from center to up. On the far side one goes from right to left and the other from center to down. At h = 1/3 µm the two reported changes in spacing can agree. The saved coordinates also give the change of each position along flight separately. Would retaining both readings distinguish more cases?
+
+1. Verify 13,035 earlier entries, 29 R374 interruption hashes and 1,330 targeted tests. Bind the plan and inputs. Reproduce all 252 R379–R402 products and 13 direct tables. Recover the R395 groups, R397 signs, R398–R399 assignments and exclusions, R400 movements, R401 spacing comparison and [R402 first contacts](docs/physics-first/r402/contacts.csv). Preserve the ten 9 mm maps, five positions, placements and widths, 0.500 mm pitch and correction, point repeats, both origins, signed traversals, support, decisions, charges and residuals. Keep the 1,831 other pairs and the two open known-original readings outside the test groups.
+2. For tracing t = 5f + b let Fₜ and Bₜ be its true facing and far coordinates projected along flight in a common frame, in µm. For a record i → j retain the two signed differences of Fₜ + u_f and Bₜ + v_b, second minus first. Subtracting the second movement from the first must recover [the R402 reading](docs/physics-first/r402/REPLAY.md#what-is-recorded). Give each coordinate an error of magnitude at most h/2, reused on its section and map. In the known-original problem impose u₀ = v₀, let the common value vary and subtract the original first. For pairs give no tracing special accuracy. Use no absolute errors or group labels as warning inputs. Keep the actual outlines, flow, circulation and slowing fixed. Use no probability law.
+3. Find the first h admitting equality of both recorded movements for each opposite-group comparison on the same map. Test the two movements alone and with both signed circulation changes under the full shared numerical allowance. Reverse all signs together only when allowed. Give exact closed bounds and all first ties per map and across maps, missing links, simultaneous and disjoint counts with assignments and exclusions. Check the R402 inclusion at equal h, zero, common offsets, shared endpoints, both order conventions and the Narrow example independently. A constraint can have slack when the other first binds. Allow interior coordinate values and verify the coverage of any search for simultaneous matches. Preserve any certified gap. Supply examples, tables, a figure, tests and a clean replay. Stop at this comparison of the two saved movements.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_REUSE.md#what-is-hardest-to-do-in-water). Ask separately whether the launch repeats at a common age and whether both positions can be registered to one frame. Distinguish recording a fixed outline again from redrawing it. The finite comparison gives no experimental error frequency or equipment tolerance.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new samples, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+After verified R415 publication use `/new` on daisy, then send **Continue** for one task. The scalar comparison is saved and the next task tests two separate movements. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+### Historical R414 task
 
 **Would reusing a saved outline change the first match?** In the [first match on Narrow](docs/physics-first/RING_CONTACT.md#how-four-errors-close-one-gap) the far outline moves from down to up in both records. The [current comparison](docs/physics-first/r401/REPLAY.md) allows different spacing errors on four different tracings. If a reader saves each outline coordinate once and reuses it in several tracings, a shared contribution can cancel even when the full tracings differ.
 
