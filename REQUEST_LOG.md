@@ -13443,3 +13443,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · Which reference gap readings suffice when both starting heights and the direction of the center shift are saved? Compare 25 fixed choices on the same ten maps, with the alignment difference hidden. Recover the no-gap and four-count controls, derive and independently check the exact boundaries, and give counts, certificates and clean replay. Stop at that comparison or an earlier recorded control, resource, identity or owner stop.
 
 Use `/new`, then `Continue` on daisy for one bounded task. The results, checks and next comparison are saved together, so a fresh chat can start at the verified boundary. Use GPT-6.3 Astra with high reasoning for the reference gap comparison. Recommend xhigh if deriving the boundaries or reconciling a discrepancy proves difficult. GPT-6.2 Sol with medium reasoning is suitable for routine packaging after verification. Recheck availability at handoff.
+
+## R423 · 2026-12-27 · Scientific R422 — Which reference gaps do we need?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Reproduce scientific R421 from a clean export before new science. For each outline, compare saving neither reference gap, the lower count, the upper count, an equality answer or both ordered counts. Test the 25 fixed choices on the ten existing 9 mm maps with both starting heights, four signed movements and the common center direction reported. Keep the local phase difference hidden, both horizontal phase cases, both tests, numerical assignments and exclusions. Derive and independently check exact conditions and the fewest answers that preserve separation. Supply counts, certificates, examples, reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or an earlier handoff stop.
+
+R422 delivery 4cdc1e5 confirmed against tracking and live tips at clean fast-forward synchronization. Six prior local edits preserved separately with verified recovery. Scoped start and delivery on the configured research upstream. No transfer or merge.
