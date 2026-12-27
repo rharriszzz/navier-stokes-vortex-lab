@@ -286,6 +286,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Possible conflicts for the two center bounds at three mark spacings. At 0.8 µm there are 36 if both the bound per center exceeds 0.1 µm and the difference bound exceeds 0.2 µm.](r418/mismatch.png)
 
+**Do the two sides meet the same rounding marks?** Even on [one stationary grid](RING_LAG.md), 1 µm moves on both sides can look like 2 µm moves if the centers lie at different fractions of a step. With exact local reference centers, the difference of starting heights separates every comparison here. If using reference gaps alone with the movements, check whether they are equal on each side.
+
+![A 0.8 µm grid permits 66 conflicts at small negative phase differences and 56 at zero or small positive differences. The ten extra comparisons start at different heights.](r419/lag.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

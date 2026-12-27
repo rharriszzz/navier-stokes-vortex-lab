@@ -1,5 +1,35 @@
 # Current session handoff
 
+**R421 · Checkpoint 13 · Scientific R419 · 27 December 2026** · [Do the two outlines meet the same rounding marks?](docs/physics-first/RING_LAG.md) · [Figure](docs/physics-first/r419/lag.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**A small difference in the two vertical mark alignments can raise the movement conflicts from 56 to 66** on one stationary grid. The starting height difference still separates every comparison if the local reference centers are exact. Keeping whether the two reference gaps are equal on each side also suffices. At every spacing strictly between ⅔ and 1 µm and every positive bound on the phase difference, the facing answer alone leaves 26 conflicts, the far answer 30. With signed circulation, the facing answer resolves all three Narrow conflicts. The far answer can leave all three.
+
+[At 0.8 µm spacing](docs/physics-first/r419/REPLAY.md#the-extra-ten) and a known far phase minus facing phase of −0.001 µm, ten additional comparisons can match, one per map. Two 1 µm moves and two 2 µm moves can both register as two steps up and two down. Their starting height differences are zero and −2 steps. The ten disappear at +0.001 µm. None fits both signed circulation changes. Through ⅔ µm spacing, at 1 µm and with a known original, the movements still suffice.
+
+[What is hardest to do in water?](docs/physics-first/RING_LAG.md#what-is-hardest-to-do-in-water) For production compare gap, tilt, circulation and core profiles at common ages. For measurement check where both sets of levels fall between the marks. Verify the locations of their centers separately from drift and independent redrawing. The combined effect of relative phase and a common displacement of both references, real contours, shared errors, optics, sampling, timing, tracer motion, noise and duration remain open. No equipment tolerance or failure rate follows.
+
+Added physics_first/ring_lag.py, ring_lag_inputs.py, ring_lag_check.py, ring_lag_query.py, plot_ring_lag.py, both test_ring_lag modules, [RING_LAG.md](docs/physics-first/RING_LAG.md) and [R419 evidence](docs/physics-first/r419/REPLAY.md) with plan, inputs, eight tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept six earlier local edits and standing-question additions separate.
+
+Verified 26,707 earlier entries, 29 R374 interruption hashes, the R418 export and 1,011 inputs. Recovered all six R418 tables, 31,230 orders and 426 signed links. The 1,831 other pairs, two open readings and ten unchanged originals stay outside the groups. Eight new tables contain 5,479 data rows. Checked all seven geometries with the same movement directions, 39 vertical patterns and 207 products with horizontal alignments.
+
+A local review initially disabled installed packages while importing the numerical recovery modules. Preserved the missing NumPy diagnostic. Verified exit before the order review and ran the unchanged check in the full project environment. No scientific threshold or allocation changed.
+
+Passed 18 method and reader tests, twelve independent archive tests and seven observer tests. Reconstructed all phase partitions from distances to marks and ties. Verified the 141 phase entries, 1,692 selections, reversal and disjoint maxima and covers. Compared 968 reader selections, 1,349 witnesses, 1,176 onsets, 48 example queries and 48 interval listings. Inspected and reproduced the figure. Checked the report tables and thirteen documented commands.
+
+The [clean replay](docs/physics-first/r419/resources.txt) passed 1,825 prerequisite and 1,855 targeted tests. All 389 R379–R419 products and 13 direct tables matched byte for byte. The 7 sequential phases took 1577.25 s combined, peak RSS 1,155,616 KiB, all exit 0. Verified 21 result hashes, 27,739 cumulative entries and 29 interruption hashes, including 1,876 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication 66bd0c4 verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r419/REPLAY.md) · [Evidence](docs/physics-first/r419/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 12 handoff
+
 **R421 · Checkpoint 12 · Scientific R418 · 27 December 2026** · [How closely must the two centers track each other?](docs/physics-first/RING_MISMATCH.md) · [Figure](docs/physics-first/r418/mismatch.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3296,6 +3326,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 13 · Scientific R419 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R421 start da2abe8 and preceding publication 66bd0c4. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Different local phases, exact centers and two gap answers checked. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R421 step 12 checkout
+
 | Field | R421 checkpoint 12 · Scientific R418 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3987,6 +4027,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can two harmless errors together hide a difference?** A [common displacement of the two center references](docs/physics-first/RING_BASELINE.md) cancels when the two local levels have the same phase. A [phase difference between the two sides](docs/physics-first/RING_LAG.md) leaves the starting height difference useful when both centers are exact. Test both uncertainties together. Does keeping both starting counts or reading both gaps per side help?
+
+1. Verify 27,739 earlier entries, 29 R374 interruption hashes and the R419 replay. In this uninterrupted run recheck published inputs, science files and results against the preceding verified clean export byte for byte. Otherwise reproduce it first. Bind a plan and inputs. Recover the eight R419 tables, order identities, signed links, assignments, exclusions, residuals and controls. Keep the ten 9 mm maps, five positions, placements, widths, point repeats, both origins, 0.500 mm pitch and correction, traversals, support, decisions and numerical allowances. Leave 1,831 other pairs, two open readings and ten unchanged references outside the selected groups.
+2. Keep g = 0, ties up, reuse, known 0 < δ ≤ 1 µm, one fixed grid per explanation and all four signed movements. Keep the horizontal phase shared between sides, known or hidden as before. Use vertical phases φ and (φ + λ) modulo δ with |λ| ≤ ν ≤ δ/2. Shift both reference centers by the same signed displacement −s from their respective local zeros within each explanation, |s| ≤ ρ ≤ δ/2. Keep both references stationary through redrawing. The two explanations can each propose a different φ, λ and s under the same closed bounds. Save both starting counts m(z, φⱼ) − m(−s, φⱼ) or their difference facing minus far, with or without the two ordered 1 µm reference gap counts on each side. No unreported values, true positions, labels or errors enter a warning. Preserve same-map position and combined comparisons, common numerical assignments and signed links. Reverse readings together only for pairs. Keep known originals separate.
+3. Derive necessary and sufficient conditions on both allowances and check attainment for all spacings, including arbitrarily small positive bounds and half steps. Verify ν = 0 against R416 and ρ = 0 against R419. Check all seven possible geometries, ties, reversal, absolute marked positions and feasibility independently. Include counts, disjoint certificates, signed and missing links by map and overall, Narrow, a reader, figure, tables, tests and clean replay with 1,855 prerequisite tests, 389 earlier products, 13 direct tables and the new evidence. Stop at this comparison of relative phase and common center displacement.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_LAG.md#what-is-hardest-to-do-in-water). Keep production at matched ages separate from local mark alignment, locating both reference centers, drift and independent redrawing. Neither the phase nor the displacement changes a velocity map. No calibration, probability or equipment tolerance follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 12 task
 
 **Must the two outlines share a mark alignment?** [Comparing the two center shifts](docs/physics-first/RING_MISMATCH.md) still assumes that both sets of possible outline levels encounter the same rounding ties. The zero levels on the two sides might lie at different fractions of a step on one fixed grid. Does a known difference in their phases help? Does a small uncertainty about that difference restore conflicts? Is one set of reference readings enough?
 
