@@ -282,6 +282,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![First possible bounds on each reference shift when keeping the gap readings on both sides. Three conflicts that also match in circulation are in the one-step group.](r417/unequal.png)
 
+**Do the two centers track one another?** With the gap readings saved on each side, a [bound on the difference between the shifts](RING_MISMATCH.md) may resolve every conflict even if each center is poorly located. At 0.8 µm spacing, allowing 0.4 µm per center still works if their shifts differ by at most 0.2 µm. Other spacings change which differences the marks can hide.
+
+![Possible conflicts for the two center bounds at three mark spacings. At 0.8 µm there are 36 if both the bound per center exceeds 0.1 µm and the difference bound exceeds 0.2 µm.](r418/mismatch.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

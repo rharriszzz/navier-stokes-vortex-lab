@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R418 · 27 December 2026.** At 0.8 µm spacing a [bound on the difference of the two center shifts](RING_MISMATCH.md) of **0.2 µm** separates all 56 comparisons even with up to 0.4 µm of uncertainty per center. Keep both gap readings per side with the starting heights and four movements. At 0.201 µm of allowed difference three signed conflicts can return. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R417 · 27 December 2026.** [Different displacements of the two reference centers](RING_UNEQUAL.md) can restore **36 conflicts at arbitrarily small offsets**, even when both starting heights are saved. Keep both gap counts per side. At 0.8 µm between marks, this separates all cases for a known pair of shifts. With only a bound on each shift, three signed conflicts return just above 0.1 µm. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R416 · 27 December 2026.** [Keeping the starting height difference](RING_BASELINE.md) with all four movements **resolves all 56 conflicts** when the two local center references have a common offset. The difference between explanations is one step in 36 cases and two in 20. A common shift cancels, even if the alignment is unknown. · [Next task](../../SESSION_HANDOFF.md#next-task)

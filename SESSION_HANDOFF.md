@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R421 · Checkpoint 12 · Scientific R418 · 27 December 2026** · [How closely must the two centers track each other?](docs/physics-first/RING_MISMATCH.md) · [Figure](docs/physics-first/r418/mismatch.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**At 0.8 µm spacing, a difference of at most 0.2 µm between the two reference shifts suffices to resolve all 56 conflicts** even with up to 0.4 µm per center. Save the four signed movements, starting heights or their difference, and both ordered reference gap counts per side. With separate possible shifts the 36 one-step conflicts require more than 0.1 µm per center and more than 0.2 µm on their difference. The other 20 cannot return at this spacing. Without the gap counts any strictly positive pair of bounds admits the first 36. If both explanations must use the same two shifts, the gaps already resolve every comparison through 0.8 µm spacing.
+
+[On Narrow](docs/physics-first/r418/REPLAY.md#narrow-at-the-boundary) a bound of 0.101 µm per center with a difference allowance of 0.201 µm admits all three signed conflicts at 0.8 µm spacing. The starting counts, movements, gap counts and signed circulation changes can agree. At 0.9 µm spacing all 56 position comparisons can match once both allowances exceed 0.2 µm. At full half-step uncertainty per center no single positive difference allowance protects all mark spacings.
+
+[What is hardest to do in water?](docs/physics-first/RING_MISMATCH.md#what-is-hardest-to-do-in-water) For production compare gap, tilt, circulation and core profiles at matched ages. For measurement test how well the centers track each other and establish both local zero levels. Check alignment of the marks on the two sides separately from drift and independent redrawing. Real calibration, contours, optics, noise, tracer response, shared errors, sampling, timing and duration remain open. No equipment tolerance or failure rate follows.
+
+Added physics_first/ring_mismatch.py, ring_mismatch_inputs.py, ring_mismatch_check.py, ring_mismatch_query.py, plot_ring_mismatch.py, both test_ring_mismatch modules, [RING_MISMATCH.md](docs/physics-first/RING_MISMATCH.md) and [R418 evidence](docs/physics-first/r418/REPLAY.md) with plan, inputs, six tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept six earlier local edits and standing-question additions separate.
+
+Verified 25,697 earlier entries, 29 R374 interruption hashes, the R417 export and 991 inputs. Recovered all seven R417 tables, 31,230 orders and 426 signed links. The 1,831 other pairs, two open readings and ten unchanged originals stay outside the groups. Six new tables contain 3,304 data rows. Of 400 intervals and singletons, 236 admit matches. One assignment minimizes both required bounds in each such piece. Checked equality and the fully allowed difference against R416 and R417.
+
+Passed 19 method and reader tests, ten independent archive tests and seven observer tests. The independent cycle audit clipped affine constraints across entire intervals, including paths omitted from the calculation. Verified reversal, direct marks, membership and disjoint certificates. Compared 264 reader selections, 1,072 witnesses, 400 pairs of bounds and 48 interval listings. Inspected and reproduced the figure. Checked the report tables and thirteen documented commands.
+
+The [clean replay](docs/physics-first/r418/resources.txt) passed 1,796 prerequisite and 1,825 targeted tests. All 380 R379–R418 products and 13 direct tables matched byte for byte. The 7 sequential phases took 1530.47 s combined, peak RSS 1,144,308 KiB, all exit 0. Verified 19 result hashes, 26,707 cumulative entries and 29 interruption hashes, including 1,854 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication 499dbc6 verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r418/REPLAY.md) · [Evidence](docs/physics-first/r418/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 11 handoff
+
 **R421 · Checkpoint 11 · Scientific R417 · 27 December 2026** · [When the two reference centers are misaligned](docs/physics-first/RING_UNEQUAL.md) · [Figure](docs/physics-first/r417/unequal.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3268,6 +3296,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 12 · Scientific R418 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R421 start da2abe8 and preceding publication 499dbc6. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Absolute and relative bounds, direct marks and full interval checks verified. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R421 step 11 checkout
+
 | Field | R421 checkpoint 11 · Scientific R417 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3949,6 +3987,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Must the two outlines share a mark alignment?** [Comparing the two center shifts](docs/physics-first/RING_MISMATCH.md) still assumes that both sets of possible outline levels encounter the same rounding ties. The zero levels on the two sides might lie at different fractions of a step on one fixed grid. Does a known difference in their phases help? Does a small uncertainty about that difference restore conflicts? Is one set of reference readings enough?
+
+1. Verify 26,707 earlier entries, 29 R374 interruption hashes and the R418 replay. In this uninterrupted run recheck published inputs, science files and results against the preceding verified clean export byte for byte. Otherwise reproduce it first. Bind a plan and inputs. Recover the six R418 tables, order identities, signed links, assignments, exclusions, residuals and controls. Keep the ten 9 mm maps, five positions, placements, widths, point repeats, both origins, 0.500 mm pitch and correction, traversals, support, decisions and numerical allowances. Leave 1,831 other pairs, two open readings and ten unchanged references outside the selected groups.
+2. Keep g = 0, ties up, reuse, known 0 < δ ≤ 1 µm, one fixed grid per explanation and all four signed movements. The facing local vertical phase is φ and the far phase is (φ + λ) modulo δ. This affects only saved positions. Keep the horizontal phase shared between sides, known or hidden as before. Compare an exact signed phase difference λ shared between explanations, one unknown shared difference with circular distance at most ν from zero and independently possible differences under the same bound 0 ≤ ν ≤ δ/2. Keep the reference center exactly at each local zero. Retain no starting heights, both counts relative to the local zero marks, or facing minus far. For each, add the observation of whether the two 1 µm reference gaps occupy equal step counts on neither, either or both sides. No unreported values, true positions, labels or errors enter a warning. Preserve same-map position and combined comparisons, common numerical assignments and signed links. Reverse readings together only for pairs. Keep known originals separate.
+3. Recheck all orders without assuming that only the six previous geometries can conflict. Prove the spacing and phase conditions, first allowances and attainment. Recover the shared alignment and exact center controls of R413, R416 and R418 where applicable. Check direct nearest marks, ties, reversal and phase feasibility independently. Include counts, disjoint certificates, signed and missing links by map and overall, Narrow, a reader, figure, tables, tests and clean replay with 1,825 prerequisite tests, 380 earlier products, 13 direct tables and the new evidence. Stop at this comparison of local phases with exact centers.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_MISMATCH.md#what-is-hardest-to-do-in-water). Separate matched-age production from checking how the two sets of levels meet the marks, locating their centers, reference drift and independent redrawing. No calibration, probability or equipment tolerance follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 11 task
 
 **How closely must the two reference centers track one another?** [Unequal shifts](docs/physics-first/RING_UNEQUAL.md) can hide a one-step difference. A comparison of two centers might constrain their difference much more tightly than either center alone. Test the joint effect of an absolute allowance and a bound on the mismatch, including the case where only a half-step bound on each center is available.
 
