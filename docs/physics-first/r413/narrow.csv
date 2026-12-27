@@ -1,0 +1,10 @@
+scenario,delta,z_a,z_b,steps_a,steps_b,same_reference,same_maximum,same_full,same_projected
+244,4/5,0,0,0 2 0 -1,0 1 0 -1,none lower upper equal span,0,0,0
+245,4/5,0,1/2,0 2 0 -1,0 2 0 -1,none lower,1,1,1
+246,4/5,0,3/10,0 2 0 -1,0 1 0 -2,none upper,1,0,0
+253,4/5,1/2,0,0 3 0 -1,0 1 0 -1,none lower,0,0,0
+254,4/5,1/2,1/2,0 3 0 -1,0 2 0 -1,none lower upper equal span,0,0,0
+255,4/5,1/2,3/10,0 3 0 -1,0 1 0 -2,none equal span,0,0,0
+262,4/5,3/10,0,0 3 0 -2,0 1 0 -1,none upper,0,0,0
+263,4/5,3/10,1/2,0 3 0 -2,0 2 0 -1,none equal span,0,0,0
+264,4/5,3/10,3/10,0 3 0 -2,0 1 0 -2,none lower upper equal span,0,0,0

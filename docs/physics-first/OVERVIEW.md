@@ -262,6 +262,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two interpretations of the same count and the different counts when both pairs are on one grid.](r412/anchors.png)
 
+**Could a single movement record come from either group?** If the alignment is missing, [even keeping every signed movement](RING_HIDDEN.md) leaves a conflict on Narrow. Two steps up on one side and one down on the other can fit either pair. These explanations use different vertical offsets. Each keeps its own offset fixed throughout. The two gaps of a reference on the very same grid would tell them apart.
+
+![Six possible conflicts on the Narrow point map touch just three accurate records. One conflict survives the signed circulation test.](r413/hidden.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
