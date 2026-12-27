@@ -13407,3 +13407,13 @@ The [clean replay](docs/physics-first/r420/resources.txt) passed 1,855 prerequis
 Each checkpoint records the files, checks, evidence and unresolved questions for that step. This closeout changes only the handoff and two logs. Six earlier local edits and the local water notes remain outside publication. No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Test whether knowing the direction of the center displacement, the local phase difference or both can separate the matching records. Retain the starting counts or their difference and compare saving both gaps on each side with omitting them. Stop at this comparison of signed offsets or an earlier independent stop. Use `/new`, then `Continue` on daisy for one bounded task. The results, checks and next comparison are saved together, so a fresh chat can begin at the verified boundary. Use GPT-6.3 Astra with high reasoning for the signed offset comparison. Recommend xhigh if deriving the joint limits or reconciling a discrepancy proves difficult. For routine packaging alone after verification, GPT-6.2 Sol with medium reasoning is suitable. Recheck availability at handoff.
+
+## R422 · 2026-12-27 · Scientific R421 — Reporting the directions of two offsets
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy following the completed R421 timed session. Test whether the sign of the common reference displacement, the sign of the local phase difference or both can distinguish the R420 records on the ten fixed maps. Keep zero distinct, the specified half-step convention, all four movements, both ways of reporting the starts, both gap choices, known or hidden horizontal phase, both tests, signed links and exclusions. Verify the inputs and reproduce R420 before new science. Derive sharp conditions, check them independently and supply counts, certificates, a reader, figure, tables and clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or the handoff's earlier stops. No expansion of scope, resources or allocations.
+
+R421 closeout dd259ef confirmed at clean fast-forward synchronization and against tracking and live tips. Preserve the six earlier local edits separately. Scoped start and delivery on the configured research upstream. No transfer or merge.
