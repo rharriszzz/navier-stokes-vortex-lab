@@ -12957,3 +12957,13 @@ Stopped at the two saved movements. No full historical suite, new sample, releas
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No unattended interval, transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at a49cb45 and R417 start 6a10eb1 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · At the earlier R402 bounds test how much shared reference shift per tracing would let both movements agree. Keep all ten maps, positions, signed circulation terms and exclusions. Independently check the thresholds, all ties, joint assignments and disjoint maxima, and the R403 and R402 limits. Stop at that registration comparison or an earlier independent stop. After verified R417 publication use `/new` on daisy, then send **Continue** for one task. The two-movement comparison is saved and the next task introduces shifts of the reference between tracings. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+## R418 · 2026-12-26 · Scientific R404 — A shared reference shift on each tracing
+
+User request
+
+> continue
+
+**Started.** One bounded [registration comparison](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy. R417 closed. Preserved and verified the six earlier local edits separately. Clean fast-forward synchronization at 8a6f3dc on research/water-vortex-limits with its configured upstream and live tip confirmed. Scoped start and delivery only. No unattended interval, transfer or merge.
+
+At each first R402 spacing bound find the least reference shift allowed per tracing that can hide the difference in both signed outline movements. Repeat with signed circulation. Keep one saved error per position and one shift shared by both sides on every use of a tracing within its map. Preserve all ten maps, groups, exclusions, signs, orders, numerical terms and prior limits. Verify prerequisites and replay. Independently check thresholds, first ties, simultaneous and disjoint maxima, the least shift recovering prior maxima, assignments and exclusions, the Narrow example and both earlier limits. Supply examples, tables, figure, tests and a clean replay. Revisit production and measurement separately. Stop at this comparison or an earlier scientific, resource, ownership or permission stop. No new sample, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
