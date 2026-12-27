@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R414 · 27 December 2026.** For 0.8 µm between marks, [reporting the vertical offset](RING_ALIGNMENT.md) as 0.6 µm with **any positive uncertainty** leaves three conflicts that also fit the signed circulation changes. Reporting zero with uncertainty below 0.2 µm rules them out. The grid stays fixed during both drawings. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R413 · 27 December 2026.** With a [missing image offset](RING_HIDDEN.md), **all four signed movement counts can still leave 56 conflicts** strictly between ⅔ and 1 µm per step. Three also agree in signed circulation. Their explanations require different vertical alignments. Keeping the upper reference gap resolves all three. Keeping whether the two gaps are equal resolves all 56. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R412 · 27 December 2026.** [Two saved steps](RING_ANCHORS.md) can mean a true vertical movement of 1 or 2 µm. **Knowing whether the two reference gaps take equal numbers of steps** resolves the distance throughout the five-position model. Without that reference, keeping “uncertain” as a third answer alongside the directions distinguishes the two groups on any one grid. An isolated reading can still be ambiguous. · [Next task](../../SESSION_HANDOFF.md#next-task)

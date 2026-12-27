@@ -266,6 +266,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Six possible conflicts on the Narrow point map touch just three accurate records. One conflict survives the signed circulation test.](r413/hidden.png)
 
+**How precise must an alignment report be?** For marks 0.8 µm apart a vertical offset near 0.6 µm can put one of the three modeled levels right between marks. A small uncertainty can then change which mark we record. [At a report of zero](RING_ALIGNMENT.md) there is room for just under 0.2 µm of uncertainty before two explanations can agree. Keeping the uncertainty with the offset tells us when a record might be ambiguous.
+
+![At spacing 0.8 µm, the three conflicts that fit the circulation readings remain possible for reported offsets above 0.55 through 0.65 µm when the allowed uncertainty is 0.05 µm.](r414/alignment.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
