@@ -246,6 +246,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![At a grid spacing of 0.501 µm, the closest pair of readings requires adjacent horizontal and vertical offset ranges just 0.002 µm wide.](r408/clearance.png)
 
+**What does the final display hide?** At 0.501 µm between marks the Wide facing readings straddle −0.65 µm. They round to −0.7 and −0.6. At 0.540 µm between marks the readings can be **farther apart**, yet [both round to −0.7](RING_DISPLAY.md). The far readings agree. Both circulation changes can agree too. With the same offsets, keeping hundredths gives −0.74 and −0.67 µm. This checks how many digits the software retains. It tells us nothing about the accuracy of a camera.
+
+![The two Wide readings can land in the same rounding interval for three ranges of image increments.](r409/display.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
