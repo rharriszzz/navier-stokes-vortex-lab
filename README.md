@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R408 · 27 December 2026.** With both signed circulation changes required, **the closest gap between two movement records drops from 0.8660 to 0.0671 µm** when the marks move from 0.500 to 0.501 µm apart. The [Wide comparison](docs/physics-first/RING_CLEARANCE.md) approaches (2 − √3)/4 µm from above. Against a known original the gap stays above √3/4 µm. Both limits depend on keeping the final movements at full precision. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R407 · 27 December 2026.** [Saving x and z before projection](docs/physics-first/RING_COMPONENTS.md) keeps **opposite groups distinguishable through 1 µm per step**. Two pairs on Wide that agreed at ¾ µm when rounded along flight now differ by at least 0.10048 µm on the facing side. Just above 1 µm, 106 comparisons can match on both movements and both signed circulation changes. Sixteen still report movement on both sides. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R406 · 26 December 2026.** [With one ruler marked every ½ µm](docs/physics-first/RING_ROUNDING.md), **no two pairs of drawings from opposite groups give the same movements** on any of the ten maps. A match becomes possible just above (1 + √3)/4 µm per step, about 0.683013 µm. The exact limit fails. When both signed circulation changes must also agree, only 13 → 17 against 23 → 12 approaches that limit. It does so on all three Wide maps. · [Next task](SESSION_HANDOFF.md#next-task)

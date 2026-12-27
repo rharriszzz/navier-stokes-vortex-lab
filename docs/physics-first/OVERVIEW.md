@@ -242,6 +242,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two views of the same three tracing positions. With marks 0.75 µm apart the saved arrows differ. At 1.25 µm they can line up and have equal lengths.](r407/components.png)
 
+**How far apart are the closest readings?** At exactly ½ µm between marks, a displacement of 1 µm always gives two steps. Now increase the spacing to 0.501 µm. With the right offsets, one horizontal step can cover the distance from center to right. The vertical scale can still put up two steps above center. On Wide the [facing readings](RING_CLEARANCE.md) change to −0.6844 and −0.6173 µm. The far readings agree and both signed circulation changes can also agree. Only 0.0671 µm separates the two records. We would want to know how much precision survives all the way to the final report.
+
+![At a grid spacing of 0.501 µm, the closest pair of readings requires adjacent horizontal and vertical offset ranges just 0.002 µm wide.](r408/clearance.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

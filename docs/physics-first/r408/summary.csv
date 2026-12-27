@@ -1,0 +1,133 @@
+problem,case,width_mm,measurement,setting,orders,eligible,gap_x,gap_z,gap_den,gap_um,half_x,half_z,half_den,half_um,attained,maps,comparisons,tied_orders,increments,bands
+pairs,lower,0.0,position,unit,2340,2340,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,6,6,1,296
+pairs,lower,0.0,position,three_quarters,2340,2340,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,2,2,3/4,291 297
+pairs,lower,0.0,position,infimum,2340,2340,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,2,2,1/2,291
+pairs,lower,0.0,combined,unit,2340,9,0,1,1,1.732050808,0,1,2,0.866025404,yes,1,7,7,1,296
+pairs,lower,0.0,combined,three_quarters,2340,9,-3,6,8,0.924038106,-3,6,16,0.462019053,yes,1,1,1,3/4,291 300
+pairs,lower,0.0,combined,infimum,2340,9,-1,2,4,0.616025404,-1,2,8,0.308012702,no,1,1,1,1/2,291
+pairs,lower,0.5,position,unit,2940,2940,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,7,7,1,296
+pairs,lower,0.5,position,three_quarters,2940,2940,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,lower,0.5,position,infimum,2940,2940,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,lower,0.5,combined,unit,2940,17,0,1,1,1.732050808,0,1,2,0.866025404,yes,1,15,15,1,296
+pairs,lower,0.5,combined,three_quarters,2940,17,-3,6,8,0.924038106,-3,6,16,0.462019053,yes,1,3,3,3/4,291 300
+pairs,lower,0.5,combined,infimum,2940,17,-1,2,4,0.616025404,-1,2,8,0.308012702,no,1,3,3,1/2,291
+pairs,upper,0.0,position,unit,3150,3150,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,8,8,1,296
+pairs,upper,0.0,position,three_quarters,3150,3150,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,upper,0.0,position,infimum,3150,3150,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,upper,0.0,combined,unit,3150,0,,,,,,,,,no link,0,0,0,,
+pairs,upper,0.0,combined,three_quarters,3150,0,,,,,,,,,no link,0,0,0,,
+pairs,upper,0.0,combined,infimum,3150,0,,,,,,,,,no link,0,0,0,,
+pairs,upper,0.5,position,unit,2940,2940,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,7,7,1,296
+pairs,upper,0.5,position,three_quarters,2940,2940,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,upper,0.5,position,infimum,2940,2940,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,upper,0.5,combined,unit,2940,0,,,,,,,,,no link,0,0,0,,
+pairs,upper,0.5,combined,three_quarters,2940,0,,,,,,,,,no link,0,0,0,,
+pairs,upper,0.5,combined,infimum,2940,0,,,,,,,,,no link,0,0,0,,
+pairs,narrow,0.0,position,unit,3150,3150,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,8,8,1,296
+pairs,narrow,0.0,position,three_quarters,3150,3150,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,narrow,0.0,position,infimum,3150,3150,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,narrow,0.0,combined,unit,3150,112,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,3,3,1,296
+pairs,narrow,0.0,combined,three_quarters,3150,112,-3,3,4,0.549038106,-3,3,8,0.274519053,yes,1,1,1,3/4,291 300
+pairs,narrow,0.0,combined,infimum,3150,112,-1,1,2,0.366025404,-1,1,4,0.183012702,no,1,1,1,1/2,291 294
+pairs,narrow,0.1875,position,unit,3150,3150,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,8,8,1,296
+pairs,narrow,0.1875,position,three_quarters,3150,3150,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,narrow,0.1875,position,infimum,3150,3150,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,narrow,0.1875,combined,unit,3150,112,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,3,3,1,296
+pairs,narrow,0.1875,combined,three_quarters,3150,112,-3,3,4,0.549038106,-3,3,8,0.274519053,yes,1,1,1,3/4,291 300
+pairs,narrow,0.1875,combined,infimum,3150,112,-1,1,2,0.366025404,-1,1,4,0.183012702,no,1,1,1,1/2,291 294
+pairs,narrow,0.5,position,unit,2940,2940,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,7,7,1,296
+pairs,narrow,0.5,position,three_quarters,2940,2940,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,narrow,0.5,position,infimum,2940,2940,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,narrow,0.5,combined,unit,2940,105,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,3,3,1,296
+pairs,narrow,0.5,combined,three_quarters,2940,105,-3,3,4,0.549038106,-3,3,8,0.274519053,yes,1,1,1,3/4,291 300
+pairs,narrow,0.5,combined,infimum,2940,105,-1,1,2,0.366025404,-1,1,4,0.183012702,no,1,1,1,1/2,291 294
+pairs,wide,0.0,position,unit,3150,3150,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,8,8,1,296
+pairs,wide,0.0,position,three_quarters,3150,3150,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,wide,0.0,position,infimum,3150,3150,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,wide,0.0,combined,unit,3150,8,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,1,1,1,296
+pairs,wide,0.0,combined,three_quarters,3150,8,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,1,1,3/4,291 297
+pairs,wide,0.0,combined,infimum,3150,8,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,1,1,1/2,291
+pairs,wide,0.46875,position,unit,3150,3150,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,8,8,1,296
+pairs,wide,0.46875,position,three_quarters,3150,3150,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,wide,0.46875,position,infimum,3150,3150,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,wide,0.46875,combined,unit,3150,8,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,1,1,1,296
+pairs,wide,0.46875,combined,three_quarters,3150,8,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,1,1,3/4,291 297
+pairs,wide,0.46875,combined,infimum,3150,8,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,1,1,1/2,291
+pairs,wide,0.5,position,unit,2940,2940,1,0,2,0.500000000,1,0,4,0.250000000,yes,1,7,7,1,296
+pairs,wide,0.5,position,three_quarters,2940,2940,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 297 298
+pairs,wide,0.5,position,infimum,2940,2940,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291
+pairs,wide,0.5,combined,unit,2940,6,1,0,1,1.000000000,1,0,2,0.500000000,yes,1,3,3,1,296
+pairs,wide,0.5,combined,three_quarters,2940,6,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,1,1,3/4,291 297
+pairs,wide,0.5,combined,infimum,2940,6,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,1,1,1/2,291
+pairs,all,,position,unit,29850,29850,1,0,2,0.500000000,1,0,4,0.250000000,yes,10,74,74,1,296
+pairs,all,,position,three_quarters,29850,29850,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,10,38,38,3/4,289 291 297 298
+pairs,all,,position,infimum,29850,29850,2,-1,4,0.066987298,2,-1,8,0.033493649,no,10,38,38,1/2,289 291
+pairs,all,,combined,unit,29850,377,0,1,2,0.866025404,0,1,4,0.433012702,yes,5,11,11,1,296
+pairs,all,,combined,three_quarters,29850,377,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,3,3,3,3/4,291 297
+pairs,all,,combined,infimum,29850,377,2,-1,4,0.066987298,2,-1,8,0.033493649,no,3,3,3,1/2,291
+original,lower,0.0,position,unit,120,120,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,4,4,1,296
+original,lower,0.0,position,three_quarters,120,120,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,4,4,3/4,289 291 299 300
+original,lower,0.0,position,infimum,120,120,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,4,4,1/2,289 291 294 295
+original,lower,0.0,combined,unit,120,3,0,1,1,1.732050808,0,1,2,0.866025404,yes,1,3,3,1,296
+original,lower,0.0,combined,three_quarters,120,3,0,3,4,1.299038106,0,3,8,0.649519053,yes,1,3,3,3/4,296 299 300
+original,lower,0.0,combined,infimum,120,3,0,2,3,1.154700538,0,1,3,0.577350269,no,1,3,3,2/3,296 299 300
+original,lower,0.5,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,lower,0.5,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,lower,0.5,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,lower,0.5,combined,unit,140,4,0,1,1,1.732050808,0,1,2,0.866025404,yes,1,4,4,1,296
+original,lower,0.5,combined,three_quarters,140,4,0,3,4,1.299038106,0,3,8,0.649519053,yes,1,4,4,3/4,296 299 300
+original,lower,0.5,combined,infimum,140,4,0,2,3,1.154700538,0,1,3,0.577350269,no,1,4,4,2/3,296 299 300
+original,upper,0.0,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,upper,0.0,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,upper,0.0,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,upper,0.0,combined,unit,140,0,,,,,,,,,no link,0,0,0,,
+original,upper,0.0,combined,three_quarters,140,0,,,,,,,,,no link,0,0,0,,
+original,upper,0.0,combined,infimum,140,0,,,,,,,,,no link,0,0,0,,
+original,upper,0.5,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,upper,0.5,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,upper,0.5,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,upper,0.5,combined,unit,140,0,,,,,,,,,no link,0,0,0,,
+original,upper,0.5,combined,three_quarters,140,0,,,,,,,,,no link,0,0,0,,
+original,upper,0.5,combined,infimum,140,0,,,,,,,,,no link,0,0,0,,
+original,narrow,0.0,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,narrow,0.0,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,narrow,0.0,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,narrow,0.0,combined,unit,140,10,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,1,1,1,296
+original,narrow,0.0,combined,three_quarters,140,10,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,1,1,3/4,288 291 296 297 299 300
+original,narrow,0.0,combined,infimum,140,10,0,1,4,0.433012702,0,1,8,0.216506351,no,1,1,1,1/2,288 291 294
+original,narrow,0.1875,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,narrow,0.1875,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,narrow,0.1875,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,narrow,0.1875,combined,unit,140,10,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,1,1,1,296
+original,narrow,0.1875,combined,three_quarters,140,10,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,1,1,3/4,288 291 296 297 299 300
+original,narrow,0.1875,combined,infimum,140,10,0,1,4,0.433012702,0,1,8,0.216506351,no,1,1,1,1/2,288 291 294
+original,narrow,0.5,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,narrow,0.5,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,narrow,0.5,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,narrow,0.5,combined,unit,140,10,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,1,1,1,296
+original,narrow,0.5,combined,three_quarters,140,10,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,1,1,3/4,288 291 296 297 299 300
+original,narrow,0.5,combined,infimum,140,10,0,1,4,0.433012702,0,1,8,0.216506351,no,1,1,1,1/2,288 291 294
+original,wide,0.0,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,wide,0.0,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,wide,0.0,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,wide,0.0,combined,unit,140,4,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,2,2,1,296
+original,wide,0.0,combined,three_quarters,140,4,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,2,2,3/4,289 292 296 298 299 300
+original,wide,0.0,combined,infimum,140,4,0,1,4,0.433012702,0,1,8,0.216506351,no,1,2,2,1/2,289 292 295
+original,wide,0.46875,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,wide,0.46875,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,wide,0.46875,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,wide,0.46875,combined,unit,140,4,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,2,2,1,296
+original,wide,0.46875,combined,three_quarters,140,4,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,2,2,3/4,289 292 296 298 299 300
+original,wide,0.46875,combined,infimum,140,4,0,1,4,0.433012702,0,1,8,0.216506351,no,1,2,2,1/2,289 292 295
+original,wide,0.5,position,unit,140,140,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,1,6,6,1,296
+original,wide,0.5,position,three_quarters,140,140,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,1,6,6,3/4,289 291 299 300
+original,wide,0.5,position,infimum,140,140,2,-1,4,0.066987298,2,-1,8,0.033493649,no,1,6,6,1/2,289 291 294 295
+original,wide,0.5,combined,unit,140,4,0,1,2,0.866025404,0,1,4,0.433012702,yes,1,2,2,1,296
+original,wide,0.5,combined,three_quarters,140,4,0,3,8,0.649519053,0,3,16,0.324759526,yes,1,2,2,3/4,289 292 296 298 299 300
+original,wide,0.5,combined,infimum,140,4,0,1,4,0.433012702,0,1,8,0.216506351,no,1,2,2,1/2,289 292 295
+original,all,,position,unit,1380,1380,-1,1,2,0.366025404,-1,1,4,0.183012702,yes,10,58,58,1,296
+original,all,,position,three_quarters,1380,1380,6,-3,8,0.100480947,6,-3,16,0.050240474,yes,10,58,58,3/4,289 291 299 300
+original,all,,position,infimum,1380,1380,2,-1,4,0.066987298,2,-1,8,0.033493649,no,10,58,58,1/2,289 291 294 295
+original,all,,combined,unit,1380,49,0,1,2,0.866025404,0,1,4,0.433012702,yes,6,9,9,1,296
+original,all,,combined,three_quarters,1380,49,0,3,8,0.649519053,0,3,16,0.324759526,yes,6,9,9,3/4,288 289 291 292 296 297 298 299 300
+original,all,,combined,infimum,1380,49,0,1,4,0.433012702,0,1,8,0.216506351,no,6,9,9,1/2,288 289 291 292 294 295
