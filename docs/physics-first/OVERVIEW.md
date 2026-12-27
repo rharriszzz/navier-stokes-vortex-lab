@@ -274,6 +274,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![At 0.8 µm spacing, saving both gap counts excludes all movement conflicts at zero shift and exactly half a step. The nearby shifts on either side admit all 56 conflicts.](r415/origin.png)
 
+**Where did the movements start?** Count vertical steps from a reference mark on each side of the first drawing. [Facing minus far](RING_BASELINE.md) separates all 56 movement conflicts here. It cancels the shift of the two references if they start at the same offset from their respective zero levels. We would have to establish that condition in water.
+
+![Two sets of arrows have identical changes and reference gaps. Their starting differences of −1 and 0 steps distinguish the incompatible pair from the accurate one on Narrow.](r416/baseline.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

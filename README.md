@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R416 · 27 December 2026.** [Keeping the starting height difference](docs/physics-first/RING_BASELINE.md) with all four movements **resolves all 56 conflicts** when the two local center references have a common offset. The difference between explanations is one step in 36 cases and two in 20. A common shift cancels, even if the alignment is unknown. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R415 · 27 December 2026.** [A fixed reference](docs/physics-first/RING_ORIGIN.md) can give identical gap counts for two different outline patterns. Even a **known 0.001 µm difference of origins** leaves three conflicts with signed circulation on the 0.8 µm grid. At exactly half a step the reference works again. It always reverses the answer to whether the two gaps are equal. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R414 · 27 December 2026.** For 0.8 µm between marks, [reporting the vertical offset](docs/physics-first/RING_ALIGNMENT.md) as 0.6 µm with **any positive uncertainty** leaves three conflicts that also fit the signed circulation changes. Reporting zero with uncertainty below 0.2 µm rules them out. The grid stays fixed during both drawings. · [Next task](SESSION_HANDOFF.md#next-task)
