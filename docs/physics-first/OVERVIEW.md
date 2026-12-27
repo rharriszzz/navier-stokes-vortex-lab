@@ -222,6 +222,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two recording errors remain in the earlier comparison and six in the new one. Six can hide a larger gap with less error per coordinate.](r402/reuse.png)
 
+**What does subtracting the two movements hide?** In the previous example, the two reported changes in spacing can agree even though the movements differ by 0.533 µm on each side. Those equal differences cancel on subtraction. [Keeping both signed movements](RING_MOVEMENTS.md) along flight distinguishes the records. With both circulation changes required, the first match shifts to Wide at ½ µm of allowed spacing error, or ¼ µm per coordinate. Both far outlines then move from down to right. Their errors cancel on reuse.
+
+![The blue rectangle touches the line for equal spacing changes and misses the point where both movements agree. On the ten maps the first match shifts from Narrow to Wide.](r403/movements.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -311,7 +315,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Would keeping the two movements separate help?** In the [new first match](RING_REUSE.md#why-a-larger-gap-closes-first), the facing movements end in the same place but start in different places. The far outline moves horizontally in one record and vertically in the other. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks whether checking each movement along flight separately can distinguish records that give the same change in spacing. In water I would retain each outline's identity and coordinates with the velocity map, then compare repeated recordings before asking people to redraw the outlines.
+**How steady must the common reference be?** A shift of the reference between tracings changes both movements by the same amount. It leaves their difference unchanged. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much of that shift it would take to lose the information we gained by keeping the two readings. In water I would register both outlines against the same reference, record fixed outlines repeatedly and then compare independent redrawings. Separately, check that the launch repeats at a common age.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

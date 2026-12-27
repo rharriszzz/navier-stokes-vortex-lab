@@ -1,0 +1,11 @@
+problem,measurement,binding,orders,need_interior,h_x,h_z,h_den,h_um,at_minimum,alert,accurate,order
+original,combined,facing,15,0,0,1,2,0.866025404,9,117,102,same
+original,combined,far,34,9,1,1,2,1.366025404,27,103,104,same
+original,position,both,120,0,-1,1,2,0.366025404,20,15,23,same
+original,position,facing,639,460,-1,1,2,0.366025404,19,15,25,same
+original,position,far,621,448,-1,1,2,0.366025404,19,15,13,same
+pairs,combined,facing,43,15,1,0,2,0.500000000,3,2338,2333,both
+pairs,combined,far,334,184,-1,2,4,0.616025404,3,1463,1482,same
+pairs,position,both,1571,0,1,0,4,0.250000000,10,217,23,both
+pairs,position,facing,14420,12743,-1,1,2,0.366025404,36,576,436,same
+pairs,position,far,13859,12300,-1,1,2,0.366025404,40,85,231,both
