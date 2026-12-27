@@ -1,0 +1,101 @@
+facing,far,shift_sign,counts,equalities,answers,geometries,hidden,hidden_disjoint,known,known_disjoint,signed,signed_disjoint,minimum_hidden,minimum_known,minimum_signed
+none,none,reported,0,0,0,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+none,lower,reported,1,0,1,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+none,upper,reported,1,0,1,1425 1577,20,20,10,10,3,3,0,0,0
+none,equal,reported,0,1,1,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+none,both,reported,2,0,2,1425 1577,20,20,10,10,3,3,0,0,0
+lower,none,reported,1,0,1,177 481,16,16,6,6,0,0,0,0,1
+lower,lower,reported,2,0,2,177 481,16,16,6,6,0,0,0,0,0
+lower,upper,reported,2,0,2,,0,0,0,0,0,0,1,1,0
+lower,equal,reported,1,1,2,177 481,16,16,6,6,0,0,0,0,0
+lower,both,reported,3,0,3,,0,0,0,0,0,0,0,0,0
+upper,none,reported,1,0,1,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+upper,lower,reported,2,0,2,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+upper,upper,reported,2,0,2,1425 1577,20,20,10,10,3,3,0,0,0
+upper,equal,reported,1,1,2,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+upper,both,reported,3,0,3,1425 1577,20,20,10,10,3,3,0,0,0
+equal,none,reported,0,1,1,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+equal,lower,reported,1,1,2,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+equal,upper,reported,1,1,2,1425 1577,20,20,10,10,3,3,0,0,0
+equal,equal,reported,0,2,2,177 481 1425 1577,36,30,16,10,3,3,0,0,0
+equal,both,reported,2,1,3,1425 1577,20,20,10,10,3,3,0,0,0
+both,none,reported,2,0,2,177 481,16,16,6,6,0,0,0,0,0
+both,lower,reported,3,0,3,177 481,16,16,6,6,0,0,0,0,0
+both,upper,reported,3,0,3,,0,0,0,0,0,0,0,0,0
+both,equal,reported,2,1,3,177 481,16,16,6,6,0,0,0,0,0
+both,both,reported,4,0,4,,0,0,0,0,0,0,0,0,0
+none,none,negative,0,0,0,1425 1577,20,20,10,10,3,3,0,0,0
+none,lower,negative,1,0,1,1425 1577,20,20,10,10,3,3,0,0,0
+none,upper,negative,1,0,1,1425 1577,20,20,10,10,3,3,0,0,0
+none,equal,negative,0,1,1,1425 1577,20,20,10,10,3,3,0,0,0
+none,both,negative,2,0,2,1425 1577,20,20,10,10,3,3,0,0,0
+lower,none,negative,1,0,1,,0,0,0,0,0,0,1,1,1
+lower,lower,negative,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,upper,negative,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,equal,negative,1,1,2,,0,0,0,0,0,0,0,0,0
+lower,both,negative,3,0,3,,0,0,0,0,0,0,0,0,0
+upper,none,negative,1,0,1,1425 1577,20,20,10,10,3,3,0,0,0
+upper,lower,negative,2,0,2,1425 1577,20,20,10,10,3,3,0,0,0
+upper,upper,negative,2,0,2,1425 1577,20,20,10,10,3,3,0,0,0
+upper,equal,negative,1,1,2,1425 1577,20,20,10,10,3,3,0,0,0
+upper,both,negative,3,0,3,1425 1577,20,20,10,10,3,3,0,0,0
+equal,none,negative,0,1,1,1425 1577,20,20,10,10,3,3,0,0,0
+equal,lower,negative,1,1,2,1425 1577,20,20,10,10,3,3,0,0,0
+equal,upper,negative,1,1,2,1425 1577,20,20,10,10,3,3,0,0,0
+equal,equal,negative,0,2,2,1425 1577,20,20,10,10,3,3,0,0,0
+equal,both,negative,2,1,3,1425 1577,20,20,10,10,3,3,0,0,0
+both,none,negative,2,0,2,,0,0,0,0,0,0,0,0,0
+both,lower,negative,3,0,3,,0,0,0,0,0,0,0,0,0
+both,upper,negative,3,0,3,,0,0,0,0,0,0,0,0,0
+both,equal,negative,2,1,3,,0,0,0,0,0,0,0,0,0
+both,both,negative,4,0,4,,0,0,0,0,0,0,0,0,0
+none,none,zero,0,0,0,,0,0,0,0,0,0,1,1,1
+none,lower,zero,1,0,1,,0,0,0,0,0,0,0,0,0
+none,upper,zero,1,0,1,,0,0,0,0,0,0,0,0,0
+none,equal,zero,0,1,1,,0,0,0,0,0,0,0,0,0
+none,both,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,none,zero,1,0,1,,0,0,0,0,0,0,0,0,0
+lower,lower,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,upper,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,equal,zero,1,1,2,,0,0,0,0,0,0,0,0,0
+lower,both,zero,3,0,3,,0,0,0,0,0,0,0,0,0
+upper,none,zero,1,0,1,,0,0,0,0,0,0,0,0,0
+upper,lower,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+upper,upper,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+upper,equal,zero,1,1,2,,0,0,0,0,0,0,0,0,0
+upper,both,zero,3,0,3,,0,0,0,0,0,0,0,0,0
+equal,none,zero,0,1,1,,0,0,0,0,0,0,0,0,0
+equal,lower,zero,1,1,2,,0,0,0,0,0,0,0,0,0
+equal,upper,zero,1,1,2,,0,0,0,0,0,0,0,0,0
+equal,equal,zero,0,2,2,,0,0,0,0,0,0,0,0,0
+equal,both,zero,2,1,3,,0,0,0,0,0,0,0,0,0
+both,none,zero,2,0,2,,0,0,0,0,0,0,0,0,0
+both,lower,zero,3,0,3,,0,0,0,0,0,0,0,0,0
+both,upper,zero,3,0,3,,0,0,0,0,0,0,0,0,0
+both,equal,zero,2,1,3,,0,0,0,0,0,0,0,0,0
+both,both,zero,4,0,4,,0,0,0,0,0,0,0,0,0
+none,none,positive,0,0,0,177 481,16,16,6,6,0,0,0,0,1
+none,lower,positive,1,0,1,177 481,16,16,6,6,0,0,0,0,0
+none,upper,positive,1,0,1,,0,0,0,0,0,0,1,1,0
+none,equal,positive,0,1,1,177 481,16,16,6,6,0,0,0,0,0
+none,both,positive,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,none,positive,1,0,1,177 481,16,16,6,6,0,0,0,0,0
+lower,lower,positive,2,0,2,177 481,16,16,6,6,0,0,0,0,0
+lower,upper,positive,2,0,2,,0,0,0,0,0,0,0,0,0
+lower,equal,positive,1,1,2,177 481,16,16,6,6,0,0,0,0,0
+lower,both,positive,3,0,3,,0,0,0,0,0,0,0,0,0
+upper,none,positive,1,0,1,177 481,16,16,6,6,0,0,0,0,0
+upper,lower,positive,2,0,2,177 481,16,16,6,6,0,0,0,0,0
+upper,upper,positive,2,0,2,,0,0,0,0,0,0,0,0,0
+upper,equal,positive,1,1,2,177 481,16,16,6,6,0,0,0,0,0
+upper,both,positive,3,0,3,,0,0,0,0,0,0,0,0,0
+equal,none,positive,0,1,1,177 481,16,16,6,6,0,0,0,0,0
+equal,lower,positive,1,1,2,177 481,16,16,6,6,0,0,0,0,0
+equal,upper,positive,1,1,2,,0,0,0,0,0,0,0,0,0
+equal,equal,positive,0,2,2,177 481,16,16,6,6,0,0,0,0,0
+equal,both,positive,2,1,3,,0,0,0,0,0,0,0,0,0
+both,none,positive,2,0,2,177 481,16,16,6,6,0,0,0,0,0
+both,lower,positive,3,0,3,177 481,16,16,6,6,0,0,0,0,0
+both,upper,positive,3,0,3,,0,0,0,0,0,0,0,0,0
+both,equal,positive,2,1,3,177 481,16,16,6,6,0,0,0,0,0
+both,both,positive,4,0,4,,0,0,0,0,0,0,0,0,0

@@ -298,6 +298,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Counts of possible conflicts at 0.8 µm spacing. The marked example gives 36 with neither direction, 20 with both directions and the starting difference, and zero with both directions and both starting heights.](r421/signs.png)
 
+**Which of the four reference gaps matter?** Keep both starting heights, the four movements and the direction of the common shift. At 0.8 µm spacing and up to 0.2 µm of shift, [two counts suffice](RING_GAPS.md). Save the lower count facing the other ring and the upper count on the far side. With both signed changes in circulation, just the lower facing count works. Recording whether the gaps are equal can miss a swap from one and two steps to two and one.
+
+![The lower facing gap and upper far gap separate all comparisons here. Four choices of readings work with positions alone, and ten work with both signed circulation changes.](r422/gaps.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -387,7 +391,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Which reference gaps do we need?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks whether fewer gap readings can work as well as all four when we know which way the centers shifted and keep both starting heights. In the filled tank I would save the unrounded positions, check known displacements across rounding boundaries and test whether calibration can reliably tell which way a mark moved. A direction we cannot determine must stay unknown. Track a fixed mark for drift and redraw the outlines independently.
+**How precisely can we locate the reference centers?** A calibration might give a range of possible shifts. That range can lie on one side of zero, touch zero or straddle it. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks when two explanations can still fit the same range. In a filled tank I would save the unrounded positions and check known displacements through a rounding tie. Keep uncertain directions distinct from a measured zero. Track a fixed mark for drift and redraw the outlines independently.
 
 **Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
 
