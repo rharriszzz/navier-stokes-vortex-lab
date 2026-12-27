@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R421 · Checkpoint 11 · Scientific R417 · 27 December 2026** · [When the two reference centers are misaligned](docs/physics-first/RING_UNEQUAL.md) · [Figure](docs/physics-first/r417/unequal.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**Arbitrarily small unequal shifts can hide 36 one-step differences**, even with both starting heights and all four signed movements. Three also fit the signed circulation changes. Reading both adjacent 1 µm reference gaps on each side helps. If the two explanations must use the same pair of shifts, the gaps rule out every match through 0.8 µm spacing. If the pair is unknown and the two explanations can propose different values, conflicts at this spacing require more than 0.1 µm of allowed displacement per center. The 20 two-step differences remain distinct here. All bounds apply to the ten modeled maps and five tested positions per side.
+
+[On Narrow](docs/physics-first/r417/REPLAY.md#three-narrow-checks) with 0.8 µm between marks and a bound of 0.001 µm, both records can start at (−1,0) and move up two steps and down one. One shows equal gaps on both sides and the other shows unequal gaps on both sides. With separate possible shifts and a bound of 0.101 µm, the gap observations can agree too. At 0.9 µm spacing and a bound of 0.11 µm, even the same shift pair can leave a match. Retaining both starts or their difference gives the same first bounds throughout.
+
+[What is hardest to do in water?](docs/physics-first/RING_UNEQUAL.md#what-is-hardest-to-do-in-water) For production compare gap, tilt, circulation and core profiles across launches at matched ages. For measurement check how each center is tied to its own zero level, how well one tracks the other, drift and independent redrawing. Real calibration, contours, shared errors, optics, noise, tracer motion, sampling, timing and duration remain open. No equipment tolerance or failure rate follows.
+
+Added physics_first/ring_unequal.py, ring_unequal_inputs.py, ring_unequal_check.py, ring_unequal_query.py, plot_ring_unequal.py, both test_ring_unequal modules, [RING_UNEQUAL.md](docs/physics-first/RING_UNEQUAL.md) and [R417 evidence](docs/physics-first/r417/REPLAY.md) with plan, inputs, seven tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept six earlier local edits and standing-question additions separate.
+
+Verified 24,707 earlier entries, 29 R374 interruption hashes, the R416 export and 970 inputs. Recovered six R416 tables, 31,230 orders and 426 signed links. The 1,831 other pairs, two open readings and ten unchanged originals stay outside the groups. Seven new tables contain 2,052 data rows. Checked the exact first bounds over 32 cases, 520 assignments and 400 intervals and singletons.
+
+Passed 18 method and reader tests, ten independent archive tests and seven observer tests. Recomputed feasibility by summing directed cycles and checked the marks directly, including reversal, common displacement, disjoint maxima and covers. Compared 264 reader selections, 472 witnesses, 400 bounds and 16 interval listings. Inspected and reproduced the figure, checked the report tables and verified eleven documented commands.
+
+The [clean replay](docs/physics-first/r417/resources.txt) passed 1,768 prerequisite and 1,796 targeted tests. All 373 R379–R417 products and 13 direct tables matched byte for byte. The 7 sequential phases took 1485.42 s combined, peak RSS 1,137,448 KiB, all exit 0. Verified 20 result hashes, 25,697 cumulative entries and 29 interruption hashes, including 1,835 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication d067cd2 verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r417/REPLAY.md) · [Evidence](docs/physics-first/r417/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 10 handoff
+
 **R421 · Checkpoint 10 · Scientific R416 · 27 December 2026** · [Keep the difference in starting heights](docs/physics-first/RING_BASELINE.md) · [Figure](docs/physics-first/r416/baseline.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3240,6 +3268,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 11 · Scientific R417 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R421 start da2abe8 and preceding publication d067cd2. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Unequal shifts, signed records and independent cycle checks verified. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R421 step 10 checkout
+
 | Field | R421 checkpoint 10 · Scientific R416 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3911,6 +3949,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How closely must the two reference centers track one another?** [Unequal shifts](docs/physics-first/RING_UNEQUAL.md) can hide a one-step difference. A comparison of two centers might constrain their difference much more tightly than either center alone. Test the joint effect of an absolute allowance and a bound on the mismatch, including the case where only a half-step bound on each center is available.
+
+1. Verify 25,697 earlier entries, 29 R374 interruption hashes and the R417 replay. In this uninterrupted run recheck published inputs, science files and results against the preceding verified clean export byte for byte. Otherwise reproduce it first. Bind a plan and inputs. Recover the seven R417 tables, order identities, signed links, assignments, exclusions, residuals and controls. Keep the ten 9 mm maps, five positions, placements, widths, point repeats, both origins, 0.500 mm pitch and correction, traversals, support, decisions and numerical allowances. Leave 1,831 other pairs, two open readings and ten unchanged references outside the selected groups.
+2. Retain g = 0, one known 0 < δ ≤ 1 µm, ties up, reuse and one fixed grid within each explanation. Keep the four signed movements. Hide the common vertical outline phase φ. On side j place the center at −sⱼ from its zero level, fixed through both drawings. Keep m(z) − m(−sⱼ) on both sides at the start or their signed difference. Compare with and without both ordered gap counts on each side. Within each explanation impose both |sⱼ| ≤ ρ ≤ δ/2 and |s_f − s_b| ≤ η ≤ δ with closed nonnegative bounds in µm. Use the actual signed displacements without wrapping. Test the same pair in both explanations and two possible pairs within those bounds. No hidden shifts, true positions, labels or errors enter a warning. Preserve the horizontal conditions, same-map position and combined comparisons, common numerical assignments and signed links, reversing readings together only for pairs. Keep known originals separate.
+3. Derive the infimum mismatch bound and attainment for all spacings and allowed radii. Include the half-step case and check η = 0 against R416 and η ≥ 2ρ against R417. Give exact conditions, examples, counts, disjoint certificates and signed and missing links by map and overall. Cross-check direct marks, reversal and an independent feasibility calculation with strict endpoints. Include Narrow, a reader, figure, tables, tests and a clean replay with 1,796 prerequisite tests, 373 earlier products, 13 direct tables and new evidence. Stop at this comparison of absolute and relative alignment.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_UNEQUAL.md#what-is-hardest-to-do-in-water). Keep production at matched ages separate from testing whether the two local references track each other, establishing their zero levels, checking drift and independently redrawing. No calibration, probability or equipment tolerance follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 10 task
 
 **How much does the common baseline matter?** [The starting height difference](docs/physics-first/RING_BASELINE.md) cancels the offset of two center marks if the two local references shift together. If those displacements differ, can a fixed alignment error restore an ambiguity? Test whether retaining both starting heights or including both gap counts on each side helps.
 

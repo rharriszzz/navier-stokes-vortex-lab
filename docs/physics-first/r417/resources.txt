@@ -1,0 +1,192 @@
+Scientific R417 · Request R421 · Checkpoint 11 · 27 December 2026
+PC/WSL2 daisy, rharris, Linux x86_64, research/water-vortex-limits.
+Prior delivery d067cd2. Published start da2abe8. Disk scratch on
+ext4. One numerical thread, 1,536 MiB address space and 420 s per
+command. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1.
+Plotting Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh and REPLAY.md for paths, commands and checks.
+GNU time reports elapsed seconds, peak RSS in KiB and exit code.
+Phase totals include their components. One new directory per phase.
+
+Prerequisite R416 clean replay verified in the preceding step.
+Rechecked its published source d067cd2, bound inputs and results
+against the clean export. Rechecked the 365 generated products,
+13 direct tables, 1738 and 1768 test records and phase exits.
+The final export below runs all earlier comparisons again.
+
+Working copy                         seconds      KiB RSS  exit
+Earlier and interruption hashes          1.28        8,020     0
+Verify preceding clean export            2.87       28,564     0
+Seven observer tests                     0.47       16,528     0
+Plan and 970 inputs                      0.11        8,888     0
+Survey shifts on both sides              0.15       11,524     0
+Exact intervals and points               0.28       15,412     0
+First seven tables                      20.50      297,524     0
+Eleven reader examples                   1.40       26,116     0
+18 method and reader tests               0.74       28,344     0
+Five independent cycle tests             0.41       33,932     0
+All ten independent tests                1.33      102,656     0
+1,796 targeted tests                    81.89    1,137,188     0
+Direct reader totals                     6.78       33,616     0
+First shift figure                       0.56       82,936     0
+Revised figure labels                    0.33       82,948     0
+Reproduce seven tables and figure       20.00      297,916     0
+Report and evidence links                0.07       15,800     0
+All earlier and new hashes               1.80        8,084     0
+Check science tree blobs                 0.73       28,552     0
+Verify 373 products and exits            0.24       24,152     0
+Examples on clean export                 1.39       26,152     0
+Export and paths                         0.03        7,968     0
+Report and proof tables                  0.02       14,712     0
+
+Verified 24,707 earlier entries, 29 R374 interruption hashes
+and 970 inputs including the plan. Rebuilt six R416 tables
+with 31,230 orders and 426 signed links. Seven new tables
+contain 2,052 data rows.
+
+For 32 cases and 520 assignments computed the lower bounds
+exactly, including their attainment. Checked 400 intervals
+and singletons. Independent tests used directed cycles to
+recover feasibility, including equality at closed boundaries.
+Checked 472 witnesses and the Narrow records by absolute
+marks, including reversal. Verified order membership, disjoint
+maxima and covers for 264 groups. Compared the reader against
+the groups, witnesses, bounds and 16 interval selections.
+Inspected the figure, revised labels, inspected it again and
+reproduced the figure and all seven tables. Checked the report
+and proof tables against the evidence.
+
+Clean export of the staged science files
+Git tree ed2668b194a18257396639540b93b70e1ef78aab.
+All 20 result files below are bound separately from this resource
+record, completed after replay. Checked 25,697 cumulative entries
+and 29 R374 interruption hashes with git cat-file.
+1,835 distinct Git blobs from 1,838 paths, 25,726 entries including interruptions.
+
+Final clean export                   seconds      KiB RSS  exit
+Maps                                   248.29    1,129,108     0
+  1768 tests                            95.74    1,129,108     0
+  r379                                  39.45      104,460     0
+  r379 figure                            1.93       86,632     0
+  r380                                  19.14      102,488     0
+  r380 figure                            1.43       89,472     0
+  r381                                  23.79      102,904     0
+  r381 figure                            1.39       86,564     0
+  r382                                  21.02      103,940     0
+  r382 figure                            1.31       87,212     0
+Traces                                 230.53      122,060     0
+  r383                                  74.47      122,060     0
+  r383 figure                            1.75       88,276     0
+  r384                                  31.59      111,484     0
+  r384 figure                            1.43       88,988     0
+  r385                                  35.56      119,100     0
+  r385 figure                            1.34       86,552     0
+  r386                                  39.85      119,700     0
+  r386 figure                            1.36       84,568     0
+Comparisons                            281.41      169,352     0
+  r387                                  46.82      124,352     0
+  r387 figure                            1.77       89,896     0
+  r388                                   4.75      110,752     0
+  r388 figure                            1.44       92,580     0
+  r389                                  93.95      155,888     0
+  r389 figure                            1.36       86,124     0
+  r390                                   2.30       96,512     0
+  r390 figure                            1.36       85,568     0
+  r391                                   3.00      103,508     0
+  r391 figure                            1.35       85,428     0
+  r392                                  26.68      130,024     0
+  r392 figure                            1.48       88,964     0
+  r393                                  49.66      169,352     0
+  r393 figure                            1.49       88,648     0
+Response                               215.14      296,100     0
+  r394                                  70.77      233,372     0
+  r394 figure                            1.97       88,428     0
+  r395                                   2.42      107,636     0
+  r395 figure                            1.51       87,724     0
+  r396                                   2.77      106,120     0
+  r396 figure                            1.51       91,668     0
+  r397                                   2.89      109,304     0
+  r397 figure                            1.51       87,548     0
+  r398                                   4.03      109,164     0
+  r398 figure                            1.61       87,608     0
+  r399                                  11.61      110,172     0
+  r399 figure                            1.41       88,312     0
+  r400                                   4.85      110,412     0
+  r400 figure                            1.62       92,032     0
+  r401                                   5.24      110,128     0
+  r401 figure                            1.58       88,036     0
+  r402                                   6.90      131,160     0
+  r402 figure                            1.57       88,700     0
+  r403                                   8.70      179,252     0
+  r403 figure                            1.35       85,232     0
+  r404                                  10.77      268,412     0
+  r404 figure                            1.39       84,640     0
+  r405                                  13.31      296,100     0
+  r405 figure                            1.27       82,924     0
+  R405 exact optima                      8.11       87,476     0
+Rounding                               139.77      296,916     0
+  r406                                  13.54      296,336     0
+  r406 figure                            1.75       86,776     0
+  r407                                  15.58      296,844     0
+  r407 figure                            1.32       86,204     0
+  r408                                  19.67      296,916     0
+  r408 figure                            1.38       86,092     0
+  r409                                  20.22      296,760     0
+  r409 figure                            1.29       83,172     0
+  r410                                  20.86      296,324     0
+  r410 figure                            1.21       83,468     0
+Recording                              171.49      296,872     0
+  r411                                  22.53      296,580     0
+  r411 figure                            1.66       83,204     0
+  r412                                  23.19      296,624     0
+  r412 figure                            1.24       83,252     0
+  r413                                  25.14      296,556     0
+  r413 figure                            1.24       82,472     0
+  r414                                  25.23      296,872     0
+  r414 figure                            1.17       80,900     0
+  r415                                  26.11      296,640     0
+  r415 figure                            1.09       81,236     0
+Starts                                 198.79    1,137,448     0
+  r416                                  27.35      296,632     0
+  r416 figure                            1.52       81,656     0
+  r417                                  28.27      297,240     0
+  r417 figure                            1.29       83,004     0
+  1796 tests                            97.61    1,137,448     0
+Total                                 1485.42    1,137,448     0
+373 products and 13 direct tables, tests [1768, 1796].
+7 phases and 81 component timers checked.
+No abnormal signal recorded.
+
+Recovered seven R375 and six R376 direct tables. Response includes
+the R405 exact primal and dual checks. Reproduced all eleven reader
+examples in the export. Used the optional signal observer described
+in ../../workflow/REPLAY_SIGNALS.md after seven disposable tests.
+Each phase includes the tracing overhead. Raw diagnostics stay local.
+Earlier interruptions remain unexplained.
+
+No full historical suite, new sample, release, design, placement
+search, retuning, added velocity error, noise simulation, outline
+fit, evolution, 3D, pressure replay, solver change or qualification,
+hardware, FEM or historical allocation. All earlier stops stand.
+
+SHA-256
+e67e32d2f2b4ef2d9fa5f9e923df7c48460f0aef2f6a8246d254c2fc25443cd2  docs/physics-first/RING_UNEQUAL.md
+c3288208f00b595e0072534133d643ce45f2af7860c9180ed859899b10d30861  docs/physics-first/r417/PLAN.md
+e9041fb239f144be3e5c71ffef7ddf3202922563c0e2ac71541cc569c0d24770  docs/physics-first/r417/REPLAY.md
+639059491523a7dd027855d66403b7030dae859a1c6c235523af44153d389f4c  docs/physics-first/r417/cases.csv
+bf69095ccd3d6c8c4b62680d68fc3c426938a9aee33bf8f8d7aaa6ab46b746a4  docs/physics-first/r417/envelope.csv
+f90eb9001a2710d3c2ff9b4af590ae060c8c76b0c0c52cb14ce0a519f052efe7  docs/physics-first/r417/groups.csv
+f63f3bb14e924ae8958e02832d5e64ba915d3ab5affdf5e5fde98bef202d0fc2  docs/physics-first/r417/inputs.sha256
+6ab311fb50fe31edef7967d5e112030d668e05c7717aaa04065293e9a48af13e  docs/physics-first/r417/narrow.csv
+56154d087d72227754e3914c7d37b52d59fbaef4fd3c1e160e2123a59e11105d  docs/physics-first/r417/paths.csv
+e8072b71d49a7a1eb90fa490ea11dc8387ab09d2ed73b5fa66be3c4551592c67  docs/physics-first/r417/replay.sh
+1a7708b64ec5ddbb67b600e58589e579a4dcecd0a269fb1c5558e2a1680741d0  docs/physics-first/r417/results.csv
+b7c2859d9d0e61095492ed81893baaf5e3278ed29e63855064f44a92a5398da3  docs/physics-first/r417/unequal.png
+e03e0b9dc0bb546fe13cd5ebb5c74274f5ed8f887fb1704063bc8048a01f13d9  docs/physics-first/r417/witnesses.csv
+a3442d328077ae6262caeb2b7624ec4254e0deca29ad7f6b669a5067fb724cc2  physics_first/plot_ring_unequal.py
+3adbb5963411cafd7f7bbd9ecdc56b832511cbc30eb7a1493aeb7295c9f248f5  physics_first/ring_unequal.py
+e001c34f3a892443d0ec7286e48fbf112b283096ba6ad80757da6f249b66c2ce  physics_first/ring_unequal_check.py
+794ec4387cc19e2c97599b5bf27f49ae31436a45937c1b5ddc665888194a3daf  physics_first/ring_unequal_inputs.py
+e1aaf058fdbac598aaf45f69fdaf9aa3d400e203961991bf526bd9597cc9091c  physics_first/ring_unequal_query.py
+bb00352ebdab1d4a1ac630209224763257787d15e182ee0f1537609f62f26a9a  tests/test_ring_unequal.py
+eaa6b80b8c4aa39ac7642665907ed6a4f716ec7d32b6dc414dcf7b0dd8db75d1  tests/test_ring_unequal_archive.py

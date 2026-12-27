@@ -278,6 +278,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Two sets of arrows have identical changes and reference gaps. Their starting differences of −1 and 0 steps distinguish the incompatible pair from the accurate one on Narrow.](r416/baseline.png)
 
+**Can the two local references be trusted?** If they shift together, the starting height difference still works. With [unequal displacements](RING_UNEQUAL.md), even a tiny mismatch can hide a one-step difference. At 0.8 µm between marks, keeping both gap counts on each side leaves all readings distinct through 0.1 µm of uncertainty per center. This holds only for the modeled choices.
+
+![First possible bounds on each reference shift when keeping the gap readings on both sides. Three conflicts that also match in circulation are in the one-step group.](r417/unequal.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
