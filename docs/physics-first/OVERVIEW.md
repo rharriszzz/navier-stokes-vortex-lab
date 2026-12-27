@@ -294,6 +294,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Possible comparisons with the same record. At 0.8 µm spacing, keeping the gap counts reduces the largest count from 66 to 36. At 0.9 µm, 66 can still match if both allowances exceed 0.2 µm.](r420/coupling.png)
 
+**Would it help to know which way the marks shifted?** At 0.8 µm spacing, allow 0.15 µm each for the shift of both centers and the difference in local alignment. Keep all four movements and the four reference gaps. With the horizontal alignment unknown, [knowing both offset directions](RING_SIGNS.md) reduces 36 possible conflicts to 20 if we keep only the difference of the starting heights. **Saving both heights resolves all 20.** In this example the direction of the center shift alone then suffices. Two starts of one step each and two starts of zero steps have the same difference.
+
+![Counts of possible conflicts at 0.8 µm spacing. The marked example gives 36 with neither direction, 20 with both directions and the starting difference, and zero with both directions and both starting heights.](r421/signs.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -383,7 +387,9 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Does it matter which coordinates we save?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we round horizontal and vertical displacements first and then calculate movement along the direction of flight. In water I would save the unrounded positions, check known displacements across rounding boundaries in the filled tank, track a fixed mark for drift and redraw the outlines independently. For the launches, check whether the gap, tilt, circulation and core profiles repeat at the same age.
+**Which reference gaps do we need?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks whether fewer gap readings can work as well as all four when we know which way the centers shifted and keep both starting heights. In the filled tank I would save the unrounded positions, check known displacements across rounding boundaries and test whether calibration can reliably tell which way a mark moved. A direction we cannot determine must stay unknown. Track a fixed mark for drift and redraw the outlines independently.
+
+**Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 
