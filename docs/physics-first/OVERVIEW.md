@@ -290,6 +290,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![A 0.8 µm grid permits 66 conflicts at small negative phase differences and 56 at zero or small positive differences. The ten extra comparisons start at different heights.](r419/lag.png)
 
+**Can two small errors together hide a difference?** If the two local levels sit at different fractions of a step, a common center shift can [take just one reference across a rounding tie](RING_COUPLING.md). With the starting heights and reference gaps saved at 0.8 µm spacing, allowing even a small amount of both uncertainties leaves 36 possible conflicts. Three also agree on the signed circulation changes. Test local alignment and center location together.
+
+![Possible comparisons with the same record. At 0.8 µm spacing, keeping the gap counts reduces the largest count from 66 to 36. At 0.9 µm, 66 can still match if both allowances exceed 0.2 µm.](r420/coupling.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

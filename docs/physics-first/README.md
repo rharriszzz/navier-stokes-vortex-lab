@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R420 · 27 December 2026.** [Two uncertainties together](RING_COUPLING.md) can leave **36 possible conflicts** even with both starting heights and four reference gap counts saved. At any spacing strictly between ⅔ and 1 µm, arbitrarily small positive allowances on local phase difference and common reference displacement suffice. Either zero allowance resolves all. Three conflicts also fit both signed circulation changes on Narrow. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R419 · 27 December 2026.** [Different local phases](RING_LAG.md) can raise the possible conflicts on movements alone **from 56 to 66**, even for a tiny known difference. With exact reference centers, the starting height difference still resolves every conflict. Saving whether the two reference gaps are equal on each side also works. With signed circulation, the facing answer alone suffices. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R418 · 27 December 2026.** At 0.8 µm spacing a [bound on the difference of the two center shifts](RING_MISMATCH.md) of **0.2 µm** separates all 56 comparisons even with up to 0.4 µm of uncertainty per center. Keep both gap readings per side with the starting heights and four movements. At 0.201 µm of allowed difference three signed conflicts can return. · [Next task](../../SESSION_HANDOFF.md#next-task)
