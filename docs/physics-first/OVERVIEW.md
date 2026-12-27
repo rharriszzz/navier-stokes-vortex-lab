@@ -230,6 +230,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![On Narrow the two pairs give the same readings at a reference shift of 0.1332 µm. In a separate comparison using movements alone, 29 matches are possible individually at 0.125 µm and together at 0.500 µm.](r404/registration.png)
 
+**What if we halve the reference shift?** At ±0.06659 µm per tracing, Narrow now needs about 0.300 µm of error per saved coordinate to hide both differences. [Wide gets there first at 0.250 µm](RING_FRONTIER.md). On Wide, one saved position starts one movement and ends the other. Moving that mark by ¼ µm closes half the 1 µm gap. Moving the other two marks by ¼ µm in the opposite direction closes the rest. The two far movements already agree. Even a perfectly steady ruler leaves this ambiguity, including both changes in circulation.
+
+![The first match moves from Wide to Narrow as the reference allowance rises past about 0.09151 µm. Below that shift, the first error per saved coordinate stays at 0.250 µm.](r405/frontier.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -319,7 +323,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**What if we halve the reference shift?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much error in the saved coordinates would then make two pairs of tracings look alike, and which pair would match first. In water I would keep a reference visible with the velocity map, record fixed outlines several times and then redraw them independently. Separately, check whether launches reproduce the gap, tilt, circulation and core profiles at the same age.
+**Could rounding alone make two pairs look alike?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we save every position to the nearest mark on the same ruler. The errors then depend on where its marks fall. In water I would track a fixed reference through the filled tank, check saved positions against known outlines and then redraw them independently. Separately, check whether launches reproduce the gap, tilt, circulation and core profiles at the same age.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

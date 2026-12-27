@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R405 · 26 December 2026.** [Halving the reference shift](RING_FRONTIER.md) to ±0.06659 µm per tracing puts the first match on **Wide at ¼ µm of error per saved coordinate**. Two pairs of tracings can give the same movements and signed circulation changes even with a perfectly steady reference. Narrow needs 0.29984 µm per coordinate at half shift. They tie at a reference allowance of (√3 − 1)/8 ≈ 0.09151 µm. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R404 · 26 December 2026.** A [reference shift between tracings](RING_REGISTRATION.md) of **±0.1332 µm** can hide both movement differences on Narrow when each saved coordinate can be off by ⅙ µm. The signed circulation changes can agree too. A constant offset cancels. Keeping the original spacing known leaves only two shifts to close the gap. The first match then needs ±0.5580 µm at a coordinate allowance of ⅛ µm. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R403 · 26 December 2026.** [Keeping both outline movements](RING_MOVEMENTS.md) raises the first ambiguous match from **⅓ to ½ µm of allowed spacing error** when both signed circulation changes must agree. At the earlier bound the two changes in spacing can agree even while the movements differ by 0.533 µm on each side. The first match now occurs on Wide. With a known original the combined bound rises from 0.2500 to 0.8660 µm. · [Next task](../../SESSION_HANDOFF.md#next-task)
