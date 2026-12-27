@@ -1,0 +1,193 @@
+Scientific R406 · Request R420 · 26 December 2026 · PC/WSL2 daisy
+rharris, Linux x86_64, research/water-vortex-limits. Synchronized at
+044cc35. Published start 4519ea3. Disk scratch on ext4. One numerical
+thread, 1,536 MiB address space and 420 s per command. Numerical
+Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1. Plotting Python 3.14.4,
+NumPy 2.3.5, Matplotlib 3.10.7+dfsg1. See ../r387/phases.sh and
+REPLAY.md for paths, commands and checks. GNU time reports elapsed
+seconds, peak RSS in KiB and exit code. Phase totals include their
+components. Each phase uses a separate fresh destination.
+
+Verified 15,189 earlier entries and 29 R374 interruption hashes.
+Bound 742 inputs including the plan before the comparison. Replayed
+the prerequisites in a clean export of R420 start 4519ea3.
+
+Prior clean export                       seconds      KiB RSS  exit
+Maps                                      202.24      885,980     0
+Traces                                    220.64      121,544     0
+Comparisons                               273.83      169,424     0
+Response                                  271.79      962,812     0
+Total                                     968.50      962,812     0
+280 products and 13 direct tables, tests [1385, 1420].
+
+Working copy                             seconds      KiB RSS  exit
+Earlier and interruption hashes             1.15        7,748     0
+Plan and 742 input hashes                   0.04        7,916     0
+Seven disposable observer tests             0.58       16,820     0
+Verify prior products and exits             0.17       24,080     0
+First 20 method tests                       0.67       17,884     0
+First seven tables                         10.05      296,752     0
+First 13 independent tests                  2.29      103,376     0
+First figure                                0.53       87,112     0
+Revised figure                              0.39       86,744     0
+Check reader and phase intervals            9.05       59,020     0
+Tables including counts by pattern          9.72      296,972     0
+23 method and reader tests                  0.81       18,140     0
+15 independent archive tests                2.37      103,488     0
+Reproduce final figure                      0.47       86,516     0
+1,458 targeted tests                       60.17      986,620     0
+Examples and first orders                   0.12       27,388     0
+Final 38 rounding tests                     3.61      103,492     0
+Reproduce seven tables                     10.18      296,780     0
+Check exported files                        0.69        7,716     0
+Verify 1,607 Git blobs                      0.49       31,464     0
+
+Recovered all seven R405 tables and the earlier limits. Checked
+both orders of 14,925 pair comparisons and the single order of
+1,380 comparisons against a known original. Of 31,230 orders, 377
+and 49 respectively admit both signed circulation changes. The
+seven tables contain 3,974 data rows including 3,290 geometries,
+30 of 225 mark patterns, 138 phase rows, 44 summaries, 405 first
+orders with pattern and scope, 58 half-step matches and nine Wide
+cases at the half step. The first-order rows include map and
+overall results separately.
+
+Independent standard-library checks reconstructed the raw rounding
+boundaries, positions, signed changes and circulation ranges. At
+each of two rational bounds on the square root of three, checked
+991 nonparallel pairs of lines and 57 crossings in the closed
+strip. Tested 17 increments and 16 intervening gaps, with 332
+phase probes including 22 coincident ties. Checked all limiting
+orders and exclusions, tie direction, endpoints and both sides of
+boundaries. Verified all 80 open and 58 point phase rows.
+
+Inspected the first and revised figures. Reproduced seven tables
+and the final figure byte for byte. Compared the reader with the
+archive for both references and both tests on every mark pattern.
+Tested 40 limits at equality and 10^-18 µm above and below, plus
+four cases with no signed link. Checked all reported examples.
+
+Clean export of the staged science files
+Git tree 7cfe9121d0da465be8c906ab961fcff3957559be.
+The 20 files listed below are bound independently of this resource
+record, completed after replay. Read 1,607 distinct Git blobs from
+1,610 paths in this tree with git cat-file. Checked the 15,951
+cumulative entries and 29 interruption hashes.
+
+Final clean export                       seconds      KiB RSS  exit
+Maps                                      203.79      962,744     0
+  1420 tests                               66.67      962,744     0
+  r379                                     36.69      105,272     0
+  r379 figure                               2.02       86,776     0
+  r380                                     20.49      102,480     0
+  r380 figure                               1.52       89,172     0
+  r381                                     24.68      102,856     0
+  r381 figure                               1.49       86,168     0
+  r382                                     21.82      103,504     0
+  r382 figure                               1.37       86,656     0
+Traces                                    222.20      121,644     0
+  r383                                     77.72      121,644     0
+  r383 figure                               1.80       88,376     0
+  r384                                     32.76      112,344     0
+  r384 figure                               1.47       88,736     0
+  r385                                     36.97      119,048     0
+  r385 figure                               1.41       86,888     0
+  r386                                     41.67      119,944     0
+  r386 figure                               1.40       84,452     0
+Comparisons                               273.43      169,848     0
+  r387                                     48.91      124,448     0
+  r387 figure                               1.87       90,128     0
+  r388                                      4.98      110,956     0
+  r388 figure                               1.60       93,712     0
+  r389                                     97.90      155,904     0
+  r389 figure                               1.36       85,912     0
+  r390                                      2.33       96,812     0
+  r390 figure                               1.36       85,216     0
+  r391                                      3.08      103,332     0
+  r391 figure                               1.37       85,812     0
+  r392                                     27.18      129,292     0
+  r392 figure                               1.50       88,920     0
+  r393                                     50.84      169,848     0
+  r393 figure                               1.51       89,400     0
+Response                                  205.06      296,608     0
+  R405 exact optima                         8.01       87,768     0
+  r394                                     72.29      233,368     0
+  r394 figure                               2.02       88,020     0
+  r395                                      2.48      107,300     0
+  r395 figure                               1.56       88,396     0
+  r396                                      2.85      106,000     0
+  r396 figure                               1.56       91,580     0
+  r397                                      2.92      109,260     0
+  r397 figure                               1.60       87,212     0
+  r398                                      4.16      109,280     0
+  r398 figure                               1.67       87,536     0
+  r399                                     11.72      110,372     0
+  r399 figure                               1.44       88,448     0
+  r400                                      4.96      110,132     0
+  r400 figure                               1.66       92,296     0
+  r401                                      5.33      110,364     0
+  r401 figure                               1.68       87,864     0
+  r402                                      7.48      131,196     0
+  r402 figure                               1.72       89,064     0
+  r403                                      9.65      179,196     0
+  r403 figure                               1.44       85,448     0
+  r404                                     11.65      268,568     0
+  r404 figure                               1.49       85,156     0
+  r405                                     13.83      296,608     0
+  r405 figure                               1.29       82,944     0
+Rounding                                  110.90      985,908     0
+  1458 tests                               68.80      985,908     0
+  r406                                     14.00      296,504     0
+  r406 figure                               1.87       85,992     0
+Total                                    1015.38      985,908     0
+288 products and 13 direct tables, tests [1420, 1458].
+
+Additional checks                        seconds      KiB RSS  exit
+Verify final products and exits             0.23       24,268     0
+Check reader in clean export                8.92       58,856     0
+Check all 34 report and proof rows          0.14       34,852     0
+Four documented commands                    0.39       16,256     0
+15,951 cumulative plus 29 hashes            0.69        7,900     0
+
+Every regenerated product matched byte for byte. Verified 15,189
+earlier entries, 29 R374 interruption hashes, 742 inputs and 20
+result hashes before and after each phase in the final export.
+Response included 18,924 exact optima with primal and dual checks,
+including 11,528 interior h values. Ran the four documented queries
+in the clean export. Checked the eight report and 26 proof rows,
+including the signed movements, limits, phase intervals and
+placements. Rechecked cumulative and interruption hashes.
+
+The seven disposable observer tests ran separately from the
+scientific selection. Both exports used the optional observer in
+../../workflow/REPLAY_SIGNALS.md around each ordinary phase. Times
+include tracing overhead. No abnormal termination observed on
+either replay. Raw diagnostics stay local. Earlier interruptions
+remain unexplained.
+
+No full historical suite, new sample, release, design, placement
+search, retuning, added velocity error, noise simulation, outline
+fit, evolution, 3D, pressure replay, solver change or qualification,
+hardware, FEM or historical allocation. All earlier stops stand.
+
+SHA-256
+dca3731aeed2ca1483edbb9f0b014d301996ce0c78f2d1f9a0cdda2443d9dfdf  docs/physics-first/RING_ROUNDING.md
+0a354e0456bd32dba37d6343ebe9ce90fba31f2dffa8ecf38664d5811b2196af  docs/physics-first/r406/PLAN.md
+2093635a0368d7390103c060ecdb7649ceb4df984a2efffb2b9745ed2c988011  docs/physics-first/r406/REPLAY.md
+c5a2c1dd0e7f31cd53f450586fc2e0c7b3d73406aaaf025f66cbb64147b5f22f  docs/physics-first/r406/bands.csv
+333d9c4fc8c83b3922bfb94f59d5b2efeaac0394d4ac794b92999f9d3eacf4f1  docs/physics-first/r406/geometry.csv
+56fab549b373dac900d96ace1a7b7c5f4258fd29c755b4c3f7e2bc058ecacc1e  docs/physics-first/r406/half.csv
+6dd3c8ff0310e2791f0684e446a13f4e4fe4d4bbb7d8016c68d74b424bf244d8  docs/physics-first/r406/inputs.sha256
+1a846c2df7c6d62869dc0d97cf0ae2752dbfad4ba8434fa841843367c8609b81  docs/physics-first/r406/phases.csv
+c3b8a4f5b80f197562c9f1b454f4a8267400f0e656f2a9313c1796235db958b1  docs/physics-first/r406/replay.sh
+4ed6ee45149c8da3e8bdb6afe42473225d080e5a412dae1213a2e0bf745f657a  docs/physics-first/r406/rounding.png
+e60fa2d83c0f8cd60fb2b95b0fe7199c42e5ea4d5d1d593ccdb21648035a22b7  docs/physics-first/r406/summary.csv
+7e52d8a189cd2222cd08d4f5adb3f69bc4a9c0ed0be97afd45ffa3a13472dbf3  docs/physics-first/r406/ties.csv
+b099417c189848fa9764c8f2df073ccc22ea66f93dce8f198f86678c68c10ca0  docs/physics-first/r406/wide.csv
+1306a8ed01d528651d1a9f2774ef3c4eb6624593412a9100c76da182bacfe87c  physics_first/plot_ring_rounding.py
+bb6fe0b6496a14289d5478612377ed56210ec1d3343cd773b14931e5e6cb63e4  physics_first/ring_rounding.py
+42c970ea90fa9cc9a18887eecbd65c01d59b0dc4554ded2b23295c5f97801dea  physics_first/ring_rounding_check.py
+7f4b653227b0ab0012b15dbc3fe3a50d15b8c8ab1efda8369e7f14952c84a327  physics_first/ring_rounding_inputs.py
+c1d8faa273e5adb3a506c33ae5de848d3b95269db51eb5d4e57fe88a983a4280  physics_first/ring_rounding_query.py
+afffb8e9e9a5dce12e757c05cb76ea2b99a9c3c9159fd8e5b523b5f967c90450  tests/test_ring_rounding.py
+35350f8ee36c31c5cd2a202cd6f8db344b096781d37d9c063d113709f4765702  tests/test_ring_rounding_archive.py

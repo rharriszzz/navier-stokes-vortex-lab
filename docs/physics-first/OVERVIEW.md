@@ -234,6 +234,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The first match moves from Wide to Narrow as the reference allowance rises past about 0.09151 µm. Below that shift, the first error per saved coordinate stays at 0.250 µm.](r405/frontier.png)
 
+**Could rounding alone hide that 1 µm difference?** A ruler marked every ½ µm cannot do it. We would need to round one position down by half a step and the other two up by half a step. Exact ties always go up. [The first possible match](RING_ROUNDING.md) comes just above (1 + √3)/4 µm per step. For example, put one mark at +0.20 µm and space the marks 0.75 µm apart. On Wide, two movements of −1.366 and −0.366 µm now both read −0.750 µm. The far movements and both signed circulation changes can agree too. All four drawings are of the same instant.
+
+![On Wide at a 0.75 µm increment, the two facing movements agree for offsets above 0.125 µm through about 0.259 µm. No offset works at a 0.50 µm increment.](r406/rounding.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -323,7 +327,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Could rounding alone make two pairs look alike?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we save every position to the nearest mark on the same ruler. The errors then depend on where its marks fall. In water I would track a fixed reference through the filled tank, check saved positions against known outlines and then redraw them independently. Separately, check whether launches reproduce the gap, tilt, circulation and core profiles at the same age.
+**Does it matter which coordinates we save?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what happens if we round horizontal and vertical displacements first and then calculate movement along the direction of flight. In water I would save the unrounded positions, check known displacements across rounding boundaries in the filled tank, track a fixed mark for drift and redraw the outlines independently. For the launches, check whether the gap, tilt, circulation and core profiles repeat at the same age.
 
 **Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
 

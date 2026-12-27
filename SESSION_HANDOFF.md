@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R420 · Scientific R406 · 27 December 2026** · [Can one ruler hide a difference of a micrometre?](docs/physics-first/RING_ROUNDING.md) · [Figure](docs/physics-first/r406/rounding.png) · [Next task](#next-task)
+
+**At ½ µm per step, no two pairs from opposite groups can give the same movements on any of the ten maps.** A match is possible just above (1 + √3)/4 µm, about 0.683013 µm. The exact limit fails. Each displacement goes to the nearest mark on the same ruler, with ties going up. This rules out the combination of opposite half-step errors that made the earlier Wide match possible.
+
+Requiring both signed circulation changes to agree cuts the 118 orders approaching that limit to three. All compare [13 → 17 against 23 → 12](docs/physics-first/r406/REPLAY.md#the-first-phase-interval-on-wide) on Wide, using point readings or 0.46875 and 0.500 mm squares. One pair is incompatible and both estimates in the other are accurate. At a ¾ µm increment and a +0.20 µm offset, facing movements of −1.366 and −0.366 µm both read −0.750 µm. Both far movements read +0.750 µm. Offsets in (⅛, 9/8 − √3/2] µm work. This comparison can disappear at a larger increment, failing exactly at √3 µm even though it works just below and above.
+
+Against a known original, movements alone first agree just above (√3 − 1)/2 µm. At ½ µm, 58 comparisons can match individually and none can also match both circulation changes. With circulation, nine orders approach √3/2 µm from above, all with zero recorded movements. Neither Upper map has a signed link. The 1,831 other pairs, two unresolved readings and ten unchanged references remain outside the groups.
+
+[What is hardest to do in water?](docs/physics-first/RING_ROUNDING.md#what-is-hardest-to-do-in-water) For production, check whether repeated launches reproduce the gap, tilt, circulation and core profiles at the same age. At 9 mm the modeled partner slows spreading by 8.281 mm²/s and the area still grows at 0.499 mm²/s. For measurement, keep the unrounded positions and check known displacements just below, at and just above rounding boundaries in the filled tank. Track a fixed mark for drift separately. Then redraw independently to see which velocities enter each estimate. Actual saving rules, shape, optics, calibration, timing, noise, sampling, tracer slip, launch variation and duration remain open. No camera tolerance or failure rate follows.
+
+Added physics_first/ring_rounding.py, ring_rounding_inputs.py, ring_rounding_check.py, ring_rounding_query.py, plot_ring_rounding.py, both test_ring_rounding modules, [RING_ROUNDING.md](docs/physics-first/RING_ROUNDING.md) and [R406 evidence](docs/physics-first/r406/REPLAY.md) with plan, input hashes, seven tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier edits separate and added this evidence to the local standing questions.
+
+Verified 15,189 earlier entries, 29 R374 interruption hashes and 742 inputs. A clean export of start 4519ea3 passed 1,385 prerequisite and 1,420 targeted tests and reproduced 280 products and 13 direct tables. Recovered all seven R405 tables. Checked 31,230 orders for 16,305 comparisons, 426 signed links and 3,290 geometries. The seven new tables contain 3,974 data rows. Of 225 candidate mark patterns, 30 occur. The archive gives 80 open phase pieces and 58 point rows.
+
+Passed 23 method and reader tests, 15 independent archive tests and seven separate observer tests. Swept the raw rounding boundaries at both rational bounds on √3. At each bound, checked 332 phases on 33 slices, including 22 simultaneous ties. Rebuilt signed circulation ranges and both movements, all first orders, exclusions and half-step cases. Verified the lookup on all 30 patterns, 138 phase rows, 120 queries at and around the limits and four cases without a signed link. Ran all four documented commands in the clean export, checked the 34 report and proof rows and inspected both figure versions.
+
+The [clean replay](docs/physics-first/r406/resources.txt) passed 1,420 prerequisite and 1,458 targeted tests. All 288 R379–R406 products and 13 direct tables matched byte for byte. Five sequential phases took 1015.38 s combined, peak RSS 985,908 KiB, all exit 0. Verified 20 result hashes, 15,951 cumulative entries and 29 interruption hashes, including 1,607 distinct Git blobs. No abnormal termination observed on either replay. Raw diagnostics stay local. Earlier interruptions remain unexplained.
+
+Stopped at this comparison of first matches. No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. No active scientific worker, reservation or one-use attempt. All earlier stops stand.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No unattended interval, transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 044cc35 and R420 start 4519ea3 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
+
+[Request and outcome](REQUEST_LOG.md#r420--2026-12-26--scientific-r406--rounding-every-displacement-on-one-ruler) · [Look up a phase](docs/physics-first/r406/REPLAY.md#look-up-a-phase) · [Every map](docs/physics-first/r406/summary.csv) · [Half step](docs/physics-first/r406/half.csv) · [Intervals](docs/physics-first/r406/phases.csv) · [Ties](docs/physics-first/r406/ties.csv) · [Wide](docs/physics-first/r406/wide.csv)
+
+After verified R420 publication use `/new` on daisy, then send **Continue** for one task. The one-ruler comparison and its checks are saved. Rounding before projection needs a separate argument about two sets of marks. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone.
+
+### Historical R419 handoff
+
 **R419 · Scientific R405 · 26 December 2026** · [Which tracings match first if we halve the reference shift?](docs/physics-first/RING_FRONTIER.md) · [Figure](docs/physics-first/r405/frontier.png) · [Next task](#next-task)
 
 **At half the earlier reference shift, Wide comes first at ¼ µm of allowed error per saved coordinate.** On all three Wide maps [13 → 17 and 23 → 12](docs/physics-first/r405/REPLAY.md#the-half-shift-example) can give the same two movements and both signed circulation changes. One pair is incompatible and both estimates in the other are accurate. The far movements have identical endpoints. The facing movements differ by 1 µm. Recording right ¼ µm low and down and up ¼ µm high closes that gap with no reference drift.
@@ -2930,6 +2958,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R420 completed · Scientific R406 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six earlier local edits and the standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R419 delivery 044cc35 and R420 start 4519ea3. Verify delivery against tracking and live tips. No merge. |
+| Runtime | First matches with one ruler complete. No active scientific worker, reservation or one-use attempt. Earlier stops stand. |
+| Next task | Use `/new`, then `Continue` on daisy. [Would the Wide pairs still agree if we saved horizontal and vertical displacements first?](#next-task) |
+
+### Historical R419 checkout
+
 | Field | R419 completed · Scientific R405 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3304,7 +3342,7 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
-For the latest comparison see [first matches as both recording errors vary](docs/physics-first/RING_FRONTIER.md). At half the earlier reference shift, Wide first matches at ¼ µm per saved coordinate. The [next task](#next-task) asks whether rounding alone can produce that match.
+For the latest comparison see [rounding on one ruler](docs/physics-first/RING_ROUNDING.md). At ½ µm per step no pair match is possible. With both signed circulation changes included, the first matches approach (1 + √3)/4 µm from above on Wide. The [next task](#next-task) asks what happens if horizontal and vertical displacements are rounded before projection along flight.
 
 With exact readings and known signed outlines at release, the fixed 0.500 mm correction passes both strict tests for [all nine individual releases](docs/physics-first/r378/summary.csv). Every common shift of the aligned 0.500 mm grid and every common square width from zero to 0.500 mm is included. The largest overestimate of the partner’s initial slowing is [at most 0.97674% at 7 mm](docs/physics-first/RING_SLOPE_AXES.md) and the largest underestimate is [at most 0.98574% at 9 mm](docs/physics-first/RING_GAP_POINT.md). These limits do not establish sustained contraction or cover arbitrary combinations of release changes.
 
@@ -3491,6 +3529,20 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would the Wide pairs still agree if we saved horizontal and vertical displacements first?** At a ¾ µm increment with one mark at +0.20 µm, [rounding along flight](docs/physics-first/r406/REPLAY.md#the-first-phase-interval-on-wide) gives the same two movements for 13 → 17 and 23 → 12. A measurement might save two image coordinates before calculating movement along flight. Can any placement of those marks produce the same agreement at ¾ µm? Which records can agree first?
+
+1. Verify 15,951 earlier entries, the 29 R374 interruption hashes and 1,458 targeted tests. Bind the plan and inputs. Reproduce all 288 R379–R406 products and 13 direct tables. Recover the R395 groups, R397 signs, R398–R399 assignments and exclusions, R400–R405 bounds and R406 rounding comparison. Preserve the ten 9 mm maps, five positions, placements, widths, both origins, point repeats, 0.500 mm pitch and correction, traversals, support, decisions, numerical allowances and residuals. Keep the 1,831 other pairs, two unresolved original readings and ten unchanged references outside the groups.
+2. Set g = 0. Use the [signed x and z displacements](docs/physics-first/r387/assignments.csv) relative to the corresponding original on each side, in µm. On each map use one increment δ > 0 for both axes. Allow one phase φ_x and one phase φ_z in [0, δ), chosen separately and each shared by both sides and all tracings. For each component s with its own phase φ save φ + δ floor((s − φ)/δ + ½). Round ties to the higher mark and reuse the saved values, including the common original. Then project the saved displacements along flight as (x + √3 z)/2 without further rounding. Compare the two signed movements alone and then with both signed circulation changes. Compare pairs of drawings and, separately, drawings against a known original. Reverse all signs together only for pairs. The warning sees neither labels nor true errors. Keep the outlines, flow, velocities, circulation and slowing fixed. Assume no camera model or distribution of phases.
+3. For each map and across maps find the infimum of δ for which some choice of the two phases allows a match between groups. Distinguish minima from unattained limits. Keep all first ties or limiting orders, exact phase ranges, examples and exclusions. Include the ¾ µm Wide question. Justify any use of the irrational projection to test integer movements separately. Use the R405 zero-shift bounds with h = (1 + √3)δ/2 as a necessary check and justify a finite search using the component spans. At δ = 3 µm with both phases zero, check that one mark per axis covers all five positions. Preserve absent links. Check coverage, simultaneous ties, both sides of boundaries, movements from the original and circulation signs independently. Do not assume monotonicity. Give tables, a figure, tests and a clean replay. Stop at this first-match comparison for rounding before projection.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_ROUNDING.md#what-is-hardest-to-do-in-water). For production, ask whether launches repeat the gap, tilt, circulation and core profiles at a common age. For measurement, explain how comparing unrounded and saved coordinates for known displacements could reveal where rounding occurs. Separate that check from tracking a fixed reference and redrawing the outlines. No camera tolerance or failure rate follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+### Historical R419 task
 
 **Can rounding to the nearest mark on one ruler produce the Wide match?** With a steady reference, [13 → 17 against 23 → 12](docs/physics-first/r405/REPLAY.md#the-half-shift-example) first agrees at ¼ µm of allowed error per saved coordinate. That requires the right facing position to be recorded ¼ µm low and the down and up positions ¼ µm high. Errors from one rounding rule depend on one another. Can such a rule make these pairs agree at a ½ µm increment? Which records can agree first as the increment varies?
 
