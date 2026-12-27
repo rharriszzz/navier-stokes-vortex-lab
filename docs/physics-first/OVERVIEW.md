@@ -258,6 +258,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Three cases on Narrow show how grid spacing and offset change which redraw exceeds the midpoint.](r411/vertical.png)
 
+**What do two steps mean on the image?** With marks 0.8 µm apart they can represent either 1 or 2 µm. [Compare two known equal distances](RING_ANCHORS.md) on either side of center. If they still cover the same number of steps, two steps cross the whole span. If the counts differ, two steps cover just the wider saved gap. This check depends on having the same grid alignment for the reference and the drawings.
+
+![Two interpretations of the same count and the different counts when both pairs are on one grid.](r412/anchors.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

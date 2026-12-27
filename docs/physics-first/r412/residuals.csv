@@ -1,0 +1,331 @@
+number,geometry,problem,case,width_mm,alert,accurate,order,circulation_link,products,reference,alert_answers,accurate_answers,three,certain,possible
+22,22,pairs,lower,0.0,85,23,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+22,22,pairs,lower,0.0,85,23,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+22,22,pairs,lower,0.0,85,23,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+22,22,pairs,lower,0.0,85,23,both,,,equal,yes yes yes yes yes,no no no no no,,,
+22,22,pairs,lower,0.0,85,23,both,,,span,yes yes yes yes yes,no no no no no,,,
+177,177,pairs,lower,0.0,109,23,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+177,177,pairs,lower,0.0,109,23,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+177,177,pairs,lower,0.0,109,23,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+177,177,pairs,lower,0.0,109,23,same,,,equal,yes yes yes yes yes,no no no no no,,,
+177,177,pairs,lower,0.0,109,23,same,,,span,yes yes yes yes yes,no no no no no,,,
+481,481,pairs,lower,0.0,184,13,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+481,481,pairs,lower,0.0,184,13,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+481,481,pairs,lower,0.0,184,13,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+481,481,pairs,lower,0.0,184,13,same,,,equal,yes yes yes yes yes,no no no no no,,,
+481,481,pairs,lower,0.0,184,13,same,,,span,yes yes yes yes yes,no no no no no,,,
+1425,1425,pairs,lower,0.0,263,23,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+1425,1425,pairs,lower,0.0,263,23,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+1425,1425,pairs,lower,0.0,263,23,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+1425,1425,pairs,lower,0.0,263,23,same,,,equal,yes yes yes yes yes,no no no no no,,,
+1425,1425,pairs,lower,0.0,263,23,same,,,span,yes yes yes yes yes,no no no no no,,,
+1577,1577,pairs,lower,0.0,276,21,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+1577,1577,pairs,lower,0.0,276,21,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+1577,1577,pairs,lower,0.0,276,21,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+1577,1577,pairs,lower,0.0,276,21,same,,,equal,yes yes yes yes yes,no no no no no,,,
+1577,1577,pairs,lower,0.0,276,21,same,,,span,yes yes yes yes yes,no no no no no,,,
+1893,1893,pairs,lower,0.0,286,23,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+1893,1893,pairs,lower,0.0,286,23,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+1893,1893,pairs,lower,0.0,286,23,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+1893,1893,pairs,lower,0.0,286,23,same,,,equal,yes yes yes yes yes,no no no no no,,,
+1893,1893,pairs,lower,0.0,286,23,same,,,span,yes yes yes yes yes,no no no no no,,,
+2205,2205,pairs,lower,0.0,289,23,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+2205,2205,pairs,lower,0.0,289,23,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+2205,2205,pairs,lower,0.0,289,23,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+2205,2205,pairs,lower,0.0,289,23,same,,,equal,yes yes yes yes yes,no no no no no,,,
+2205,2205,pairs,lower,0.0,289,23,same,,,span,yes yes yes yes yes,no no no no no,,,
+2366,22,pairs,lower,0.5,385,323,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+2366,22,pairs,lower,0.5,385,323,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+2366,22,pairs,lower,0.5,385,323,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+2366,22,pairs,lower,0.5,385,323,both,,,equal,yes yes yes yes yes,no no no no no,,,
+2366,22,pairs,lower,0.5,385,323,both,,,span,yes yes yes yes yes,no no no no no,,,
+2775,481,pairs,lower,0.5,484,313,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+2775,481,pairs,lower,0.5,484,313,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+2775,481,pairs,lower,0.5,484,313,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+2775,481,pairs,lower,0.5,484,313,same,,,equal,yes yes yes yes yes,no no no no no,,,
+2775,481,pairs,lower,0.5,484,313,same,,,span,yes yes yes yes yes,no no no no no,,,
+4045,1425,pairs,lower,0.5,563,323,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+4045,1425,pairs,lower,0.5,563,323,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+4045,1425,pairs,lower,0.5,563,323,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+4045,1425,pairs,lower,0.5,563,323,same,,,equal,yes yes yes yes yes,no no no no no,,,
+4045,1425,pairs,lower,0.5,563,323,same,,,span,yes yes yes yes yes,no no no no no,,,
+4251,1577,pairs,lower,0.5,576,321,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+4251,1577,pairs,lower,0.5,576,321,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+4251,1577,pairs,lower,0.5,576,321,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+4251,1577,pairs,lower,0.5,576,321,same,,,equal,yes yes yes yes yes,no no no no no,,,
+4251,1577,pairs,lower,0.5,576,321,same,,,span,yes yes yes yes yes,no no no no no,,,
+4675,1893,pairs,lower,0.5,586,323,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+4675,1893,pairs,lower,0.5,586,323,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+4675,1893,pairs,lower,0.5,586,323,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+4675,1893,pairs,lower,0.5,586,323,same,,,equal,yes yes yes yes yes,no no no no no,,,
+4675,1893,pairs,lower,0.5,586,323,same,,,span,yes yes yes yes yes,no no no no no,,,
+5095,2205,pairs,lower,0.5,589,323,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+5095,2205,pairs,lower,0.5,589,323,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+5095,2205,pairs,lower,0.5,589,323,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+5095,2205,pairs,lower,0.5,589,323,same,,,equal,yes yes yes yes yes,no no no no no,,,
+5095,2205,pairs,lower,0.5,589,323,same,,,span,yes yes yes yes yes,no no no no no,,,
+5306,22,pairs,upper,0.0,685,623,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+5306,22,pairs,upper,0.0,685,623,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+5306,22,pairs,upper,0.0,685,623,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+5306,22,pairs,upper,0.0,685,623,both,,,equal,yes yes yes yes yes,no no no no no,,,
+5306,22,pairs,upper,0.0,685,623,both,,,span,yes yes yes yes yes,no no no no no,,,
+5515,177,pairs,upper,0.0,709,623,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+5515,177,pairs,upper,0.0,709,623,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+5515,177,pairs,upper,0.0,709,623,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+5515,177,pairs,upper,0.0,709,623,same,,,equal,yes yes yes yes yes,no no no no no,,,
+5515,177,pairs,upper,0.0,709,623,same,,,span,yes yes yes yes yes,no no no no no,,,
+5925,481,pairs,upper,0.0,784,613,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+5925,481,pairs,upper,0.0,784,613,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+5925,481,pairs,upper,0.0,784,613,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+5925,481,pairs,upper,0.0,784,613,same,,,equal,yes yes yes yes yes,no no no no no,,,
+5925,481,pairs,upper,0.0,784,613,same,,,span,yes yes yes yes yes,no no no no no,,,
+7195,1425,pairs,upper,0.0,863,623,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+7195,1425,pairs,upper,0.0,863,623,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+7195,1425,pairs,upper,0.0,863,623,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+7195,1425,pairs,upper,0.0,863,623,same,,,equal,yes yes yes yes yes,no no no no no,,,
+7195,1425,pairs,upper,0.0,863,623,same,,,span,yes yes yes yes yes,no no no no no,,,
+7401,1577,pairs,upper,0.0,876,621,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+7401,1577,pairs,upper,0.0,876,621,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+7401,1577,pairs,upper,0.0,876,621,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+7401,1577,pairs,upper,0.0,876,621,same,,,equal,yes yes yes yes yes,no no no no no,,,
+7401,1577,pairs,upper,0.0,876,621,same,,,span,yes yes yes yes yes,no no no no no,,,
+7825,1893,pairs,upper,0.0,886,623,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+7825,1893,pairs,upper,0.0,886,623,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+7825,1893,pairs,upper,0.0,886,623,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+7825,1893,pairs,upper,0.0,886,623,same,,,equal,yes yes yes yes yes,no no no no no,,,
+7825,1893,pairs,upper,0.0,886,623,same,,,span,yes yes yes yes yes,no no no no no,,,
+8245,2205,pairs,upper,0.0,889,623,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+8245,2205,pairs,upper,0.0,889,623,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+8245,2205,pairs,upper,0.0,889,623,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+8245,2205,pairs,upper,0.0,889,623,same,,,equal,yes yes yes yes yes,no no no no no,,,
+8245,2205,pairs,upper,0.0,889,623,same,,,span,yes yes yes yes yes,no no no no no,,,
+8456,22,pairs,upper,0.5,985,923,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+8456,22,pairs,upper,0.5,985,923,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+8456,22,pairs,upper,0.5,985,923,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+8456,22,pairs,upper,0.5,985,923,both,,,equal,yes yes yes yes yes,no no no no no,,,
+8456,22,pairs,upper,0.5,985,923,both,,,span,yes yes yes yes yes,no no no no no,,,
+8865,481,pairs,upper,0.5,1084,913,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+8865,481,pairs,upper,0.5,1084,913,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+8865,481,pairs,upper,0.5,1084,913,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+8865,481,pairs,upper,0.5,1084,913,same,,,equal,yes yes yes yes yes,no no no no no,,,
+8865,481,pairs,upper,0.5,1084,913,same,,,span,yes yes yes yes yes,no no no no no,,,
+10135,1425,pairs,upper,0.5,1163,923,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+10135,1425,pairs,upper,0.5,1163,923,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+10135,1425,pairs,upper,0.5,1163,923,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+10135,1425,pairs,upper,0.5,1163,923,same,,,equal,yes yes yes yes yes,no no no no no,,,
+10135,1425,pairs,upper,0.5,1163,923,same,,,span,yes yes yes yes yes,no no no no no,,,
+10341,1577,pairs,upper,0.5,1176,921,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+10341,1577,pairs,upper,0.5,1176,921,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+10341,1577,pairs,upper,0.5,1176,921,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+10341,1577,pairs,upper,0.5,1176,921,same,,,equal,yes yes yes yes yes,no no no no no,,,
+10341,1577,pairs,upper,0.5,1176,921,same,,,span,yes yes yes yes yes,no no no no no,,,
+10765,1893,pairs,upper,0.5,1186,923,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+10765,1893,pairs,upper,0.5,1186,923,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+10765,1893,pairs,upper,0.5,1186,923,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+10765,1893,pairs,upper,0.5,1186,923,same,,,equal,yes yes yes yes yes,no no no no no,,,
+10765,1893,pairs,upper,0.5,1186,923,same,,,span,yes yes yes yes yes,no no no no no,,,
+11185,2205,pairs,upper,0.5,1189,923,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+11185,2205,pairs,upper,0.5,1189,923,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+11185,2205,pairs,upper,0.5,1189,923,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+11185,2205,pairs,upper,0.5,1189,923,same,,,equal,yes yes yes yes yes,no no no no no,,,
+11185,2205,pairs,upper,0.5,1189,923,same,,,span,yes yes yes yes yes,no no no no no,,,
+11396,22,pairs,narrow,0.0,1285,1223,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+11396,22,pairs,narrow,0.0,1285,1223,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+11396,22,pairs,narrow,0.0,1285,1223,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+11396,22,pairs,narrow,0.0,1285,1223,both,,,equal,yes yes yes yes yes,no no no no no,,,
+11396,22,pairs,narrow,0.0,1285,1223,both,,,span,yes yes yes yes yes,no no no no no,,,
+11605,177,pairs,narrow,0.0,1309,1223,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+11605,177,pairs,narrow,0.0,1309,1223,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+11605,177,pairs,narrow,0.0,1309,1223,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+11605,177,pairs,narrow,0.0,1309,1223,same,,,equal,yes yes yes yes yes,no no no no no,,,
+11605,177,pairs,narrow,0.0,1309,1223,same,,,span,yes yes yes yes yes,no no no no no,,,
+12015,481,pairs,narrow,0.0,1384,1213,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+12015,481,pairs,narrow,0.0,1384,1213,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+12015,481,pairs,narrow,0.0,1384,1213,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+12015,481,pairs,narrow,0.0,1384,1213,same,,,equal,yes yes yes yes yes,no no no no no,,,
+12015,481,pairs,narrow,0.0,1384,1213,same,,,span,yes yes yes yes yes,no no no no no,,,
+13285,1425,pairs,narrow,0.0,1463,1223,same,76,1/1 1/2,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+13285,1425,pairs,narrow,0.0,1463,1223,same,76,1/1 1/2,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+13285,1425,pairs,narrow,0.0,1463,1223,same,76,1/1 1/2,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+13285,1425,pairs,narrow,0.0,1463,1223,same,76,1/1 1/2,equal,yes yes yes yes yes,no no no no no,,,
+13285,1425,pairs,narrow,0.0,1463,1223,same,76,1/1 1/2,span,yes yes yes yes yes,no no no no no,,,
+13491,1577,pairs,narrow,0.0,1476,1221,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+13491,1577,pairs,narrow,0.0,1476,1221,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+13491,1577,pairs,narrow,0.0,1476,1221,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+13491,1577,pairs,narrow,0.0,1476,1221,same,,,equal,yes yes yes yes yes,no no no no no,,,
+13491,1577,pairs,narrow,0.0,1476,1221,same,,,span,yes yes yes yes yes,no no no no no,,,
+13915,1893,pairs,narrow,0.0,1486,1223,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+13915,1893,pairs,narrow,0.0,1486,1223,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+13915,1893,pairs,narrow,0.0,1486,1223,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+13915,1893,pairs,narrow,0.0,1486,1223,same,,,equal,yes yes yes yes yes,no no no no no,,,
+13915,1893,pairs,narrow,0.0,1486,1223,same,,,span,yes yes yes yes yes,no no no no no,,,
+14335,2205,pairs,narrow,0.0,1489,1223,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+14335,2205,pairs,narrow,0.0,1489,1223,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+14335,2205,pairs,narrow,0.0,1489,1223,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+14335,2205,pairs,narrow,0.0,1489,1223,same,,,equal,yes yes yes yes yes,no no no no no,,,
+14335,2205,pairs,narrow,0.0,1489,1223,same,,,span,yes yes yes yes yes,no no no no no,,,
+14546,22,pairs,narrow,0.1875,1585,1523,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+14546,22,pairs,narrow,0.1875,1585,1523,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+14546,22,pairs,narrow,0.1875,1585,1523,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+14546,22,pairs,narrow,0.1875,1585,1523,both,,,equal,yes yes yes yes yes,no no no no no,,,
+14546,22,pairs,narrow,0.1875,1585,1523,both,,,span,yes yes yes yes yes,no no no no no,,,
+14755,177,pairs,narrow,0.1875,1609,1523,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+14755,177,pairs,narrow,0.1875,1609,1523,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+14755,177,pairs,narrow,0.1875,1609,1523,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+14755,177,pairs,narrow,0.1875,1609,1523,same,,,equal,yes yes yes yes yes,no no no no no,,,
+14755,177,pairs,narrow,0.1875,1609,1523,same,,,span,yes yes yes yes yes,no no no no no,,,
+15165,481,pairs,narrow,0.1875,1684,1513,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+15165,481,pairs,narrow,0.1875,1684,1513,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+15165,481,pairs,narrow,0.1875,1684,1513,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+15165,481,pairs,narrow,0.1875,1684,1513,same,,,equal,yes yes yes yes yes,no no no no no,,,
+15165,481,pairs,narrow,0.1875,1684,1513,same,,,span,yes yes yes yes yes,no no no no no,,,
+16435,1425,pairs,narrow,0.1875,1763,1523,same,76,1/1 1/2,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+16435,1425,pairs,narrow,0.1875,1763,1523,same,76,1/1 1/2,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+16435,1425,pairs,narrow,0.1875,1763,1523,same,76,1/1 1/2,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+16435,1425,pairs,narrow,0.1875,1763,1523,same,76,1/1 1/2,equal,yes yes yes yes yes,no no no no no,,,
+16435,1425,pairs,narrow,0.1875,1763,1523,same,76,1/1 1/2,span,yes yes yes yes yes,no no no no no,,,
+16641,1577,pairs,narrow,0.1875,1776,1521,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+16641,1577,pairs,narrow,0.1875,1776,1521,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+16641,1577,pairs,narrow,0.1875,1776,1521,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+16641,1577,pairs,narrow,0.1875,1776,1521,same,,,equal,yes yes yes yes yes,no no no no no,,,
+16641,1577,pairs,narrow,0.1875,1776,1521,same,,,span,yes yes yes yes yes,no no no no no,,,
+17065,1893,pairs,narrow,0.1875,1786,1523,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+17065,1893,pairs,narrow,0.1875,1786,1523,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+17065,1893,pairs,narrow,0.1875,1786,1523,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+17065,1893,pairs,narrow,0.1875,1786,1523,same,,,equal,yes yes yes yes yes,no no no no no,,,
+17065,1893,pairs,narrow,0.1875,1786,1523,same,,,span,yes yes yes yes yes,no no no no no,,,
+17485,2205,pairs,narrow,0.1875,1789,1523,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+17485,2205,pairs,narrow,0.1875,1789,1523,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+17485,2205,pairs,narrow,0.1875,1789,1523,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+17485,2205,pairs,narrow,0.1875,1789,1523,same,,,equal,yes yes yes yes yes,no no no no no,,,
+17485,2205,pairs,narrow,0.1875,1789,1523,same,,,span,yes yes yes yes yes,no no no no no,,,
+17696,22,pairs,narrow,0.5,1885,1823,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+17696,22,pairs,narrow,0.5,1885,1823,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+17696,22,pairs,narrow,0.5,1885,1823,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+17696,22,pairs,narrow,0.5,1885,1823,both,,,equal,yes yes yes yes yes,no no no no no,,,
+17696,22,pairs,narrow,0.5,1885,1823,both,,,span,yes yes yes yes yes,no no no no no,,,
+18105,481,pairs,narrow,0.5,1984,1813,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+18105,481,pairs,narrow,0.5,1984,1813,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+18105,481,pairs,narrow,0.5,1984,1813,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+18105,481,pairs,narrow,0.5,1984,1813,same,,,equal,yes yes yes yes yes,no no no no no,,,
+18105,481,pairs,narrow,0.5,1984,1813,same,,,span,yes yes yes yes yes,no no no no no,,,
+19375,1425,pairs,narrow,0.5,2063,1823,same,69,1/1 1/2,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+19375,1425,pairs,narrow,0.5,2063,1823,same,69,1/1 1/2,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+19375,1425,pairs,narrow,0.5,2063,1823,same,69,1/1 1/2,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+19375,1425,pairs,narrow,0.5,2063,1823,same,69,1/1 1/2,equal,yes yes yes yes yes,no no no no no,,,
+19375,1425,pairs,narrow,0.5,2063,1823,same,69,1/1 1/2,span,yes yes yes yes yes,no no no no no,,,
+19581,1577,pairs,narrow,0.5,2076,1821,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+19581,1577,pairs,narrow,0.5,2076,1821,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+19581,1577,pairs,narrow,0.5,2076,1821,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+19581,1577,pairs,narrow,0.5,2076,1821,same,,,equal,yes yes yes yes yes,no no no no no,,,
+19581,1577,pairs,narrow,0.5,2076,1821,same,,,span,yes yes yes yes yes,no no no no no,,,
+20005,1893,pairs,narrow,0.5,2086,1823,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+20005,1893,pairs,narrow,0.5,2086,1823,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+20005,1893,pairs,narrow,0.5,2086,1823,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+20005,1893,pairs,narrow,0.5,2086,1823,same,,,equal,yes yes yes yes yes,no no no no no,,,
+20005,1893,pairs,narrow,0.5,2086,1823,same,,,span,yes yes yes yes yes,no no no no no,,,
+20425,2205,pairs,narrow,0.5,2089,1823,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+20425,2205,pairs,narrow,0.5,2089,1823,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+20425,2205,pairs,narrow,0.5,2089,1823,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+20425,2205,pairs,narrow,0.5,2089,1823,same,,,equal,yes yes yes yes yes,no no no no no,,,
+20425,2205,pairs,narrow,0.5,2089,1823,same,,,span,yes yes yes yes yes,no no no no no,,,
+20636,22,pairs,wide,0.0,2185,2123,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+20636,22,pairs,wide,0.0,2185,2123,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+20636,22,pairs,wide,0.0,2185,2123,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+20636,22,pairs,wide,0.0,2185,2123,both,,,equal,yes yes yes yes yes,no no no no no,,,
+20636,22,pairs,wide,0.0,2185,2123,both,,,span,yes yes yes yes yes,no no no no no,,,
+20845,177,pairs,wide,0.0,2209,2123,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+20845,177,pairs,wide,0.0,2209,2123,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+20845,177,pairs,wide,0.0,2209,2123,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+20845,177,pairs,wide,0.0,2209,2123,same,,,equal,yes yes yes yes yes,no no no no no,,,
+20845,177,pairs,wide,0.0,2209,2123,same,,,span,yes yes yes yes yes,no no no no no,,,
+21255,481,pairs,wide,0.0,2284,2113,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+21255,481,pairs,wide,0.0,2284,2113,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+21255,481,pairs,wide,0.0,2284,2113,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+21255,481,pairs,wide,0.0,2284,2113,same,,,equal,yes yes yes yes yes,no no no no no,,,
+21255,481,pairs,wide,0.0,2284,2113,same,,,span,yes yes yes yes yes,no no no no no,,,
+22525,1425,pairs,wide,0.0,2363,2123,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+22525,1425,pairs,wide,0.0,2363,2123,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+22525,1425,pairs,wide,0.0,2363,2123,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+22525,1425,pairs,wide,0.0,2363,2123,same,,,equal,yes yes yes yes yes,no no no no no,,,
+22525,1425,pairs,wide,0.0,2363,2123,same,,,span,yes yes yes yes yes,no no no no no,,,
+22731,1577,pairs,wide,0.0,2376,2121,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+22731,1577,pairs,wide,0.0,2376,2121,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+22731,1577,pairs,wide,0.0,2376,2121,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+22731,1577,pairs,wide,0.0,2376,2121,same,,,equal,yes yes yes yes yes,no no no no no,,,
+22731,1577,pairs,wide,0.0,2376,2121,same,,,span,yes yes yes yes yes,no no no no no,,,
+23155,1893,pairs,wide,0.0,2386,2123,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+23155,1893,pairs,wide,0.0,2386,2123,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+23155,1893,pairs,wide,0.0,2386,2123,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+23155,1893,pairs,wide,0.0,2386,2123,same,,,equal,yes yes yes yes yes,no no no no no,,,
+23155,1893,pairs,wide,0.0,2386,2123,same,,,span,yes yes yes yes yes,no no no no no,,,
+23575,2205,pairs,wide,0.0,2389,2123,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+23575,2205,pairs,wide,0.0,2389,2123,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+23575,2205,pairs,wide,0.0,2389,2123,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+23575,2205,pairs,wide,0.0,2389,2123,same,,,equal,yes yes yes yes yes,no no no no no,,,
+23575,2205,pairs,wide,0.0,2389,2123,same,,,span,yes yes yes yes yes,no no no no no,,,
+23786,22,pairs,wide,0.46875,2485,2423,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+23786,22,pairs,wide,0.46875,2485,2423,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+23786,22,pairs,wide,0.46875,2485,2423,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+23786,22,pairs,wide,0.46875,2485,2423,both,,,equal,yes yes yes yes yes,no no no no no,,,
+23786,22,pairs,wide,0.46875,2485,2423,both,,,span,yes yes yes yes yes,no no no no no,,,
+23995,177,pairs,wide,0.46875,2509,2423,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+23995,177,pairs,wide,0.46875,2509,2423,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+23995,177,pairs,wide,0.46875,2509,2423,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+23995,177,pairs,wide,0.46875,2509,2423,same,,,equal,yes yes yes yes yes,no no no no no,,,
+23995,177,pairs,wide,0.46875,2509,2423,same,,,span,yes yes yes yes yes,no no no no no,,,
+24405,481,pairs,wide,0.46875,2584,2413,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+24405,481,pairs,wide,0.46875,2584,2413,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+24405,481,pairs,wide,0.46875,2584,2413,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+24405,481,pairs,wide,0.46875,2584,2413,same,,,equal,yes yes yes yes yes,no no no no no,,,
+24405,481,pairs,wide,0.46875,2584,2413,same,,,span,yes yes yes yes yes,no no no no no,,,
+25675,1425,pairs,wide,0.46875,2663,2423,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+25675,1425,pairs,wide,0.46875,2663,2423,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+25675,1425,pairs,wide,0.46875,2663,2423,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+25675,1425,pairs,wide,0.46875,2663,2423,same,,,equal,yes yes yes yes yes,no no no no no,,,
+25675,1425,pairs,wide,0.46875,2663,2423,same,,,span,yes yes yes yes yes,no no no no no,,,
+25881,1577,pairs,wide,0.46875,2676,2421,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+25881,1577,pairs,wide,0.46875,2676,2421,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+25881,1577,pairs,wide,0.46875,2676,2421,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+25881,1577,pairs,wide,0.46875,2676,2421,same,,,equal,yes yes yes yes yes,no no no no no,,,
+25881,1577,pairs,wide,0.46875,2676,2421,same,,,span,yes yes yes yes yes,no no no no no,,,
+26305,1893,pairs,wide,0.46875,2686,2423,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+26305,1893,pairs,wide,0.46875,2686,2423,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+26305,1893,pairs,wide,0.46875,2686,2423,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+26305,1893,pairs,wide,0.46875,2686,2423,same,,,equal,yes yes yes yes yes,no no no no no,,,
+26305,1893,pairs,wide,0.46875,2686,2423,same,,,span,yes yes yes yes yes,no no no no no,,,
+26725,2205,pairs,wide,0.46875,2689,2423,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+26725,2205,pairs,wide,0.46875,2689,2423,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+26725,2205,pairs,wide,0.46875,2689,2423,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+26725,2205,pairs,wide,0.46875,2689,2423,same,,,equal,yes yes yes yes yes,no no no no no,,,
+26725,2205,pairs,wide,0.46875,2689,2423,same,,,span,yes yes yes yes yes,no no no no no,,,
+26936,22,pairs,wide,0.5,2785,2723,both,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+26936,22,pairs,wide,0.5,2785,2723,both,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+26936,22,pairs,wide,0.5,2785,2723,both,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+26936,22,pairs,wide,0.5,2785,2723,both,,,equal,yes yes yes yes yes,no no no no no,,,
+26936,22,pairs,wide,0.5,2785,2723,both,,,span,yes yes yes yes yes,no no no no no,,,
+27345,481,pairs,wide,0.5,2884,2713,same,,,none,yes uncertain yes yes yes,no no no uncertain no,,A,C
+27345,481,pairs,wide,0.5,2884,2713,same,,,lower,yes uncertain yes yes yes,no no no no no,,A,
+27345,481,pairs,wide,0.5,2884,2713,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+27345,481,pairs,wide,0.5,2884,2713,same,,,equal,yes yes yes yes yes,no no no no no,,,
+27345,481,pairs,wide,0.5,2884,2713,same,,,span,yes yes yes yes yes,no no no no no,,,
+28615,1425,pairs,wide,0.5,2963,2723,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+28615,1425,pairs,wide,0.5,2963,2723,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+28615,1425,pairs,wide,0.5,2963,2723,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+28615,1425,pairs,wide,0.5,2963,2723,same,,,equal,yes yes yes yes yes,no no no no no,,,
+28615,1425,pairs,wide,0.5,2963,2723,same,,,span,yes yes yes yes yes,no no no no no,,,
+28821,1577,pairs,wide,0.5,2976,2721,same,,,none,yes uncertain yes yes yes,no no uncertain no no,,A,B
+28821,1577,pairs,wide,0.5,2976,2721,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+28821,1577,pairs,wide,0.5,2976,2721,same,,,upper,yes uncertain yes yes yes,no no no no no,,A,
+28821,1577,pairs,wide,0.5,2976,2721,same,,,equal,yes yes yes yes yes,no no no no no,,,
+28821,1577,pairs,wide,0.5,2976,2721,same,,,span,yes yes yes yes yes,no no no no no,,,
+29245,1893,pairs,wide,0.5,2986,2723,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+29245,1893,pairs,wide,0.5,2986,2723,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+29245,1893,pairs,wide,0.5,2986,2723,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+29245,1893,pairs,wide,0.5,2986,2723,same,,,equal,yes yes yes yes yes,no no no no no,,,
+29245,1893,pairs,wide,0.5,2986,2723,same,,,span,yes yes yes yes yes,no no no no no,,,
+29665,2205,pairs,wide,0.5,2989,2723,same,,,none,yes uncertain yes yes yes,no no uncertain uncertain no,,A,B C
+29665,2205,pairs,wide,0.5,2989,2723,same,,,lower,yes uncertain yes yes yes,no no uncertain no no,,A,B
+29665,2205,pairs,wide,0.5,2989,2723,same,,,upper,yes uncertain yes yes yes,no no no uncertain no,,A,C
+29665,2205,pairs,wide,0.5,2989,2723,same,,,equal,yes yes yes yes yes,no no no no no,,,
+29665,2205,pairs,wide,0.5,2989,2723,same,,,span,yes yes yes yes yes,no no no no no,,,

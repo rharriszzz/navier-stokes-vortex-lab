@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R421 · Checkpoint 6 · Scientific R412 · 27 December 2026** · [What did two saved steps mean?](docs/physics-first/RING_ANCHORS.md) · [Figure](docs/physics-first/r412/anchors.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**With the spacing known, one reference answer resolves all vertical counts in this model.** Check whether the saved lower and upper gaps around center have equal numbers of steps. A count of two can mean a true maximum of 1 or 2 µm only for spacings strictly between ⅔ and 1 µm. One gap alone can leave it uncertain. Without a reference, 146 of 146 incompatible records and 818 of 1,023 accurate records each have at least one offset at which the distance is uncertain. The offset can differ by record.
+
+Keeping yes, no and uncertain separately with the four movement directions distinguishes every opposite-group comparison **on a common grid**. Forcing uncertain to yes or no without a reference leaves 66 possible matches, three with signed circulation. A single uncalibrated record can still have two interpretations. [On Narrow](docs/physics-first/r412/REPLAY.md#narrow-and-the-two-questions) 15 → 23 at zero offset and 0 → 23 at offset 0.5 µm both give two steps on grids with 0.8 µm spacing. The known-original case already separates on directions.
+
+[What is hardest to do in water?](docs/physics-first/RING_ANCHORS.md#what-is-hardest-to-do-in-water) Check gap, tilt, circulation and core profiles across launches at the same age. For measurement keep both reference gaps and the coordinates. Compare the reference alignment and drift before independent redraws. A true 2 µm move occurs even in 85 accurate pairs. Real contours, optics, calibration, noise, timing, sampling, tracer motion and duration remain open. No equipment tolerance or experimental probability follows.
+
+Added physics_first/ring_anchors.py, ring_anchors_inputs.py, ring_anchors_check.py, ring_anchors_query.py, plot_ring_anchors.py, both test_ring_anchors modules, [RING_ANCHORS.md](docs/physics-first/RING_ANCHORS.md) and [R412 evidence](docs/physics-first/r412/REPLAY.md) with plan, inputs, nine tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the six earlier local edits and standing-question additions separate.
+
+Verified 20,065 earlier entries, 29 R374 interruption hashes, the R411 export and 865 inputs. Recovered all seven R411 tables, 31,230 orders and 426 signed links. Checked all 1,407 selected records and 528 earlier midpoint controls. The 1,831 other pairs, two open readings and ten unchanged references stay outside the groups. Nine tables contain 7,720 data rows.
+
+A local scratch script shadowed the Python inspect module. Renamed it and reran the probe with unchanged inputs. Passed 20 method and reader tests, 13 independent archive tests and seven observer tests. Independently grouped the raw marked positions by reference and count, checked 145 interpretations and 3,300 profiles with the direct reader and verified the report tables and nine documented commands. Inspected and reproduced the figure. Split the last replay checks into two phases for headroom under the same time limit.
+
+The [clean replay](docs/physics-first/r412/resources.txt) passed 1,615 prerequisite and 1,648 targeted tests. All 335 R379–R412 products and 13 direct tables matched byte for byte. The 6 sequential phases took 1255.59 s combined, peak RSS 1,103,020 KiB, all exit 0. Verified 22 result hashes, 20,952 cumulative entries and 29 interruption hashes, including 1,732 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication 5672dfe verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r412/REPLAY.md) · [Evidence](docs/physics-first/r412/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 5 handoff
+
 **R421 · Checkpoint 5 · Scientific R411 · 27 December 2026** · [How far did the drawing move?](docs/physics-first/RING_VERTICAL.md) · [Figure](docs/physics-first/r411/vertical.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3098,6 +3126,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 6 · Scientific R412 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R421 start da2abe8 and preceding publication 5672dfe. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Conditional same-grid reference comparison checked. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R421 step 5 checkout
+
 | Field | R421 checkpoint 5 · Scientific R411 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3719,6 +3757,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Can one movement record identify the group when the image offset is missing?** On Narrow at 0.8 µm spacing, [two different alignments](docs/physics-first/r412/REPLAY.md#narrow-and-the-two-questions) can give the same directions and maximum count to readings in opposite groups. This does not contradict separation when the records share an actual grid. Test whether keeping both vertical counts or all four signed movement counts would settle a single observation with known spacing and unreported alignment.
+
+1. Verify 20,952 earlier entries, 29 R374 interruption hashes and the R412 replay. In this uninterrupted run recheck the published inputs, science files and results against the preceding verified clean export byte for byte. Otherwise reproduce it first. Bind a plan and inputs. Recover all nine R412 tables with the earlier groups, assignments, orders, signed links, residuals and controls. Keep the ten 9 mm maps, five positions, placements, widths, point repeats, both origins, 0.500 mm pitch and correction, traversals, support, decisions and numerical allowances. Leave 1,831 other pairs, two open readings and ten unchanged references outside the groups.
+2. Keep g = 0 and one known 0 < δ ≤ 1 µm. One actual offset per axis is fixed over the entire map, including all endpoints, both sides and any reference. Ties go up. Reuse the saved original. For a **single** record test two possible explanations on the same map with the same δ. In each explanation use one allowable grid. Its unreported offsets can differ between explanations. No phase change within an explanation, no independent resaving of an endpoint, no alteration to the circulation model. Retain all four directions plus the maximum vertical count, then both vertical counts, then all four signed counts. Compare no reference, the lower gap alone, the upper alone, gap equality and the full vertical span. An observed reference must agree in the two explanations. Use the common-grid comparison as a control. No group labels, true errors or hidden offsets as warning inputs.
+3. Give the exact sets of indistinguishable orders, spacings and offsets including ties, zero offsets, matched and missing links. Compare within map and overall, with and without the existing signed circulation requirement. Keep each order separate, all signed reversals together for pairs and the original-known case forward only. Distinguish individual conflicts from disjoint ones and give checkable bounds on the latter, without assuming all numerical assignments coexist. Work through Narrow, check the R412 three-answer result and relate full signed counts to [exact projected movements](docs/physics-first/RING_COMPONENTS.md). Prove coverage down to every positive increment. Independently regroup observations from raw drawings. Include tables, figure, reader, tests and a clean replay with 1,648 prerequisite tests, 335 earlier products, 13 direct tables and the new evidence. Stop at this hidden-offset comparison.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_ANCHORS.md#what-is-hardest-to-do-in-water). Keep repeating the initial conditions at a common age separate from deciding what one uncalibrated record could mean. Check an unreported but constant alignment, changing reference and independent redrawing separately. These modeled controls give no equipment tolerance or experimental probability.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R421 step 5 task
 
 **Do two saved steps tell us how far the outline moved?** A 2 µm change and a 1 µm change can [each span two marks](docs/physics-first/r411/REPLAY.md#the-narrow-record) on different alignments. Test how much information about the same grid would certify the presence of a true 2 µm vertical move. Distinguish that question from whether the two modeled groups can give the same report on one grid.
 

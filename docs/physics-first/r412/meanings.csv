@@ -1,0 +1,146 @@
+problem,cell,reference,value,steps,support,lengths,possible_um,answer,certain,possible
+pairs,fine,none,,0,fine,0,0,no,no,no
+pairs,fine,none,,2,fine,1,1,no,no,no
+pairs,fine,none,,4,fine,2,2,yes,yes,yes
+pairs,fine,lower,2,0,fine,0,0,no,no,no
+pairs,fine,lower,2,2,fine,1,1,no,no,no
+pairs,fine,lower,2,4,fine,2,2,yes,yes,yes
+pairs,fine,upper,2,0,fine,0,0,no,no,no
+pairs,fine,upper,2,2,fine,1,1,no,no,no
+pairs,fine,upper,2,4,fine,2,2,yes,yes,yes
+pairs,fine,equal,1,0,fine,0,0,no,no,no
+pairs,fine,equal,1,2,fine,1,1,no,no,no
+pairs,fine,equal,1,4,fine,2,2,yes,yes,yes
+pairs,fine,span,4,0,fine,0,0,no,no,no
+pairs,fine,span,4,2,fine,1,1,no,no,no
+pairs,fine,span,4,4,fine,2,2,yes,yes,yes
+original,fine,none,,0,fine,0,0,no,no,no
+original,fine,none,,2,fine,1,1,no,no,no
+original,fine,lower,2,0,fine,0,0,no,no,no
+original,fine,lower,2,2,fine,1,1,no,no,no
+original,fine,upper,2,0,fine,0,0,no,no,no
+original,fine,upper,2,2,fine,1,1,no,no,no
+original,fine,equal,1,0,fine,0,0,no,no,no
+original,fine,equal,1,2,fine,1,1,no,no,no
+original,fine,span,4,0,fine,0,0,no,no,no
+original,fine,span,4,2,fine,1,1,no,no,no
+pairs,A,none,,0,B A C,0 0 0,0,no,no,no
+pairs,A,none,,1,B A C,1 1 1,1,no,no,no
+pairs,A,none,,2,B A C,1 2 1,1 2,uncertain,no,yes
+pairs,A,lower,1,0,B A,0 0,0,no,no,no
+pairs,A,lower,1,1,B A,1 1,1,no,no,no
+pairs,A,lower,1,2,B A,1 2,1 2,uncertain,no,yes
+pairs,A,upper,1,0,A C,0 0,0,no,no,no
+pairs,A,upper,1,1,A C,1 1,1,no,no,no
+pairs,A,upper,1,2,A C,2 1,1 2,uncertain,no,yes
+pairs,A,equal,1,0,A,0,0,no,no,no
+pairs,A,equal,1,1,A,1,1,no,no,no
+pairs,A,equal,1,2,A,2,2,yes,yes,yes
+pairs,A,span,2,0,A,0,0,no,no,no
+pairs,A,span,2,1,A,1,1,no,no,no
+pairs,A,span,2,2,A,2,2,yes,yes,yes
+original,A,none,,0,B A C,0 0 0,0,no,no,no
+original,A,none,,1,B A C,1 1 1,1,no,no,no
+original,A,lower,1,0,B A,0 0,0,no,no,no
+original,A,lower,1,1,B A,1 1,1,no,no,no
+original,A,upper,1,0,A C,0 0,0,no,no,no
+original,A,upper,1,1,A C,1 1,1,no,no,no
+original,A,equal,1,0,A,0,0,no,no,no
+original,A,equal,1,1,A,1,1,no,no,no
+original,A,span,2,0,A,0,0,no,no,no
+original,A,span,2,1,A,1,1,no,no,no
+pairs,B,none,,0,B A C,0 0 0,0,no,no,no
+pairs,B,none,,1,B A C,1 1 1,1,no,no,no
+pairs,B,none,,2,B A C,1 2 1,1 2,uncertain,no,yes
+pairs,B,none,,3,B C,2 2,2,yes,yes,yes
+pairs,B,lower,1,0,B A,0 0,0,no,no,no
+pairs,B,lower,1,1,B A,1 1,1,no,no,no
+pairs,B,lower,1,2,B A,1 2,1 2,uncertain,no,yes
+pairs,B,lower,1,3,B,2,2,yes,yes,yes
+pairs,B,upper,2,0,B,0,0,no,no,no
+pairs,B,upper,2,1,B,1,1,no,no,no
+pairs,B,upper,2,2,B,1,1,no,no,no
+pairs,B,upper,2,3,B,2,2,yes,yes,yes
+pairs,B,equal,0,0,B C,0 0,0,no,no,no
+pairs,B,equal,0,1,B C,1 1,1,no,no,no
+pairs,B,equal,0,2,B C,1 1,1,no,no,no
+pairs,B,equal,0,3,B C,2 2,2,yes,yes,yes
+pairs,B,span,3,0,B C,0 0,0,no,no,no
+pairs,B,span,3,1,B C,1 1,1,no,no,no
+pairs,B,span,3,2,B C,1 1,1,no,no,no
+pairs,B,span,3,3,B C,2 2,2,yes,yes,yes
+original,B,none,,0,B A C,0 0 0,0,no,no,no
+original,B,none,,1,B A C,1 1 1,1,no,no,no
+original,B,none,,2,B C,1 1,1,no,no,no
+original,B,lower,1,0,B A,0 0,0,no,no,no
+original,B,lower,1,1,B A,1 1,1,no,no,no
+original,B,lower,1,2,B,1,1,no,no,no
+original,B,upper,2,0,B,0,0,no,no,no
+original,B,upper,2,1,B,1,1,no,no,no
+original,B,upper,2,2,B,1,1,no,no,no
+original,B,equal,0,0,B C,0 0,0,no,no,no
+original,B,equal,0,1,B C,1 1,1,no,no,no
+original,B,equal,0,2,B C,1 1,1,no,no,no
+original,B,span,3,0,B C,0 0,0,no,no,no
+original,B,span,3,1,B C,1 1,1,no,no,no
+original,B,span,3,2,B C,1 1,1,no,no,no
+pairs,C,none,,0,B A C,0 0 0,0,no,no,no
+pairs,C,none,,1,B A C,1 1 1,1,no,no,no
+pairs,C,none,,2,B A C,1 2 1,1 2,uncertain,no,yes
+pairs,C,none,,3,B C,2 2,2,yes,yes,yes
+pairs,C,lower,2,0,C,0,0,no,no,no
+pairs,C,lower,2,1,C,1,1,no,no,no
+pairs,C,lower,2,2,C,1,1,no,no,no
+pairs,C,lower,2,3,C,2,2,yes,yes,yes
+pairs,C,upper,1,0,A C,0 0,0,no,no,no
+pairs,C,upper,1,1,A C,1 1,1,no,no,no
+pairs,C,upper,1,2,A C,2 1,1 2,uncertain,no,yes
+pairs,C,upper,1,3,C,2,2,yes,yes,yes
+pairs,C,equal,0,0,B C,0 0,0,no,no,no
+pairs,C,equal,0,1,B C,1 1,1,no,no,no
+pairs,C,equal,0,2,B C,1 1,1,no,no,no
+pairs,C,equal,0,3,B C,2 2,2,yes,yes,yes
+pairs,C,span,3,0,B C,0 0,0,no,no,no
+pairs,C,span,3,1,B C,1 1,1,no,no,no
+pairs,C,span,3,2,B C,1 1,1,no,no,no
+pairs,C,span,3,3,B C,2 2,2,yes,yes,yes
+original,C,none,,0,B A C,0 0 0,0,no,no,no
+original,C,none,,1,B A C,1 1 1,1,no,no,no
+original,C,none,,2,B C,1 1,1,no,no,no
+original,C,lower,2,0,C,0,0,no,no,no
+original,C,lower,2,1,C,1,1,no,no,no
+original,C,lower,2,2,C,1,1,no,no,no
+original,C,upper,1,0,A C,0 0,0,no,no,no
+original,C,upper,1,1,A C,1 1,1,no,no,no
+original,C,upper,1,2,C,1,1,no,no,no
+original,C,equal,0,0,B C,0 0,0,no,no,no
+original,C,equal,0,1,B C,1 1,1,no,no,no
+original,C,equal,0,2,B C,1 1,1,no,no,no
+original,C,span,3,0,B C,0 0,0,no,no,no
+original,C,span,3,1,B C,1 1,1,no,no,no
+original,C,span,3,2,B C,1 1,1,no,no,no
+pairs,unit,none,,0,unit,0,0,no,no,no
+pairs,unit,none,,1,unit,1,1,no,no,no
+pairs,unit,none,,2,unit,2,2,yes,yes,yes
+pairs,unit,lower,1,0,unit,0,0,no,no,no
+pairs,unit,lower,1,1,unit,1,1,no,no,no
+pairs,unit,lower,1,2,unit,2,2,yes,yes,yes
+pairs,unit,upper,1,0,unit,0,0,no,no,no
+pairs,unit,upper,1,1,unit,1,1,no,no,no
+pairs,unit,upper,1,2,unit,2,2,yes,yes,yes
+pairs,unit,equal,1,0,unit,0,0,no,no,no
+pairs,unit,equal,1,1,unit,1,1,no,no,no
+pairs,unit,equal,1,2,unit,2,2,yes,yes,yes
+pairs,unit,span,2,0,unit,0,0,no,no,no
+pairs,unit,span,2,1,unit,1,1,no,no,no
+pairs,unit,span,2,2,unit,2,2,yes,yes,yes
+original,unit,none,,0,unit,0,0,no,no,no
+original,unit,none,,1,unit,1,1,no,no,no
+original,unit,lower,1,0,unit,0,0,no,no,no
+original,unit,lower,1,1,unit,1,1,no,no,no
+original,unit,upper,1,0,unit,0,0,no,no,no
+original,unit,upper,1,1,unit,1,1,no,no,no
+original,unit,equal,1,0,unit,0,0,no,no,no
+original,unit,equal,1,1,unit,1,1,no,no,no
+original,unit,span,2,0,unit,0,0,no,no,no
+original,unit,span,2,1,unit,1,1,no,no,no

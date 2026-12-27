@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R412 · 27 December 2026.** [Two saved steps](docs/physics-first/RING_ANCHORS.md) can mean a true vertical movement of 1 or 2 µm. **Knowing whether the two reference gaps take equal numbers of steps** resolves the distance throughout the five-position model. Without that reference, keeping “uncertain” as a third answer alongside the directions distinguishes the two groups on any one grid. An isolated reading can still be ambiguous. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **Scientific R411 · 27 December 2026.** [Did either outline move vertically by more than 1.5 µm?](docs/physics-first/RING_VERTICAL.md) With all four directions, one answer separates the two groups for **every offset through ⅔ µm between saved marks**. A match is possible at every spacing above ⅔ and below 1 µm. At exactly 1 µm the five modeled positions align again. Both signed circulation changes can agree in three Narrow examples. · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R410 · 27 December 2026.** With [both movement displays saved to tenths](docs/physics-first/RING_ARROWS.md), **keeping left, still or right on both sides** resolves all 19 remaining matches between pairs. With signed circulation the facing side suffices. Without sizes even all four directions leave 66 matches, three with circulation. In every one a 2 µm vertical change can look like a 1 µm change. · [Next task](SESSION_HANDOFF.md#next-task)
