@@ -1,0 +1,1761 @@
+problem,case,width_mm,measurement,keep_signs,layout,rule,region,cells,codes,zero_code,any_orders,any_comparisons,every_orders,every_comparisons,zero_orders,zero_comparisons,example_order
+pairs,lower,0.0,position,0,either,strict,1,1,001,001,680,340,680,340,680,340,65
+pairs,lower,0.0,position,0,either,strict,2,2 3 4,000 001,000,2340,1170,680,340,2340,1170,1
+pairs,lower,0.0,position,0,either,strict,3,5 6 7,000 001,000,2340,1170,680,340,2340,1170,1
+pairs,lower,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,1988,994,232,116,680,340,3
+pairs,lower,0.0,position,0,either,strict,5,11,001,001,680,340,680,340,680,340,65
+pairs,lower,0.0,position,0,either,inclusive,1,12,001,001,680,340,680,340,680,340,65
+pairs,lower,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,2340,1170,680,340,2340,1170,1
+pairs,lower,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,1988,994,232,116,680,340,3
+pairs,lower,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,1988,994,232,116,680,340,3
+pairs,lower,0.0,position,0,either,inclusive,5,22,001,001,680,340,680,340,680,340,65
+pairs,lower,0.0,position,0,separate,strict,1,1,001,001,632,316,632,316,632,316,65
+pairs,lower,0.0,position,0,separate,strict,2,2 3 4,000 001,000,2340,1170,632,316,2340,1170,1
+pairs,lower,0.0,position,0,separate,strict,3,5 6 7,000 001,000,2340,1170,632,316,2340,1170,1
+pairs,lower,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,1118,559,52,26,632,316,65
+pairs,lower,0.0,position,0,separate,strict,5,11,001,001,632,316,632,316,632,316,65
+pairs,lower,0.0,position,0,separate,inclusive,1,12,001,001,632,316,632,316,632,316,65
+pairs,lower,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,2340,1170,632,316,2340,1170,1
+pairs,lower,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1118,559,52,26,632,316,65
+pairs,lower,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1118,559,52,26,632,316,65
+pairs,lower,0.0,position,0,separate,inclusive,5,22,001,001,632,316,632,316,632,316,65
+pairs,lower,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,22
+pairs,lower,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,22
+pairs,lower,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,22
+pairs,lower,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,177
+pairs,lower,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,22
+pairs,lower,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,177
+pairs,lower,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,177
+pairs,lower,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,0,either,strict,1,1,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,either,strict,2,2 3 4,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,either,strict,3,5 6 7,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,8,8,3,3,4,4,171
+pairs,lower,0.0,combined,0,either,strict,5,11,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,either,inclusive,1,12,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,8,8,3,3,4,4,171
+pairs,lower,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,8,8,3,3,4,4,171
+pairs,lower,0.0,combined,0,either,inclusive,5,22,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,separate,strict,1,1,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,4,4,3,3,4,4,221
+pairs,lower,0.0,combined,0,separate,strict,5,11,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,separate,inclusive,1,12,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,9,9,4,4,9,9,171
+pairs,lower,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,4,4,3,3,4,4,221
+pairs,lower,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,4,4,3,3,4,4,221
+pairs,lower,0.0,combined,0,separate,inclusive,5,22,001,001,4,4,4,4,4,4,221
+pairs,lower,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,0,either,strict,1,1,001,001,948,474,948,474,948,474,2417
+pairs,lower,0.5,position,0,either,strict,2,2 3 4,000 001,000,2940,1470,948,474,2940,1470,2341
+pairs,lower,0.5,position,0,either,strict,3,5 6 7,000 001,000,2940,1470,948,474,2940,1470,2341
+pairs,lower,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,2520,1260,360,180,948,474,2343
+pairs,lower,0.5,position,0,either,strict,5,11,001,001,948,474,948,474,948,474,2417
+pairs,lower,0.5,position,0,either,inclusive,1,12,001,001,948,474,948,474,948,474,2417
+pairs,lower,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,2940,1470,948,474,2940,1470,2341
+pairs,lower,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,2520,1260,360,180,948,474,2343
+pairs,lower,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,2520,1260,360,180,948,474,2343
+pairs,lower,0.5,position,0,either,inclusive,5,22,001,001,948,474,948,474,948,474,2417
+pairs,lower,0.5,position,0,separate,strict,1,1,001,001,842,421,842,421,842,421,2417
+pairs,lower,0.5,position,0,separate,strict,2,2 3 4,000 001,000,2940,1470,842,421,2940,1470,2341
+pairs,lower,0.5,position,0,separate,strict,3,5 6 7,000 001,000,2940,1470,842,421,2940,1470,2341
+pairs,lower,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,1432,716,78,39,842,421,2357
+pairs,lower,0.5,position,0,separate,strict,5,11,001,001,842,421,842,421,842,421,2417
+pairs,lower,0.5,position,0,separate,inclusive,1,12,001,001,842,421,842,421,842,421,2417
+pairs,lower,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,2940,1470,842,421,2940,1470,2341
+pairs,lower,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1432,716,78,39,842,421,2357
+pairs,lower,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1432,716,78,39,842,421,2357
+pairs,lower,0.5,position,0,separate,inclusive,5,22,001,001,842,421,842,421,842,421,2417
+pairs,lower,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,either,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,either,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,6,6,0,0,0,0,2366
+pairs,lower,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,6,6,0,0,0,0,2366
+pairs,lower,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,6,6,0,0,0,0,2366
+pairs,lower,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,separate,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,separate,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,2775
+pairs,lower,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,2366
+pairs,lower,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,2775
+pairs,lower,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,2775
+pairs,lower,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,0,either,strict,1,1,001,001,10,10,10,10,10,10,2663
+pairs,lower,0.5,combined,0,either,strict,2,2 3 4,000 001,000,17,17,10,10,17,17,2407
+pairs,lower,0.5,combined,0,either,strict,3,5 6 7,000 001,000,17,17,10,10,17,17,2407
+pairs,lower,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,15,15,8,8,10,10,2407
+pairs,lower,0.5,combined,0,either,strict,5,11,001,001,10,10,10,10,10,10,2663
+pairs,lower,0.5,combined,0,either,inclusive,1,12,001,001,10,10,10,10,10,10,2663
+pairs,lower,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,17,17,10,10,17,17,2407
+pairs,lower,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,15,15,8,8,10,10,2407
+pairs,lower,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,15,15,8,8,10,10,2407
+pairs,lower,0.5,combined,0,either,inclusive,5,22,001,001,10,10,10,10,10,10,2663
+pairs,lower,0.5,combined,0,separate,strict,1,1,001,001,9,9,9,9,9,9,2663
+pairs,lower,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,17,17,9,9,17,17,2407
+pairs,lower,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,17,17,9,9,17,17,2407
+pairs,lower,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,9,9,5,5,9,9,2663
+pairs,lower,0.5,combined,0,separate,strict,5,11,001,001,9,9,9,9,9,9,2663
+pairs,lower,0.5,combined,0,separate,inclusive,1,12,001,001,9,9,9,9,9,9,2663
+pairs,lower,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,17,17,9,9,17,17,2407
+pairs,lower,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,9,9,5,5,9,9,2663
+pairs,lower,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,9,9,5,5,9,9,2663
+pairs,lower,0.5,combined,0,separate,inclusive,5,22,001,001,9,9,9,9,9,9,2663
+pairs,lower,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,lower,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,0,either,strict,1,1,001,001,966,483,966,483,966,483,5357
+pairs,upper,0.0,position,0,either,strict,2,2 3 4,000 001,000,3150,1575,966,483,3150,1575,5281
+pairs,upper,0.0,position,0,either,strict,3,5 6 7,000 001,000,3150,1575,966,483,3150,1575,5281
+pairs,upper,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,2688,1344,378,189,966,483,5283
+pairs,upper,0.0,position,0,either,strict,5,11,001,001,966,483,966,483,966,483,5357
+pairs,upper,0.0,position,0,either,inclusive,1,12,001,001,966,483,966,483,966,483,5357
+pairs,upper,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,3150,1575,966,483,3150,1575,5281
+pairs,upper,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,2688,1344,378,189,966,483,5283
+pairs,upper,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,2688,1344,378,189,966,483,5283
+pairs,upper,0.0,position,0,either,inclusive,5,22,001,001,966,483,966,483,966,483,5357
+pairs,upper,0.0,position,0,separate,strict,1,1,001,001,850,425,850,425,850,425,5357
+pairs,upper,0.0,position,0,separate,strict,2,2 3 4,000 001,000,3150,1575,850,425,3150,1575,5281
+pairs,upper,0.0,position,0,separate,strict,3,5 6 7,000 001,000,3150,1575,850,425,3150,1575,5281
+pairs,upper,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,1526,763,84,42,850,425,5297
+pairs,upper,0.0,position,0,separate,strict,5,11,001,001,850,425,850,425,850,425,5357
+pairs,upper,0.0,position,0,separate,inclusive,1,12,001,001,850,425,850,425,850,425,5357
+pairs,upper,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,3150,1575,850,425,3150,1575,5281
+pairs,upper,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1526,763,84,42,850,425,5297
+pairs,upper,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1526,763,84,42,850,425,5297
+pairs,upper,0.0,position,0,separate,inclusive,5,22,001,001,850,425,850,425,850,425,5357
+pairs,upper,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,5306
+pairs,upper,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,5306
+pairs,upper,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,5306
+pairs,upper,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,5515
+pairs,upper,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,5306
+pairs,upper,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,5515
+pairs,upper,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,5515
+pairs,upper,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,0,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,0,either,strict,1,1,001,001,948,474,948,474,948,474,8507
+pairs,upper,0.5,position,0,either,strict,2,2 3 4,000 001,000,2940,1470,948,474,2940,1470,8431
+pairs,upper,0.5,position,0,either,strict,3,5 6 7,000 001,000,2940,1470,948,474,2940,1470,8431
+pairs,upper,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,2520,1260,360,180,948,474,8433
+pairs,upper,0.5,position,0,either,strict,5,11,001,001,948,474,948,474,948,474,8507
+pairs,upper,0.5,position,0,either,inclusive,1,12,001,001,948,474,948,474,948,474,8507
+pairs,upper,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,2940,1470,948,474,2940,1470,8431
+pairs,upper,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,2520,1260,360,180,948,474,8433
+pairs,upper,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,2520,1260,360,180,948,474,8433
+pairs,upper,0.5,position,0,either,inclusive,5,22,001,001,948,474,948,474,948,474,8507
+pairs,upper,0.5,position,0,separate,strict,1,1,001,001,842,421,842,421,842,421,8507
+pairs,upper,0.5,position,0,separate,strict,2,2 3 4,000 001,000,2940,1470,842,421,2940,1470,8431
+pairs,upper,0.5,position,0,separate,strict,3,5 6 7,000 001,000,2940,1470,842,421,2940,1470,8431
+pairs,upper,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,1432,716,78,39,842,421,8447
+pairs,upper,0.5,position,0,separate,strict,5,11,001,001,842,421,842,421,842,421,8507
+pairs,upper,0.5,position,0,separate,inclusive,1,12,001,001,842,421,842,421,842,421,8507
+pairs,upper,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,2940,1470,842,421,2940,1470,8431
+pairs,upper,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1432,716,78,39,842,421,8447
+pairs,upper,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1432,716,78,39,842,421,8447
+pairs,upper,0.5,position,0,separate,inclusive,5,22,001,001,842,421,842,421,842,421,8507
+pairs,upper,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,either,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,either,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,6,6,0,0,0,0,8456
+pairs,upper,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,6,6,0,0,0,0,8456
+pairs,upper,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,6,6,0,0,0,0,8456
+pairs,upper,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,separate,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,separate,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,8865
+pairs,upper,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,8456
+pairs,upper,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,8865
+pairs,upper,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,8865
+pairs,upper,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,0,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,upper,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,0,either,strict,1,1,001,001,966,483,966,483,966,483,11447
+pairs,narrow,0.0,position,0,either,strict,2,2 3 4,000 001,000,3150,1575,966,483,3150,1575,11371
+pairs,narrow,0.0,position,0,either,strict,3,5 6 7,000 001,000,3150,1575,966,483,3150,1575,11371
+pairs,narrow,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,2688,1344,378,189,966,483,11373
+pairs,narrow,0.0,position,0,either,strict,5,11,001,001,966,483,966,483,966,483,11447
+pairs,narrow,0.0,position,0,either,inclusive,1,12,001,001,966,483,966,483,966,483,11447
+pairs,narrow,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,3150,1575,966,483,3150,1575,11371
+pairs,narrow,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,2688,1344,378,189,966,483,11373
+pairs,narrow,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,2688,1344,378,189,966,483,11373
+pairs,narrow,0.0,position,0,either,inclusive,5,22,001,001,966,483,966,483,966,483,11447
+pairs,narrow,0.0,position,0,separate,strict,1,1,001,001,850,425,850,425,850,425,11447
+pairs,narrow,0.0,position,0,separate,strict,2,2 3 4,000 001,000,3150,1575,850,425,3150,1575,11371
+pairs,narrow,0.0,position,0,separate,strict,3,5 6 7,000 001,000,3150,1575,850,425,3150,1575,11371
+pairs,narrow,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,1526,763,84,42,850,425,11387
+pairs,narrow,0.0,position,0,separate,strict,5,11,001,001,850,425,850,425,850,425,11447
+pairs,narrow,0.0,position,0,separate,inclusive,1,12,001,001,850,425,850,425,850,425,11447
+pairs,narrow,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,3150,1575,850,425,3150,1575,11371
+pairs,narrow,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1526,763,84,42,850,425,11387
+pairs,narrow,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1526,763,84,42,850,425,11387
+pairs,narrow,0.0,position,0,separate,inclusive,5,22,001,001,850,425,850,425,850,425,11447
+pairs,narrow,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,11396
+pairs,narrow,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,11396
+pairs,narrow,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,11396
+pairs,narrow,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,11605
+pairs,narrow,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,11396
+pairs,narrow,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,11605
+pairs,narrow,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,11605
+pairs,narrow,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,0,either,strict,1,1,001,001,47,47,47,47,47,47,11579
+pairs,narrow,0.0,combined,0,either,strict,2,2 3 4,000 001,000,112,112,47,47,112,112,11373
+pairs,narrow,0.0,combined,0,either,strict,3,5 6 7,000 001,000,112,112,47,47,112,112,11373
+pairs,narrow,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,105,105,26,26,47,47,11373
+pairs,narrow,0.0,combined,0,either,strict,5,11,001,001,47,47,47,47,47,47,11579
+pairs,narrow,0.0,combined,0,either,inclusive,1,12,001,001,47,47,47,47,47,47,11579
+pairs,narrow,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,112,112,47,47,112,112,11373
+pairs,narrow,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,105,105,26,26,47,47,11373
+pairs,narrow,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,105,105,26,26,47,47,11373
+pairs,narrow,0.0,combined,0,either,inclusive,5,22,001,001,47,47,47,47,47,47,11579
+pairs,narrow,0.0,combined,0,separate,strict,1,1,001,001,35,35,35,35,35,35,11579
+pairs,narrow,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,112,112,35,35,112,112,11373
+pairs,narrow,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,112,112,35,35,112,112,11373
+pairs,narrow,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,75,75,5,5,35,35,11387
+pairs,narrow,0.0,combined,0,separate,strict,5,11,001,001,35,35,35,35,35,35,11579
+pairs,narrow,0.0,combined,0,separate,inclusive,1,12,001,001,35,35,35,35,35,35,11579
+pairs,narrow,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,112,112,35,35,112,112,11373
+pairs,narrow,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,75,75,5,5,35,35,11387
+pairs,narrow,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,75,75,5,5,35,35,11387
+pairs,narrow,0.0,combined,0,separate,inclusive,5,22,001,001,35,35,35,35,35,35,11579
+pairs,narrow,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,either,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,either,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,13285
+pairs,narrow,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,13285
+pairs,narrow,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,0,either,strict,1,1,001,001,966,483,966,483,966,483,14597
+pairs,narrow,0.1875,position,0,either,strict,2,2 3 4,000 001,000,3150,1575,966,483,3150,1575,14521
+pairs,narrow,0.1875,position,0,either,strict,3,5 6 7,000 001,000,3150,1575,966,483,3150,1575,14521
+pairs,narrow,0.1875,position,0,either,strict,4,8 9 10,001 011 101,001,2688,1344,378,189,966,483,14523
+pairs,narrow,0.1875,position,0,either,strict,5,11,001,001,966,483,966,483,966,483,14597
+pairs,narrow,0.1875,position,0,either,inclusive,1,12,001,001,966,483,966,483,966,483,14597
+pairs,narrow,0.1875,position,0,either,inclusive,2,13 14 15,000 001,000,3150,1575,966,483,3150,1575,14521
+pairs,narrow,0.1875,position,0,either,inclusive,3,16 17 18,001 011 101,001,2688,1344,378,189,966,483,14523
+pairs,narrow,0.1875,position,0,either,inclusive,4,19 20 21,001 011 101,001,2688,1344,378,189,966,483,14523
+pairs,narrow,0.1875,position,0,either,inclusive,5,22,001,001,966,483,966,483,966,483,14597
+pairs,narrow,0.1875,position,0,separate,strict,1,1,001,001,850,425,850,425,850,425,14597
+pairs,narrow,0.1875,position,0,separate,strict,2,2 3 4,000 001,000,3150,1575,850,425,3150,1575,14521
+pairs,narrow,0.1875,position,0,separate,strict,3,5 6 7,000 001,000,3150,1575,850,425,3150,1575,14521
+pairs,narrow,0.1875,position,0,separate,strict,4,8 9 10,001 011 101,001,1526,763,84,42,850,425,14537
+pairs,narrow,0.1875,position,0,separate,strict,5,11,001,001,850,425,850,425,850,425,14597
+pairs,narrow,0.1875,position,0,separate,inclusive,1,12,001,001,850,425,850,425,850,425,14597
+pairs,narrow,0.1875,position,0,separate,inclusive,2,13 14 15,000 001,000,3150,1575,850,425,3150,1575,14521
+pairs,narrow,0.1875,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1526,763,84,42,850,425,14537
+pairs,narrow,0.1875,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1526,763,84,42,850,425,14537
+pairs,narrow,0.1875,position,0,separate,inclusive,5,22,001,001,850,425,850,425,850,425,14597
+pairs,narrow,0.1875,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,14546
+pairs,narrow,0.1875,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,14546
+pairs,narrow,0.1875,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,14546
+pairs,narrow,0.1875,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,14755
+pairs,narrow,0.1875,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,14546
+pairs,narrow,0.1875,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,14755
+pairs,narrow,0.1875,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,14755
+pairs,narrow,0.1875,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,0,either,strict,1,1,001,001,47,47,47,47,47,47,14729
+pairs,narrow,0.1875,combined,0,either,strict,2,2 3 4,000 001,000,112,112,47,47,112,112,14523
+pairs,narrow,0.1875,combined,0,either,strict,3,5 6 7,000 001,000,112,112,47,47,112,112,14523
+pairs,narrow,0.1875,combined,0,either,strict,4,8 9 10,001 011 101,001,105,105,26,26,47,47,14523
+pairs,narrow,0.1875,combined,0,either,strict,5,11,001,001,47,47,47,47,47,47,14729
+pairs,narrow,0.1875,combined,0,either,inclusive,1,12,001,001,47,47,47,47,47,47,14729
+pairs,narrow,0.1875,combined,0,either,inclusive,2,13 14 15,000 001,000,112,112,47,47,112,112,14523
+pairs,narrow,0.1875,combined,0,either,inclusive,3,16 17 18,001 011 101,001,105,105,26,26,47,47,14523
+pairs,narrow,0.1875,combined,0,either,inclusive,4,19 20 21,001 011 101,001,105,105,26,26,47,47,14523
+pairs,narrow,0.1875,combined,0,either,inclusive,5,22,001,001,47,47,47,47,47,47,14729
+pairs,narrow,0.1875,combined,0,separate,strict,1,1,001,001,35,35,35,35,35,35,14729
+pairs,narrow,0.1875,combined,0,separate,strict,2,2 3 4,000 001,000,112,112,35,35,112,112,14523
+pairs,narrow,0.1875,combined,0,separate,strict,3,5 6 7,000 001,000,112,112,35,35,112,112,14523
+pairs,narrow,0.1875,combined,0,separate,strict,4,8 9 10,001 011 101,001,75,75,5,5,35,35,14537
+pairs,narrow,0.1875,combined,0,separate,strict,5,11,001,001,35,35,35,35,35,35,14729
+pairs,narrow,0.1875,combined,0,separate,inclusive,1,12,001,001,35,35,35,35,35,35,14729
+pairs,narrow,0.1875,combined,0,separate,inclusive,2,13 14 15,000 001,000,112,112,35,35,112,112,14523
+pairs,narrow,0.1875,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,75,75,5,5,35,35,14537
+pairs,narrow,0.1875,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,75,75,5,5,35,35,14537
+pairs,narrow,0.1875,combined,0,separate,inclusive,5,22,001,001,35,35,35,35,35,35,14729
+pairs,narrow,0.1875,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,either,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,either,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,either,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,either,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,either,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,either,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,separate,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,separate,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,separate,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.1875,combined,1,separate,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,16435
+pairs,narrow,0.1875,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,16435
+pairs,narrow,0.1875,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,0,either,strict,1,1,001,001,948,474,948,474,948,474,17747
+pairs,narrow,0.5,position,0,either,strict,2,2 3 4,000 001,000,2940,1470,948,474,2940,1470,17671
+pairs,narrow,0.5,position,0,either,strict,3,5 6 7,000 001,000,2940,1470,948,474,2940,1470,17671
+pairs,narrow,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,2520,1260,360,180,948,474,17673
+pairs,narrow,0.5,position,0,either,strict,5,11,001,001,948,474,948,474,948,474,17747
+pairs,narrow,0.5,position,0,either,inclusive,1,12,001,001,948,474,948,474,948,474,17747
+pairs,narrow,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,2940,1470,948,474,2940,1470,17671
+pairs,narrow,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,2520,1260,360,180,948,474,17673
+pairs,narrow,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,2520,1260,360,180,948,474,17673
+pairs,narrow,0.5,position,0,either,inclusive,5,22,001,001,948,474,948,474,948,474,17747
+pairs,narrow,0.5,position,0,separate,strict,1,1,001,001,842,421,842,421,842,421,17747
+pairs,narrow,0.5,position,0,separate,strict,2,2 3 4,000 001,000,2940,1470,842,421,2940,1470,17671
+pairs,narrow,0.5,position,0,separate,strict,3,5 6 7,000 001,000,2940,1470,842,421,2940,1470,17671
+pairs,narrow,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,1432,716,78,39,842,421,17687
+pairs,narrow,0.5,position,0,separate,strict,5,11,001,001,842,421,842,421,842,421,17747
+pairs,narrow,0.5,position,0,separate,inclusive,1,12,001,001,842,421,842,421,842,421,17747
+pairs,narrow,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,2940,1470,842,421,2940,1470,17671
+pairs,narrow,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1432,716,78,39,842,421,17687
+pairs,narrow,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1432,716,78,39,842,421,17687
+pairs,narrow,0.5,position,0,separate,inclusive,5,22,001,001,842,421,842,421,842,421,17747
+pairs,narrow,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,either,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,either,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,6,6,0,0,0,0,17696
+pairs,narrow,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,6,6,0,0,0,0,17696
+pairs,narrow,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,6,6,0,0,0,0,17696
+pairs,narrow,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,separate,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,separate,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,18105
+pairs,narrow,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,17696
+pairs,narrow,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,18105
+pairs,narrow,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,18105
+pairs,narrow,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,0,either,strict,1,1,001,001,45,45,45,45,45,45,17879
+pairs,narrow,0.5,combined,0,either,strict,2,2 3 4,000 001,000,105,105,45,45,105,105,17673
+pairs,narrow,0.5,combined,0,either,strict,3,5 6 7,000 001,000,105,105,45,45,105,105,17673
+pairs,narrow,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,98,98,24,24,45,45,17673
+pairs,narrow,0.5,combined,0,either,strict,5,11,001,001,45,45,45,45,45,45,17879
+pairs,narrow,0.5,combined,0,either,inclusive,1,12,001,001,45,45,45,45,45,45,17879
+pairs,narrow,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,105,105,45,45,105,105,17673
+pairs,narrow,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,98,98,24,24,45,45,17673
+pairs,narrow,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,98,98,24,24,45,45,17673
+pairs,narrow,0.5,combined,0,either,inclusive,5,22,001,001,45,45,45,45,45,45,17879
+pairs,narrow,0.5,combined,0,separate,strict,1,1,001,001,35,35,35,35,35,35,17879
+pairs,narrow,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,105,105,35,35,105,105,17673
+pairs,narrow,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,105,105,35,35,105,105,17673
+pairs,narrow,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,71,71,5,5,35,35,17687
+pairs,narrow,0.5,combined,0,separate,strict,5,11,001,001,35,35,35,35,35,35,17879
+pairs,narrow,0.5,combined,0,separate,inclusive,1,12,001,001,35,35,35,35,35,35,17879
+pairs,narrow,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,105,105,35,35,105,105,17673
+pairs,narrow,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,71,71,5,5,35,35,17687
+pairs,narrow,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,71,71,5,5,35,35,17687
+pairs,narrow,0.5,combined,0,separate,inclusive,5,22,001,001,35,35,35,35,35,35,17879
+pairs,narrow,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,either,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,either,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,narrow,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,1,1,0,0,1,1,19375
+pairs,narrow,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,1,1,0,0,0,0,19375
+pairs,narrow,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,0,either,strict,1,1,001,001,966,483,966,483,966,483,20687
+pairs,wide,0.0,position,0,either,strict,2,2 3 4,000 001,000,3150,1575,966,483,3150,1575,20611
+pairs,wide,0.0,position,0,either,strict,3,5 6 7,000 001,000,3150,1575,966,483,3150,1575,20611
+pairs,wide,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,2688,1344,378,189,966,483,20613
+pairs,wide,0.0,position,0,either,strict,5,11,001,001,966,483,966,483,966,483,20687
+pairs,wide,0.0,position,0,either,inclusive,1,12,001,001,966,483,966,483,966,483,20687
+pairs,wide,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,3150,1575,966,483,3150,1575,20611
+pairs,wide,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,2688,1344,378,189,966,483,20613
+pairs,wide,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,2688,1344,378,189,966,483,20613
+pairs,wide,0.0,position,0,either,inclusive,5,22,001,001,966,483,966,483,966,483,20687
+pairs,wide,0.0,position,0,separate,strict,1,1,001,001,850,425,850,425,850,425,20687
+pairs,wide,0.0,position,0,separate,strict,2,2 3 4,000 001,000,3150,1575,850,425,3150,1575,20611
+pairs,wide,0.0,position,0,separate,strict,3,5 6 7,000 001,000,3150,1575,850,425,3150,1575,20611
+pairs,wide,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,1526,763,84,42,850,425,20627
+pairs,wide,0.0,position,0,separate,strict,5,11,001,001,850,425,850,425,850,425,20687
+pairs,wide,0.0,position,0,separate,inclusive,1,12,001,001,850,425,850,425,850,425,20687
+pairs,wide,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,3150,1575,850,425,3150,1575,20611
+pairs,wide,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1526,763,84,42,850,425,20627
+pairs,wide,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1526,763,84,42,850,425,20627
+pairs,wide,0.0,position,0,separate,inclusive,5,22,001,001,850,425,850,425,850,425,20687
+pairs,wide,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,20636
+pairs,wide,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,20636
+pairs,wide,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,20636
+pairs,wide,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,20845
+pairs,wide,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,20636
+pairs,wide,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,20845
+pairs,wide,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,20845
+pairs,wide,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,0,either,strict,1,1,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,strict,2,2 3 4,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,strict,3,5 6 7,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,8,8,6,6,8,8,20898
+pairs,wide,0.0,combined,0,either,strict,5,11,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,inclusive,1,12,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,8,8,6,6,8,8,20898
+pairs,wide,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,8,8,6,6,8,8,20898
+pairs,wide,0.0,combined,0,either,inclusive,5,22,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,strict,1,1,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,8,8,3,3,8,8,20898
+pairs,wide,0.0,combined,0,separate,strict,5,11,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,inclusive,1,12,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,8,8,3,3,8,8,20898
+pairs,wide,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,8,8,3,3,8,8,20898
+pairs,wide,0.0,combined,0,separate,inclusive,5,22,001,001,8,8,8,8,8,8,20898
+pairs,wide,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,0,either,strict,1,1,001,001,966,483,966,483,966,483,23837
+pairs,wide,0.46875,position,0,either,strict,2,2 3 4,000 001,000,3150,1575,966,483,3150,1575,23761
+pairs,wide,0.46875,position,0,either,strict,3,5 6 7,000 001,000,3150,1575,966,483,3150,1575,23761
+pairs,wide,0.46875,position,0,either,strict,4,8 9 10,001 011 101,001,2688,1344,378,189,966,483,23763
+pairs,wide,0.46875,position,0,either,strict,5,11,001,001,966,483,966,483,966,483,23837
+pairs,wide,0.46875,position,0,either,inclusive,1,12,001,001,966,483,966,483,966,483,23837
+pairs,wide,0.46875,position,0,either,inclusive,2,13 14 15,000 001,000,3150,1575,966,483,3150,1575,23761
+pairs,wide,0.46875,position,0,either,inclusive,3,16 17 18,001 011 101,001,2688,1344,378,189,966,483,23763
+pairs,wide,0.46875,position,0,either,inclusive,4,19 20 21,001 011 101,001,2688,1344,378,189,966,483,23763
+pairs,wide,0.46875,position,0,either,inclusive,5,22,001,001,966,483,966,483,966,483,23837
+pairs,wide,0.46875,position,0,separate,strict,1,1,001,001,850,425,850,425,850,425,23837
+pairs,wide,0.46875,position,0,separate,strict,2,2 3 4,000 001,000,3150,1575,850,425,3150,1575,23761
+pairs,wide,0.46875,position,0,separate,strict,3,5 6 7,000 001,000,3150,1575,850,425,3150,1575,23761
+pairs,wide,0.46875,position,0,separate,strict,4,8 9 10,001 011 101,001,1526,763,84,42,850,425,23777
+pairs,wide,0.46875,position,0,separate,strict,5,11,001,001,850,425,850,425,850,425,23837
+pairs,wide,0.46875,position,0,separate,inclusive,1,12,001,001,850,425,850,425,850,425,23837
+pairs,wide,0.46875,position,0,separate,inclusive,2,13 14 15,000 001,000,3150,1575,850,425,3150,1575,23761
+pairs,wide,0.46875,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1526,763,84,42,850,425,23777
+pairs,wide,0.46875,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1526,763,84,42,850,425,23777
+pairs,wide,0.46875,position,0,separate,inclusive,5,22,001,001,850,425,850,425,850,425,23837
+pairs,wide,0.46875,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,either,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,either,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,either,strict,4,8 9 10,001 011 101,001,7,7,0,0,0,0,23786
+pairs,wide,0.46875,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,either,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,either,inclusive,3,16 17 18,001 011 101,001,7,7,0,0,0,0,23786
+pairs,wide,0.46875,position,1,either,inclusive,4,19 20 21,001 011 101,001,7,7,0,0,0,0,23786
+pairs,wide,0.46875,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,separate,strict,2,2 3 4,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,separate,strict,3,5 6 7,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,0,0,23995
+pairs,wide,0.46875,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,position,1,separate,inclusive,2,13 14 15,000 001,000,7,7,0,0,7,7,23786
+pairs,wide,0.46875,position,1,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,0,0,23995
+pairs,wide,0.46875,position,1,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,0,0,23995
+pairs,wide,0.46875,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,0,either,strict,1,1,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,strict,2,2 3 4,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,strict,3,5 6 7,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,strict,4,8 9 10,001 011 101,001,8,8,6,6,8,8,24048
+pairs,wide,0.46875,combined,0,either,strict,5,11,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,inclusive,1,12,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,inclusive,2,13 14 15,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,either,inclusive,3,16 17 18,001 011 101,001,8,8,6,6,8,8,24048
+pairs,wide,0.46875,combined,0,either,inclusive,4,19 20 21,001 011 101,001,8,8,6,6,8,8,24048
+pairs,wide,0.46875,combined,0,either,inclusive,5,22,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,strict,1,1,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,strict,2,2 3 4,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,strict,3,5 6 7,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,strict,4,8 9 10,001 011 101,001,8,8,3,3,8,8,24048
+pairs,wide,0.46875,combined,0,separate,strict,5,11,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,inclusive,1,12,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,inclusive,2,13 14 15,000 001,000,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,8,8,3,3,8,8,24048
+pairs,wide,0.46875,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,8,8,3,3,8,8,24048
+pairs,wide,0.46875,combined,0,separate,inclusive,5,22,001,001,8,8,8,8,8,8,24048
+pairs,wide,0.46875,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.46875,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,0,either,strict,1,1,001,001,948,474,948,474,948,474,26987
+pairs,wide,0.5,position,0,either,strict,2,2 3 4,000 001,000,2940,1470,948,474,2940,1470,26911
+pairs,wide,0.5,position,0,either,strict,3,5 6 7,000 001,000,2940,1470,948,474,2940,1470,26911
+pairs,wide,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,2520,1260,360,180,948,474,26913
+pairs,wide,0.5,position,0,either,strict,5,11,001,001,948,474,948,474,948,474,26987
+pairs,wide,0.5,position,0,either,inclusive,1,12,001,001,948,474,948,474,948,474,26987
+pairs,wide,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,2940,1470,948,474,2940,1470,26911
+pairs,wide,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,2520,1260,360,180,948,474,26913
+pairs,wide,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,2520,1260,360,180,948,474,26913
+pairs,wide,0.5,position,0,either,inclusive,5,22,001,001,948,474,948,474,948,474,26987
+pairs,wide,0.5,position,0,separate,strict,1,1,001,001,842,421,842,421,842,421,26987
+pairs,wide,0.5,position,0,separate,strict,2,2 3 4,000 001,000,2940,1470,842,421,2940,1470,26911
+pairs,wide,0.5,position,0,separate,strict,3,5 6 7,000 001,000,2940,1470,842,421,2940,1470,26911
+pairs,wide,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,1432,716,78,39,842,421,26927
+pairs,wide,0.5,position,0,separate,strict,5,11,001,001,842,421,842,421,842,421,26987
+pairs,wide,0.5,position,0,separate,inclusive,1,12,001,001,842,421,842,421,842,421,26987
+pairs,wide,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,2940,1470,842,421,2940,1470,26911
+pairs,wide,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1432,716,78,39,842,421,26927
+pairs,wide,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1432,716,78,39,842,421,26927
+pairs,wide,0.5,position,0,separate,inclusive,5,22,001,001,842,421,842,421,842,421,26987
+pairs,wide,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,either,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,either,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,6,6,0,0,0,0,26936
+pairs,wide,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,6,6,0,0,0,0,26936
+pairs,wide,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,6,6,0,0,0,0,26936
+pairs,wide,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,separate,strict,2,2 3 4,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,separate,strict,3,5 6 7,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,27345
+pairs,wide,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,6,6,0,0,6,6,26936
+pairs,wide,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,27345
+pairs,wide,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,27345
+pairs,wide,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,0,either,strict,1,1,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,strict,2,2 3 4,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,strict,3,5 6 7,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,6,6,4,4,6,6,27184
+pairs,wide,0.5,combined,0,either,strict,5,11,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,inclusive,1,12,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,6,6,4,4,6,6,27184
+pairs,wide,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,6,6,4,4,6,6,27184
+pairs,wide,0.5,combined,0,either,inclusive,5,22,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,strict,1,1,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,6,6,2,2,6,6,27184
+pairs,wide,0.5,combined,0,separate,strict,5,11,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,inclusive,1,12,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,6,6,2,2,6,6,27184
+pairs,wide,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,6,6,2,2,6,6,27184
+pairs,wide,0.5,combined,0,separate,inclusive,5,22,001,001,6,6,6,6,6,6,27184
+pairs,wide,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+pairs,wide,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,all,,position,0,either,strict,1,1,001,001,9302,4651,9302,4651,9302,4651,65
+pairs,all,,position,0,either,strict,2,2 3 4,000 001,000,29850,14925,9302,4651,29850,14925,1
+pairs,all,,position,0,either,strict,3,5 6 7,000 001,000,29850,14925,9302,4651,29850,14925,1
+pairs,all,,position,0,either,strict,4,8 9 10,001 011 101,001,25508,12754,3562,1781,9302,4651,3
+pairs,all,,position,0,either,strict,5,11,001,001,9302,4651,9302,4651,9302,4651,65
+pairs,all,,position,0,either,inclusive,1,12,001,001,9302,4651,9302,4651,9302,4651,65
+pairs,all,,position,0,either,inclusive,2,13 14 15,000 001,000,29850,14925,9302,4651,29850,14925,1
+pairs,all,,position,0,either,inclusive,3,16 17 18,001 011 101,001,25508,12754,3562,1781,9302,4651,3
+pairs,all,,position,0,either,inclusive,4,19 20 21,001 011 101,001,25508,12754,3562,1781,9302,4651,3
+pairs,all,,position,0,either,inclusive,5,22,001,001,9302,4651,9302,4651,9302,4651,65
+pairs,all,,position,0,separate,strict,1,1,001,001,8250,4125,8250,4125,8250,4125,65
+pairs,all,,position,0,separate,strict,2,2 3 4,000 001,000,29850,14925,8250,4125,29850,14925,1
+pairs,all,,position,0,separate,strict,3,5 6 7,000 001,000,29850,14925,8250,4125,29850,14925,1
+pairs,all,,position,0,separate,strict,4,8 9 10,001 011 101,001,14476,7238,784,392,8250,4125,65
+pairs,all,,position,0,separate,strict,5,11,001,001,8250,4125,8250,4125,8250,4125,65
+pairs,all,,position,0,separate,inclusive,1,12,001,001,8250,4125,8250,4125,8250,4125,65
+pairs,all,,position,0,separate,inclusive,2,13 14 15,000 001,000,29850,14925,8250,4125,29850,14925,1
+pairs,all,,position,0,separate,inclusive,3,16 17 18,001 011 101,001,14476,7238,784,392,8250,4125,65
+pairs,all,,position,0,separate,inclusive,4,19 20 21,001 011 101,001,14476,7238,784,392,8250,4125,65
+pairs,all,,position,0,separate,inclusive,5,22,001,001,8250,4125,8250,4125,8250,4125,65
+pairs,all,,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,either,strict,2,2 3 4,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,either,strict,3,5 6 7,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,either,strict,4,8 9 10,001 011 101,001,66,66,0,0,0,0,22
+pairs,all,,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,either,inclusive,2,13 14 15,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,either,inclusive,3,16 17 18,001 011 101,001,66,66,0,0,0,0,22
+pairs,all,,position,1,either,inclusive,4,19 20 21,001 011 101,001,66,66,0,0,0,0,22
+pairs,all,,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,separate,strict,2,2 3 4,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,separate,strict,3,5 6 7,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,separate,strict,4,8 9 10,001 011 101,001,36,36,0,0,0,0,177
+pairs,all,,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,all,,position,1,separate,inclusive,2,13 14 15,000 001,000,66,66,0,0,66,66,22
+pairs,all,,position,1,separate,inclusive,3,16 17 18,001 011 101,001,36,36,0,0,0,0,177
+pairs,all,,position,1,separate,inclusive,4,19 20 21,001 011 101,001,36,36,0,0,0,0,177
+pairs,all,,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,all,,combined,0,either,strict,1,1,001,001,175,175,175,175,175,175,221
+pairs,all,,combined,0,either,strict,2,2 3 4,000 001,000,377,377,175,175,377,377,171
+pairs,all,,combined,0,either,strict,3,5 6 7,000 001,000,377,377,175,175,377,377,171
+pairs,all,,combined,0,either,strict,4,8 9 10,001 011 101,001,353,353,103,103,175,175,171
+pairs,all,,combined,0,either,strict,5,11,001,001,175,175,175,175,175,175,221
+pairs,all,,combined,0,either,inclusive,1,12,001,001,175,175,175,175,175,175,221
+pairs,all,,combined,0,either,inclusive,2,13 14 15,000 001,000,377,377,175,175,377,377,171
+pairs,all,,combined,0,either,inclusive,3,16 17 18,001 011 101,001,353,353,103,103,175,175,171
+pairs,all,,combined,0,either,inclusive,4,19 20 21,001 011 101,001,353,353,103,103,175,175,171
+pairs,all,,combined,0,either,inclusive,5,22,001,001,175,175,175,175,175,175,221
+pairs,all,,combined,0,separate,strict,1,1,001,001,140,140,140,140,140,140,221
+pairs,all,,combined,0,separate,strict,2,2 3 4,000 001,000,377,377,140,140,377,377,171
+pairs,all,,combined,0,separate,strict,3,5 6 7,000 001,000,377,377,140,140,377,377,171
+pairs,all,,combined,0,separate,strict,4,8 9 10,001 011 101,001,256,256,31,31,140,140,221
+pairs,all,,combined,0,separate,strict,5,11,001,001,140,140,140,140,140,140,221
+pairs,all,,combined,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,221
+pairs,all,,combined,0,separate,inclusive,2,13 14 15,000 001,000,377,377,140,140,377,377,171
+pairs,all,,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,256,256,31,31,140,140,221
+pairs,all,,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,256,256,31,31,140,140,221
+pairs,all,,combined,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,221
+pairs,all,,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,either,strict,2,2 3 4,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,either,strict,3,5 6 7,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,either,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,either,inclusive,2,13 14 15,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,either,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,either,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,separate,strict,2,2 3 4,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,separate,strict,3,5 6 7,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+pairs,all,,combined,1,separate,inclusive,2,13 14 15,000 001,000,3,3,0,0,3,3,13285
+pairs,all,,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,0,0,13285
+pairs,all,,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,0,either,strict,1,1,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,strict,2,2 3 4,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,strict,3,5 6 7,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,120,120,34,34,120,120,29851
+original,lower,0.0,position,0,either,strict,5,11,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,inclusive,1,12,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,120,120,34,34,120,120,29851
+original,lower,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,120,120,34,34,120,120,29851
+original,lower,0.0,position,0,either,inclusive,5,22,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,strict,1,1,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,strict,2,2 3 4,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,strict,3,5 6 7,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,120,120,12,12,120,120,29851
+original,lower,0.0,position,0,separate,strict,5,11,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,inclusive,1,12,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,120,120,120,120,120,120,29851
+original,lower,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,120,120,12,12,120,120,29851
+original,lower,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,120,120,12,12,120,120,29851
+original,lower,0.0,position,0,separate,inclusive,5,22,001,001,120,120,120,120,120,120,29851
+original,lower,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,0,either,strict,1,1,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,strict,2,2 3 4,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,strict,3,5 6 7,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,either,strict,5,11,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,inclusive,1,12,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,either,inclusive,5,22,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,strict,1,1,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,separate,strict,5,11,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,inclusive,1,12,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,3,3,3,3,3,3,29864
+original,lower,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,3,3,0,0,3,3,29864
+original,lower,0.0,combined,0,separate,inclusive,5,22,001,001,3,3,3,3,3,3,29864
+original,lower,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,29971
+original,lower,0.5,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,29971
+original,lower,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,29971
+original,lower,0.5,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,29971
+original,lower,0.5,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,29971
+original,lower,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,29971
+original,lower,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,29971
+original,lower,0.5,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,29971
+original,lower,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,0,either,strict,1,1,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,either,strict,5,11,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,inclusive,1,12,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,either,inclusive,5,22,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,strict,1,1,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,separate,strict,5,11,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,inclusive,1,12,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,29986
+original,lower,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,4,4,0,0,4,4,29986
+original,lower,0.5,combined,0,separate,inclusive,5,22,001,001,4,4,4,4,4,4,29986
+original,lower,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,lower,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30111
+original,upper,0.0,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30111
+original,upper,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30111
+original,upper,0.0,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30111
+original,upper,0.0,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30111
+original,upper,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30111
+original,upper,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30111
+original,upper,0.0,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30111
+original,upper,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,0,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30251
+original,upper,0.5,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30251
+original,upper,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30251
+original,upper,0.5,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30251
+original,upper,0.5,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30251
+original,upper,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30251
+original,upper,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30251
+original,upper,0.5,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30251
+original,upper,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,0,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,upper,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30391
+original,narrow,0.0,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30391
+original,narrow,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30391
+original,narrow,0.0,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30391
+original,narrow,0.0,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30391
+original,narrow,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30391
+original,narrow,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30391
+original,narrow,0.0,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30391
+original,narrow,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,0,either,strict,1,1,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,10,10,2,2,10,10,30392
+original,narrow,0.0,combined,0,either,strict,5,11,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,inclusive,1,12,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,10,10,2,2,10,10,30392
+original,narrow,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,10,10,2,2,10,10,30392
+original,narrow,0.0,combined,0,either,inclusive,5,22,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,strict,1,1,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,10,10,0,0,10,10,30392
+original,narrow,0.0,combined,0,separate,strict,5,11,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,inclusive,1,12,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,10,10,0,0,10,10,30392
+original,narrow,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,10,10,0,0,10,10,30392
+original,narrow,0.0,combined,0,separate,inclusive,5,22,001,001,10,10,10,10,10,10,30392
+original,narrow,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30531
+original,narrow,0.1875,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30531
+original,narrow,0.1875,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30531
+original,narrow,0.1875,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30531
+original,narrow,0.1875,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30531
+original,narrow,0.1875,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30531
+original,narrow,0.1875,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30531
+original,narrow,0.1875,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,0,either,strict,1,1,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,strict,4,8 9 10,001 011 101,001,10,10,2,2,10,10,30532
+original,narrow,0.1875,combined,0,either,strict,5,11,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,inclusive,1,12,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,either,inclusive,3,16 17 18,001 011 101,001,10,10,2,2,10,10,30532
+original,narrow,0.1875,combined,0,either,inclusive,4,19 20 21,001 011 101,001,10,10,2,2,10,10,30532
+original,narrow,0.1875,combined,0,either,inclusive,5,22,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,strict,1,1,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,strict,4,8 9 10,001 011 101,001,10,10,0,0,10,10,30532
+original,narrow,0.1875,combined,0,separate,strict,5,11,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,inclusive,1,12,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,10,10,0,0,10,10,30532
+original,narrow,0.1875,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,10,10,0,0,10,10,30532
+original,narrow,0.1875,combined,0,separate,inclusive,5,22,001,001,10,10,10,10,10,10,30532
+original,narrow,0.1875,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.1875,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30671
+original,narrow,0.5,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30671
+original,narrow,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30671
+original,narrow,0.5,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30671
+original,narrow,0.5,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30671
+original,narrow,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30671
+original,narrow,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30671
+original,narrow,0.5,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30671
+original,narrow,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,0,either,strict,1,1,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,10,10,2,2,10,10,30672
+original,narrow,0.5,combined,0,either,strict,5,11,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,inclusive,1,12,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,10,10,2,2,10,10,30672
+original,narrow,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,10,10,2,2,10,10,30672
+original,narrow,0.5,combined,0,either,inclusive,5,22,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,strict,1,1,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,10,10,0,0,10,10,30672
+original,narrow,0.5,combined,0,separate,strict,5,11,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,inclusive,1,12,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,10,10,0,0,10,10,30672
+original,narrow,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,10,10,0,0,10,10,30672
+original,narrow,0.5,combined,0,separate,inclusive,5,22,001,001,10,10,10,10,10,10,30672
+original,narrow,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,narrow,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30811
+original,wide,0.0,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30811
+original,wide,0.0,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30811
+original,wide,0.0,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30811
+original,wide,0.0,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30811
+original,wide,0.0,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30811
+original,wide,0.0,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30811
+original,wide,0.0,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30811
+original,wide,0.0,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,0,either,strict,1,1,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,strict,4,8 9 10,001 011 101,001,4,4,3,3,4,4,30822
+original,wide,0.0,combined,0,either,strict,5,11,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,inclusive,1,12,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,either,inclusive,3,16 17 18,001 011 101,001,4,4,3,3,4,4,30822
+original,wide,0.0,combined,0,either,inclusive,4,19 20 21,001 011 101,001,4,4,3,3,4,4,30822
+original,wide,0.0,combined,0,either,inclusive,5,22,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,strict,1,1,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,strict,4,8 9 10,001 011 101,001,4,4,2,2,4,4,30822
+original,wide,0.0,combined,0,separate,strict,5,11,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,inclusive,1,12,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,30822
+original,wide,0.0,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,4,4,2,2,4,4,30822
+original,wide,0.0,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,4,4,2,2,4,4,30822
+original,wide,0.0,combined,0,separate,inclusive,5,22,001,001,4,4,4,4,4,4,30822
+original,wide,0.0,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.0,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,30951
+original,wide,0.46875,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,30951
+original,wide,0.46875,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,30951
+original,wide,0.46875,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,30951
+original,wide,0.46875,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,30951
+original,wide,0.46875,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,30951
+original,wide,0.46875,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,30951
+original,wide,0.46875,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,30951
+original,wide,0.46875,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,0,either,strict,1,1,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,strict,4,8 9 10,001 011 101,001,4,4,3,3,4,4,30962
+original,wide,0.46875,combined,0,either,strict,5,11,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,inclusive,1,12,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,either,inclusive,3,16 17 18,001 011 101,001,4,4,3,3,4,4,30962
+original,wide,0.46875,combined,0,either,inclusive,4,19 20 21,001 011 101,001,4,4,3,3,4,4,30962
+original,wide,0.46875,combined,0,either,inclusive,5,22,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,strict,1,1,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,strict,4,8 9 10,001 011 101,001,4,4,2,2,4,4,30962
+original,wide,0.46875,combined,0,separate,strict,5,11,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,inclusive,1,12,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,4,4,2,2,4,4,30962
+original,wide,0.46875,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,4,4,2,2,4,4,30962
+original,wide,0.46875,combined,0,separate,inclusive,5,22,001,001,4,4,4,4,4,4,30962
+original,wide,0.46875,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.46875,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,0,either,strict,1,1,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,strict,4,8 9 10,001 011 101,001,140,140,40,40,140,140,31091
+original,wide,0.5,position,0,either,strict,5,11,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,inclusive,1,12,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,either,inclusive,3,16 17 18,001 011 101,001,140,140,40,40,140,140,31091
+original,wide,0.5,position,0,either,inclusive,4,19 20 21,001 011 101,001,140,140,40,40,140,140,31091
+original,wide,0.5,position,0,either,inclusive,5,22,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,strict,1,1,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,strict,2,2 3 4,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,strict,3,5 6 7,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,strict,4,8 9 10,001 011 101,001,140,140,15,15,140,140,31091
+original,wide,0.5,position,0,separate,strict,5,11,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,inclusive,1,12,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,inclusive,2,13 14 15,000 001,000,140,140,140,140,140,140,31091
+original,wide,0.5,position,0,separate,inclusive,3,16 17 18,001 011 101,001,140,140,15,15,140,140,31091
+original,wide,0.5,position,0,separate,inclusive,4,19 20 21,001 011 101,001,140,140,15,15,140,140,31091
+original,wide,0.5,position,0,separate,inclusive,5,22,001,001,140,140,140,140,140,140,31091
+original,wide,0.5,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,0,either,strict,1,1,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,strict,4,8 9 10,001 011 101,001,4,4,3,3,4,4,31102
+original,wide,0.5,combined,0,either,strict,5,11,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,inclusive,1,12,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,either,inclusive,3,16 17 18,001 011 101,001,4,4,3,3,4,4,31102
+original,wide,0.5,combined,0,either,inclusive,4,19 20 21,001 011 101,001,4,4,3,3,4,4,31102
+original,wide,0.5,combined,0,either,inclusive,5,22,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,strict,1,1,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,strict,2,2 3 4,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,strict,3,5 6 7,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,strict,4,8 9 10,001 011 101,001,4,4,2,2,4,4,31102
+original,wide,0.5,combined,0,separate,strict,5,11,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,inclusive,1,12,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,inclusive,2,13 14 15,000 001,000,4,4,4,4,4,4,31102
+original,wide,0.5,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,4,4,2,2,4,4,31102
+original,wide,0.5,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,4,4,2,2,4,4,31102
+original,wide,0.5,combined,0,separate,inclusive,5,22,001,001,4,4,4,4,4,4,31102
+original,wide,0.5,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,wide,0.5,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,all,,position,0,either,strict,1,1,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,strict,2,2 3 4,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,strict,3,5 6 7,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,strict,4,8 9 10,001 011 101,001,1380,1380,394,394,1380,1380,29851
+original,all,,position,0,either,strict,5,11,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,inclusive,1,12,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,inclusive,2,13 14 15,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,either,inclusive,3,16 17 18,001 011 101,001,1380,1380,394,394,1380,1380,29851
+original,all,,position,0,either,inclusive,4,19 20 21,001 011 101,001,1380,1380,394,394,1380,1380,29851
+original,all,,position,0,either,inclusive,5,22,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,strict,1,1,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,strict,2,2 3 4,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,strict,3,5 6 7,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,strict,4,8 9 10,001 011 101,001,1380,1380,147,147,1380,1380,29851
+original,all,,position,0,separate,strict,5,11,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,inclusive,1,12,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,inclusive,2,13 14 15,000 001,000,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,0,separate,inclusive,3,16 17 18,001 011 101,001,1380,1380,147,147,1380,1380,29851
+original,all,,position,0,separate,inclusive,4,19 20 21,001 011 101,001,1380,1380,147,147,1380,1380,29851
+original,all,,position,0,separate,inclusive,5,22,001,001,1380,1380,1380,1380,1380,1380,29851
+original,all,,position,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,all,,position,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,all,,position,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,all,,position,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,all,,position,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,all,,position,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,all,,position,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,all,,position,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,all,,position,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,all,,position,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,all,,combined,0,either,strict,1,1,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,either,strict,2,2 3 4,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,either,strict,3,5 6 7,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,either,strict,4,8 9 10,001 011 101,001,49,49,15,15,49,49,29864
+original,all,,combined,0,either,strict,5,11,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,either,inclusive,1,12,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,either,inclusive,2,13 14 15,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,either,inclusive,3,16 17 18,001 011 101,001,49,49,15,15,49,49,29864
+original,all,,combined,0,either,inclusive,4,19 20 21,001 011 101,001,49,49,15,15,49,49,29864
+original,all,,combined,0,either,inclusive,5,22,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,strict,1,1,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,strict,2,2 3 4,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,strict,3,5 6 7,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,strict,4,8 9 10,001 011 101,001,49,49,6,6,49,49,29864
+original,all,,combined,0,separate,strict,5,11,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,inclusive,1,12,001,001,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,inclusive,2,13 14 15,000 001,000,49,49,49,49,49,49,29864
+original,all,,combined,0,separate,inclusive,3,16 17 18,001 011 101,001,49,49,6,6,49,49,29864
+original,all,,combined,0,separate,inclusive,4,19 20 21,001 011 101,001,49,49,6,6,49,49,29864
+original,all,,combined,0,separate,inclusive,5,22,001,001,49,49,49,49,49,49,29864
+original,all,,combined,1,either,strict,1,1,001,001,0,0,0,0,0,0,
+original,all,,combined,1,either,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,either,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,either,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,either,strict,5,11,001,001,0,0,0,0,0,0,
+original,all,,combined,1,either,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,all,,combined,1,either,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,either,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,either,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,either,inclusive,5,22,001,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,strict,1,1,001,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,strict,2,2 3 4,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,separate,strict,3,5 6 7,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,separate,strict,4,8 9 10,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,strict,5,11,001,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,inclusive,1,12,001,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,inclusive,2,13 14 15,000 001,000,0,0,0,0,0,0,
+original,all,,combined,1,separate,inclusive,3,16 17 18,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,inclusive,4,19 20 21,001 011 101,001,0,0,0,0,0,0,
+original,all,,combined,1,separate,inclusive,5,22,001,001,0,0,0,0,0,0,

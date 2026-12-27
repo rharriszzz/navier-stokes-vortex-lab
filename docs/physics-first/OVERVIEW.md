@@ -254,6 +254,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![Arrows showing the change of tracing on Wide and Narrow. On Wide the horizontal directions differ. On Narrow one vertical distance is twice the other.](r410/arrows.png)
 
+**How far did the drawing move?** When both arrows point up, we want to distinguish a 2 µm move from a 1 µm move. [A cutoff halfway between them](RING_VERTICAL.md) can fail in both directions. At 0.7 µm between saved marks, the long move can measure 1.4 µm. At 0.8 µm the short move can measure 1.6 µm. In the model, keeping all four directions and one answer about either side works for every grid through ⅔ µm per step.
+
+![Three cases on Narrow show how grid spacing and offset change which redraw exceeds the midpoint.](r411/vertical.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

@@ -6,6 +6,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **[Project retrospective · 24 December 2026](../../PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
+**Scientific R411 · 27 December 2026.** [Did either outline move vertically by more than 1.5 µm?](RING_VERTICAL.md) With all four directions, one answer separates the two groups for **every offset through ⅔ µm between saved marks**. A match is possible at every spacing above ⅔ and below 1 µm. At exactly 1 µm the five modeled positions align again. Both signed circulation changes can agree in three Narrow examples. · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Scientific R410 · 27 December 2026.** With [both movement displays saved to tenths](RING_ARROWS.md), **keeping left, still or right on both sides** resolves all 19 remaining matches between pairs. With signed circulation the facing side suffices. Without sizes even all four directions leave 66 matches, three with circulation. In every one a 2 µm vertical change can look like a 1 µm change. · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R409 · 27 December 2026.** [Keeping one decimal place](RING_DISPLAY.md) can give **the same movement reports for incompatible and accurate pairs**. At 0.54 µm between image marks, two pairs on Wide both report −0.7 and +0.7 µm. Their signed circulation changes can also agree. Saving hundredths keeps all opposite groups distinct on the ten maps for increments through 1 µm. · [Next task](../../SESSION_HANDOFF.md#next-task)

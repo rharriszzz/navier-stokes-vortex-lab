@@ -1,0 +1,353 @@
+problem,case,width_mm,measurement,keep_signs,layout,rule,eligible_orders,eligible_comparisons,before_orders,before_comparisons,true_orders,true_comparisons,any_orders,any_comparisons,status,safe_regions,zero_safe_regions,limit,included,zero_limit,zero_included
+pairs,lower,0.0,position,0,either,strict,2340,1170,2340,1170,680,340,2340,1170,match,,,0,0,0,0
+pairs,lower,0.0,position,0,either,inclusive,2340,1170,2340,1170,680,340,2340,1170,match,,,0,0,0,0
+pairs,lower,0.0,position,0,separate,strict,2340,1170,2340,1170,632,316,2340,1170,match,,,0,0,0,0
+pairs,lower,0.0,position,0,separate,inclusive,2340,1170,2340,1170,632,316,2340,1170,match,,,0,0,0,0
+pairs,lower,0.0,position,1,either,strict,2340,1170,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,lower,0.0,position,1,either,inclusive,2340,1170,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,lower,0.0,position,1,separate,strict,2340,1170,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,lower,0.0,position,1,separate,inclusive,2340,1170,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,lower,0.0,combined,0,either,strict,9,9,9,9,4,4,9,9,match,,,0,0,0,0
+pairs,lower,0.0,combined,0,either,inclusive,9,9,9,9,4,4,9,9,match,,,0,0,0,0
+pairs,lower,0.0,combined,0,separate,strict,9,9,9,9,4,4,9,9,match,,,0,0,0,0
+pairs,lower,0.0,combined,0,separate,inclusive,9,9,9,9,4,4,9,9,match,,,0,0,0,0
+pairs,lower,0.0,combined,1,either,strict,9,9,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.0,combined,1,either,inclusive,9,9,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.0,combined,1,separate,strict,9,9,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.0,combined,1,separate,inclusive,9,9,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.5,position,0,either,strict,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,lower,0.5,position,0,either,inclusive,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,lower,0.5,position,0,separate,strict,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,lower,0.5,position,0,separate,inclusive,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,lower,0.5,position,1,either,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,lower,0.5,position,1,either,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,lower,0.5,position,1,separate,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,lower,0.5,position,1,separate,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,lower,0.5,combined,0,either,strict,17,17,17,17,10,10,17,17,match,,,0,0,0,0
+pairs,lower,0.5,combined,0,either,inclusive,17,17,17,17,10,10,17,17,match,,,0,0,0,0
+pairs,lower,0.5,combined,0,separate,strict,17,17,17,17,9,9,17,17,match,,,0,0,0,0
+pairs,lower,0.5,combined,0,separate,inclusive,17,17,17,17,9,9,17,17,match,,,0,0,0,0
+pairs,lower,0.5,combined,1,either,strict,17,17,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.5,combined,1,either,inclusive,17,17,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.5,combined,1,separate,strict,17,17,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,lower,0.5,combined,1,separate,inclusive,17,17,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,upper,0.0,position,0,either,strict,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,upper,0.0,position,0,either,inclusive,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,upper,0.0,position,0,separate,strict,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,upper,0.0,position,0,separate,inclusive,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,upper,0.0,position,1,either,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,upper,0.0,position,1,either,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,upper,0.0,position,1,separate,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,upper,0.0,position,1,separate,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,upper,0.0,combined,0,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,0,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,0,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,0,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,1,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,1,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,1,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.0,combined,1,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,position,0,either,strict,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,upper,0.5,position,0,either,inclusive,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,upper,0.5,position,0,separate,strict,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,upper,0.5,position,0,separate,inclusive,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,upper,0.5,position,1,either,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,upper,0.5,position,1,either,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,upper,0.5,position,1,separate,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,upper,0.5,position,1,separate,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,upper,0.5,combined,0,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,0,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,0,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,0,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,1,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,1,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,1,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,upper,0.5,combined,1,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+pairs,narrow,0.0,position,0,either,strict,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.0,position,0,either,inclusive,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.0,position,0,separate,strict,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.0,position,0,separate,inclusive,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.0,position,1,either,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,position,1,either,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,position,1,separate,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,position,1,separate,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,combined,0,either,strict,112,112,112,112,47,47,112,112,match,,,0,0,0,0
+pairs,narrow,0.0,combined,0,either,inclusive,112,112,112,112,47,47,112,112,match,,,0,0,0,0
+pairs,narrow,0.0,combined,0,separate,strict,112,112,112,112,35,35,112,112,match,,,0,0,0,0
+pairs,narrow,0.0,combined,0,separate,inclusive,112,112,112,112,35,35,112,112,match,,,0,0,0,0
+pairs,narrow,0.0,combined,1,either,strict,112,112,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,combined,1,either,inclusive,112,112,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,combined,1,separate,strict,112,112,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.0,combined,1,separate,inclusive,112,112,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,position,0,either,strict,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.1875,position,0,either,inclusive,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.1875,position,0,separate,strict,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.1875,position,0,separate,inclusive,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,narrow,0.1875,position,1,either,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,position,1,either,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,position,1,separate,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,position,1,separate,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,combined,0,either,strict,112,112,112,112,47,47,112,112,match,,,0,0,0,0
+pairs,narrow,0.1875,combined,0,either,inclusive,112,112,112,112,47,47,112,112,match,,,0,0,0,0
+pairs,narrow,0.1875,combined,0,separate,strict,112,112,112,112,35,35,112,112,match,,,0,0,0,0
+pairs,narrow,0.1875,combined,0,separate,inclusive,112,112,112,112,35,35,112,112,match,,,0,0,0,0
+pairs,narrow,0.1875,combined,1,either,strict,112,112,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,combined,1,either,inclusive,112,112,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,combined,1,separate,strict,112,112,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.1875,combined,1,separate,inclusive,112,112,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,position,0,either,strict,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,narrow,0.5,position,0,either,inclusive,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,narrow,0.5,position,0,separate,strict,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,narrow,0.5,position,0,separate,inclusive,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,narrow,0.5,position,1,either,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,position,1,either,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,position,1,separate,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,position,1,separate,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,combined,0,either,strict,105,105,105,105,45,45,105,105,match,,,0,0,0,0
+pairs,narrow,0.5,combined,0,either,inclusive,105,105,105,105,45,45,105,105,match,,,0,0,0,0
+pairs,narrow,0.5,combined,0,separate,strict,105,105,105,105,35,35,105,105,match,,,0,0,0,0
+pairs,narrow,0.5,combined,0,separate,inclusive,105,105,105,105,35,35,105,105,match,,,0,0,0,0
+pairs,narrow,0.5,combined,1,either,strict,105,105,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,combined,1,either,inclusive,105,105,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,combined,1,separate,strict,105,105,1,1,0,0,1,1,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,narrow,0.5,combined,1,separate,inclusive,105,105,1,1,0,0,1,1,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.0,position,0,either,strict,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,wide,0.0,position,0,either,inclusive,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,wide,0.0,position,0,separate,strict,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,wide,0.0,position,0,separate,inclusive,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,wide,0.0,position,1,either,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.0,position,1,either,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.0,position,1,separate,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.0,position,1,separate,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.0,combined,0,either,strict,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.0,combined,0,either,inclusive,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.0,combined,0,separate,strict,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.0,combined,0,separate,inclusive,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.0,combined,1,either,strict,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.0,combined,1,either,inclusive,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.0,combined,1,separate,strict,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.0,combined,1,separate,inclusive,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.46875,position,0,either,strict,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,wide,0.46875,position,0,either,inclusive,3150,1575,3150,1575,966,483,3150,1575,match,,,0,0,0,0
+pairs,wide,0.46875,position,0,separate,strict,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,wide,0.46875,position,0,separate,inclusive,3150,1575,3150,1575,850,425,3150,1575,match,,,0,0,0,0
+pairs,wide,0.46875,position,1,either,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.46875,position,1,either,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.46875,position,1,separate,strict,3150,1575,7,7,0,0,7,7,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.46875,position,1,separate,inclusive,3150,1575,7,7,0,0,7,7,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.46875,combined,0,either,strict,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.46875,combined,0,either,inclusive,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.46875,combined,0,separate,strict,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.46875,combined,0,separate,inclusive,8,8,8,8,8,8,8,8,match,,,0,0,0,0
+pairs,wide,0.46875,combined,1,either,strict,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.46875,combined,1,either,inclusive,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.46875,combined,1,separate,strict,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.46875,combined,1,separate,inclusive,8,8,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.5,position,0,either,strict,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,wide,0.5,position,0,either,inclusive,2940,1470,2940,1470,948,474,2940,1470,match,,,0,0,0,0
+pairs,wide,0.5,position,0,separate,strict,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,wide,0.5,position,0,separate,inclusive,2940,1470,2940,1470,842,421,2940,1470,match,,,0,0,0,0
+pairs,wide,0.5,position,1,either,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.5,position,1,either,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.5,position,1,separate,strict,2940,1470,6,6,0,0,6,6,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,wide,0.5,position,1,separate,inclusive,2940,1470,6,6,0,0,6,6,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,wide,0.5,combined,0,either,strict,6,6,6,6,6,6,6,6,match,,,0,0,0,0
+pairs,wide,0.5,combined,0,either,inclusive,6,6,6,6,6,6,6,6,match,,,0,0,0,0
+pairs,wide,0.5,combined,0,separate,strict,6,6,6,6,6,6,6,6,match,,,0,0,0,0
+pairs,wide,0.5,combined,0,separate,inclusive,6,6,6,6,6,6,6,6,match,,,0,0,0,0
+pairs,wide,0.5,combined,1,either,strict,6,6,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.5,combined,1,either,inclusive,6,6,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.5,combined,1,separate,strict,6,6,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,wide,0.5,combined,1,separate,inclusive,6,6,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+pairs,all,,position,0,either,strict,29850,14925,29850,14925,9302,4651,29850,14925,match,,,0,0,0,0
+pairs,all,,position,0,either,inclusive,29850,14925,29850,14925,9302,4651,29850,14925,match,,,0,0,0,0
+pairs,all,,position,0,separate,strict,29850,14925,29850,14925,8250,4125,29850,14925,match,,,0,0,0,0
+pairs,all,,position,0,separate,inclusive,29850,14925,29850,14925,8250,4125,29850,14925,match,,,0,0,0,0
+pairs,all,,position,1,either,strict,29850,14925,66,66,0,0,66,66,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,all,,position,1,either,inclusive,29850,14925,66,66,0,0,66,66,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,all,,position,1,separate,strict,29850,14925,66,66,0,0,66,66,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,all,,position,1,separate,inclusive,29850,14925,66,66,0,0,66,66,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,all,,combined,0,either,strict,377,377,377,377,175,175,377,377,match,,,0,0,0,0
+pairs,all,,combined,0,either,inclusive,377,377,377,377,175,175,377,377,match,,,0,0,0,0
+pairs,all,,combined,0,separate,strict,377,377,377,377,140,140,377,377,match,,,0,0,0,0
+pairs,all,,combined,0,separate,inclusive,377,377,377,377,140,140,377,377,match,,,0,0,0,0
+pairs,all,,combined,1,either,strict,377,377,3,3,0,0,3,3,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,all,,combined,1,either,inclusive,377,377,3,3,0,0,3,3,match,1 5,1 3 4 5,2/3,1,2/3,1
+pairs,all,,combined,1,separate,strict,377,377,3,3,0,0,3,3,match,1 5,1 4 5,2/3,1,2/3,1
+pairs,all,,combined,1,separate,inclusive,377,377,3,3,0,0,3,3,match,1 5,1 3 4 5,2/3,1,2/3,1
+original,lower,0.0,position,0,either,strict,120,120,120,120,120,120,120,120,match,,,0,0,0,0
+original,lower,0.0,position,0,either,inclusive,120,120,120,120,120,120,120,120,match,,,0,0,0,0
+original,lower,0.0,position,0,separate,strict,120,120,120,120,120,120,120,120,match,,,0,0,0,0
+original,lower,0.0,position,0,separate,inclusive,120,120,120,120,120,120,120,120,match,,,0,0,0,0
+original,lower,0.0,position,1,either,strict,120,120,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,position,1,either,inclusive,120,120,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,position,1,separate,strict,120,120,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,position,1,separate,inclusive,120,120,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,combined,0,either,strict,3,3,3,3,3,3,3,3,match,,,0,0,0,0
+original,lower,0.0,combined,0,either,inclusive,3,3,3,3,3,3,3,3,match,,,0,0,0,0
+original,lower,0.0,combined,0,separate,strict,3,3,3,3,3,3,3,3,match,,,0,0,0,0
+original,lower,0.0,combined,0,separate,inclusive,3,3,3,3,3,3,3,3,match,,,0,0,0,0
+original,lower,0.0,combined,1,either,strict,3,3,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,combined,1,either,inclusive,3,3,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,combined,1,separate,strict,3,3,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.0,combined,1,separate,inclusive,3,3,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,lower,0.5,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,lower,0.5,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,lower,0.5,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,lower,0.5,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,combined,0,either,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,lower,0.5,combined,0,either,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,lower,0.5,combined,0,separate,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,lower,0.5,combined,0,separate,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,lower,0.5,combined,1,either,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,combined,1,either,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,combined,1,separate,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,lower,0.5,combined,1,separate,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.0,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.0,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.0,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.0,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.0,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.0,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.0,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.0,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.0,combined,0,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,0,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,0,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,0,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,1,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,1,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,1,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.0,combined,1,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.5,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.5,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.5,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,upper,0.5,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.5,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.5,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.5,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,upper,0.5,combined,0,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,0,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,0,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,0,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,1,either,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,1,either,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,1,separate,strict,0,0,0,0,0,0,0,0,no link,,,,,,
+original,upper,0.5,combined,1,separate,inclusive,0,0,0,0,0,0,0,0,no link,,,,,,
+original,narrow,0.0,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.0,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.0,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.0,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.0,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,combined,0,either,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.0,combined,0,either,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.0,combined,0,separate,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.0,combined,0,separate,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.0,combined,1,either,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,combined,1,either,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,combined,1,separate,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.0,combined,1,separate,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.1875,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.1875,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.1875,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.1875,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,combined,0,either,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.1875,combined,0,either,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.1875,combined,0,separate,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.1875,combined,0,separate,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.1875,combined,1,either,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,combined,1,either,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,combined,1,separate,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.1875,combined,1,separate,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.5,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.5,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.5,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,narrow,0.5,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,combined,0,either,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.5,combined,0,either,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.5,combined,0,separate,strict,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.5,combined,0,separate,inclusive,10,10,10,10,10,10,10,10,match,,,0,0,0,0
+original,narrow,0.5,combined,1,either,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,combined,1,either,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,combined,1,separate,strict,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,narrow,0.5,combined,1,separate,inclusive,10,10,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.0,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.0,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.0,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.0,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,combined,0,either,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.0,combined,0,either,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.0,combined,0,separate,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.0,combined,0,separate,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.0,combined,1,either,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,combined,1,either,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,combined,1,separate,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.0,combined,1,separate,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.46875,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.46875,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.46875,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.46875,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,combined,0,either,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.46875,combined,0,either,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.46875,combined,0,separate,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.46875,combined,0,separate,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.46875,combined,1,either,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,combined,1,either,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,combined,1,separate,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.46875,combined,1,separate,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,position,0,either,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.5,position,0,either,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.5,position,0,separate,strict,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.5,position,0,separate,inclusive,140,140,140,140,140,140,140,140,match,,,0,0,0,0
+original,wide,0.5,position,1,either,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,position,1,either,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,position,1,separate,strict,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,position,1,separate,inclusive,140,140,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,combined,0,either,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.5,combined,0,either,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.5,combined,0,separate,strict,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.5,combined,0,separate,inclusive,4,4,4,4,4,4,4,4,match,,,0,0,0,0
+original,wide,0.5,combined,1,either,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,combined,1,either,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,combined,1,separate,strict,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,wide,0.5,combined,1,separate,inclusive,4,4,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,position,0,either,strict,1380,1380,1380,1380,1380,1380,1380,1380,match,,,0,0,0,0
+original,all,,position,0,either,inclusive,1380,1380,1380,1380,1380,1380,1380,1380,match,,,0,0,0,0
+original,all,,position,0,separate,strict,1380,1380,1380,1380,1380,1380,1380,1380,match,,,0,0,0,0
+original,all,,position,0,separate,inclusive,1380,1380,1380,1380,1380,1380,1380,1380,match,,,0,0,0,0
+original,all,,position,1,either,strict,1380,1380,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,position,1,either,inclusive,1380,1380,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,position,1,separate,strict,1380,1380,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,position,1,separate,inclusive,1380,1380,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,combined,0,either,strict,49,49,49,49,49,49,49,49,match,,,0,0,0,0
+original,all,,combined,0,either,inclusive,49,49,49,49,49,49,49,49,match,,,0,0,0,0
+original,all,,combined,0,separate,strict,49,49,49,49,49,49,49,49,match,,,0,0,0,0
+original,all,,combined,0,separate,inclusive,49,49,49,49,49,49,49,49,match,,,0,0,0,0
+original,all,,combined,1,either,strict,49,49,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,combined,1,either,inclusive,49,49,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,combined,1,separate,strict,49,49,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
+original,all,,combined,1,separate,inclusive,49,49,0,0,0,0,0,0,separated,1 2 3 4 5,1 2 3 4 5,1,1,1,1
