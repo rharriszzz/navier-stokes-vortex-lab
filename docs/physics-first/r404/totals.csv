@@ -1,0 +1,9 @@
+problem,measurement,scope,maps,h_x,h_z,h_den,h_um,compared,eligible,zero,g_x,g_z,g_den,g_um,first_individual,first_separate,first_joint_links,first_joint_disjoint,first_disjoint_at_max_links,first_links_at_max_disjoint,recover_links_x,recover_links_z,recover_links_den,recover_links_um,recover_disjoint_x,recover_disjoint_z,recover_disjoint_den,recover_disjoint_um,prior_individual,prior_separate,prior_joint_links,prior_joint_disjoint,prior_disjoint_at_max_links,prior_links_at_max_disjoint
+pairs,position,first,10,1,0,4,0.250000000,14925,14925,1067,0,0,1,0.000000000,10,10,10,10,10,10,1,0,2,0.500000000,0,0,1,0.000000000,29,10,29,10,10,29
+pairs,position,own,10,,,,,14925,14925,1067,0,0,1,0.000000000,10,10,10,10,10,10,1,0,2,0.500000000,0,0,1,0.000000000,29,10,29,10,10,29
+pairs,combined,first,3,1,0,3,0.333333333,14925,377,177,-2,3,24,0.133173018,3,3,3,3,3,3,-2,3,24,0.133173018,-2,3,24,0.133173018,3,3,3,3,3,3
+pairs,combined,own,8,,,,,14925,377,177,0,0,1,0.000000000,7,7,7,7,7,7,-2,3,24,0.133173018,-2,3,24,0.133173018,10,10,10,10,10,10
+original,position,first,10,-1,1,4,0.183012702,1380,1380,472,3,1,8,0.591506351,19,19,10,10,10,10,1,3,8,0.774519053,3,1,8,0.591506351,38,19,20,10,10,20
+original,position,own,10,,,,,1380,1380,472,3,1,8,0.591506351,19,19,10,10,10,10,1,3,8,0.774519053,3,1,8,0.591506351,38,19,20,10,10,20
+original,combined,first,3,1,0,4,0.250000000,1380,49,40,1,2,8,0.558012702,3,3,3,3,3,3,1,2,8,0.558012702,1,2,8,0.558012702,3,3,3,3,3,3
+original,combined,own,8,,,,,1380,49,40,0,0,1,0.000000000,13,13,13,13,13,13,1,2,8,0.558012702,1,2,8,0.558012702,16,16,16,16,16,16
