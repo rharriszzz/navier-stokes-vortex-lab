@@ -12989,3 +12989,13 @@ Stopped at the reference comparison. No full historical suite, new sample, relea
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No unattended interval, transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 8a6f3dc and R418 start 3f805b7 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Find the least g allowing an opposite-group match as the coordinate allowance h/2 varies, on each map and across maps. Include both references, both tests, all first ties and the example at half the Narrow shift. Independently check interval coverage, assignments, exclusions, both limits and the clean replay. Stop at this comparison of first matches or an earlier scientific, resource, ownership or permission stop. After verified R418 publication use `/new` on daisy, then send **Continue** for one task. The fixed-spacing comparison is saved. The next task needs a new derivation for a range of coordinate errors. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a difficult derivation or unresolved discrepancy and medium for routine packaging alone.
+
+## R419 · 2026-12-26 · Scientific R405 — First matches as both recording errors vary
+
+User request
+
+> continue
+
+**Started.** One bounded [comparison of first matches](SESSION_HANDOFF.md#next-task) on retained PC/WSL2 daisy. R418 closed. Kept the six earlier local edits separate and verified their recovery. Clean fast-forward synchronization at 39b575d on research/water-vortex-limits with tracking and live tips confirmed. Scoped start and delivery only. No unattended interval, transfer or merge.
+
+Find the least reference shift g per tracing allowing an opposite-group match as the saved coordinate allowance h/2 varies, and the first h for given g, especially half the earlier Narrow shift. Preserve the ten maps, saved errors, shared shifts, signs, groups, exclusions, numerical terms and prior stops. Include both references and both tests, each map and the earliest match anywhere. Verify prerequisites and replay. Independently check all orders, intervals, endpoint ties, assignments, exclusions and both earlier limits. Supply examples, tables, a figure, tests and a clean replay. Revisit production and measurement separately. Stop at this comparison or an earlier scientific, resource, ownership or permission stop. No new sample, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
