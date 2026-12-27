@@ -13055,3 +13055,15 @@ Stopped at this comparison of first matches. No full historical suite, new sampl
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No unattended interval, transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 044cc35 and R420 start 4519ea3 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Test rounding the horizontal and vertical displacements separately before projection along flight. Include the ¾ µm Wide example. Find the first possible increments for both references and both tests. Verify attainment, phase ranges, ties, exclusions and clean replay. Stop at that comparison or an earlier scientific, resource, ownership or permission stop. After verified R420 publication use `/new` on daisy, then send **Continue** for one task. The one-ruler comparison and its checks are saved. Rounding before projection needs a separate argument about two sets of marks. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone.
+
+## R421 · 2026-12-27 · Eight hours of successive comparisons, starting with Scientific R407
+
+User request
+
+> now do steps until at the end of a step it is more than 8 hours from now.  try to keep the computer from sleeping if you can.  thanks.  continue
+
+**Started.** One unattended continuation on PC/WSL2 daisy. Original start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Finish each active step including verification and scoped publication. Check the target only between completed steps. Continue with useful related comparisons until a completed step passes the target or another stop applies. Try a temporary Windows system idle request and release it at closeout. Leave power settings and the display alone.
+
+Start with [rounding the two image coordinates before projection](SESSION_HANDOFF.md#next-task). Check the Wide example at ¾ µm and find the first matches, both references and both tests, on each map and overall. Preserve the recorded assumptions, exclusions, signs, numerical terms, independent controls, resource limits and earlier stops. Supply exact bounds and phase ranges, ties, examples, exclusions, tables, a figure, tests and a clean replay. Reassess producing the flow and measuring it separately at each step. No new sample, release, design, placement search, retuning, added velocity error, simulated noise, outline fit, evolution, 3D, pressure replay, solver work, hardware, FEM or historical allocation.
+
+R420 closed. Clean fast-forward synchronization at e3c5700, confirmed against tracking and live tips. Keep the six previous local edits separate. Scoped start, checkpoints and final delivery on the configured research upstream. No merge or ownership transfer.
