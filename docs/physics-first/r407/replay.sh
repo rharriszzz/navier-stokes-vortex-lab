@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# Run each of maps, traces, comparisons, response and rounding. See REPLAY.md.
+set -euo pipefail
+stage=r407
+study=components
+earlier=(retrace agreement secant flight parity tangent remainder signal order ambiguity
+         consistent coexist allowance separation contact reuse movements registration frontier rounding)
+archive_entries=15951
+input_count=763
+result_count=19
+before=1458
+after=1495
+
+# Keep each command separately timed under the original limit.
+part=${1:-}
+if [[ $part == response || $part == rounding ]]; then
+    set -- comparisons
+fi
+
+run_comparisons() {
+    case "$part" in
+        comparisons)
+            rebuild r387 retrace 9
+            rebuild r388 agreement 5
+            rebuild r389 secant 11
+            rebuild r390 flight 7
+            rebuild r391 parity 9
+            rebuild r392 tangent 16
+            rebuild r393 remainder 17
+            ;;
+        response)
+            rebuild r394 signal 15
+            rebuild r395 order 7
+            rebuild r396 ambiguity 6
+            rebuild r397 consistent 6
+            rebuild r398 coexist 10
+            rebuild r399 allowance 7
+            rebuild r400 separation 7
+            rebuild r401 contact 6
+            rebuild r402 reuse 9
+            rebuild r403 movements 10
+            rebuild r404 registration 10
+            rebuild r405 frontier 8
+            measure audit "$wp" -m physics_first.ring_frontier_lp "$dir/r405"
+            ;;
+        rounding)
+            rebuild r406 rounding 8
+            rebuild r407 components 7
+            return  # Shared driver runs the complete targeted selection.
+            ;;
+    esac
+    verify
+    exit 0
+}
+
+source docs/physics-first/r387/phases.sh

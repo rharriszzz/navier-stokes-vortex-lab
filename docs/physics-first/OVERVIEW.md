@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 26 December 2026*
+*Water vortex research · 27 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -237,6 +237,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 **Could rounding alone hide that 1 µm difference?** A ruler marked every ½ µm cannot do it. We would need to round one position down by half a step and the other two up by half a step. Exact ties always go up. [The first possible match](RING_ROUNDING.md) comes just above (1 + √3)/4 µm per step. For example, put one mark at +0.20 µm and space the marks 0.75 µm apart. On Wide, two movements of −1.366 and −0.366 µm now both read −0.750 µm. The far movements and both signed circulation changes can agree too. All four drawings are of the same instant.
 
 ![On Wide at a 0.75 µm increment, the two facing movements agree for offsets above 0.125 µm through about 0.259 µm. No offset works at a 0.50 µm increment.](r406/rounding.png)
+
+**Would a camera file give the same answer if it stored the two image coordinates first?** Imagine saving each outline position at the nearest point of a square grid before measuring along flight. At 0.75 µm steps the two facing arrows still have opposite horizontal components. [Every choice of grid offset keeps those movements distinct](RING_COMPONENTS.md). At 1.25 µm steps, put a vertical grid line halfway between the original and the right position. Both now use that line. With zero vertical offset, the two saved arrows point straight down and both read −1.083 µm along flight.
+
+![Two views of the same three tracing positions. With marks 0.75 µm apart the saved arrows differ. At 1.25 µm they can line up and have equal lengths.](r407/components.png)
 
 ## How much does the release matter?
 

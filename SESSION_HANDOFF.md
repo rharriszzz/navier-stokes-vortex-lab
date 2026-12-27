@@ -1,5 +1,33 @@
 # Current session handoff
 
+**R421 · Checkpoint 1 · Scientific R407 · 27 December 2026** · [Can two camera coordinates preserve a difference that one ruler loses?](docs/physics-first/RING_COMPONENTS.md) · [Figure](docs/physics-first/r407/components.png) · [Next task](#next-task)
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
+
+**Saving x and z before projection keeps opposite groups distinct up to and including 1 µm per step.** At ¾ µm, the [Wide comparison](docs/physics-first/r407/REPLAY.md#the-wide-example) 13 → 17 against 23 → 12 gives facing readings at least 3(2 − √3)/8 µm apart, about 0.100481 µm. Rounding along flight had allowed exact agreement. At 1¼ µm, a horizontal offset of +½ µm and zero vertical offset make both arrows point straight down. Both facing movements read −5√3/8 µm and both far movements +5√3/8 µm.
+
+Just above 1 µm, 1,806 pair comparisons can match on the movements. Requiring both signed circulation changes leaves 106. Of those, 16 report movement on both sides, 60 on one side and 30 on neither. At exactly 2 µm seven matches disappear, including the three Wide examples. Against a known original, 550 comparisons can match just above 1 µm, 33 with circulation required. The combined test on Lower needs more than 2 µm with the original known. Neither Upper map has a signed link. The 1,831 other pairs, two open readings and ten unchanged references stay outside the groups.
+
+[What is hardest to do in water?](docs/physics-first/RING_COMPONENTS.md#what-is-hardest-to-do-in-water) For production, check gap, tilt, circulation and core profiles across launches at a common age. At 9 mm the modeled partner slows spreading by 8.281 mm²/s and the area still grows at 0.499 mm²/s. For measurement, save unrounded positions and test known displacements through the filled tank at rounding boundaries. Check whether rounding comes before or after projection. Track a fixed reference for drift and redraw separately. Final reporting precision, outline shape, calibration, optics, timing, noise, sampling, tracer slip, launch variability and duration remain open. No camera tolerance or failure probability follows.
+
+Added physics_first/ring_components.py, ring_components_inputs.py, ring_components_check.py, ring_components_query.py, plot_ring_components.py, both test_ring_components modules, [RING_COMPONENTS.md](docs/physics-first/RING_COMPONENTS.md) and [R407 evidence](docs/physics-first/r407/REPLAY.md) with plan, input hashes, six tables, figure, replay and resources. Updated both READMEs, status, overview, direction, handoff and both logs. Kept the earlier six local edits and the new standing-question note separate.
+
+Verified 15,951 earlier entries, 29 R374 interruption hashes and 763 inputs. A clean export of published start da2abe8 passed 1,420 prerequisite and 1,458 targeted tests and reproduced 288 products and 13 direct tables. Recovered all seven R406 tables. Checked 31,230 orders for 16,305 comparisons, 426 signed links and 3,290 geometries. The six R407 tables contain 6,202 data rows. Found 19 possible axis patterns and 79 joint patterns. The independent sweep checked 1,280 pairs of phases, including 183 with ties on both axes.
+
+Passed 24 method and reader tests, 13 independent archive tests and seven separate observer tests. Corrected a test that counted omission notices as phase rows and a local verification script that compared text IDs with integers. Preserved the diagnostics. All 316 reader checks, 108 points around the finite map limits and all missing-link cases agreed. Checked all four documented queries in the export and 37 report and proof rows. Inspected both figure versions. No scientific condition changed.
+
+The [clean replay](docs/physics-first/r407/resources.txt) passed 1,458 prerequisite and 1,495 targeted tests. All 295 R379–R407 products and 13 direct tables matched byte for byte. The 5 sequential phases took 1054.84 s combined, peak RSS 1,025,852 KiB, all exit 0. Verified 19 result hashes, 16,733 cumulative entries and 29 interruption hashes, including 1,627 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at e3c5700 and start da2abe8 verified. Preceding publication da2abe8 verified against tracking and live tips. Scoped checkpoint prepared, push and live verification pending.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Results and checks](docs/physics-first/r407/REPLAY.md) · [Evidence](docs/physics-first/r407/resources.txt)
+
+Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R420 handoff
+
 **R420 · Scientific R406 · 27 December 2026** · [Can one ruler hide a difference of a micrometre?](docs/physics-first/RING_ROUNDING.md) · [Figure](docs/physics-first/r406/rounding.png) · [Next task](#next-task)
 
 **At ½ µm per step, no two pairs from opposite groups can give the same movements on any of the ten maps.** A match is possible just above (1 + √3)/4 µm, about 0.683013 µm. The exact limit fails. Each displacement goes to the nearest mark on the same ruler, with ties going up. This rules out the combination of opposite half-step errors that made the earlier Wide match possible.
@@ -2958,6 +2986,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 checkpoint 1 · Scientific R407 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve the six local files and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified R420 delivery e3c5700 and R421 start da2abe8. Check this checkpoint against both tracking and live tips. No merge. |
+| Runtime | Rounding x and z before projection complete. No scientific worker, reservation or one-use attempt remains. The temporary Windows system idle request is active. Original target 2026-12-27T13:04:38Z. Earlier stops stand. |
+| Next task | Continue in this chat after verification and the between-step check. [See the next comparison](#next-task). |
+
+### Historical R420 checkout
+
 | Field | R420 completed · Scientific R406 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -3529,6 +3567,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**How close can the movements come while the two groups remain distinct?** When we save x and z before projection, exact equality fails through 1 µm. Yet the [Wide example](docs/physics-first/r407/REPLAY.md#the-wide-example) at ¾ µm can leave only 0.100481 µm between the facing readings. Is that the closest comparison? What would be lost if only the final movements were known to finite precision?
+
+1. Check 16,733 earlier entries, 29 R374 interruption hashes and the R407 replay. In this uninterrupted run use the verified clean export of the preceding scientific files after confirming the source and results are byte identical to the published checkpoint. Otherwise reproduce it first. Bind a new plan and inputs. Recover all six R407 tables with the earlier groups, signed links, assignments, exclusions and controls. Preserve the ten 9 mm maps, five positions, placements, widths, both origins, point repeats, 0.500 mm pitch and correction, traversals, support, decisions, numerical allowances and residuals. Keep the 1,831 other pairs, two unresolved original readings and ten unchanged references outside the groups.
+2. Keep [the same recording rule](docs/physics-first/r407/REPLAY.md#why-the-components-can-be-compared-separately), g = 0, 0 < δ ≤ 1 µm, one increment, two phases shared across all drawings and both sides, ties up, reuse of the saved original and exact projection. For each eligible opposite-group order take the larger of the absolute differences between the two facing movements and between the two far movements. Find the infimum of this gap over the phases, orders and increments on each map and overall, both for pairs and for drawings against the known original, with and without requiring signed circulation agreement. Reverse all signs together only for pairs. No labels or true errors as warning inputs, distribution, new velocity data or rounding after projection.
+3. Give the exact gap at ¾ µm including the Wide comparison, at 1 µm and with the true movements. Keep all limiting orders, patterns, phase intervals, excluded endpoints, attainment decisions and missing links. Justify a finite search including the approach to zero. A bound on the change of each difference and the possibility of uniformly shortening both axes may help. Independently verify coverage, raw components, signs, projections, gaps, both sides of boundaries and ties. Explain what the result means if each reported movement can lie in a closed interval of specified half-width. Distinguish this interpretation from one deterministic rounding rule. Include examples, tables, a figure, tests and a clean replay of 1,495 prerequisite tests, all 295 earlier products, 13 direct tables and the new evidence. Stop at this closest-approach comparison.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_COMPONENTS.md#what-is-hardest-to-do-in-water). Ask separately whether launches repeat gap, tilt, circulation and core profiles at the same age and how much precision survives saving the coordinates and reporting the final movements. Separate tracking a fixed reference and redrawing the outlines. No equipment tolerance or experimental failure rate follows.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together. Recommend GPT-6.3 Astra with high reasoning for the next scientific comparison, xhigh for a difficult derivation or unresolved discrepancy and GPT-6.2 Sol with medium reasoning for routine packaging alone. Recheck availability before a later handoff.
+
+### Historical R420 task
 
 **Would the Wide pairs still agree if we saved horizontal and vertical displacements first?** At a ¾ µm increment with one mark at +0.20 µm, [rounding along flight](docs/physics-first/r406/REPLAY.md#the-first-phase-interval-on-wide) gives the same two movements for 13 → 17 and 23 → 12. A measurement might save two image coordinates before calculating movement along flight. Can any placement of those marks produce the same agreement at ¾ µm? Which records can agree first?
 
