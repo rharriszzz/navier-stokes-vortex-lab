@@ -1,5 +1,35 @@
 # Current session handoff
 
+**R421 completed · 14 steps through scientific R420 · 27 December 2026** · [Can two small uncertainties together hide a difference?](docs/physics-first/RING_COUPLING.md) · [Figure](docs/physics-first/r420/coupling.png) · [Next task](#next-task)
+
+R421 completed 14 related steps on daisy. The verified delivery of R420 at 2026-12-27T13:14:55Z was the first completed step more than eight hours after the original start. From 2026-12-27T05:04:38Z to that checkpoint the elapsed time was 8:10:17, including 0:10:17 beyond the 2026-12-27T13:04:38Z target to finish the active comparison, checks and publication. No further task started. Elapsed at closeout preparation 10:27:53.
+
+On the ten 9 mm maps, keep the signed horizontal and vertical movements for each outline and preserve the starting positions. The question is whether two estimates within 1% of the initial slowing can look like a pair that cannot both meet that target for any one slowing. With [one known grid](docs/physics-first/RING_COMPONENTS.md) and a shared alignment, movement counts distinguish those groups through 1 µm per step. [On Wide](docs/physics-first/RING_CLEARANCE.md) projected readings can differ by about 0.0671 µm at 0.501 µm between marks. [Displaying tenths](docs/physics-first/RING_DISPLAY.md) can hide 19 comparisons, three with matching signed circulation. [Keeping both horizontal directions](docs/physics-first/RING_ARROWS.md) resolves them.
+
+With all four directions, [checking whether the larger vertical movement exceeds 1.5 µm](docs/physics-first/RING_VERTICAL.md) works through ⅔ µm spacing and at 1 µm. Between those limits, [checking whether the gaps below and above the center are equal](docs/physics-first/RING_ANCHORS.md) resolves uncertainty about vertical movements on one common grid with exact centers. [An unreported grid offset](docs/physics-first/RING_HIDDEN.md) can leave 56 possible conflicts even with all four exact movement counts. Three also fit both signed circulation changes on Narrow. Check for [nearby rounding ties](docs/physics-first/RING_ALIGNMENT.md) and [a displaced reference](docs/physics-first/RING_ORIGIN.md).
+
+[The difference in the starting heights](docs/physics-first/RING_BASELINE.md) resolves all 56 if the two local levels have the same phase and the reference centers share a common shift. [Small unequal shifts](docs/physics-first/RING_UNEQUAL.md) can restore 36 conflicts without the gap observations. At 0.8 µm spacing with a common phase, [saving both gap counts on both sides](docs/physics-first/RING_MISMATCH.md) and checking that the two reference shifts differ by at most 0.2 µm preserves separation for up to half a step per center. If the two local levels [meet the grid at different phases](docs/physics-first/RING_LAG.md), a small phase difference can raise movement conflicts to 66. With the local centers exact, their starting height difference still resolves all 66. These results concern five positions per outline and the retained error model. Initial slowing can coexist with continuing area growth.
+
+**Two small uncertainties together can hide 36 comparisons** even with both starting heights and all four reference gap counts saved. At every spacing strictly between ⅔ and 1 µm, any positive bounds on the local phase difference and the common displacement of both centers suffice. Either bound at zero restores separation. Both starting heights give the same result as their difference. Knowing the horizontal phase removes 20 of the 36. Three also fit both signed circulation changes on Narrow.
+
+[At 0.8 µm spacing](docs/physics-first/r420/REPLAY.md#narrow-example) the two Narrow explanations can agree on the starting counts, movements, gaps and circulation with both offsets as small as 0.001 µm. Without gap counts another 30 comparisons can match when the displacement allowance exceeds 0.2 µm and any positive phase difference is allowed. Saving the gaps rules out these 30 at 0.8 µm. At 0.9 µm they return with gaps saved only if both bounds exceed 0.2 µm. Through ⅔ µm spacing, at 1 µm or against an identified original, movements alone still suffice.
+
+[What is hardest to do in water?](docs/physics-first/RING_COUPLING.md#what-is-hardest-to-do-in-water) For production compare gap, tilt, circulation and core profiles at matched ages. For measurement test local mark alignment together with center location. Check drift and independent redrawing separately. The value of knowing the directions of the two offsets, real contours, calibration, optical errors, sampling, tracer response, timing, shared errors, noise and duration remain open. No equipment tolerance or failure rate follows.
+
+The [clean replay](docs/physics-first/r420/resources.txt) passed 1,855 prerequisite and 1,886 targeted tests. All 397 R379–R420 products and 13 direct tables matched byte for byte. The 7 sequential phases took 1627.19 s combined, peak RSS 1,162,648 KiB, all exit 0. Verified 20 result hashes, 28,792 cumulative entries and 29 interruption hashes, including 1,897 distinct Git blobs. No abnormal termination observed on the clean replay. Raw diagnostics stay local.
+
+The checkpoint records retain local corrections to test parsing, imports, file ordering and report checks in [R407](docs/physics-first/r407/resources.txt), [R408](docs/physics-first/r408/resources.txt), [R410](docs/physics-first/r410/resources.txt), [R412](docs/physics-first/r412/resources.txt), [R413](docs/physics-first/r413/resources.txt), [R416](docs/physics-first/r416/resources.txt) and [R419](docs/physics-first/r419/resources.txt). Repeated the affected checks without changing any scientific gate. Prior replay interruptions remain unexplained.
+
+Each checkpoint records the files, checks, evidence and unresolved questions for that step. This closeout changes only the handoff and two logs. Six earlier local edits and the local water notes remain outside publication. No full historical suite, new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. All earlier stops stand. No scientific worker, reservation or one-use attempt remains.
+
+PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Synchronized at e3c5700. Published start da2abe8. Verified all checkpoints through 52b1eba against tracking and live tips. Closeout prepared, final delivery and verification pending. Windows accepted a temporary system idle request. The first helper ended with its caller. Verified its exit, started a replacement and confirmed at closeout that the replacement cleared the request and exited. No persistent power setting or display override. Windows reported Modern Standby transitions during the run, so continuous wakefulness is unconfirmed. The temporary request cleared at 13:15:02 UTC. The next direct clock check during closeout gave 15:31:52 UTC on Windows and Linux. This gap followed verification of the scientific checkpoint. Its exact cause is unknown. Rechecked the owner, clean branch and live tip before finishing closeout.
+
+[Request and outcomes](REQUEST_LOG.md#r421--2026-12-27--eight-hours-of-successive-comparisons-starting-with-scientific-r407) · [Final comparison](docs/physics-first/r420/REPLAY.md) · [Evidence](docs/physics-first/r420/resources.txt)
+
+Use `/new`, then `Continue` on daisy for one bounded task. The results, checks and next comparison are saved together, so a fresh chat can begin at the verified boundary. Use GPT-6.3 Astra with high reasoning for the signed offset comparison. Recommend xhigh if deriving the joint limits or reconciling a discrepancy proves difficult. For routine packaging alone after verification, GPT-6.2 Sol with medium reasoning is suitable. Recheck availability at handoff.
+
+### Historical R421 step 14 handoff
+
 **R421 · Checkpoint 14 · Scientific R420 · 27 December 2026** · [Can two small uncertainties together hide a difference?](docs/physics-first/RING_COUPLING.md) · [Figure](docs/physics-first/r420/coupling.png) · [Next task](#next-task)
 
 R421 remains open on daisy. Original UTC start 2026-12-27T05:04:38Z. Eight-hour target 2026-12-27T13:04:38Z. Compare only after verified delivery of this step. Continue in this chat while the timed request is active to keep the original target and verified inputs together.
@@ -3354,6 +3384,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R421 complete · Scientific R420 |
+|---|---|
+| Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
+| Checkout | /home/rharris/git/navier-stokes-vortex-lab, Linux x86_64. Sole registered worktree and empty stashes. Preserve six local edits and standing questions separately. |
+| Branch | research/water-vortex-limits → origin/research/water-vortex-limits. Verified start da2abe8 and all 14 checkpoints through 52b1eba. Check closeout against tracking and live tips. No merge. |
+| Runtime | R421 ended at the verified R420 checkpoint. No scientific worker, reservation or one-use attempt remains. Earlier stops stand. Temporary system idle request cleared. |
+| Next task | Use `/new`, then `Continue` on daisy for [one comparison](#next-task). |
+
+### Historical R421 step 14 checkout
+
 | Field | R421 checkpoint 14 · Scientific R420 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris. Mac released. Retain daisy. No transfer. |
@@ -4065,6 +4105,22 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**Would knowing just the direction of each offset help?** In the [Narrow example](docs/physics-first/r420/REPLAY.md#narrow-example), the two explanations use opposite signs for both s and λ. Check whether reporting the direction of the common reference displacement, the direction of the local phase difference or both can remove conflicts even if their magnitudes stay unknown.
+
+1. Verify 28,792 earlier entries, 29 R374 interruption hashes and the R420 replay. Reproduce it in clean disk scratch under the recorded limits before new scientific work. Bind a plan and inputs. Recover all seven R420 tables, order identities, signed links, assignments, exclusions, residuals and controls. Keep the ten 9 mm maps, five positions per outline, placements, widths, point repeats, both origins, 0.500 mm pitch and correction, traversals, support, decisions and numerical allowances. Leave 1,831 other pairs, two open readings and ten unchanged originals outside the selected groups.
+2. Keep g = 0, ties up, reuse, known 0 < δ ≤ 1 µm, one stationary grid per explanation and all four signed movements. Keep the shared horizontal phase known or hidden. Keep vertical phases φ and φ + λ modulo δ with |λ| ≤ ν ≤ δ/2 and shift both references to −s from their local zeros with |s| ≤ ρ ≤ δ/2. Keep both starting counts or their difference facing minus far, with or without both ordered reference gaps on each side. Compare reporting no signs, the sign of s, the sign of λ or both signs. Use three outcomes negative, zero and positive. Take λ in [−δ/2, δ/2) so the two half-step representatives give a single answer. Each explanation may still propose different hidden values under the same bounds. Require all reported signs to agree between explanations. Treat these hypothetical answers as additional calibration information. No unreported value, true position, error or label enters a warning. Preserve same-map position and combined comparisons, common numerical assignments and signed links. Reverse signed readings together only for pairs. Keep known originals separate.
+3. Derive necessary and sufficient conditions on both allowances, including zero, arbitrarily small positive values, every transition, attainment and half steps. Reproduce R420 when signs are omitted. Check all seven geometries, ties, reversal, absolute marks and feasibility independently. Include counts, disjoint certificates, signed and missing links by map and overall, Narrow, a reader, figure, tables, tests and clean replay with 1,886 prerequisite tests, 397 earlier products, 13 direct tables and the new evidence. Stop at this comparison of reported directions.
+
+Revisit [what is hardest to do in water](docs/physics-first/RING_COUPLING.md#what-is-hardest-to-do-in-water). Keep production at matched ages separate from measuring the two offsets, drift and independent redrawing. No physical accuracy, failure probability or equipment tolerance follows from adding hypothetical readings.
+
+For ordinary verification on daisy the [optional signal observer](docs/workflow/REPLAY_SIGNALS.md) can capture the initiating signal if another replay stops. It adds overhead. Keep raw logs local and all resource and attempt rules unchanged.
+
+Disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
+
+Use `/new`, then `Continue` on daisy for one bounded task. The results, checks and next comparison are saved together, so a fresh chat can begin at the verified boundary. Use GPT-6.3 Astra with high reasoning for the signed offset comparison. Recommend xhigh if deriving the joint limits or reconciling a discrepancy proves difficult. For routine packaging alone after verification, GPT-6.2 Sol with medium reasoning is suitable. Recheck availability at handoff.
+
+### Historical R421 step 14 task
 
 **Would knowing just the direction of each offset help?** In the [Narrow example](docs/physics-first/r420/REPLAY.md#narrow-example), the two explanations use opposite signs for both s and λ. Check whether reporting the direction of the common reference displacement, the direction of the local phase difference or both can remove conflicts even if their magnitudes stay unknown.
 
