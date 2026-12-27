@@ -270,6 +270,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![At spacing 0.8 µm, the three conflicts that fit the circulation readings remain possible for reported offsets above 0.55 through 0.65 µm when the allowed uncertainty is 0.05 µm.](r414/alignment.png)
 
+**Can a stationary reference mislead us?** Even on the same grid, the outline levels and three reference levels can [start at different offsets](RING_ORIGIN.md). With 0.8 µm between marks, a difference of 0.001 µm can make two different patterns both read one step then one step at the reference. At exactly half a step, the reference reverses the answer about equal gaps, so we can recover it.
+
+![At 0.8 µm spacing, saving both gap counts excludes all movement conflicts at zero shift and exactly half a step. The nearby shifts on either side admit all 56 conflicts.](r415/origin.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

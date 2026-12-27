@@ -1,0 +1,99 @@
+number,geometry,case,width_mm,alert,accurate,order,circulation_link,products,family,horizontal,measurement
+22,22,lower,0.0,85,23,both,,,AC,hidden,position
+22,22,lower,0.0,85,23,both,,,AC,known,position
+177,177,lower,0.0,109,23,same,,,AC,hidden,position
+177,177,lower,0.0,109,23,same,,,AC,known,position
+481,481,lower,0.0,184,13,same,,,AC,hidden,position
+1425,1425,lower,0.0,263,23,same,,,AB,hidden,position
+1425,1425,lower,0.0,263,23,same,,,AB,known,position
+1577,1577,lower,0.0,276,21,same,,,AB,hidden,position
+1893,1893,lower,0.0,286,23,same,,,AB,hidden,position
+1893,1893,lower,0.0,286,23,same,,,AB,known,position
+2366,22,lower,0.5,385,323,both,,,AC,hidden,position
+2366,22,lower,0.5,385,323,both,,,AC,known,position
+2775,481,lower,0.5,484,313,same,,,AC,hidden,position
+4045,1425,lower,0.5,563,323,same,,,AB,hidden,position
+4045,1425,lower,0.5,563,323,same,,,AB,known,position
+4251,1577,lower,0.5,576,321,same,,,AB,hidden,position
+4675,1893,lower,0.5,586,323,same,,,AB,hidden,position
+4675,1893,lower,0.5,586,323,same,,,AB,known,position
+5306,22,upper,0.0,685,623,both,,,AC,hidden,position
+5306,22,upper,0.0,685,623,both,,,AC,known,position
+5515,177,upper,0.0,709,623,same,,,AC,hidden,position
+5515,177,upper,0.0,709,623,same,,,AC,known,position
+5925,481,upper,0.0,784,613,same,,,AC,hidden,position
+7195,1425,upper,0.0,863,623,same,,,AB,hidden,position
+7195,1425,upper,0.0,863,623,same,,,AB,known,position
+7401,1577,upper,0.0,876,621,same,,,AB,hidden,position
+7825,1893,upper,0.0,886,623,same,,,AB,hidden,position
+7825,1893,upper,0.0,886,623,same,,,AB,known,position
+8456,22,upper,0.5,985,923,both,,,AC,hidden,position
+8456,22,upper,0.5,985,923,both,,,AC,known,position
+8865,481,upper,0.5,1084,913,same,,,AC,hidden,position
+10135,1425,upper,0.5,1163,923,same,,,AB,hidden,position
+10135,1425,upper,0.5,1163,923,same,,,AB,known,position
+10341,1577,upper,0.5,1176,921,same,,,AB,hidden,position
+10765,1893,upper,0.5,1186,923,same,,,AB,hidden,position
+10765,1893,upper,0.5,1186,923,same,,,AB,known,position
+11396,22,narrow,0.0,1285,1223,both,,,AC,hidden,position
+11396,22,narrow,0.0,1285,1223,both,,,AC,known,position
+11605,177,narrow,0.0,1309,1223,same,,,AC,hidden,position
+11605,177,narrow,0.0,1309,1223,same,,,AC,known,position
+12015,481,narrow,0.0,1384,1213,same,,,AC,hidden,position
+13285,1425,narrow,0.0,1463,1223,same,76,1/1 1/2,AB,hidden,position
+13285,1425,narrow,0.0,1463,1223,same,76,1/1 1/2,AB,hidden,combined
+13285,1425,narrow,0.0,1463,1223,same,76,1/1 1/2,AB,known,position
+13285,1425,narrow,0.0,1463,1223,same,76,1/1 1/2,AB,known,combined
+13491,1577,narrow,0.0,1476,1221,same,,,AB,hidden,position
+13915,1893,narrow,0.0,1486,1223,same,,,AB,hidden,position
+13915,1893,narrow,0.0,1486,1223,same,,,AB,known,position
+14546,22,narrow,0.1875,1585,1523,both,,,AC,hidden,position
+14546,22,narrow,0.1875,1585,1523,both,,,AC,known,position
+14755,177,narrow,0.1875,1609,1523,same,,,AC,hidden,position
+14755,177,narrow,0.1875,1609,1523,same,,,AC,known,position
+15165,481,narrow,0.1875,1684,1513,same,,,AC,hidden,position
+16435,1425,narrow,0.1875,1763,1523,same,76,1/1 1/2,AB,hidden,position
+16435,1425,narrow,0.1875,1763,1523,same,76,1/1 1/2,AB,hidden,combined
+16435,1425,narrow,0.1875,1763,1523,same,76,1/1 1/2,AB,known,position
+16435,1425,narrow,0.1875,1763,1523,same,76,1/1 1/2,AB,known,combined
+16641,1577,narrow,0.1875,1776,1521,same,,,AB,hidden,position
+17065,1893,narrow,0.1875,1786,1523,same,,,AB,hidden,position
+17065,1893,narrow,0.1875,1786,1523,same,,,AB,known,position
+17696,22,narrow,0.5,1885,1823,both,,,AC,hidden,position
+17696,22,narrow,0.5,1885,1823,both,,,AC,known,position
+18105,481,narrow,0.5,1984,1813,same,,,AC,hidden,position
+19375,1425,narrow,0.5,2063,1823,same,69,1/1 1/2,AB,hidden,position
+19375,1425,narrow,0.5,2063,1823,same,69,1/1 1/2,AB,hidden,combined
+19375,1425,narrow,0.5,2063,1823,same,69,1/1 1/2,AB,known,position
+19375,1425,narrow,0.5,2063,1823,same,69,1/1 1/2,AB,known,combined
+19581,1577,narrow,0.5,2076,1821,same,,,AB,hidden,position
+20005,1893,narrow,0.5,2086,1823,same,,,AB,hidden,position
+20005,1893,narrow,0.5,2086,1823,same,,,AB,known,position
+20636,22,wide,0.0,2185,2123,both,,,AC,hidden,position
+20636,22,wide,0.0,2185,2123,both,,,AC,known,position
+20845,177,wide,0.0,2209,2123,same,,,AC,hidden,position
+20845,177,wide,0.0,2209,2123,same,,,AC,known,position
+21255,481,wide,0.0,2284,2113,same,,,AC,hidden,position
+22525,1425,wide,0.0,2363,2123,same,,,AB,hidden,position
+22525,1425,wide,0.0,2363,2123,same,,,AB,known,position
+22731,1577,wide,0.0,2376,2121,same,,,AB,hidden,position
+23155,1893,wide,0.0,2386,2123,same,,,AB,hidden,position
+23155,1893,wide,0.0,2386,2123,same,,,AB,known,position
+23786,22,wide,0.46875,2485,2423,both,,,AC,hidden,position
+23786,22,wide,0.46875,2485,2423,both,,,AC,known,position
+23995,177,wide,0.46875,2509,2423,same,,,AC,hidden,position
+23995,177,wide,0.46875,2509,2423,same,,,AC,known,position
+24405,481,wide,0.46875,2584,2413,same,,,AC,hidden,position
+25675,1425,wide,0.46875,2663,2423,same,,,AB,hidden,position
+25675,1425,wide,0.46875,2663,2423,same,,,AB,known,position
+25881,1577,wide,0.46875,2676,2421,same,,,AB,hidden,position
+26305,1893,wide,0.46875,2686,2423,same,,,AB,hidden,position
+26305,1893,wide,0.46875,2686,2423,same,,,AB,known,position
+26936,22,wide,0.5,2785,2723,both,,,AC,hidden,position
+26936,22,wide,0.5,2785,2723,both,,,AC,known,position
+27345,481,wide,0.5,2884,2713,same,,,AC,hidden,position
+28615,1425,wide,0.5,2963,2723,same,,,AB,hidden,position
+28615,1425,wide,0.5,2963,2723,same,,,AB,known,position
+28821,1577,wide,0.5,2976,2721,same,,,AB,hidden,position
+29245,1893,wide,0.5,2986,2723,same,,,AB,hidden,position
+29245,1893,wide,0.5,2986,2723,same,,,AB,known,position
