@@ -13479,3 +13479,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · What if calibration gives an interval for the common center shift? On the retained maps compare no gaps, lower facing alone, lower facing with upper far and all four counts. Cover intervals on either side of zero, touching or straddling zero, exact values and half steps. Recover prior controls, verify the exact conditions, signed and disjoint counts and examples independently, and reproduce R422 and the new evidence under the same limits. Stop at that comparison or any earlier scientific, resource, identity or owner stop.
 
 Use `/new`, then `Continue` on daisy after publication. The gap comparison, boundary checks and next task are saved together. Use GPT-6.3 Astra with high reasoning for the interval comparison. Recommend xhigh if the extra endpoint complicates the proof or independent checks disagree. GPT-6.2 Sol with medium reasoning is suitable for routine packaging after verification. Recheck availability at handoff.
+
+## R424 · 2026-12-27 · Scientific R423 — A calibration interval for the common center shift
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Verify and replay scientific R422 from a clean disk export before new science. On the ten retained 9 mm maps, report one closed interval for the common shift and hide the local phase difference. Keep both starts and four movements. Compare no reference counts, lower facing alone, lower facing with upper far and all four counts for both horizontal phase cases, with and without signed circulation. Derive and independently verify exact conditions including contacts, recover R420 and R422 controls, test width alone, and give counts, certificates, examples, reader, figure, tables, tests and clean replay. Keep the existing assignments, exclusions and resource limits. Consider production and measurement in water separately. Stop at that comparison or an earlier handoff stop.
+
+Verified R423 delivery f8e2f1c at clean fast-forward synchronization against upstream and live branch. Six earlier local edits preserved separately with verified recovery. Scoped start and delivery on the configured research upstream. No transfer or merge.
