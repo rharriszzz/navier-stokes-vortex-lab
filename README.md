@@ -2,13 +2,23 @@
 
 **How narrow can a water vortex get, how long can it stay narrow, and what sets the limit?**
 
-Picture two rings of spinning water approaching each other, like smoke rings in air. In [nine modeled releases](docs/physics-first/RING_SENSITIVITY.md), the partner always slowed the spread of rotation on the near side of the first ring. In six cases the area holding half the original swirl began to shrink. We still need to find out how long that lasts and whether we can measure it in a tank.
+Picture two rings of spinning water approaching each other, like smoke rings in air. Can one stretch the other enough to make its core tighten and spin faster?
+
+**[Research highlights](docs/physics-first/OVERVIEW.md#what-we-have-learned)** · **[How far we have to go](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water)** · **[What might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first)** · [Run the animation](#quick-start)
+
+One [simulated ring](docs/physics-first/OVERVIEW.md#the-same-ring-gave-us-two-answers) looked thinner from one direction while its effective cross-sectional area grew **1.46% in 20 milliseconds**. Adding a second ring slowed the initial spreading in [all nine modeled releases](docs/physics-first/RING_SENSITIVITY.md). In six, the area holding half the original circulation began to shrink.
+
+**Our first goal in water is to measure that slowing.** We have a [proposed launch](docs/physics-first/RING_PREPARATION.md) and initial rates for the pair. We still need to repeat the launch in a tank and follow the cores over time. If we can show sustained tightening, we’ll ask whether viscosity wins first or the core breaks apart.
+
+[![At both gaps the core starts narrowing in one direction and widening in the other. The area containing half the original circulation starts shrinking only at 8 mm.](docs/physics-first/r347/width.png)](docs/physics-first/RING_WIDTH.md)
+
+*Why one view can fool us.* The arrows show how the cross section starts changing in the model. Moving the rings just 1 mm farther apart reverses the change in area. [How we measured both widths](docs/physics-first/RING_WIDTH.md)
 
 **What should we record when tracing the rings?** In our [latest model test](docs/physics-first/RING_LAG_JOINT.md), two tracings could give misleading estimates of the slowing. Even with the changes in circulation saved, a reading of the offset between the two vertical scales could leave three comparisons unresolved. We could distinguish all three through **0.025 µm** of reading error by saving four reference counts and independently checking which scale leads. [See both examples](docs/physics-first/OVERVIEW.md#what-we-want-to-measure-next).
 
 Next we’ll ask what happens when the scales are so close that we can’t reliably tell which one leads.
 
-**[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main) · [Run the animation](#quick-start)
+**[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>

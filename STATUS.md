@@ -2,7 +2,7 @@
 
 **[Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md)**
 
-The [illustrated overview](docs/physics-first/OVERVIEW.md) covers the findings, the next measurement and the long-term goals. The entries below give the supporting studies, newest first. [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
+We have a 20 ms simulation of a single ring and initial rates for two rings. The [plan for a tank experiment](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) explains what remains before we can claim sustained tightening and [which limitations we’d test first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first). The entries below give the supporting studies, newest first. [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 **Scientific R428 · 28 December 2026.** [When does knowing the sign help?](docs/physics-first/RING_LAG_JOINT.md) With signed circulation changes, a separate sign and four counts distinguish the three Narrow comparisons through **0.025 µm** of reading error for center shifts from −0.35 to −0.25 µm and true offsets bounded by 0.25 µm. Near zero, for shifts from −0.001 to +0.001 µm and a 0.20 µm bound, two counts and the sign suffice at every error radius. These are model limits on a 0.8 µm grid. [Figure](docs/physics-first/r428/lag_joint.png) · [Rule and reader](docs/physics-first/r428/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

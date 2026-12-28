@@ -2,9 +2,13 @@
 
 **[Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md)**
 
-The [illustrated overview](docs/physics-first/OVERVIEW.md) explains what we have learned, the next measurement and the long-term goal of finding a physical limit in water. [Next calculation](SESSION_HANDOFF.md#next-task) · [Water experiment questions](#what-is-hardest-to-do-in-water)
+The [illustrated overview](docs/physics-first/OVERVIEW.md) explains [how far we are from doing this in water](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) and [what might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first). [Next calculation](SESSION_HANDOFF.md#next-task) · [Water experiment questions](#what-is-hardest-to-do-in-water)
 
 ## When to update main
+
+**Publication preference · 28 December 2026 · R440.** The owner wants future strategy and highlights of past research on `main`, where readers find the [README](README.md) and [overview](docs/physics-first/OVERVIEW.md). This update covers those documents and their navigation and project records. Ordinary `Continue` work stays on `research/water-vortex-limits`. When publishing a summary, check which commits would go with it. The preference for public summaries does not authorize moving unrelated work or a backlog of research commits onto `main`.
+
+R437 advanced both branches to `5a203a3`. The following record preserves the decision for that milestone.
 
 **Recording milestone · 28 December 2026 · R437.** The [scientific R428 result](docs/physics-first/RING_LAG_JOINT.md) answers the question set in R435. At the [previous main tip](docs/physics-first/RING_SIDES.md) (`f502a37`), comparing the two sides of one ring captured most of the slowing caused by its partner. The subsequent studies ask how to measure that slowing from one velocity map and how to recognize misleading tracings.
 
@@ -12,7 +16,7 @@ The [illustrated overview](docs/physics-first/OVERVIEW.md) explains what we have
 2. **Can we reproduce it?** Yes. The [independent calculation](docs/physics-first/r428/REPLAY.md#independent-proof-over-the-continuum) and direct method agree on all 90,188 thresholds and 279,076 decisions. Both the R427 baseline and [R428 clean replay](docs/physics-first/r428/resources.txt) passed. R428 reproduced 490 files and 13 direct tables, the R405 audit, 2,211 prerequisite and 2,263 targeted tests, extended checks and 21 reader commands. The [README](README.md) links the evidence. Tank calibration and launch repeatability remain open.
 3. **Is the branch ready?** The scientific checks support a fast-forward. The [review](REQUEST_LOG.md#r437--2026-12-28--joint-offset-measurements-and-conditional-update-of-main) covers all changes from `f502a37`, including earlier studies, workflow records, private material and links. The R437 authorization applies only to this verified candidate. Publish the research commit, verify the live research tip, recheck both histories, then advance `main` only if all checks still pass. Verify both branches and the README links afterward. Report the exact commit in the delivery message.
 
-Keep `research/water-vortex-limits` checked out for the [next task](SESSION_HANDOFF.md#next-task). Ordinary `Continue` publishes to that branch. Any later update of `main` needs its own authorization. Preserve both histories if they diverge.
+Keep `research/water-vortex-limits` checked out for the [next task](SESSION_HANDOFF.md#next-task). R437 authorized only its verified research commit. Any later research milestone needs its own authorization to advance `main`. Preserve both histories if they diverge.
 
 ### Original criteria from R435
 
@@ -551,6 +555,10 @@ For measurement, I would establish the [independent bound on the true offset](do
 **28 December 2026 · R437 · Model evidence.** For production, compare repeated launches at a common age for gap, tilt, circulation and core profiles. A second ring can slow spreading at 9 mm while the area still grows. The new recording calculation leaves the difficulty of reproducing this flow open.
 
 For measurement, I would check **where we can determine the offset direction independently**. With both signed circulation changes on the [three Narrow comparisons](docs/physics-first/RING_LAG_JOINT.md#why-the-two-measurements-work-together), either the sign alone or a reading with any positive error can leave every comparison ambiguous in the first example. Together they allow four counts through 0.025 µm. In the small crossing even a full-circle reading leaves the benefit of two counts and the sign. Move a known reference through the filled tank on both sides of zero and the wrap. Save raw positions and both ends of each range. Record where the direction is unresolved. Drift, horizontal alignment, redrawing differences or a common bias in both instruments could change this priority. No experimental tolerance follows.
+
+**28 December 2026 · R439–R440 · Working hypotheses.** For production I would still test whether the two rings reach the right geometry and strength together. For measurement I would compare independent views and tracings on repeated releases. The [8 mm model](docs/physics-first/RING_CONTOUR.md) predicts a change in area rate from +8.78 to −1.38 mm²/s. A partner effect of 10.16 mm²/s is a larger target than resolving shrinkage itself. The [two widths](docs/physics-first/RING_WIDTH.md) already move in opposite directions, so measuring just one could mislead us.
+
+If the launch and measurements hold up, I would look for renewed spreading while the core is intact, or loss of circulation and splitting during the encounter. For sustained driving, measure how much stretching reaches the core for the work done at the boundary. The [forecast and tests](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first) explain what could change that order. The project has no new tank data or paired time history.
 
 At each step, ask whether the result changes either answer. When it does, add a dated note here with the evidence link, whether it came from a model or an experiment, and what could change the judgment. When a leading obstacle emerges, raise it with the owner and explain why. Otherwise keep the question open. Use the work already in scope.
 

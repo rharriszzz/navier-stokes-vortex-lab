@@ -2,7 +2,7 @@
 
 *Project overview · 28 December 2026 · Through [scientific R428](RING_LAG_JOINT.md)*
 
-[Results so far](#what-we-have-learned) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
+[Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -21,6 +21,39 @@ For two rings we asked a more specific question. On the side facing the other ri
 | Second ring 9 mm away | +0.50 mm²/s | The area still grows, much more slowly. |
 
 The two paired releases differ by just one millimetre in the distance between the core centerlines. At 9 mm the partner reduces the growth rate by **8.28 mm²/s**, leaving **0.50 mm²/s** of growth. That is why measuring a large slowing alone cannot tell us whether the core shrinks. Across [nine launch conditions](RING_SENSITIVITY.md), the partner slowed spreading every time and reversed it in six cases.
+
+## How far are we from doing this in water?
+
+**We know enough to propose a test. We don’t yet know whether we can sustain the effect.** We followed [one simulated ring for 20 milliseconds](RING_EVOLUTION.md). For the pair we have calculated rates at only one instant. We have yet to reproduce the launch in a tank or establish how much the core can tighten and for how long.
+
+We want to see **the same segment of spinning water stretch lengthwise, narrow across its width and spin faster**. In the [proposed experiment](RING_PREPARATION.md), pistons would push water through two submerged nozzles aimed 60° apart, then stop. After the rings detach and the return flow dies away, the water has to do the stretching on its own. The launch speed and energy look plausible. The hard part is getting the desired gap, angle, core size and circulation all at once.
+
+I’d look for three results, in order.
+
+1. **A repeatable difference from one ring alone.** At an 8 mm gap the partner changes the initial area rate by [10.16 mm²/s](RING_CONTOUR.md), from +8.78 to −1.38. The slowing is over seven times as large as the net shrinkage. I’d compare single rings with pairs at both 8 and 9 mm. Seeing slower spreading at both gaps and shrinkage only at the smaller one would be a particularly telling result.
+2. **Sustained tightening.** Even at 8 mm, [one width starts growing](#does-a-smaller-area-mean-a-narrower-core-in-both-directions) while the other shrinks. Since [water crosses the outline](RING_EXCHANGE.md), we need to track the same water over time, measure circulation independently and check [both widths and the area](#what-would-count-as-success).
+3. **A limit we can explain.** Once we can repeat the effect, vary one launch condition at a time and measure how much further the core narrows and for how long. Compare that with a separate test in which moving walls or balanced pump ports keep supplying energy. Record the work they do. Applying a chosen force at every point inside the water would bypass the very problem we want to solve.
+
+**How much harder would it be to shrink the radius severalfold?** In a [separate calculation for a straight vortex](README.md#dimensional-estimates), the stretching rate needed just to hold the radius of fastest swirl steady is about 0.05 per second at 10 mm, 0.56 at 3 mm and 5 at 1 mm. Holding a tenth of the radius takes [100 times the stretching rate](README.md#reference-b--what-stretching-would-have-to-supply) in that model. These are three hypothetical flows. We have yet to show a way to get from one to the next.
+
+Our [next calculation](#what-we-want-to-measure-next) tackles one measurement problem in the first test. Predicting how long the pair can tighten is a separate challenge. Our [rotating-water calculation](DISK_MASS_BALANCE.md) still misses an accuracy target for the rate of spin. We need to resolve that error and [check one ring in three dimensions](RING_EVOLUTION_DESIGN.md#qualification-before-a-pair-run) before trusting a prediction for two.
+
+## What might go wrong first?
+
+**My first concern in the lab is getting the same rings twice.** If we can do that, I’d expect to see slower spreading. I’m much less confident that we could resolve sustained tightening.
+
+| Possible obstacle | Why it matters | How we could tell |
+|---|---|---|
+| Variation between launches | At the same 8 mm gap, [reducing the starting core scale from 2.0 to 1.8 mm](#how-much-does-the-release-matter) turns shrinkage into growth. | Compare actual shapes and strengths at the same age, even when the pistons repeat their strokes exactly. |
+| Measurement error | If the 8 mm starting rate lasted 20 ms, the area would fall by only [0.316%](RING_CONTOUR.md#how-small-is-the-signal). The [single ring](#a-first-rate-can-overstate-the-final-change) shows how quickly rates can change. | For that illustrative signal we’d require uncertainty below 0.079 percentage points. Check known displacements through the tank, then compare independent views and tracings. |
+
+**If the 8 mm pair does tighten, I’d bet on the core flattening and losing circulation or splitting before its radius falls severalfold.** The opposite changes in the two widths are one reason. Another is that [Schatzle observed circulation loss and splitting](https://thesis.caltech.edu/1471/) in underwater collisions, though the ratio of circulation to kinematic viscosity was about half [our proposed value](RING_PREPARATION.md#from-a-nozzle-setting-to-a-measured-release). If one intact core instead starts widening while retaining its circulation, I’d check whether viscosity has overtaken the stretching.
+
+**I’d put cavitation lower on the list for this launch.** A [straight-core estimate](RING_PREPARATION.md#motion-pressure-and-available-energy) gives a pressure drop of about 57 Pa. At 20 °C it takes about 99,000 Pa to get from one atmosphere down to [water’s vapour pressure](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4&Type=ANTOINE&Plot=on). We still need the local absolute pressure during the encounter. Even a centimetre of depth changes the reading by about 98 Pa. If we can’t establish that the pressure stays above the local vapour pressure, or if bubbles appear, we stop extrapolating from a [liquid-only model](PHYSICAL_MODEL.md).
+
+**With continued driving, I’d first suspect the apparatus.** Can a wall or pump deliver enough stretching at the core within its limits on motion, power and response time? Compare its measured motion under load with the response of the water on the same clock. Any feedback would have to work with [real camera and sensor delays](../../CONTROL_RESEARCH_ROADMAP.md#10-sensor-model-and-estimator). If the core responds strongly and repeatably, look again at stability, local pressure, sound and heating as the drive increases.
+
+For each test, record the last clear observation of tightening and the first sign of trouble, with elapsed time, core size, circulation, speed, pressure and input energy. If the timing uncertainties overlap, leave the order open. A camera losing sight of the core gives us a measurement limit. A clear reversal in a still-visible core tells us something about the water.
 
 ## What we want to measure next
 
@@ -45,7 +78,7 @@ The [recording rule](RING_LAG_JOINT.md#choosing-counts-for-another-interval) als
 
 ## What would count as success?
 
-We want to measure **how small a coherent core gets, how long it stays narrow and what limits it**. To [claim sustained contraction](r291/PROTOCOL.md), we would need to see a segment stretch and spin faster while retaining its circulation in less area. The evidence must persist for at least three consecutive observations, with uncertainty below a quarter of each claimed change. If the core splits, we stop reporting one width for it.
+We want to measure **how small a coherent core gets, how long it stays narrow and what limits it**. To [claim sustained contraction](r291/PROTOCOL.md), we would need to see a segment stretch and spin faster while retaining its circulation. The effective area and the radii enclosing fixed fractions of the starting circulation must fall, and the two widths must support that interpretation. The evidence must persist for at least three consecutive observations, with uncertainty below a quarter of each claimed change. If the core splits, we stop reporting one width for it.
 
 The first experimental goal is to measure slower spreading against a matched single ring. Longer term, we want to compare [freely moving rings](INTERACTING_VORTICES.md) with flows driven by [moving walls, pumps or ports](../../PROJECT_TRACKS.md#track-b--physical-realizability-and-boundary-control). How much further can the core tighten for a measured input of energy?
 

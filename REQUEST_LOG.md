@@ -13904,3 +13904,41 @@ Stopped at this decision. No full historical suite, new sample, release, design,
 PC/WSL2 daisy retains ownership. Mac released. No transfer. `released: no`. Use `/new` after verified publication because the joint result, proof and decision are saved. Send `Continue` on daisy. The [next task](SESSION_HANDOFF.md#next-task) asks which count choices survive when the direction is unresolved within a known band around zero. Use GPT-6.3 Astra with high reasoning, xhigh if the band edges or competing circular distances complicate the proof. GPT-6.2 Sol with medium reasoning suits routine packaging after agreement.
 
 **R437 review before delivery.** The staged comparison with main spans 1,932 paths. Rendered 247 changed Markdown files and verified 10,195 repository links, including 2,745 fragments and 142 image references. All seven newly linked external destinations opened. The scope and history review found no private archive, credentials or raw session logs. The 39 paths in this delivery include the same 30 result files and modes used for the replay. The timing narrative preserves both the interruption and the corrected test.
+
+## R438 · 2026-12-28 · Check publication of the research retrospective and future plan
+
+User request
+
+> I think you recently published a research retrospective and future plan.  Is that correct?  If not, now is a good time to do it.
+
+**Started.** Verify the retrospective and forward plan on the public default branch, including publication history, scope, and direct links. Prepare any missing coverage only if the requested material is absent. Preserve the current research task and ownership.
+
+**R438 outcome · 28 December 2026.** Both are on GitHub’s default branch. The [24 December retrospective](PROJECT_ASSESSMENT.md) covers scientific R376 and earlier work. The [28 December illustrated overview](docs/physics-first/OVERVIEW.md) brings the results through R428 and explains [the next measurement](docs/physics-first/OVERVIEW.md#what-we-want-to-measure-next), [long-term goals](docs/physics-first/OVERVIEW.md#what-would-count-as-success) and [tank tests](docs/physics-first/OVERVIEW.md#from-the-model-to-the-tank). Verified the live tips of both branches at `5a203a30f0de19cc677ac2ae7747e70b9097bbed`, ancestry of `536a292` and `abf86a1`, the default-branch README links and the published files against Git. No additional publication was needed.
+
+Only this log and [the handoff](SESSION_HANDOFF.md) changed locally. No new scientific run, tests of the solver, commit, push or transfer. Repeating the launch and calibrating the measurements independently remain open. Continue this chat for discussion of the overview. The [next calculation](SESSION_HANDOFF.md#next-task) still asks which counts suffice when the offset direction is unresolved near zero.
+
+## R439 · 2026-12-28 · How far from a physical vortex experiment, and what might fail first?
+
+User request
+
+> I would like the future plan to include a description of how far we have have to go.  As I recall it, I think we are trying to make this situation happen, while maintaing a physically realizable set up.  If we can do that, then the next questions are about what goes wrong first.  So please speculate on these topics, and then publesh them.   After that, we will do the next step.
+
+**Started.** Expand and publish the [future plan](docs/physics-first/OVERVIEW.md) with a candid estimate of the remaining work, the constraints on producing and observing a real flow, and testable expectations for what might limit it first. Separate model results, proposed tests and speculation. Preserve the R438 records from this checkout. Verify the publication and stop before the [next calculation](SESSION_HANDOFF.md#next-task).
+
+## R440 · 2026-12-28 · Publish future strategy and research highlights on main
+
+User request
+
+> yes, future strategy and the highlights of past research should go to the main branch
+
+**Started.** Publish the strategy and research highlights on `main`. Both branches start at `5a203a3`. Review the documentation changes, publish on `research/water-vortex-limits`, verify the commit and fast-forward `main` to it after checking the live tips. Verify both branches and the default README. Record the owner's publication preference separately from the scope of routine research continuations.
+
+**R439 outcome · 28 December 2026.** The [plan](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) distinguishes a 20 ms simulation of one ring, the first instant of a pair and a future experiment. It explains what slower spreading, sustained contraction and an identified limit would each require. The 8 mm model gives a partner effect 7.36 times the net shrinkage rate. Holding a tenth of the radius in the separate straight-vortex example requires 100 times the stretching rate. Neither calculation supplies a duration or an achieved contraction factor in water.
+
+The [forecast](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first) separates launch repeatability from the ability to resolve a small change. If the close pair does tighten, the working guess is that deformation, loss of circulation or splitting will limit it before a severalfold reduction in radius. A widening intact core would prompt a check of viscous spreading against stretching. Compare local absolute pressure with vapour pressure and keep a separate account of the limits of continued driving. Both the order of physical events and the attainable range remain open.
+
+**R440 outcome · 28 December 2026.** Updated the [README](README.md) with research highlights, the existing two-width figure and direct links. Updated the illustrated overview, physics-first index, STATUS, [PROJECT_DIRECTION](PROJECT_DIRECTION.md#when-to-update-main), SESSION_HANDOFF and this log. Included the R438 records. Both branches and the default README began at `5a203a3`. The intended delivery is one documentation commit on both branches. Verify the live publication separately. Retain the research checkout on daisy. Mac released. No transfer.
+
+Verified 38,203 archive entries and the 29 separate R374 hashes against disk, a clean export and Git. All 47 targeted tests passed for water scales, release geometry and energy, contours, saved snapshots, widths, sensitivity and joint measurement records. Independently checked the highlighted numbers and figure against the saved results, including R291, R339, R340, R347, R349, R366 and R428. Checked the oblique collision report and water vapour data cited in the plan. Rendered the five reader pages and checked 1,693 repository links, including 742 fragments and 66 images. No full historical test suite, scientific replay, new experiment, solver work, hardware or allocation.
+
+Use `/new` after verified publication. The plan and supporting evidence are saved. Send `Continue` on daisy for the [unresolved direction comparison](SESSION_HANDOFF.md#next-task) with GPT-6.3 Astra at high reasoning. Leave that calculation and all its checks for the next request.

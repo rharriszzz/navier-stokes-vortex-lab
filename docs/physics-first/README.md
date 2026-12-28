@@ -2,7 +2,7 @@
 
 **[Can one vortex ring make another tighten?](OVERVIEW.md)**
 
-The [illustrated overview](OVERVIEW.md) explains what we have learned about tightening, how we plan to measure slower spreading and what would count as success in water. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+The [illustrated overview](OVERVIEW.md) explains [how far we are from a tank experiment](OVERVIEW.md#how-far-are-we-from-doing-this-in-water) and [what might go wrong first](OVERVIEW.md#what-might-go-wrong-first). The first target is a repeatable difference between a pair of rings and a single ring of the same age. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 **Scientific R428 · 28 December 2026.** [When does knowing the sign help?](RING_LAG_JOINT.md) With signed circulation changes, a separate sign and four counts distinguish the three Narrow comparisons through **0.025 µm** of reading error for center shifts from −0.35 to −0.25 µm and true offsets bounded by 0.25 µm. Near zero, for shifts from −0.001 to +0.001 µm and a 0.20 µm bound, two counts and the sign suffice at every error radius. These are model limits on a 0.8 µm grid. [Figure](r428/lag_joint.png) · [Rule and reader](r428/REPLAY.md#reader) · [Next task](../../SESSION_HANDOFF.md#next-task)
 

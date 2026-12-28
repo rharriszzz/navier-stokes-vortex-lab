@@ -1,5 +1,21 @@
 # Current session handoff
 
+**R439–R440 · 28 December 2026 · Research highlights and future strategy** · [How far we have to go](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first) · [Next task](#next-task)
+
+The first proposed tank measurement is how much the partner slows spreading relative to a single ring of the same age. We have a 20 ms history for one simulated ring and initial rates for the pair. At 8 mm the partner changes the area rate by 10.16 mm²/s while the net shrinkage is only 1.38 mm²/s. The [two widths](docs/physics-first/RING_WIDTH.md) initially change in opposite directions. Reproducing the launch, establishing sustained contraction and finding a physical limit remain open.
+
+For production, check whether the gap, tilt, circulation and core profiles repeat together. For measurement, check known displacements through the filled tank, independent views and retracing. The forecast favors deformation and circulation loss or splitting over a severalfold contraction in the proposed encounter. Renewed spreading of an intact core would prompt a check of viscosity against stretching. In a driven test compare the motion under load with the stretching it produces. These are hypotheses. The [questions for water](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) and the scientific R428 limits still apply.
+
+Updated README, the illustrated overview, the physics-first index, STATUS, PROJECT_DIRECTION, REQUEST_LOG and this handoff. Preserved the earlier R438 records. Verified 38,203 entries and 29 interruption hashes, 47 targeted tests, the quoted rates, the pressure and stretching scales, the README figure and rendered reader pages. No new experiment, full scientific replay, full test suite, solver change, allocation or transfer. The [next comparison](#next-task) has not started.
+
+R440 asks for strategy and research highlights on `main`. Both branches begin this documentation update at `5a203a3`. Verify the delivery on both branches and through the default README. Use `/new` after publication, then send `Continue` on daisy. The strategy is saved separately from the next calculation.
+
+### Historical R438 publication check
+
+**R438 · Publication confirmed · 28 December 2026.** Both the [retrospective through R376](PROJECT_ASSESSMENT.md) and the [overview and plan through R428](docs/physics-first/OVERVIEW.md) are on `main`. Verified GitHub’s default README and both documents against Git, the [next task](#next-task) and both live branch tips at `5a203a3`. Only REQUEST_LOG.md and this handoff changed locally. No new publication or scientific run. Continue this chat for discussion. The next calculation still tests an unresolved offset direction near zero. Repeating the launch and independently calibrating the measurements remain open.
+
+### Scientific R428 result
+
 **R437 completed · Scientific R428 · 28 December 2026** · [When does knowing the sign help?](docs/physics-first/RING_LAG_JOINT.md) · [Figure](docs/physics-first/r428/lag_joint.png) · [Readiness decision](PROJECT_DIRECTION.md#when-to-update-main) · [Next task](#next-task)
 
 **Use the same two true offsets for the sign and the reading.** In the [first worked example](docs/physics-first/r428/REPLAY.md#worked-narrow-records), either observation alone can leave every Narrow comparison ambiguous at any positive error. Together they permit **four counts through 0.025 µm of error**, including equality. This is for the three comparisons with both signed changes in circulation, center shift s in [−0.35,−0.25] µm and true offset magnitude at most 0.25 µm. Beyond the limit all three can match. The closest offsets of one sign are more than 0.050 µm apart. At radius 0.0255 µm, −0.2005 and −0.1495 µm can both report −0.175 µm.
@@ -3656,11 +3672,11 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
-| Field | R437 complete · Scientific R428 |
+| Field | R439–R440 strategy and highlights · Scientific R428 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris, Linux x86_64. Mac released. No transfer. `released: no`. |
 | Checkout | `/home/rharris/git/navier-stokes-vortex-lab`. One registered worktree, empty stashes. Private archive and raw logs outside Git. |
-| Branch | Keep `research/water-vortex-limits` tracking `origin/research/water-vortex-limits`. Verified R437 start `20c2a81`. Check the completed delivery against the tracking and live tips. R437 permits `main` to advance from `f502a37` only to this verified candidate. |
+| Branch | Keep `research/water-vortex-limits` tracking `origin/research/water-vortex-limits`. Both branches at `5a203a3` before this update. R440 covers publication of the strategy and highlights on `main`. Check local, tracking and live tips after delivery. |
 | Runtime | No outstanding worker, reservation or one-use attempt. [Replay record](docs/physics-first/r428/resources.txt). Disk scratch, one numerical thread, 1,536 MiB and 420 s per command and phase. |
 | Next task | Use `/new` and send `Continue` on daisy for [a direction unresolved near zero](#next-task). |
 
@@ -4501,7 +4517,7 @@ Revisit [what is hardest to do in water](docs/physics-first/RING_LAG_JOINT.md#wh
 
 Keep disk scratch, one numerical thread, 1,536 MiB address space and 420 s per command and phase. Use short independent callers for sequential phases. The [signal observer](docs/workflow/REPLAY_SIGNALS.md) on daisy is optional and adds overhead. Keep raw logs local. Stop earlier at a failed prerequisite or independent control, lost identity, support or resolution, unresolved contradiction, resource limit or necessary owner decision. No new sample, release, design, placement search, retuning, added velocity error, noise simulation, outline fit, evolution, 3D, pressure replay, solver change or qualification, hardware, FEM or historical allocation. Preserve the [R291 limits](docs/physics-first/r291/PROTOCOL.md), [deferred pressure study](#deferred-translation), volume baseline, full inversion reference, R323 rejection, both R329 failures and rotating-water stops.
 
-Use `/new` after verified publication, then send `Continue` on daisy. The joint result, proof and branch decision form a saved boundary. Use GPT-6.3 Astra with high reasoning. Recommend xhigh if the additional band edges or competing circular distances complicate the independent proof. Use GPT-6.2 Sol with medium reasoning for routine packaging after the checks agree. Recheck availability at handoff. R437 authorizes a main update only for its verified candidate. Ordinary continuations publish to the research branch.
+Use `/new` after verified publication, then send `Continue` on daisy. The joint result, proof and strategy form a saved boundary. Use GPT-6.3 Astra with high reasoning. Recommend xhigh if the additional band edges or competing circular distances complicate the independent proof. Use GPT-6.2 Sol with medium reasoning for routine packaging after the checks agree. Recheck availability at handoff. Ordinary continuations publish to the research branch. Follow the [R440 publication preference](PROJECT_DIRECTION.md#when-to-update-main) for future strategy and highlights on `main`.
 
 ### Historical scientific R428 task
 
