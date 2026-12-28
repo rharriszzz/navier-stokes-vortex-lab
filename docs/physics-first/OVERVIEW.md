@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 27 December 2026*
+*Water vortex research · 28 December 2026*
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
@@ -314,6 +314,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![At 0.8 µm spacing with a small center interval across zero, the three circulation comparisons agree in two narrow positive bands and from the negative half step up to but excluding −0.200 µm.](r425/exact_lag.png)
 
+**What if the reading leaves a range of possible offsets?** Keep the same center interval and both signed changes in circulation. At +0.300 µm the lower facing and upper far counts still distinguish all three Narrow comparisons with a [closed error radius of 0.099 µm](RING_LAG_ARC.md). At +0.201 or +0.399 µm, any positive radius can leave all three unresolved. An exact reading of zero also separates them. A range across zero can admit one explanation on each side, even when no common offset in the range gives a match.
+
+![With circulation, the maximum error radius for separation falls to zero at the edges of each interval. A fixed center shift of −0.300 µm still allows matches with two different offsets.](r426/lag_arc.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -403,7 +407,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How precisely can we compare the two vertical grids?** What can a calibration establish about the [relative grid offset](RING_EXACT_LAG.md) when the measurement has a finite uncertainty? The [next calculation](../../SESSION_HANDOFF.md#next-task) lets each explanation choose an offset inside the same reported range, including across a half step. In the filled tank I would keep the unrounded positions, compare them with known displacements near zero and the wrap, track a fixed mark for drift and redraw the outlines independently. For the flow itself, compare the gap, tilt, circulation and core profiles at a common age across launches.
+**Which counts should we save before we know the reading?** If an independent calibration bounds the true offset, the [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much uncertainty in a later reading still separates the records for every possible result. In a filled tank I would use known displacements near zero and across the wrap, retain raw positions and both endpoints, and check drift, horizontal alignment and independent redrawing separately. For the flow itself I would compare gap, tilt, circulation and core profiles at a common age across launches.
 
 **Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
 
