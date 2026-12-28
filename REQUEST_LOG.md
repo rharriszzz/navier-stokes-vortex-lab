@@ -13517,3 +13517,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · Does recording the sign of the far minus facing phase difference let us keep fewer reference counts for a general center interval? Retain both heights, four movements, all four choices of saved counts and both horizontal cases. Recover R423 and applicable R421 controls. Verify the exact conditions, half steps, signed and disjoint counts, Narrow examples and reader independently. Reproduce R423 and the new evidence under the same limits. Stop at this comparison or an earlier scientific, resource, identity or ownership stop.
 
 Use `/new`, then `Continue` on daisy after publication. The interval rules, proof and replay are saved at a complete task boundary. Use GPT-6.3 Astra with high reasoning for the extra sign comparison. Recommend xhigh if the signed half-step cases complicate the proof or independent checks disagree. GPT-6.2 Sol with medium reasoning is suitable for routine packaging after verification. Recheck availability at handoff.
+
+## R425 · 2026-12-27 · Scientific R424 — Which way do the two local grids differ?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Verify and replay scientific R423 in a clean disk export before new science. On the ten existing 9 mm maps, keep both starting heights, four signed movements and the closed interval for the common center shift. Compare hiding the far minus facing phase difference with reporting its sign. Give each answer and their union, both horizontal cases, all four choices of reference counts and both tests. Find when fewer counts suffice. Independently check the exact boundaries, R423 and R421 controls, signed links and disjoint certificates. Supply examples, reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or an earlier handoff stop.
+
+Verified R424 delivery 522f865 against tracking and live tips at clean fast-forward synchronization. Six earlier local edits preserved separately with verified recovery. Scoped start and delivery on the configured research upstream. No transfer or merge.
