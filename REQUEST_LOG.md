@@ -13557,3 +13557,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · How much more would an exact common signed phase difference distinguish than its sign alone? Keep the same center interval, both starting heights, four movements, four choices of counts and both horizontal cases. Check the exact conditions, inclusion in each sign answer, half-step tie, signed readings, disjoint counts and examples independently. Reproduce R424 and the new evidence under the same limits. Stop at that comparison or an earlier control, scientific, resource, identity or ownership stop.
 
 Use `/new`, then `Continue` on daisy after publication. The sign comparison, proof and replay are saved at a complete task boundary. Use GPT-6.3 Astra with high reasoning for the exact phase comparison. Recommend xhigh if the common value or half-step proof needs deeper analysis. Use GPT-6.2 Sol with medium reasoning for routine packaging once all checks agree. Recheck availability at handoff.
+
+## R426 · 2026-12-27 · Scientific R425 — What does the exact vertical offset add?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Verify and replay scientific R424 from a fresh disk export before new science. On the ten existing 9 mm maps, compare a shared exact signed vertical phase difference with reporting only its sign. Retain the closed center interval, both starting heights, four signed movements, both horizontal cases, four choices of counts and both tests. Determine the least sufficient count and where the union over exact values loses matches. Independently verify the conditions, boundaries, signed links, disjoint maxima and earlier controls. Provide examples, reader, figure, tables, tests and a clean replay. Revisit producing the flow and measuring it separately. Stop at this comparison or an earlier handoff stop.
+
+Verified R425 delivery 7d02124 against tracking and live tips after clean fast-forward synchronization. Six earlier local edits preserved separately with byte-for-byte recovery checked. Scoped start and delivery to the configured research upstream. No transfer or merge.
