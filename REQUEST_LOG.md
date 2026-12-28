@@ -13942,3 +13942,11 @@ The [forecast](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first) separat
 Verified 38,203 archive entries and the 29 separate R374 hashes against disk, a clean export and Git. All 47 targeted tests passed for water scales, release geometry and energy, contours, saved snapshots, widths, sensitivity and joint measurement records. Independently checked the highlighted numbers and figure against the saved results, including R291, R339, R340, R347, R349, R366 and R428. Checked the oblique collision report and water vapour data cited in the plan. Rendered the five reader pages and checked 1,693 repository links, including 742 fragments and 66 images. No full historical test suite, scientific replay, new experiment, solver work, hardware or allocation.
 
 Use `/new` after verified publication. The plan and supporting evidence are saved. Send `Continue` on daisy for the [unresolved direction comparison](SESSION_HANDOFF.md#next-task) with GPT-6.3 Astra at high reasoning. Leave that calculation and all its checks for the next request.
+
+## R441 · 2026-12-28 · When the offset direction is unresolved near zero
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R429. Verify the archive and replay R428 first. On the existing 0.8 µm grid choose the counts before observing a negative, unresolved or positive direction and a reading with bounded circular error. Test the same two true offsets, both Narrow examples, onset, equality and the effect of widening the band. Include independent checks, reader, figure, tables, clean replay and the separate questions about producing and measuring the flow. Preserve all scientific, resource, ownership and earlier stop conditions. Publish the scoped start and delivery to the research branch only.
