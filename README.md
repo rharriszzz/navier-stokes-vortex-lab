@@ -4,6 +4,8 @@
 
 An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
 
+**Scientific R425 · 28 December 2026.** [The exact offset between the vertical grids can matter even when we know its sign](docs/physics-first/RING_EXACT_LAG.md). At 0.8 µm spacing and a center shift in [−0.001,0.001] µm, **three** comparisons still match at +0.2005 µm even with both signed circulation changes and all four reference counts. At +0.201 µm, saving the lower facing and upper far counts separates all three. Both results keep the starting heights and four signed movements. These are model limits. · [Next task](SESSION_HANDOFF.md#next-task)
+
 **[Project retrospective · 24 December 2026](PROJECT_ASSESSMENT.md)** — What it takes to tell slower spreading from actual contraction, and what we could measure in a tank.
 
 **Scientific R424 · 27 December 2026.** [Save the sign of the difference between the vertical grids](docs/physics-first/RING_LAG_SIGN.md). At 0.8 µm spacing, with both starting heights and four movements, the lower facing count and upper far count now handle center shifts throughout **[−0.2, 0.2] µm** if the grids differ by at most 0.2 µm. This requires known horizontal alignment or both signed circulation changes. With positions alone and unknown horizontal alignment, even a tiny crossing of zero can leave **20 conflicts** on the ten modeled maps. · [Next task](SESSION_HANDOFF.md#next-task)

@@ -310,6 +310,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![One record gives one step above the far center and the other gives two. Saving this count, the lower facing count and the sign rules out all three circulation conflicts through a 0.2 µm allowance.](r424/lag_sign.png)
 
+**What would an exact measurement add?** On that same 0.8 µm grid, with the center shift still between −0.001 and +0.001 µm, the [actual offset between the vertical grids](RING_EXACT_LAG.md) can change which records agree. At +0.2005 µm all four counts leave three matches even with circulation. At +0.201 µm two counts resolve every comparison. Both answers are positive. A sign change near a half step can leave the same three matches on either side.
+
+![At 0.8 µm spacing with a small center interval across zero, the three circulation comparisons agree in two narrow positive bands and from the negative half step up to but excluding −0.200 µm.](r425/exact_lag.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -399,7 +403,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**How precisely can we compare the two vertical grids?** A [center calibration interval](RING_INTERVALS.md) can lie on one side of zero, touch zero or straddle it. We now know when the [sign of the alignment difference](RING_LAG_SIGN.md) resolves a conflict. The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what we could distinguish if both explanations had to use the same exact difference. In a filled tank I would save the unrounded positions and test known displacements near zero and across a half step. Keep an uncertain direction distinct from measured zero. Track a fixed mark for drift and redraw the outlines independently.
+**How precisely can we compare the two vertical grids?** What can a calibration establish about the [relative grid offset](RING_EXACT_LAG.md) when the measurement has a finite uncertainty? The [next calculation](../../SESSION_HANDOFF.md#next-task) lets each explanation choose an offset inside the same reported range, including across a half step. In the filled tank I would keep the unrounded positions, compare them with known displacements near zero and the wrap, track a fixed mark for drift and redraw the outlines independently. For the flow itself, compare the gap, tilt, circulation and core profiles at a common age across launches.
 
 **Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
 
