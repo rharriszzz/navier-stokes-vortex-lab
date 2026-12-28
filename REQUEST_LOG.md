@@ -11356,6 +11356,10 @@ Started on retained PC/WSL2 daisy, rharris, clean sole worktree, empty stashes a
 
 **Changes and checks.** Added disk_spokes.py, disk_spokes_check.py, plot_disk_spokes.py, test_disk_spokes.py, the report, controls, core fields, figure, timings and replay. Exposed the corner spoke indices in disk_staggered.py. Updated both READMEs, status, direction, handoff and work log. The initial coarse rigid test missed its expected roundoff value because the inverse mass couples to nearby skew cells. Preserved the residual, verified local load cancellation and retained the full-grid vector check. All 42 targeted tests passed. The replay reproduced both data files and figure byte for byte with expected scientific exit 1. Full historical suite, 3D, FEM and main merge skipped. PC/WSL2 daisy retains ownership. Use `/new` before one static Cartesian staggered circulation test with GPT-6.3 Astra/high because the sign map, counterexample and stop are saved. [Next task](SESSION_HANDOFF.md#next-task)
 
+## R299 · 2026-12-17 · Handoff after scientific R296
+
+**Public summary.** The completed comparison could be discussed in the same chat. Its saved handoff supported a fresh start for the next calculation.
+
 ## R300 · 2026-12-17 · Scientific R297 — Cartesian circulation in the rotating core
 
 User request “please do the next step.  my instructions are the samwe. thanks!”
@@ -11391,6 +11395,14 @@ R302 and this clarification select the current vortex lab handoff following R301
 **R302–R303 outcome · scientific R298, 2026-12-17.** Reproduced exact zero and −1/3 on identical face means in both directions. The corrected pair canceled all ten axial shear cases and passed linear, pressure, work and rigid checks. In tilted parallel flow at 512², RMS acceleration rose from 0.002808 to 0.014422 while the curl fell from 0.17637 to 0.000663. The leading gradient prediction missed the signed field by 0.222% relative RMS. Summed kinetic energy converged at fourth order on the axis and second order off it. K was locally negative even on a smooth aligned wave. [Report](docs/physics-first/DISK_KINETIC.md) · [Measurements, checks and replay](docs/physics-first/r298/REPLAY.md)
 
 **Changes and checks.** Added disk_kinetic.py, disk_kinetic_check.py, plot_disk_kinetic.py, test_disk_kinetic.py, DISK_KINETIC.md and the r298 measurements, timing logs, figure and replay. Updated both READMEs, project direction, status, handoff and work log. Corrected the finite reference test’s missing periodic neighbors and accounted for dense-product roundoff without changing the scientific limits. All 60 targeted tests passed. The JSON and figure replayed byte for byte. Stopped after the static comparison. No new vortex matrix, curved wall, archived water release, time advance, full historical suite, 3D, FEM, commit or push. PC/WSL2 daisy retains ownership and the earlier local notes. Continue in this chat with GPT-6.3 Astra/high for the [general tilted shear check](SESSION_HANDOFF.md#next-task) because the derivation and evidence remain local.
+
+## R304 · 2026-12-17 · Review after scientific R298
+
+**Public summary.** Recorded the state of the discussion for the continuity decision in R305. The personal status excerpt is omitted.
+
+## R305 · 2026-12-17 · Continuity during the shear review
+
+**Public summary.** The review depended on a derivation already in progress. The recommendation was to retain that context until the review and handoff were saved.
 
 ## R306 · 2026-12-17 · Scientific R299 — Local force balance and the kinetic sum
 
@@ -11432,6 +11444,10 @@ Started on retained PC/WSL2 daisy as rharris. Publish the R307 review, R308 hand
 
 Use `/new` on daisy for the [static force and work comparison](SESSION_HANDOFF.md#next-task). The derivation, untested prediction, matched control and stopping point are together in this change. Compressible energy closure and the R297 sign errors remain unresolved.
 
+## R310 · 2026-12-17 · How the literature reviews shaped the tests
+
+**Public summary.** The [circulation review](docs/physics-first/CIRCULATION_REVIEW.md) led to a shear comparison. In the [512² tilted case](docs/physics-first/DISK_KINETIC.md), the acceleration curl error fell by a factor of 266 while false acceleration grew by a factor of 5.14. The [wider review](docs/physics-first/FORCE_ENERGY_REVIEW.md) suggested predicting how the sign and magnitude of work would respond to opposite disturbances and using a matched control.
+
 ## R311 · 2026-12-17 · Scientific R300 — Static force and work comparison
 
 User request “ok. please continue. thanks!”
@@ -11441,6 +11457,10 @@ Continue the water research comparison just discussed, including scoped start an
 **R311 outcome · Scientific R300 · 17 December 2026.** The mixed derivative coefficient is +1/6. All prerequisites passed. At 512², mixed-shear acceleration RMS fell from 0.0373141 to 0.00008257, a factor of 452. With unit density the signed work slope at ε = 1/512 was +0.05694874 against +0.05694876 predicted. Both flow directions gave fourfold error reduction per halving. The matched control kept absolute work below 3.63 × 10⁻¹⁶ but gave acceleration RMS 0.0569011. Independent scalar energy differences agreed within 2.84 × 10⁻¹⁴ over 72 inputs. Stop at the demonstrated energy defect for the stated split. The compressible balance and 476 R297 sign errors remain open. [Analysis and figure](docs/physics-first/SPLIT_WORK.md) · [Evidence and replay](docs/physics-first/r300/REPLAY.md)
 
 **Changes and checks.** Added split_work.py, split_work_check.py, plot_split_work.py, test_split_work.py, SPLIT_WORK.md and the r300 measurements, timing, figure and replay. Exposed the cell velocity in disk_kinetic.py and parameterized disk_kinetic_check.py with the original thresholds. Updated both READMEs, status, direction, handoff and coordination logs. All 72 targeted tests passed, R298–R300 measurements and the R300 plot reproduced byte for byte, and local references and whitespace checked. No new vortex matrix, wall, release, time advance, 3D, FEM, full historical suite or merge. Start 6cf2fa9 published. Completion prepared for scoped publication on research/water-vortex-limits. PC/WSL2 daisy retains ownership and prior local notes. Use `/new` after delivery with GPT-6.3 Astra/high for the [R294 flux comparison](SESSION_HANDOFF.md#next-task) because the R300 evidence is saved and the calculation changes to conserved momentum.
+
+## R312 · 2026-12-17 · Symplectic integration and the water calculation
+
+**Public summary.** The [instantaneous work error](docs/physics-first/SPLIT_WORK.md#what-the-disturbance-exposed) already occurs in the spatial calculation. At fixed grid spacing a consistent time integrator inherits it. A later integration test should check the spatial and temporal balances together, including the [viscous energy budget](docs/physics-first/VISCOUS_WATER_2D.md#where-the-lost-kinetic-energy-went).
 
 ## R313 · 2026-12-17 · Scientific R301 — Staggered momentum flux and energy
 
@@ -11457,6 +11477,14 @@ Continue the R294 water flux comparison on the R300 inputs, including scoped sta
 User request “ok please continue/new”
 
 Started in the requested fresh chat on retained PC/WSL2 daisy as rharris. Previous session stopped. Sole local checkout, empty stashes and clean fast-forward synchronization at 587a96c on research/water-vortex-limits. Saved and checked the local notes separately for restoration. Continue the water investigation with scoped start and completion publication. Derive the local balances and the leading tilted shear error for the proposed R294 transfers. If incompatible, verify on an independent shear and stop for review. Only if compatible, proceed to the prescribed controls and static comparison. No vortex matrix, wall, release or time step.
+
+## R315 · 2026-12-17 · Pause during R314
+
+**Public summary.** The owner stopped the work. Only the start had been published. No independent check or scientific result was delivered during the interruption.
+
+## R316 · 2026-12-17 · Reconciliation before resumption
+
+**Public summary.** The earlier notes were restored. R314 kept its original start and was later resumed and completed under R317–R318. The [session record](WORK_SESSIONS.md#r314-interrupted--2026-12-17t214549z--r315-stop-and-r316-reconciliation) preserves that sequence.
 
 ## R317 · 2026-12-17 · Continuation after the pause
 
@@ -11578,6 +11606,10 @@ Started on retained PC/WSL2 daisy as rharris. Rewrite the next handoff as one pr
 
 Checked the owner, live branch, original local notes, request prefix and sequence, handoff links, task consistency and whitespace. Planning only, with no numerical workload, runtime tests, commit or push. PC/WSL2 daisy retains ownership. Continue in this chat because the new plan is saved locally and the R309 evidence is in context. Prompt **Continue**.
 
+## R328 · 2026-12-18 · Handoff for the two related goals
+
+**Public summary.** With the earlier result saved, the recommendation was to start the two related goals together in a fresh chat in the existing checkout.
+
 ## R329 · 2026-12-18 · Scientific R310 — Pressure and weak circulation
 
 User request “continue”
@@ -11615,6 +11647,10 @@ Started as rharris on retained PC/WSL2 daisy. Mac released. Sole worktree, empty
 **Changes and checks.** Added elliptic_transport.py, transport_moments.py, elliptic_transport_check.py, plot_elliptic_transport.py, test_elliptic_transport.py, ELLIPTIC_TRANSPORT.md and the r312 controls, signed predictions, figure, timing and replay. Updated both READMEs, direction, status, handoff and work log. Exported the missing scratch variable, supplied the two missing zero-speed arguments to the R309 helper and fixed a plot coordinate match after unit conversion. Applied the existing resolution to a secondary opposition count after roundoff at symmetry zeros changed it at wider precision. Added a regression test. Rechecked unchanged signs, norms, signed arrays and figure. All 185 targeted tests passed, including exact mixed quartics and two smooth waves. R301, R302 and R304–R312 measurements, six archives and nine plots replayed byte for byte. Verified the area reconstruction, signed examples, 21 table rows, links and whitespace. No fitted repair, new transfer, solver change, new vortex family, wall, release, time step, 3D, FEM, full historical suite or merge.
 
 Start 2e461c0 published from synchronized 239b5a2. Completion prepared for scoped publication on research/water-vortex-limits. PC/WSL2 daisy retains ownership and prior local notes. Use `/new` after delivery with GPT-6.3 Astra/high because the evidence is saved. Check [integrated work and torque](SESSION_HANDOFF.md#next-task) before designing a transfer. Stop at a failed control or the compatibility decision. Use GPT-6.2 Sol/medium for routine replay alone. Return to high reasoning for any failed check or scientific decision. Prompt **Continue**.
+
+## R332 · 2026-12-18 · Keeping the work and torque checks together
+
+**Public summary.** The two checks shared a derivation and were best kept in one session. The earlier momentum transfer result was already saved.
 
 ## R333 · 2026-12-18 · Scientific R313 — Integrated work and torque
 
@@ -11832,6 +11868,10 @@ Started as rharris on retained PC/WSL2 daisy, Mac released. Sole checkout, empty
 
 Start 9fdd7a0 published from synchronized c4feee8. Completion prepared for scoped publication on research/water-vortex-limits. PC/WSL2 daisy retains ownership and earlier local notes. Use `/new` after delivery with GPT-6.3 Astra/high because the full liquid reference is saved. [Isolate the extra acceleration from the midpoint pressure approximation on the same cell averages](SESSION_HANDOFF.md#next-task). Stop at the static comparison, a failed prerequisite or independent control, unresolved contradiction or resource limit. GPT-6.2 Sol/medium for routine replay or packaging alone and high reasoning for scientific decisions or failed checks. Prompt **Continue**.
 
+## R351 · 2026-12-18 · Keeping one checkout
+
+**Public summary.** The project should retain one working checkout across chats. A new conversation does not transfer ownership to another computer.
+
 ## R352 · 2026-12-18 · Scientific R329 — Midpoint pressure on translating cell averages
 
 User request “continue”
@@ -11940,6 +11980,14 @@ Started as rharris on retained PC/WSL2 daisy, Mac released. Sole worktree, empty
 
 PC/WSL2 daisy retains ownership and earlier local notes. Start 7163eb2 published from synchronized afb37f1. Completion prepared for scoped publication on research/water-vortex-limits. Use `/new` after delivery with GPT-6.3 Astra/high because this comparison is saved. The [next task](SESSION_HANDOFF.md#next-task) checks the pressure acceleration and circulation rates following the translating water. Stop at that instantaneous decision, a changed or missing production failure, failed prerequisite or independent control, unresolved contradiction or resource limit. GPT-6.2 Sol/medium for routine packaging alone, high reasoning for scientific decisions or failed checks. Prompt **Continue**.
 
+## R361 · 2026-12-19 · Project assessment and priorities
+
+**Public summary.** The [project assessment](PROJECT_ASSESSMENT.md) distinguished local spin-up and a smaller minor width from contraction of the whole section. The isolated ring’s area grew by 1.46%. Comparing the initial spreading of paired and isolated rings became the first goal. Whether any contraction persists remained open.
+
+## R362 · 2026-12-19 · Continuity after the assessment
+
+**Public summary.** The assessment provided context for the bounded comparison of the isolated and paired rings. The recommendation was to retain that context through the comparison.
+
 ## R363 · 2026-12-19 · Scientific R338 — Initial change of the radius enclosing fixed circulation
 
 User request “continue”
@@ -11959,6 +12007,14 @@ User request “continue”
 Retained PC/WSL2 daisy, rharris. Mac released. Verified branch and owner, no open start or stashes. Preserved the nine local files including R361–R362 separately with hashes. The original .git is read-only and SSH cannot reach GitHub. Used a clean disk checkout and the GitHub connector for the live branch, fetching the already cached commit through a Git remote helper. Clean fast-forward pull at cd3bccd. Publish only this start and the scoped outcome to research/water-vortex-limits. Verify R338 once, then compare the initial area and equal-area radius rates of the left component at fixed circulation in isolation and at 8 and 9 mm. Stop at that instantaneous decision, a failed prerequisite or independent control, unresolved contradiction or resource limit. No time advance, redesign, pressure replay, solver work, parameter search, hardware or FEM.
 
 **R364 interruption · 23 December 2026.** Local start 5e4848c in .contour.2nqcmqcl.out/work is unpublished. The connector rejected the GitHub blob write because it requires approval unavailable in this session. Direct SSH refused the system configuration and both SSH with a clean configuration and HTTPS failed DNS lookup. GitHub still reported cd3bccd. Preserved REQUEST_LOG.md and WORK_SESSIONS.md additions and the pending state in SESSION_HANDOFF.md. Checked scope, original notes, clean synchronized base and whitespace. No replay, numerical imports, tests, measurement or worker starts. PC/WSL2 daisy holds the open session. Continue in this chat to reconcile and publish the existing start before the [contour study](SESSION_HANDOFF.md#next-task).
+
+## R365 · 2026-12-23 · Publication check during R364
+
+**Public summary.** The start record needed verified publication before dependent work could proceed. The original request remained open.
+
+## R366 · 2026-12-23 · Checking ownership during R364
+
+**Public summary.** The ownership check found no competing task in this checkout. The existing R364 session was retained for resumption under R367.
 
 ## R367 · 2026-12-23 · Resume R364 · Scientific R339
 
@@ -12158,6 +12214,51 @@ Retained PC/WSL2 daisy, rharris. Mac released, sole worktree, empty stashes and 
 
 PC/WSL2 daisy retains ownership on research/water-vortex-limits. Start b92eb39 published from synchronized c9448e7. R384 targets the research upstream only. Earlier assessment and local notes kept separate. Completion prepared for scoped publication. Use `/new` on daisy after delivery because the ideal measurement is saved and sampling a grid needs a separate interpolation test. [Next task](SESSION_HANDOFF.md#next-task) · Test how grid spacing and placement affect the half-circulation estimate at 7, 8 and 9 mm with exact outlines. Report whether every tested placement meets the 1% target at each spacing. Stop at the grid comparison, failed prerequisite or independent control, lost identity or resolution, unresolved contradiction or resource limit. Use GPT-6.3 Astra/high for science, GPT-6.2 Sol/medium for routine packaging alone and high reasoning again for interpretation or failed checks. Prompt **Continue**.
 
+## R385 · 2026-12-23 · Where did the time go in ten completed studies?
+
+**Public summary.** Compared ten consecutive [start and completion records](WORK_SESSIONS.md#r372-started--2026-12-23t223701z--scientific-r344) with command durations in the corresponding studies. The median cycle took 649 seconds. The median share covered by recorded commands was 13.67%. A command could overlap other work, and some work was untimed. These figures cannot isolate the time spent on remote inference.
+
+| Study and timing record | Request | Cycle seconds | Recorded command seconds |
+|---|---|---:|---:|
+| [R344](docs/physics-first/r344/resources.txt) | R372 | 634 | 33.20 |
+| [R345](docs/physics-first/r345/resources.txt) | R373 | 583 | 73.63 |
+| [R346](docs/physics-first/r346/resources.txt) | R374 | 785 | 28.59 |
+| [R347](docs/physics-first/r347/resources.txt) | R375 | 650 | 148.73 |
+| [R348](docs/physics-first/r348/resources.txt) | R376 | 648 | 95.32 |
+| [R349](docs/physics-first/r349/resources.txt) | R377 | 801 | 259.37 plus untimed replay |
+| [R350](docs/physics-first/r350/resources.txt) | R378 | 608 | 10.48 |
+| [R351](docs/physics-first/r351/resources.txt) | R379 | 569 | 259.78 |
+| [R352](docs/physics-first/r352/resources.txt) | R383 | 721 | 563.65 |
+| [R353](docs/physics-first/r353/resources.txt) | R384 | 663 | 57.73 |
+
+The R349 subtotal already puts that study above both middle shares, so the untimed replay cannot change the median. The totals include timed replays, tests and failed commands. The cycle excludes the preceding synchronization, final publication and time between requests.
+
+The [R353 budgets](docs/physics-first/r353/budgets.csv) and [comparisons](docs/physics-first/r353/comparison.csv) suggested a useful preliminary check. At the peak origin, 32 angular points on each known rim put all 27 rows on the same side of the 1% limit as the final decisions. The 7 mm, 75% contour missed the target. This check used known outlines and the original resolution. A sampled grid still needs the full independent checks and all placements.
+
+## R386 · 2026-12-23 · Using local checks during a calculation
+
+**Public summary.** The owner welcomed useful local work within the active task. Check signed errors, margins and uncertainty early enough to guide the calculation. Keep all final controls and preserve negative results.
+
+## R387 · 2026-12-23 · Measuring progress across several steps
+
+**Public summary.** Useful measures for longer work include the number of verified results and the interventions required. Working across multiple steps requires an explicit request.
+
+## R388 · 2026-12-23 · Reasoning effort and scope
+
+**Public summary.** Selecting a reasoning effort leaves the task scope and its stop conditions unchanged.
+
+## R389 · 2026-12-23 · Variable-duration unattended continuation
+
+**Public summary.** The owner requested a choice of approximate duration, including eight hours. The [timed procedure](docs/workflow/SESSION_PROTOCOL.md#unattended-continuation) accepts positive fractional hours. It keeps one original target across resumptions and verifies each checkpoint. Plain `Continue` still covers one task.
+
+## R390 · 2026-12-23 · Persistent mode and timed work
+
+**Public summary.** The question concerned how a mode choice interacts with a later timed instruction. Selecting a mode alone does not start a timed run.
+
+## R391 · 2026-12-23 · Clarification acknowledged
+
+**Public summary.** The discussion closed without a new run, setting change or additional authorization.
+
 ## R392 · 2026-12-23 · Two hours of unattended research
 
 User request
@@ -12306,6 +12407,14 @@ The scoped delivery includes the R368–R373 reports, calculations, tests, figur
 
 PC/WSL2 daisy retains ownership. The resumption was published at 3264eb4 on research/water-vortex-limits. Keep the eleven earlier local files separate. The owner’s timing change also supersedes the previous local instruction to stop mid-task. Use `/new` in this checkout after verified delivery, then send **Continue**. The [next task](SESSION_HANDOFF.md#next-task) tests a fixed 0.500 mm correction for the existing 9 mm gap, where the bias reverses. Recommend GPT-6.3 Astra with high reasoning for the numerical comparison and any failed check, medium for packaging alone. The completed 7 mm result and its recovery are saved.
 
+## R396 · 2026-12-24 · Effort for the next comparison
+
+**Public summary.** The planned 9 mm calculation reused the verified 7 mm method. A new derivation or persistent discrepancy would justify additional reasoning effort.
+
+## R397 · 2026-12-24 · Choosing a fresh chat
+
+**Public summary.** A saved, verified result makes a good boundary. Retain the current context when unresolved calculations depend on it. Avoiding compaction alone gives no guaranteed improvement.
+
 ## R398 · 2026-12-24 · Scientific R375 — A fixed square correction at the 9 mm gap
 
 User request
@@ -12353,6 +12462,10 @@ User request
 **R400 outcome · 24 December 2026.** Rewrote the earlier local [PROJECT_ASSESSMENT.md](PROJECT_ASSESSMENT.md) through scientific R376. Updated the links in README.md, PROJECT_DIRECTION.md, STATUS.md, docs/physics-first/README.md and docs/physics-first/OVERVIEW.md, plus SESSION_HANDOFF.md and this log. The [single-ring false positive](docs/physics-first/CONCENTRATION_AND_WATER_STEP.md) and [nine paired releases](docs/physics-first/RING_SENSITIVITY.md) explain why I would try measuring slower spreading first. All nine initial area rates fell relative to isolation, six below zero. At the nominal 8 mm gap, holding the release rates for 20 ms would give a 2.3% difference from isolation and 0.32% shrinkage. These are illustrative scales. Duration, experimental precision, repeatability and wall control remain open.
 
 Verified 2,471 R339–R376 checksum entries and the 29 R374 interruption hashes. Cross-checked saved section and rate data, the table, 20 ms arithmetic and quarter-signal criterion, [known-width results](docs/physics-first/RING_MEAN_TRANSFER.md), the [7 mm](docs/physics-first/RING_SLOPE_AXES.md) and [9 mm](docs/physics-first/RING_GAP_POINT.md) bounds, the rotating-water miss and the two primary experiments linked in the assessment. No new solver work, trajectory, numerical replay, hardware or historical test suite. Publication covers the review and its navigation and records. Preserve the five unrelated local edits. PC/WSL2 daisy retains ownership. Use `/new` after verified publication, then **Continue** with GPT-6.3 Astra high. The review closes here. The [next comparison](SESSION_HANDOFF.md#next-task) tests one fixed correction across the seven existing 8 mm releases.
+
+## R401 · 2026-12-24 · What is hardest to do in water?
+
+**Public summary.** The owner asked for a running assessment of actuators, flow control, sensors, tracer beads, transparent walls, the water itself and other obstacles. The [evidence record](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) separates producing the intended flow from measuring it. It records what would change the assessment and identifies evidence from models or experiments.
 
 ## R402 · 2026-12-24 · Scientific R377 — One fixed correction across nine releases
 
@@ -12925,6 +13038,10 @@ Stopped at the comparison of reused coordinates. No full historical suite, new s
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Mac released. Retain daisy. Released: no. No transfer or merge. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Clean synchronization at 567d74c and R415 start aef36d9 verified against tracking and live tips. Scoped delivery prepared, push and verification pending.
 
 [Next task](SESSION_HANDOFF.md#next-task) · Test the facing and far movements along flight separately, alone and with signed circulation. Preserve the R402 errors, ten maps, groups and order conventions. Independently check first bounds, all ties, assignments, exclusions and disjoint maxima, allowing an interior coordinate when one constraint has slack. Stop at that comparison or an earlier independent stop. After verified R415 publication use `/new` on daisy, then send **Continue** for one task. The scalar comparison is saved and the next task tests two separate movements. Recommend GPT-6.3 Astra with high reasoning. Recheck availability then. Use xhigh for a new derivation or unresolved discrepancy and medium for routine packaging alone.
+
+## R416 · 2026-12-26 · What the interrupted replays established
+
+**Public summary.** Three callers reported exit status 143. The records did not establish the source of termination. The status alone cannot distinguish an explicit exit from a signal. Preserve partial evidence and use the [optional replay observer](docs/workflow/REPLAY_SIGNALS.md) when appropriate. The diagnosis left the scientific results unchanged.
 
 ## R417 · 2026-12-26 · Interruption diagnostics and Scientific R403 · Two recorded movements
 
@@ -13675,3 +13792,39 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · At 0.8 µm spacing choose the count record before receiving both an exact sign of the true offset and a reading with bounded circular error. Require agreement on both for the same two true offsets within the independent bound. Derive the first radius, endpoint inclusion and minimum counts. Compare with each separate test, including the worked Narrow reports. Check the continuum, absolute marks, signed links and disjoint certificates independently and supply a clean replay. Stop at that comparison or earlier at a failed prerequisite or independent control, unresolved contradiction, lost identity, support or resolution, resource limit or owner decision. Keep the scientific and allocation limits.
 
 Use `/new` after verified publication, then send `Continue` on daisy. The prospective count comparison, proof and replay form a complete saved task. Use GPT-6.3 Astra with high reasoning for the joint sign and reading comparison. Recommend xhigh if sign endpoints or the circular wrap complicate the independent proof. Use GPT-6.2 Sol with medium reasoning for routine packaging once the checks agree. Recheck availability at handoff.
+
+## R429 · 2026-12-28 · Value of the six earlier local edits
+
+User request
+
+> Please explain "Your six earlier local edits remain preserved outside the commit."  Do they have any value?
+
+**Started.** Explain what the six local file differences contain, their value and what is protected by the R428 publication. This is a metadata question. Preserve the differences and the scientific handoff. No publication, cleanup or scientific run requested.
+
+**R429 outcome · 28 December 2026.** The six modified files contained the running assessment of obstacles in water, the timed workflow and earlier project decisions. R428 had already published the scientific result. The full collection of experimental notes and the timed procedure remained local.
+
+## R430 · 2026-12-28 · Should all six documentation changes be published?
+
+User request
+
+> If I ask that everything should be published, is it a good idea?
+
+**Started.** Assess publishing all six earlier local file differences, distinguishing durable research and workflow guidance from session details. This is a conditional question about the R429 explanation. No publication, cleanup or scientific work requested.
+
+**R430 outcome · 28 December 2026.** The repository is public. The recommendation was to preserve the original documents privately, publish the project guidance and retain the useful decisions in the history. This question alone did not authorize publication.
+
+## R431 · 2026-12-28 · Publish the shareable project guidance and explain backup options
+
+User request
+
+> Please publish what can be published.  And give recommendations for what "back up" can mean.
+
+**Started.** Preserve the full six-file local record privately, verify a restore, and publish the shareable guidance, experimental notes and useful project history on the current research branch. Keep personal session details and access troubleshooting private. Check the staged changes and the published branch. Explain local and independent backup choices. No change to the experiment or research assignment.
+
+**R431 outcome · 28 December 2026.** At R428 delivery `6ad2e5a`, the local, tracking and live research branch tips agreed. The repository is public. Preserved the six complete files privately before adding this request. Tested both extracting them and applying the saved changes to their Git versions. Every restored file matched its original byte for byte. The local ZIP includes checksums and recovery instructions. It is unencrypted and shares the computer with the checkout. An encrypted copy on separate storage and one off site would protect against loss of the computer. No private archive was uploaded.
+
+- `PROJECT_DIRECTION.md` collects [52 observations from models](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) about producing the flow and measuring it. The [latest study](docs/physics-first/RING_LAG_PLAN.md#what-is-hardest-to-do-in-water) remains the source of the current assessment.
+- `AGENTS.md` and [docs/workflow/SESSION_PROTOCOL.md](docs/workflow/SESSION_PROTOCOL.md#unattended-continuation) carry the timed instruction and preserve the scope of ordinary `Continue`. No timed run was requested here.
+- This request log preserves 25 earlier IDs and dates as public summaries. Personal status excerpts, system logs and access troubleshooting remain in the private copy. [WORK_SESSIONS.md](WORK_SESSIONS.md#r314-interrupted--2026-12-17t214549z--r315-stop-and-r316-reconciliation) records the pause before resumption. [SESSION_HANDOFF.md](SESSION_HANDOFF.md) updates the current guidance and ownership record.
+
+Checked the [ten timing records](#r385--2026-12-23--where-did-the-time-go-in-ten-completed-studies), all 27 recorded R353 decisions against the saved 32-point estimates, nine cases for the clock example, 109 added local links and the six-file publication diff. The research task and its limits are unchanged. No scientific run, new experiment, transfer or merge. Use `/new` after verified publication because the documentation review is complete. Then send `Continue` for the [joint sign and finite reading comparison](SESSION_HANDOFF.md#next-task).

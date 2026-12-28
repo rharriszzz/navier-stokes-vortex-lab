@@ -127,6 +127,10 @@ target alone never warrants an interrupted record.
 
 ## Short continuation request
 
+Plain **Continue** covers one bounded task. For a single request covering
+several related tasks, use [unattended continuation](#unattended-continuation).
+Both forms use the checks, logging and publication rules below.
+
 When the user says **Continue** as a task instruction in this repository
 (ignoring capitalization and trailing punctuation), apply this full workflow.
 R320 selects the newest active [handoff task](../../SESSION_HANDOFF.md#next-task)
@@ -183,7 +187,7 @@ This shorthand replaces the long prompt at the user's request, R003 in
    configured upstream. Honor this authorization without asking the user to
    repeat it. Preserve unrelated changes and Git history; do not force-push.
    Report any actual permission, remote, or publication blocker accurately.
-   Do not make a post-push log edit.
+   Do not edit the logs after the final push.
 5. Stop at the bounded task's recorded stopping point. Report the result,
    checks, commit/push outcome, and recommended next model/effort concisely.
    Give **Continue** as the next prompt instead of another long instruction.
@@ -196,6 +200,123 @@ If publication is explicitly excluded, retain local lifecycle records and
 honor the excluded commit/push steps; mark transfer pending and keep ownership
 on this machine. The mandatory start-publication rule does not override that
 user qualification.
+
+## Unattended continuation
+
+Use **Continue unattended for N hours** when the owner wants progress
+between prompts. For example, `Continue unattended for 8 hours` and
+`Continue unattended for about 1.5 hours` are both valid. Accept a positive
+finite duration, including fractional hours, singular `hour` and larger
+values such as 12 hours. There is no four-hour default or eight-hour cap.
+Allow ordinary capitalization, punctuation and explicit qualifications.
+If the duration is missing, invalid or ambiguous, clarify it before starting.
+Examples, questions, handoff text and a statement that the owner is away
+do not start work.
+
+This is one active Codex request. It creates no scheduler, background agent,
+automatic restart or model change. Keep the local session and computer
+available. A [long-running goal](https://learn.chatgpt.com/docs/long-running-work?surface=cli)
+can carry the same instruction. An effort setting by itself grants no
+additional scope. The requested hours are an approximate wall-clock budget.
+Sleep, pauses, approval delays, checks and publication all count.
+
+### Set the clock once
+
+1. Note UTC at receipt, before setup. Calculate the target by adding the
+   requested hours. Preserve both timestamps across the clean sync. If this
+   instruction is still local, retain a copy of the active rules and the
+   owner's qualifications through reconciliation. Restore local-only
+   guidance separately from the scoped commits.
+2. Follow [step 1](#short-continuation-request) including clean fast-forward
+   synchronization, ownership and start publication. Log the actual wording
+   once. Include the hours, original UTC start, target UTC, scope, exclusions
+   and first task in the request and `STARTED` or `RESUMED` entry. Resume
+   unfinished same-owner work first. Preserve the original target on resumption.
+3. Apply [the step boundary rule](#when-to-check-a-time-target). Finish
+   the active comparison, even across a clock jump or automatic resumption.
+   Check the target only at a completed checkpoint before starting another
+   comparison. If time remains, choose the next useful related step. The
+   owner accepts an overrun to complete it.
+
+For a between-step check with the project Python 3.12 interpreter, use the original
+UTC start and requested hours as arguments. This read-only example crosses midnight and targets
+`2026-12-24T06:30:00Z`. Substitute the real values. On resume compare with
+the recorded target only at the next completed step. Never reset the start.
+
+```bash
+python -c '
+from datetime import UTC, datetime, timedelta
+from math import isfinite
+from sys import argv
+start = datetime.fromisoformat(argv[1])
+hours = float(argv[2])
+if start.utcoffset() != timedelta(0) or not isfinite(hours) or hours <= 0:
+    raise SystemExit("Expected UTC start and positive finite hours")
+target = start + timedelta(hours=hours)
+now = datetime.now(UTC)
+print("Target UTC", target.isoformat(), "seconds left", (target-now).total_seconds())
+' 2026-12-23T22:30:00Z 8
+```
+
+### Work through verified checkpoints
+
+In this mode the ordinary completion boundary in step 5 and the handoff
+(such as “stop at the grid comparison”) becomes a checkpoint. After verifying
+it, proceed to the next useful related task in the same turn without waiting
+for another prompt if time permits. A user-specified final milestone still
+ends the run. Keep every other stop. For example, an accurate measurement
+that misses a 1% target can inform the next question. A failed independent
+control, lost identity or resolution, unresolved contradiction, resource
+refusal or explicit requirement for owner review still ends the run. Never
+relax a gate, repeat a spent attempt or reinterpret an exclusion to fill time.
+
+- Complete the current handoff task and its checks. Use useful local
+  diagnostics and inexpensive preliminary comparisons to guide work. Keep
+  the full verification requirements. Preserve negative and uncertain results.
+- At each result, choose the next question from the evidence. Stay within
+  the same research direction, allowed methods, resources and exclusions.
+  Describe what the new comparison would decide, its inputs, checks and
+  stopping conditions before doing it. Prefer a test that could change the
+  conclusion. Stop if further progress needs a new direction, permission,
+  allocation or decision, or if there is no useful related work left.
+- When continuing, update the evidence, request outcome, current handoff
+  and status links as in step 3. Append a numbered `CHECKPOINT` under the
+  same open session in `WORK_SESSIONS.md` (for example,
+  `## R### CHECKPOINT 1 · <UTC> · <study>`) with UTC, original target,
+  result, checks/skips, evidence, outstanding issues, process and attempt
+  state, next task and `released: no`. Keep the owner and original target
+  visible in the handoff. Recommend continuing in this chat while active.
+  Internal stages are not user requests. Do not invent a request ID, issue
+  another `Continue` or close and reopen the session for each one.
+- Apply step 4 at each checkpoint. The invocation authorizes scoped commits
+  and pushes for the start, intermediate results and final delivery on the
+  current branch's configured upstream, subject to explicit restrictions.
+  Verify the published tip, local status and ownership before the next stage.
+  Record the preceding commit in the next entry. A failed or uncertain
+  publication stops dependent work. For excluded publication steps follow
+  the local-only rules above. Only the final delivery ends the session.
+- After compaction, recover the current stage, deadline, restrictions and
+  latest verified commit from the logs and handoff. Confirm process and
+  allocation state before proceeding. Automatic continuation adds no event
+  and resets no clock. A later plain `Continue` resumes one unfinished task
+  under the usual rules. It never renews an unattended window.
+
+### Finish and report
+
+Close out at the first completed step at or past the target, or sooner
+if another stop applies. Finish verification and authorized delivery even
+when they run over. If an independent stop leaves work unfinished, preserve
+the partial evidence, account for workers and allocations, follow the
+`INTERRUPTED` procedure and retain the open start. Otherwise append one
+matching `COMPLETED` and follow steps 3–5 for final delivery. Do not
+edit the logs after the final push.
+
+Give one consolidated report with requested and actual elapsed time, why
+the run ended, conclusions and remaining uncertainties, checks and skips,
+evidence and delivery commits, publication and worker status, and one next
+task with model/effort and chat recommendation. Report early termination
+or overrun honestly. A closed CLI, exhausted usage or disconnected machine
+can prevent a final report. Recover from the last verified checkpoint.
 
 ## Switching between the Mac and PC
 

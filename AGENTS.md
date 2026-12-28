@@ -7,8 +7,17 @@ and follow the [current handoff](SESSION_HANDOFF.md#next-task) for a bare
 specific request, any unfinished same-owner session and the recorded stop
 conditions. Ask for direction only if the current task is genuinely unclear.
 
+**Timed alternative (R389).** An explicit `Continue unattended for 8 hours`
+starts one [unattended continuation](docs/workflow/SESSION_PROTOCOL.md#unattended-continuation).
+Use the owner's positive number of hours, including fractions such as 1.5.
+Eight is an example. Record the original UTC start and target once. Work
+through successive related tasks, verify and publish each checkpoint, then
+reassess until closeout or an earlier stop. Preserve all scientific, resource,
+ownership and permission limits. Plain `Continue` still covers one task.
+
 ## Every session
 
+- At each step, revisit [what is hardest to do in water](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) (R401). Ask separately about producing the flow and measuring it. Carry the question into the next handoff. Add evidence when the step changes our understanding, within the existing scope and stop conditions.
 - Prioritize good progress at each step (R217–R219). Do not reduce word count if doing so might impair an agent's progress. Preserve enough rationale, constraints, known failures, evidence and completion criteria for informed work; when unsure whether context is needed, retain it. Judge steps by useful results and clear completion points, not document length. Historical size-reduction targets are superseded by this preference.
 - For a timed run, [check the time target only between completed steps](docs/workflow/SESSION_PROTOCOL.md#when-to-check-a-time-target). Finish the active step, including its checks and authorized delivery, even if it runs over. All other stop conditions remain in force.
 - Check identity, ownership, Git status/branch/upstream and stashes before writes or workload launches. Read [SESSION_HANDOFF.md](SESSION_HANDOFF.md), the latest request entries, and the applicable task inputs. A new user request overrides a stale recommendation.
@@ -21,7 +30,7 @@ conditions. Ask for direction only if the current task is genuinely unclear.
 
 ## Conditional instructions
 
-- Before every **Continue** task or receiving-computer handoff, follow [the full session protocol](docs/workflow/SESSION_PROTOCOL.md), including clean fast-forward synchronization, ownership checks and lifecycle publication rules. The exact word **Continue** as a task instruction carries its recorded scoped commit/push authorization; a qualification overrides it.
+- Before either **Continue** instruction or a receiving-computer handoff, follow [the full session protocol](docs/workflow/SESSION_PROTOCOL.md), including clean fast-forward synchronization, ownership checks and lifecycle publication rules. Both instructions carry their recorded scoped commit/push authorization. Explicit qualifications override the defaults.
 - Before trajectory, rendering, encoding or realizability work, follow [track rules](docs/workflow/TRACK_RULES.md). Read the research documents listed there before substantial physical-realizability work.
 - For a metadata-only request, read the compact handoff, relevant latest log entries and supplied text; do not load research history without a task-specific link.
 

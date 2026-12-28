@@ -1,5 +1,17 @@
 # Current session handoff
 
+**R431 · 28 December 2026 · Documentation and backup** · [Latest scientific result](docs/physics-first/RING_LAG_PLAN.md) · [Next task](#next-task)
+
+The six documents that differed locally at R428 now have a shared version. [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) collects 52 dated model notes. For production, check whether gap, tilt, circulation and core profiles repeat at a common age across launches. For measurement, check whether a known displacement through the filled tank can verify the offset sign independently near zero and the wrap. This review adds no experimental evidence.
+
+[AGENTS.md](AGENTS.md) and the [session protocol](docs/workflow/SESSION_PROTOCOL.md#unattended-continuation) preserve the owner's timed workflow. Plain `Continue` still runs one task. [REQUEST_LOG.md](REQUEST_LOG.md#r431--2026-12-28--publish-the-shareable-project-guidance-and-explain-backup-options) adds summaries for 25 earlier requests. [WORK_SESSIONS.md](WORK_SESSIONS.md#r314-interrupted--2026-12-17t214549z--r315-stop-and-r316-reconciliation) restores the pause before R314 resumed. This handoff supersedes the older instructions to keep the six edits pending.
+
+A private local archive preserves the six complete originals. Both direct extraction and reconstruction from the saved Git changes reproduced all six files byte for byte. The archive is on the same computer. A separate encrypted copy remains advisable. Checked 109 added local links, nine cases for the timing example, the historical timing table and the six-file diff. No scientific replay, worker or allocation was needed.
+
+Use `/new` after verified publication, then send `Continue`. The documentation review is complete and the [joint sign and reading test](#next-task) has a saved starting point.
+
+### Historical R428 handoff
+
 **R428 completed · Scientific R427 · 28 December 2026** · [Which counts will work before the offset is read?](docs/physics-first/RING_LAG_PLAN.md) · [Figure](docs/physics-first/r427/lag_plan.png) · [Next task](#next-task)
 
 **[Choose counts from the independent bound when one choice must cover every reading.](docs/physics-first/RING_LAG_PLAN.md)** On each of ten modeled 9 mm maps and across all ten, **any positive error radius** gives the same minimum and maximum disjoint counts as knowing only the bound. A particular reading can still help. An exact offset or a reliable sign can change which counts to save.
@@ -3603,6 +3615,16 @@ runtime or scientific certificate; [practical supervision policy](docs/realizabi
 and physical-work limits remain unchanged.
 
 ## Owner and checkout
+
+| Field | R431 complete · Scientific R427 unchanged |
+|---|---|
+| Owner | PC/WSL2 retains ownership. Mac released. No transfer. |
+| Checkout | One registered worktree and no stashes. The full private record stays outside Git. |
+| Branch | `research/water-vortex-limits` tracks `origin/research/water-vortex-limits`. Verified R428 delivery at `6ad2e5a`. Check the R431 delivery against both tracking and live tips. No merge. |
+| Runtime | Documentation only. R428's scientific limits and stop conditions still apply. |
+| Next task | Use `/new`, then `Continue` to [test a reliable sign together with a finite offset reading](#next-task). |
+
+### Historical R428 checkout
 
 | Field | R428 complete · Scientific R427 |
 |---|---|
