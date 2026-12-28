@@ -13635,3 +13635,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · At fixed 0.8 µm spacing choose counts before seeing ℓ, given an independent bound |λ| ≤ ν and a circular measurement radius η. Require separation for every possible common reading. Determine the least counts and onset including endpoints, compare with exact value, sign and hidden bounds, and give independent controls, worked records and a clean replay. Stop at that comparison or earlier at a failed prerequisite or independent control, unresolved contradiction, lost identity, support or resolution, resource limit or owner decision. Keep the existing scientific and allocation limits.
 
 Use `/new`, then `Continue` on daisy after publication. The finite offset comparison, proof and replay form a complete saved task. Use GPT-6.3 Astra with high reasoning to choose counts before reading the offset. Recommend xhigh if circular intersections or endpoint attainment complicate the independent proof. Use GPT-6.2 Sol with medium reasoning for routine packaging once the checks agree. Recheck availability at handoff.
+
+## R428 · 2026-12-28 · Scientific R427 — Which counts must we save before reading the offset?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Reproduce scientific R426 with its extended checks from a fresh disk export before new science. Keep the ten 9 mm maps and 0.8 µm grid. Choose one count record before observing the offset. Give both explanations the same reading with circular error at most η and each true offset an independent magnitude bound ν. Determine when a match is possible, the first radius including equality and the least counts sufficient for every reading. Compare with the exact, sign and hidden cases. Check the continuum, absolute marks, signed links, disjoint maxima and earlier limits independently. Supply worked Narrow records, a reader, figure, tables, tests and a clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or an earlier handoff stop.
+
+Clean fast-forward synchronization at R427 delivery af3d268. Verified tracking and live tips, same owner, sole worktree, empty stashes and no open session. Preserved the six prior local edits separately and verified byte-for-byte recovery. Scoped start and delivery to the configured research upstream. No transfer or merge.
