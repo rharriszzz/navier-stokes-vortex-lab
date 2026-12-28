@@ -13597,3 +13597,13 @@ PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab
 [Next task](SESSION_HANDOFF.md#next-task) · At fixed 0.8 µm spacing give the measured offset a closed circular error range. Each explanation may use its own λ within it. Determine the least counts, onset and attainment as uncertainty grows and compare with the union of exact values. Check the wrap, signed and missing links, all scopes, independent feasibility and the preceding limits. Reproduce R425 before new science. Require 34,445 entries plus 29 interruption hashes, the previous 448 products, 13 direct tables, 2,102 prerequisite tests and a clean replay with the new evidence. Keep the same controls, ownership, exclusions and resource limits. Revisit production and measurement. Stop at that comparison or an earlier scientific, resource, identity or ownership stop.
 
 Use `/new`, then `Continue` on daisy after publication. The exact offset calculation, proof and replay form a complete saved task. Use GPT-6.3 Astra with high reasoning for the finite circular uncertainty problem. Recommend xhigh if wrapping intervals or endpoint attainment complicate the independent proof. Use GPT-6.2 Sol with medium reasoning for routine packaging once the checks agree. Recheck availability at handoff.
+
+## R427 · 2026-12-28 · Scientific R426 — How much uncertainty can the offset reading tolerate?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on PC/WSL2 daisy. Reproduce scientific R425 from a fresh disk export before new science. Keep the ten 9 mm maps and the existing records at 0.8 µm spacing. Let each explanation choose its own true offset in the same closed circular range. Determine when matches first appear, whether the endpoint counts and which gap counts suffice. Compare with a shared exact offset anywhere in the range. Check all geometries, absolute marks, signed links, disjoint maxima, earlier limits and the wrap independently. Supply worked Narrow examples, reader, figure, tables, tests and a clean replay. Revisit producing and measuring the flow separately. Stop at this comparison or an earlier handoff stop.
+
+Clean fast-forward synchronization at R426 delivery 6b01ce9. Verified tracking and live tips, same owner and no open work. Preserved the six prior local edits separately and tested byte-for-byte recovery. Scoped start and delivery to the configured research upstream. No transfer or merge.
