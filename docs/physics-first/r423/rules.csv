@@ -1,0 +1,29 @@
+geometry,choice,condition
+22,all,a < -2w and ν > 2w or b > 2w and ν > 2w
+22,lower,a < -2w and ν > w or b > w and a < δ-2w and ν > w
+22,none,a < -w and ν > w or b > w and ν > w or b > w and a-ν < w or a < -w and ν-a > δ-w
+22,two,a < -2w and ν > w and δ > 3w or b > w and a < δ-2w and ν > w and δ > 3w
+177,all,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+177,lower,a < -w or b > 0
+177,none,a < -w or b > 0
+177,two,a < -w or b > w or a < 0 and b > 0
+481,all,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+481,lower,a < -w or b > 0
+481,none,a < -w or b > 0
+481,two,a < -w or b > w or a < 0 and b > 0
+1425,all,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1425,lower,a < -w or b > w or a < 0 and b > 0
+1425,none,b > w or a < 0
+1425,two,a < -w or b > w or a < 0 and b > 0
+1577,all,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1577,lower,a < -w or b > w or a < 0 and b > 0
+1577,none,b > w or a < 0
+1577,two,a < -w or b > w or a < 0 and b > 0
+1893,all,a < -2w and ν > 2w or b > 2w and ν > 2w
+1893,lower,a < -w and ν > w or b > w and ν > w
+1893,none,b > w and ν > w or a < -w and ν > w or a < -w and b+ν > -w or b > w and b+ν > δ-w
+1893,two,b > 2w and ν > w and δ > 3w or a < -w and b > 2w-δ and ν > w and δ > 3w
+2205,all,a < -2w and ν > 2w or b > 2w and ν > 2w
+2205,lower,a < -w or b > w
+2205,none,a < -w or b > w
+2205,two,a < -w or b > w

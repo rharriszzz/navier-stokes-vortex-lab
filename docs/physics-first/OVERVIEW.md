@@ -302,6 +302,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The lower facing gap and upper far gap separate all comparisons here. Four choices of readings work with positions alone, and ten work with both signed circulation changes.](r422/gaps.png)
 
+**What if calibration gives a range?** Keep the two starting heights and four signed movements. At 0.8 µm spacing the same two reference counts separate the groups when the shift lies anywhere from 0 to 0.2 µm, or anywhere from −0.2 to 0 µm. [Crossing zero](RING_INTERVALS.md) changes the answer. Even with all four counts, a range from −0.001 to +0.001 µm can leave 36 conflicts, three with both signed circulation changes. A range of the same width starting at zero leaves none. Keep both endpoints and test known displacements through the filled tank. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+![Equal widths can leave different numbers of conflicting records. At 0.8 µm spacing, an exact shift of −0.3 µm still leaves three conflicts with both signed circulation changes.](r423/intervals.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.

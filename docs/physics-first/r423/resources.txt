@@ -1,0 +1,278 @@
+Scientific R423 · Request R424 · 27 December 2026
+PC/WSL2 daisy, rharris, Linux x86_64, research/water-vortex-limits.
+Prior delivery f8e2f1c. Published start 419d2ff. Disk scratch on ext4.
+One numerical thread, 1,536 MiB address space, 420 s per command and
+phase. Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1. Plotting
+Python 3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1.
+See ../r387/phases.sh, replay.sh and REPLAY.md. GNU time reports
+elapsed seconds, peak RSS in KiB and exit status. Totals sum the
+sequential phase times, which include their component times. Each
+phase used a fresh directory. The optional signal observer ran on
+both clean replays after seven disposable tests. Raw diagnostics
+stay local.
+
+Prerequisite R422
+Clean export from 419d2ff7e0583411c001617aebe878be8ce80fda.
+Verified 30,972 entries and 29 R374 interruption hashes on disk
+and against 1,946 distinct Git blobs at 1,951 paths. Both extra
+R422 checks passed, covering 1,602,300 comparisons, 472,454
+constructions and the reader. Verified the export again. All of
+this preceded the new scientific work.
+
+Clean replay                          seconds       KiB RSS  exit
+Maps                                   279.70      1,195,056     0
+Traces                                 248.08        121,808     0
+Comparisons                            301.64        170,300     0
+Response                               233.49        295,972     0
+Rounding                               152.92        297,076     0
+Recording                              188.04        297,148     0
+Starts                                 210.34        297,408     0
+Gaps                                   242.60      1,211,912     0
+Total                                 1856.81      1,211,912     0
+415 products and 13 direct tables. Tests 1922 and 1964.
+8 sequential phases and 91 component timers checked.
+No abnormal signal recorded.
+
+Working copy and verification         seconds       KiB RSS  exit
+Initial disk and Git checks              1.35         28,520     0
+Seven observer tests                     0.53         16,500     0
+Numerical environment                    0.10         28,560     0
+Plotting environment                     0.36         50,824     0
+R422 clean export hashes                 0.15         25,748     0
+Verify earlier products and timers       0.51         26,024     0
+R422 point and construction check      122.93         89,664     0
+R422 reader check                       25.49         97,952     0
+R422 hashes after replay                 0.14         26,004     0
+Plan and input binding                   0.13         18,724     0
+Verify 1,104 inputs                      0.05          7,872     0
+Recover all nine R422 tables            28.79        298,456     0
+Inspect spacing and lag examples         0.37         17,248     0
+Inspect endpoint thresholds              0.12         17,432     0
+Project the cycle bounds                 0.47         75,588     0
+Cycle truth sets and joint masks         1.16         76,408     0
+Screen candidate rules                   1.50         75,916     0
+Compare four-choice outcomes             1.15         75,816     0
+Identify earlier controls                0.02         10,924     0
+Initial spacing representatives          1.77         82,488     0
+Cover remaining two profiles             2.20         83,060     0
+Construct nine tables                   31.96        297,952     0
+Inspect named and Narrow examples        0.03         18,080     0
+Verify printed rule candidates           1.20         76,276     0
+First 13 archive tests                   3.40         92,416     0
+Compare four choices across zero         0.13         27,776     0
+Narrow signed reader                     0.14         18,880     0
+Endpoint slice                           0.13         27,944     0
+First printed expressions                0.12         27,768     0
+Substitute a fixed spacing               0.12         28,068     0
+Inspect a spacing below ¾                0.12         27,984     0
+Compare four choices touching zero       0.13         27,988     0
+Missing signed link                      0.14         17,972     0
+First 40-test selection                  3.80        105,588     1
+Correct two test expectations            3.70        105,932     0
+Full decisions and constructions        26.21        104,364     0
+Initial detailed reader check            9.87        115,980     0
+First figure                             0.67         84,536     0
+43 tests including closed ranges         4.36        106,736     0
+Detailed reader with ranges              9.91        115,924     0
+Overlapping ranges at 0.7 µm             0.10         17,900     0
+Revised figure                           0.59         84,356     0
+Horizontal cell combinations             0.06         17,692     0
+44 tests including direct proof          4.96        108,456     0
+Print rules and nine commands            1.28         27,996     0
+Report and replay links                  0.03         16,120     0
+Recheck rules, examples, commands        1.24         28,112     0
+Reproduce the final figure               0.56         84,400     0
+Staged hashes on disk and in Git         1.34         28,544     0
+Fresh R423 export hashes                 0.14         26,000     0
+Check all products and timers            0.47         26,040     0
+Clean decisions and constructions       26.11        104,020     0
+Clean reader check                      10.20        115,948     0
+Clean examples and prose checks          1.30         27,876     0
+Clean export after replay                0.16         26,128     0
+Worktree and Git after replay            1.01         28,540     0
+
+Recovered all nine R422 tables with 5,289 data rows, 31,230 orders,
+426 signed links, products, joint assignments, residuals, exclusions
+and controls. Reproduced 172 symmetric and 432 direction controls
+including the earlier certificates on their geometry sets.
+
+R423 has nine tables, 5,172 data rows. The 50 cycle inequalities
+gave 3,598 truth sets on 877,113 lifted tuples. Of 16,848 joint
+assignments 1,412 were feasible somewhere. The 17 proposed tests
+determine all 28 decisions. Initial sample spacings supplied 208 of
+210 profiles. Adding 0.81 µm supplied the other two before writing
+the tables. The independent projection checks the entire domain.
+
+The one exit of 1 occurred in the first run of 40 regression tests.
+One expectation incorrectly included 1425 for every crossing of −w.
+For a very narrow crossing at spacing just above ⅔ µm, only 177
+and 481 can match with all four counts. The 1425 condition there
+also needs b > 2w − δ. Another assertion assumed a fixed order of
+printed conditions. Corrected both, checked the boundary and reran
+the selection. No change to an allowance, decision, control or rule.
+
+The final 44 added tests include 28 method and reader tests and 16
+independent archive tests. Verified the four direct constructions
+and their reflections, ties, strict contacts, exact shifts, both
+half steps and small positive margins down to 10^-30 µm. Checked
+4,439 references to 2,593 witnesses using absolute marks in both
+orders, all six signed assignments, missing links, disjoint sets
+and equal-size covers.
+
+In the clean export, 24,559,164 constructive decisions agreed with
+the independent cycle proof, including 15,777,725 positive decisions.
+Checked all 100,744 calls on the distinct truth sets and read 53,563
+constructions in both directions. Checked 704 reader selections, 180
+examples, 840 four-choice comparisons, 2,520 slices at 32,796 points,
+91,308 printed conditions and 26,088 separation decisions. A separate
+check read the Markdown table for 7,140 decisions, checked 12 example
+totals and disjoint counts and ran all nine documented queries.
+
+Final clean export of staged science files
+Git tree 8718374c0820cde3772bd44a14f4c8ab06b1fa33.
+The resource record gained these measurements after replay. Its 25
+result hashes were fixed before export and checked along with the
+1,104 inputs, 30,972 prior entries and 29 interruption hashes before
+and after each phase.
+
+Clean replay                          seconds       KiB RSS  exit
+Maps                                   279.72      1,211,268     0
+  1964 tests                           114.97      1,211,268     0
+  r379                                  40.08        104,844     0
+  r379 figure                            1.75         87,416     0
+  r380                                  19.50        102,340     0
+  r380 figure                            1.44         89,132     0
+  r381                                  24.20        103,172     0
+  r381 figure                            1.39         86,444     0
+  r382                                  21.23        103,972     0
+  r382 figure                            1.30         86,792     0
+Traces                                 246.69        121,988     0
+  r383                                  75.60        121,988     0
+  r383 figure                            1.80         87,912     0
+  r384                                  32.28        111,736     0
+  r384 figure                            1.52         88,836     0
+  r385                                  37.55        119,116     0
+  r385 figure                            1.35         86,840     0
+  r386                                  41.73        119,812     0
+  r386 figure                            1.44         84,336     0
+Comparisons                            297.50        170,384     0
+  r387                                  47.85        124,404     0
+  r387 figure                            1.76         90,272     0
+  r388                                   4.87        111,372     0
+  r388 figure                            1.44         92,444     0
+  r389                                  95.75        156,040     0
+  r389 figure                            1.35         86,376     0
+  r390                                   2.32         96,428     0
+  r390 figure                            1.35         85,428     0
+  r391                                   3.04        102,992     0
+  r391 figure                            1.34         85,644     0
+  r392                                  26.97        129,820     0
+  r392 figure                            1.48         89,028     0
+  r393                                  51.86        170,384     0
+  r393 figure                            1.63         89,436     0
+Response                               229.90        296,824     0
+  r394                                  72.73        233,652     0
+  r394 figure                            1.98         88,212     0
+  r395                                   2.49        107,728     0
+  r395 figure                            1.56         88,872     0
+  r396                                   2.85        105,940     0
+  r396 figure                            1.56         92,008     0
+  r397                                   2.97        108,984     0
+  r397 figure                            1.54         87,564     0
+  r398                                   4.12        109,776     0
+  r398 figure                            1.63         87,744     0
+  r399                                  11.64        110,176     0
+  r399 figure                            1.43         88,384     0
+  r400                                   4.93        110,472     0
+  r400 figure                            1.64         92,132     0
+  r401                                   5.27        110,492     0
+  r401 figure                            1.58         88,100     0
+  r402                                   6.95        131,360     0
+  r402 figure                            1.57         89,032     0
+  r403                                   8.83        179,132     0
+  r403 figure                            1.36         84,748     0
+  r404                                  11.01        268,492     0
+  r404 figure                            1.39         84,864     0
+  r405                                  13.39        296,824     0
+  r405 figure                            1.28         82,768     0
+  R405 exact audit                       8.16         88,080     0
+Rounding                               153.14        297,068     0
+  r406                                  13.58        296,328     0
+  r406 figure                            1.74         86,468     0
+  r407                                  15.66        296,132     0
+  r407 figure                            1.33         86,216     0
+  r408                                  19.88        296,624     0
+  r408 figure                            1.45         86,116     0
+  r409                                  21.46        297,068     0
+  r409 figure                            1.39         83,588     0
+  r410                                  21.40        296,824     0
+  r410 figure                            1.22         83,016     0
+Recording                              185.97        296,976     0
+  r411                                  23.08        296,628     0
+  r411 figure                            1.65         82,792     0
+  r412                                  23.74        296,976     0
+  r412 figure                            1.27         82,952     0
+  r413                                  25.94        296,812     0
+  r413 figure                            1.28         82,576     0
+  r414                                  26.19        296,804     0
+  r414 figure                            1.17         80,804     0
+  r415                                  26.45        296,744     0
+  r415 figure                            1.12         81,160     0
+Starts                                 211.22        297,504     0
+  r416                                  28.12        297,160     0
+  r416 figure                            1.52         81,396     0
+  r417                                  28.65        296,644     0
+  r417 figure                            1.29         82,864     0
+  r418                                  30.32        297,112     0
+  r418 figure                            1.34         83,456     0
+  r419                                  31.44        297,300     0
+  r419 figure                            1.37         82,384     0
+  r420                                  32.04        297,504     0
+  r420 figure                            1.22         83,160     0
+Intervals                              290.52      1,224,916     0
+  r421                                  34.43        297,804     0
+  r421 figure                            1.63         86,060     0
+  r422                                  38.25        297,908     0
+  r422 figure                            1.36         85,412     0
+  r423                                  41.43        297,728     0
+  r423 figure                            1.30         83,872     0
+  2008 tests                           117.64      1,224,916     0
+Total                                 1894.66      1,224,916     0
+425 products and 13 direct tables. Tests 1964 and 2008.
+8 sequential phases and 93 component timers checked.
+No abnormal signal recorded.
+
+The R405 audit verified 18,924 optima including 11,528 interior h.
+All 415 earlier products and ten new ones matched byte for byte.
+Checked all 13 direct tables separately with the R379 inventory.
+Rechecked 32,101 entries and 29 interruption hashes on disk, in the
+clean export and against 1,970 distinct Git blobs at 1,977 paths.
+Earlier interruptions remain unexplained. No full historical suite,
+new sample, equipment calibration, solver change or one-use workload.
+
+SHA-256
+0a012feb3ce00121fb2e5e81a3a2839042de9ed7d9bd491e4147783fa891d148  docs/physics-first/RING_INTERVALS.md
+cafb64653b912780663356795c2baa56a45ec5a02f0e52b0dff447f7ff92c924  docs/physics-first/r423/PLAN.md
+7b22f1b147478ddf3be52c5d50fc3f4fc9f7a9beff82301c14f7be84bb3fabe7  docs/physics-first/r423/REPLAY.md
+72b3501cee0bc420f431e920d30b682c8105ab3ddc3426319274cd237922bacb  docs/physics-first/r423/circulation.csv
+8dc3a63169c94f4255ae01cfc5436a6f5406218e161c16408c9d1b4569d0bdcd  docs/physics-first/r423/controls.csv
+97754f9dfaadea006ca4e2984cf3873822b86ef976df337ecc194e479afcc44f  docs/physics-first/r423/examples.csv
+4623d09a5811105b2f90d5a6b48a81daaf5a00d5d45a18ac49d8312f67855ec3  docs/physics-first/r423/geometry.csv
+3337e67fe095f3a27590e2d83233d2dec4a62820621093af79956dd2b412fdfc  docs/physics-first/r423/groups.csv
+c09798b6b089ab1aac40355d88ed3d0c8bd6bea3cd7189cbfcd7567a12098542  docs/physics-first/r423/inputs.sha256
+0a8e9408182ebf349c68da8f8680fad78c42f57aedb84646cfba1509a465ad73  docs/physics-first/r423/intervals.png
+46205bcfbf3ce653692be65c277949f6c87e9564d68a2b774e7b9808282a69f1  docs/physics-first/r423/profiles.csv
+c74c3ba41534179e6c96378a47897a535df7327d08374ab109db0b2c5071c336  docs/physics-first/r423/replay.sh
+a75ee34e483df8020585a5ad72aa4b6b60f858adccc2931e3337bd134642d5e1  docs/physics-first/r423/results.csv
+d4b8b93c373deaf5985a01049d0f21af09a4f0928d8d87d8435709412d9034f4  docs/physics-first/r423/rules.csv
+d6a85047f098e8765450922f40f23573df2f6a031af2bd434bb99f4c677b852f  docs/physics-first/r423/witnesses.csv
+fd2acb0fe4ff862e3919b030dffed39d59c8f3f2a26fe3767060f1b8552b9f3c  physics_first/plot_ring_intervals.py
+936e04d7dc3afd927bdacd173930fa09552527de08f4f5ace62a70cba1a72180  physics_first/ring_intervals.py
+3b646e570c87a661edd6626876912b9e636fb7d5ee188ab9285eb515d28f00a9  physics_first/ring_intervals_check.py
+622c9d9042897b612dd75351ff7af27494b474d9921d95d373a2f4bb335ceb86  physics_first/ring_intervals_inputs.py
+7aa7c8f54ab8a33ae027f78b7c72a6c010710a0086e155618e374187ab442550  physics_first/ring_intervals_query.py
+9df3452dc77699c37732a532ca42b4e4c036ed8f921d505660357fe1933ed67a  physics_first/ring_intervals_regions.py
+68a011e949212e7c728d661be8e223ae53ad2c26d76490f0b12de8ff6a4e2d42  tests/check_ring_intervals.py
+85d8f199ccd308dbd064ddd90024dbb08ec1f146dad181fb05d16b0627e3b2bf  tests/ring_intervals_cycles.py
+c8441282764d0aebc6d58c8644d5236ecdc720eab113e6c395b0c72b9d0b4679  tests/test_ring_intervals.py
+7020e518e5fdfb2e498b8f71d47444854c9a6c526c08d65a85db5c3a46a23e40  tests/test_ring_intervals_archive.py
