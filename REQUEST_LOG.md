@@ -13878,3 +13878,11 @@ User request
 **R435 outcome · 28 December 2026.** The [planned milestone](PROJECT_DIRECTION.md#when-to-update-main) asks what to record when the direction of the offset and a reading with bounded error must agree on the same pair of explanations. It includes two worked examples, independent verification, a clean replay and a review of the candidate branch. A verified absence of improvement counts. A failed check leaves the milestone open. Publication to `main` is a separate decision.
 
 **R436 outcome · 28 December 2026.** Use `/new` after verified publication because the plan and starting evidence are saved. Send `Continue` for the [one bounded research step](SESSION_HANDOFF.md#next-task), including its checks, report and readiness decision. No unattended run is needed. Keep all original stopping conditions.
+
+## R437 · 2026-12-28 · Joint offset measurements and conditional update of main
+
+User request
+
+> Continue. If the planned milestone passes all checks, update main to the verified research commit and verify both branches. Otherwise, leave main unchanged and explain why.
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R428. Reproduce R427 first. Test a reliable sign and a reading with bounded circular error on the same two offsets, including both Narrow examples. Verify the independent proof, clean replay, report and [milestone](PROJECT_DIRECTION.md#when-to-update-main). Publish the scoped start and outcome on the research branch. Review all changes from live main for scope, privacy and links. Only if every check passes and the live history still permits a fast-forward, update main to that exact verified commit and verify both branches and README links. Retain the research checkout. Preserve existing scientific, resource and ownership stops.
