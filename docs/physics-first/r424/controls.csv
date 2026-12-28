@@ -1,0 +1,1921 @@
+source,table,row,delta,a,b,lag,choice,shift_sign,lag_sign,geometries
+423,results,1,4/5,-2/5,-2/5,0,none,hidden,hidden,
+423,results,2,4/5,-2/5,-2/5,0,lower,hidden,hidden,
+423,results,3,4/5,-2/5,-2/5,0,two,hidden,hidden,
+423,results,4,4/5,-2/5,-2/5,0,all,hidden,hidden,
+423,results,5,4/5,-2/5,-2/5,1/10,none,hidden,hidden,177 481 1425 1577 2205
+423,results,6,4/5,-2/5,-2/5,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,7,4/5,-2/5,-2/5,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,8,4/5,-2/5,-2/5,1/10,all,hidden,hidden,
+423,results,9,4/5,-2/5,-7/20,1/10,none,hidden,hidden,177 481 1425 1577 2205
+423,results,10,4/5,-2/5,-7/20,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,11,4/5,-2/5,-7/20,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,12,4/5,-2/5,-7/20,1/10,all,hidden,hidden,1425 1577
+423,results,13,4/5,-2/5,-1/4,1/10,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,14,4/5,-2/5,-1/4,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,15,4/5,-2/5,-1/4,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,16,4/5,-2/5,-1/4,1/10,all,hidden,hidden,1425 1577
+423,results,17,4/5,-2/5,-1/10,1/10,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,18,4/5,-2/5,-1/10,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,19,4/5,-2/5,-1/10,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,20,4/5,-2/5,-1/10,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,21,4/5,-2/5,1/10,1/10,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,22,4/5,-2/5,1/10,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,23,4/5,-2/5,1/10,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,24,4/5,-2/5,1/10,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,25,4/5,-2/5,1/4,1/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,26,4/5,-2/5,1/4,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,27,4/5,-2/5,1/4,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,28,4/5,-2/5,1/4,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,29,4/5,-1/5,-1/5,1/10,none,hidden,hidden,1425 1577
+423,results,30,4/5,-1/5,-1/5,1/10,lower,hidden,hidden,
+423,results,31,4/5,-1/5,-1/5,1/10,two,hidden,hidden,
+423,results,32,4/5,-1/5,-1/5,1/10,all,hidden,hidden,
+423,results,33,4/5,-1/5,-1/10,1/10,none,hidden,hidden,1425 1577
+423,results,34,4/5,-1/5,-1/10,1/10,lower,hidden,hidden,
+423,results,35,4/5,-1/5,-1/10,1/10,two,hidden,hidden,
+423,results,36,4/5,-1/5,-1/10,1/10,all,hidden,hidden,
+423,results,37,4/5,-1/5,1/10,1/10,none,hidden,hidden,177 481 1425 1577
+423,results,38,4/5,-1/5,1/10,1/10,lower,hidden,hidden,177 481 1425 1577
+423,results,39,4/5,-1/5,1/10,1/10,two,hidden,hidden,177 481 1425 1577
+423,results,40,4/5,-1/5,1/10,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,41,4/5,-1/5,1/4,1/10,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,42,4/5,-1/5,1/4,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,43,4/5,-1/5,1/4,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,44,4/5,-1/5,1/4,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,45,4/5,0,0,1/10,none,hidden,hidden,
+423,results,46,4/5,0,0,1/10,lower,hidden,hidden,
+423,results,47,4/5,0,0,1/10,two,hidden,hidden,
+423,results,48,4/5,0,0,1/10,all,hidden,hidden,
+423,results,49,4/5,0,1/10,1/10,none,hidden,hidden,177 481
+423,results,50,4/5,0,1/10,1/10,lower,hidden,hidden,177 481
+423,results,51,4/5,0,1/10,1/10,two,hidden,hidden,
+423,results,52,4/5,0,1/10,1/10,all,hidden,hidden,
+423,results,53,4/5,0,1/4,1/10,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,54,4/5,0,1/4,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,55,4/5,0,1/4,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,56,4/5,0,1/4,1/10,all,hidden,hidden,177 481 1425 1577
+423,results,57,4/5,1/5,1/5,1/10,none,hidden,hidden,177 481
+423,results,58,4/5,1/5,1/5,1/10,lower,hidden,hidden,177 481
+423,results,59,4/5,1/5,1/5,1/10,two,hidden,hidden,
+423,results,60,4/5,1/5,1/5,1/10,all,hidden,hidden,
+423,results,61,4/5,1/5,1/4,1/10,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,62,4/5,1/5,1/4,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,63,4/5,1/5,1/4,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,64,4/5,1/5,1/4,1/10,all,hidden,hidden,177 481
+423,results,65,4/5,3/10,3/10,1/10,none,hidden,hidden,177 481 1425 1577 2205
+423,results,66,4/5,3/10,3/10,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,67,4/5,3/10,3/10,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,68,4/5,3/10,3/10,1/10,all,hidden,hidden,177 481
+423,results,69,4/5,2/5,2/5,1/10,none,hidden,hidden,177 481 1425 1577 2205
+423,results,70,4/5,2/5,2/5,1/10,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,71,4/5,2/5,2/5,1/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,72,4/5,2/5,2/5,1/10,all,hidden,hidden,
+423,results,73,4/5,-2/5,-2/5,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,74,4/5,-2/5,-2/5,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,75,4/5,-2/5,-2/5,3/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,76,4/5,-2/5,-2/5,3/10,all,hidden,hidden,
+423,results,77,4/5,-2/5,-7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,78,4/5,-2/5,-7/20,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,79,4/5,-2/5,-7/20,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,80,4/5,-2/5,-7/20,3/10,all,hidden,hidden,1425 1577
+423,results,81,4/5,-2/5,-1/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,82,4/5,-2/5,-1/10,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,83,4/5,-2/5,-1/10,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,84,4/5,-2/5,-1/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,85,4/5,-2/5,1/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,86,4/5,-2/5,1/10,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,87,4/5,-2/5,1/10,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,88,4/5,-2/5,1/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,89,4/5,-2/5,1/4,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,90,4/5,-2/5,1/4,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,91,4/5,-2/5,1/4,3/10,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,92,4/5,-2/5,1/4,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,93,4/5,-2/5,7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,94,4/5,-2/5,7/20,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,95,4/5,-2/5,7/20,3/10,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,96,4/5,-2/5,7/20,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,97,4/5,-3/10,-3/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,98,4/5,-3/10,-3/10,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,99,4/5,-3/10,-3/10,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,100,4/5,-3/10,-3/10,3/10,all,hidden,hidden,1425 1577
+423,results,101,4/5,-3/10,-1/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,102,4/5,-3/10,-1/10,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,103,4/5,-3/10,-1/10,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,104,4/5,-3/10,-1/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,105,4/5,-3/10,1/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,106,4/5,-3/10,1/10,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,107,4/5,-3/10,1/10,3/10,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,108,4/5,-3/10,1/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,109,4/5,-3/10,1/4,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,110,4/5,-3/10,1/4,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,111,4/5,-3/10,1/4,3/10,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,112,4/5,-3/10,1/4,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,113,4/5,-3/10,7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,114,4/5,-3/10,7/20,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,115,4/5,-3/10,7/20,3/10,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,116,4/5,-3/10,7/20,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,117,4/5,-1/5,-1/5,3/10,none,hidden,hidden,1425 1577
+423,results,118,4/5,-1/5,-1/5,3/10,lower,hidden,hidden,
+423,results,119,4/5,-1/5,-1/5,3/10,two,hidden,hidden,
+423,results,120,4/5,-1/5,-1/5,3/10,all,hidden,hidden,
+423,results,121,4/5,-1/5,-1/10,3/10,none,hidden,hidden,1425 1577
+423,results,122,4/5,-1/5,-1/10,3/10,lower,hidden,hidden,
+423,results,123,4/5,-1/5,-1/10,3/10,two,hidden,hidden,
+423,results,124,4/5,-1/5,-1/10,3/10,all,hidden,hidden,
+423,results,125,4/5,-1/5,1/10,3/10,none,hidden,hidden,177 481 1425 1577
+423,results,126,4/5,-1/5,1/10,3/10,lower,hidden,hidden,177 481 1425 1577
+423,results,127,4/5,-1/5,1/10,3/10,two,hidden,hidden,177 481 1425 1577
+423,results,128,4/5,-1/5,1/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,129,4/5,-1/5,1/4,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,130,4/5,-1/5,1/4,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,131,4/5,-1/5,1/4,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,132,4/5,-1/5,1/4,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,133,4/5,-1/5,7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,134,4/5,-1/5,7/20,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,135,4/5,-1/5,7/20,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,136,4/5,-1/5,7/20,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,137,4/5,0,0,3/10,none,hidden,hidden,
+423,results,138,4/5,0,0,3/10,lower,hidden,hidden,
+423,results,139,4/5,0,0,3/10,two,hidden,hidden,
+423,results,140,4/5,0,0,3/10,all,hidden,hidden,
+423,results,141,4/5,0,1/10,3/10,none,hidden,hidden,177 481
+423,results,142,4/5,0,1/10,3/10,lower,hidden,hidden,177 481
+423,results,143,4/5,0,1/10,3/10,two,hidden,hidden,
+423,results,144,4/5,0,1/10,3/10,all,hidden,hidden,
+423,results,145,4/5,0,1/4,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,146,4/5,0,1/4,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,147,4/5,0,1/4,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,148,4/5,0,1/4,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,149,4/5,0,7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,150,4/5,0,7/20,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,151,4/5,0,7/20,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,152,4/5,0,7/20,3/10,all,hidden,hidden,177 481 1425 1577
+423,results,153,4/5,1/5,1/5,3/10,none,hidden,hidden,177 481
+423,results,154,4/5,1/5,1/5,3/10,lower,hidden,hidden,177 481
+423,results,155,4/5,1/5,1/5,3/10,two,hidden,hidden,
+423,results,156,4/5,1/5,1/5,3/10,all,hidden,hidden,
+423,results,157,4/5,1/5,1/4,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,158,4/5,1/5,1/4,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,159,4/5,1/5,1/4,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,160,4/5,1/5,1/4,3/10,all,hidden,hidden,177 481
+423,results,161,4/5,1/5,7/20,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,162,4/5,1/5,7/20,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,163,4/5,1/5,7/20,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,164,4/5,1/5,7/20,3/10,all,hidden,hidden,177 481
+423,results,165,4/5,2/5,2/5,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,166,4/5,2/5,2/5,3/10,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,167,4/5,2/5,2/5,3/10,two,hidden,hidden,177 481 1425 1577 2205
+423,results,168,4/5,2/5,2/5,3/10,all,hidden,hidden,
+423,results,169,7/10,-7/20,-7/20,1/40,none,hidden,hidden,177 481 1425 1577 2205
+423,results,170,7/10,-7/20,-7/20,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,171,7/10,-7/20,-7/20,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,172,7/10,-7/20,-7/20,1/40,all,hidden,hidden,
+423,results,173,7/10,-7/20,-5/16,1/40,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,174,7/10,-7/20,-5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,175,7/10,-7/20,-5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,176,7/10,-7/20,-5/16,1/40,all,hidden,hidden,
+423,results,177,7/10,-7/20,-1/5,1/40,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,178,7/10,-7/20,-1/5,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,179,7/10,-7/20,-1/5,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,180,7/10,-7/20,-1/5,1/40,all,hidden,hidden,177 481
+423,results,181,7/10,-7/20,-1/20,1/40,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,182,7/10,-7/20,-1/20,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,183,7/10,-7/20,-1/20,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,184,7/10,-7/20,-1/20,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,185,7/10,-7/20,1/20,1/40,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,186,7/10,-7/20,1/20,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,187,7/10,-7/20,1/20,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,188,7/10,-7/20,1/20,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,189,7/10,-7/20,5/16,1/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,190,7/10,-7/20,5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,191,7/10,-7/20,5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,192,7/10,-7/20,5/16,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,193,7/10,-3/10,-3/10,1/40,none,hidden,hidden,1425 1577
+423,results,194,7/10,-3/10,-3/10,1/40,lower,hidden,hidden,
+423,results,195,7/10,-3/10,-3/10,1/40,two,hidden,hidden,
+423,results,196,7/10,-3/10,-3/10,1/40,all,hidden,hidden,
+423,results,197,7/10,-3/10,-1/5,1/40,none,hidden,hidden,1425 1577
+423,results,198,7/10,-3/10,-1/5,1/40,lower,hidden,hidden,
+423,results,199,7/10,-3/10,-1/5,1/40,two,hidden,hidden,
+423,results,200,7/10,-3/10,-1/5,1/40,all,hidden,hidden,
+423,results,201,7/10,-3/10,-1/20,1/40,none,hidden,hidden,1425 1577
+423,results,202,7/10,-3/10,-1/20,1/40,lower,hidden,hidden,
+423,results,203,7/10,-3/10,-1/20,1/40,two,hidden,hidden,
+423,results,204,7/10,-3/10,-1/20,1/40,all,hidden,hidden,
+423,results,205,7/10,-3/10,1/20,1/40,none,hidden,hidden,177 481 1425 1577
+423,results,206,7/10,-3/10,1/20,1/40,lower,hidden,hidden,177 481 1425 1577
+423,results,207,7/10,-3/10,1/20,1/40,two,hidden,hidden,177 481 1425 1577
+423,results,208,7/10,-3/10,1/20,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,209,7/10,-3/10,5/16,1/40,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,210,7/10,-3/10,5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,211,7/10,-3/10,5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,212,7/10,-3/10,5/16,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,213,7/10,0,0,1/40,none,hidden,hidden,
+423,results,214,7/10,0,0,1/40,lower,hidden,hidden,
+423,results,215,7/10,0,0,1/40,two,hidden,hidden,
+423,results,216,7/10,0,0,1/40,all,hidden,hidden,
+423,results,217,7/10,0,1/20,1/40,none,hidden,hidden,177 481
+423,results,218,7/10,0,1/20,1/40,lower,hidden,hidden,177 481
+423,results,219,7/10,0,1/20,1/40,two,hidden,hidden,
+423,results,220,7/10,0,1/20,1/40,all,hidden,hidden,
+423,results,221,7/10,0,5/16,1/40,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,222,7/10,0,5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,223,7/10,0,5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,224,7/10,0,5/16,1/40,all,hidden,hidden,177 481 1425 1577
+423,results,225,7/10,1/10,1/10,1/40,none,hidden,hidden,177 481
+423,results,226,7/10,1/10,1/10,1/40,lower,hidden,hidden,177 481
+423,results,227,7/10,1/10,1/10,1/40,two,hidden,hidden,
+423,results,228,7/10,1/10,1/10,1/40,all,hidden,hidden,
+423,results,229,7/10,1/10,5/16,1/40,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,230,7/10,1/10,5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,231,7/10,1/10,5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,232,7/10,1/10,5/16,1/40,all,hidden,hidden,1425 1577
+423,results,233,7/10,3/10,3/10,1/40,none,hidden,hidden,177 481
+423,results,234,7/10,3/10,3/10,1/40,lower,hidden,hidden,177 481
+423,results,235,7/10,3/10,3/10,1/40,two,hidden,hidden,
+423,results,236,7/10,3/10,3/10,1/40,all,hidden,hidden,
+423,results,237,7/10,3/10,5/16,1/40,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,238,7/10,3/10,5/16,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,239,7/10,3/10,5/16,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,240,7/10,3/10,5/16,1/40,all,hidden,hidden,
+423,results,241,7/10,13/40,13/40,1/40,none,hidden,hidden,177 481 1425 1577 2205
+423,results,242,7/10,13/40,13/40,1/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,243,7/10,13/40,13/40,1/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,244,7/10,13/40,13/40,1/40,all,hidden,hidden,
+423,results,245,7/10,-7/20,-7/20,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,246,7/10,-7/20,-7/20,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,247,7/10,-7/20,-7/20,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,248,7/10,-7/20,-7/20,3/40,all,hidden,hidden,
+423,results,249,7/10,-7/20,-1/5,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,250,7/10,-7/20,-1/5,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,251,7/10,-7/20,-1/5,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,252,7/10,-7/20,-1/5,3/40,all,hidden,hidden,177 481
+423,results,253,7/10,-7/20,-1/20,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,254,7/10,-7/20,-1/20,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,255,7/10,-7/20,-1/20,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,256,7/10,-7/20,-1/20,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,257,7/10,-7/20,1/20,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,258,7/10,-7/20,1/20,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,259,7/10,-7/20,1/20,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,260,7/10,-7/20,1/20,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,261,7/10,-7/20,5/16,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,262,7/10,-7/20,5/16,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,263,7/10,-7/20,5/16,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,264,7/10,-7/20,5/16,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,265,7/10,-7/20,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,266,7/10,-7/20,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,267,7/10,-7/20,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,268,7/10,-7/20,27/80,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,269,7/10,-13/40,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,270,7/10,-13/40,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,271,7/10,-13/40,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,272,7/10,-13/40,27/80,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,273,7/10,-3/10,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,274,7/10,-3/10,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,275,7/10,-3/10,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,276,7/10,-3/10,27/80,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,277,7/10,0,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,278,7/10,0,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,279,7/10,0,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,280,7/10,0,27/80,3/40,all,hidden,hidden,177 481 1425 1577
+423,results,281,7/10,1/10,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,282,7/10,1/10,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,283,7/10,1/10,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,284,7/10,1/10,27/80,3/40,all,hidden,hidden,1425 1577
+423,results,285,7/10,3/10,27/80,3/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,286,7/10,3/10,27/80,3/40,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,287,7/10,3/10,27/80,3/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,288,7/10,3/10,27/80,3/40,all,hidden,hidden,
+423,results,289,7/10,-7/20,1/4,1/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,290,7/10,-7/20,1/4,1/5,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,291,7/10,-7/20,1/4,1/5,two,hidden,hidden,177 481 1425 1577 2205
+423,results,292,7/10,-7/20,1/4,1/5,all,hidden,hidden,177 481 1425 1577
+423,results,293,7/10,-3/10,-3/10,1/5,none,hidden,hidden,1425 1577
+423,results,294,7/10,-3/10,-3/10,1/5,lower,hidden,hidden,
+423,results,295,7/10,-3/10,-3/10,1/5,two,hidden,hidden,
+423,results,296,7/10,-3/10,-3/10,1/5,all,hidden,hidden,
+423,results,297,7/10,-3/10,-1/4,1/5,none,hidden,hidden,1425 1577
+423,results,298,7/10,-3/10,-1/4,1/5,lower,hidden,hidden,
+423,results,299,7/10,-3/10,-1/4,1/5,two,hidden,hidden,
+423,results,300,7/10,-3/10,-1/4,1/5,all,hidden,hidden,
+423,results,301,7/10,-3/10,-1/20,1/5,none,hidden,hidden,1425 1577
+423,results,302,7/10,-3/10,-1/20,1/5,lower,hidden,hidden,
+423,results,303,7/10,-3/10,-1/20,1/5,two,hidden,hidden,
+423,results,304,7/10,-3/10,-1/20,1/5,all,hidden,hidden,
+423,results,305,7/10,-3/10,1/20,1/5,none,hidden,hidden,177 481 1425 1577
+423,results,306,7/10,-3/10,1/20,1/5,lower,hidden,hidden,177 481 1425 1577
+423,results,307,7/10,-3/10,1/20,1/5,two,hidden,hidden,177 481 1425 1577
+423,results,308,7/10,-3/10,1/20,1/5,all,hidden,hidden,177 481 1425 1577
+423,results,309,7/10,-3/10,1/4,1/5,none,hidden,hidden,177 481 1425 1577
+423,results,310,7/10,-3/10,1/4,1/5,lower,hidden,hidden,177 481 1425 1577
+423,results,311,7/10,-3/10,1/4,1/5,two,hidden,hidden,177 481 1425 1577
+423,results,312,7/10,-3/10,1/4,1/5,all,hidden,hidden,177 481 1425 1577
+423,results,313,7/10,-3/10,13/40,1/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,314,7/10,-3/10,13/40,1/5,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,315,7/10,-3/10,13/40,1/5,two,hidden,hidden,177 481 1425 1577 2205
+423,results,316,7/10,-3/10,13/40,1/5,all,hidden,hidden,177 481 1425 1577
+423,results,317,7/10,-1/5,1/4,1/5,none,hidden,hidden,177 481 1425 1577
+423,results,318,7/10,-1/5,1/4,1/5,lower,hidden,hidden,177 481 1425 1577
+423,results,319,7/10,-1/5,1/4,1/5,two,hidden,hidden,177 481 1425 1577
+423,results,320,7/10,-1/5,1/4,1/5,all,hidden,hidden,177 481 1425 1577
+423,results,321,7/10,0,1/4,1/5,none,hidden,hidden,177 481
+423,results,322,7/10,0,1/4,1/5,lower,hidden,hidden,177 481
+423,results,323,7/10,0,1/4,1/5,two,hidden,hidden,
+423,results,324,7/10,0,1/4,1/5,all,hidden,hidden,
+423,results,325,7/10,1/10,1/4,1/5,none,hidden,hidden,177 481
+423,results,326,7/10,1/10,1/4,1/5,lower,hidden,hidden,177 481
+423,results,327,7/10,1/10,1/4,1/5,two,hidden,hidden,
+423,results,328,7/10,1/10,1/4,1/5,all,hidden,hidden,
+423,results,329,7/10,3/10,3/10,1/5,none,hidden,hidden,177 481
+423,results,330,7/10,3/10,3/10,1/5,lower,hidden,hidden,177 481
+423,results,331,7/10,3/10,3/10,1/5,two,hidden,hidden,
+423,results,332,7/10,3/10,3/10,1/5,all,hidden,hidden,
+423,results,333,7/10,-7/20,-7/20,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,334,7/10,-7/20,-7/20,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,335,7/10,-7/20,-7/20,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,336,7/10,-7/20,-7/20,13/40,all,hidden,hidden,
+423,results,337,7/10,-7/20,-1/5,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,338,7/10,-7/20,-1/5,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,339,7/10,-7/20,-1/5,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,340,7/10,-7/20,-1/5,13/40,all,hidden,hidden,177 481
+423,results,341,7/10,-7/20,-7/80,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,342,7/10,-7/20,-7/80,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,343,7/10,-7/20,-7/80,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,344,7/10,-7/20,-7/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,345,7/10,-7/20,3/80,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,346,7/10,-7/20,3/80,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,347,7/10,-7/20,3/80,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,348,7/10,-7/20,3/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,349,7/10,-7/20,7/80,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,350,7/10,-7/20,7/80,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,351,7/10,-7/20,7/80,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,352,7/10,-7/20,7/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,353,7/10,-7/20,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,354,7/10,-7/20,13/40,13/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,355,7/10,-7/20,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,356,7/10,-7/20,13/40,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,357,7/10,-3/10,-3/10,13/40,none,hidden,hidden,1425 1577
+423,results,358,7/10,-3/10,-3/10,13/40,lower,hidden,hidden,
+423,results,359,7/10,-3/10,-3/10,13/40,two,hidden,hidden,
+423,results,360,7/10,-3/10,-3/10,13/40,all,hidden,hidden,
+423,results,361,7/10,-3/10,-1/5,13/40,none,hidden,hidden,1425 1577
+423,results,362,7/10,-3/10,-1/5,13/40,lower,hidden,hidden,
+423,results,363,7/10,-3/10,-1/5,13/40,two,hidden,hidden,
+423,results,364,7/10,-3/10,-1/5,13/40,all,hidden,hidden,
+423,results,365,7/10,-3/10,-7/80,13/40,none,hidden,hidden,1425 1577
+423,results,366,7/10,-3/10,-7/80,13/40,lower,hidden,hidden,
+423,results,367,7/10,-3/10,-7/80,13/40,two,hidden,hidden,
+423,results,368,7/10,-3/10,-7/80,13/40,all,hidden,hidden,
+423,results,369,7/10,-3/10,3/80,13/40,none,hidden,hidden,177 481 1425 1577
+423,results,370,7/10,-3/10,3/80,13/40,lower,hidden,hidden,177 481 1425 1577
+423,results,371,7/10,-3/10,3/80,13/40,two,hidden,hidden,177 481 1425 1577
+423,results,372,7/10,-3/10,3/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,373,7/10,-3/10,7/80,13/40,none,hidden,hidden,177 481 1425 1577
+423,results,374,7/10,-3/10,7/80,13/40,lower,hidden,hidden,177 481 1425 1577
+423,results,375,7/10,-3/10,7/80,13/40,two,hidden,hidden,177 481 1425 1577
+423,results,376,7/10,-3/10,7/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,377,7/10,-3/10,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,378,7/10,-3/10,13/40,13/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,379,7/10,-3/10,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,380,7/10,-3/10,13/40,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,381,7/10,-3/40,-3/40,13/40,none,hidden,hidden,1425 1577
+423,results,382,7/10,-3/40,-3/40,13/40,lower,hidden,hidden,
+423,results,383,7/10,-3/40,-3/40,13/40,two,hidden,hidden,
+423,results,384,7/10,-3/40,-3/40,13/40,all,hidden,hidden,
+423,results,385,7/10,-3/40,3/80,13/40,none,hidden,hidden,177 481 1425 1577
+423,results,386,7/10,-3/40,3/80,13/40,lower,hidden,hidden,177 481 1425 1577
+423,results,387,7/10,-3/40,3/80,13/40,two,hidden,hidden,177 481 1425 1577
+423,results,388,7/10,-3/40,3/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,389,7/10,-3/40,7/80,13/40,none,hidden,hidden,177 481 1425 1577
+423,results,390,7/10,-3/40,7/80,13/40,lower,hidden,hidden,177 481 1425 1577
+423,results,391,7/10,-3/40,7/80,13/40,two,hidden,hidden,177 481 1425 1577
+423,results,392,7/10,-3/40,7/80,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,393,7/10,-3/40,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,394,7/10,-3/40,13/40,13/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,395,7/10,-3/40,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,396,7/10,-3/40,13/40,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,397,7/10,0,0,13/40,none,hidden,hidden,
+423,results,398,7/10,0,0,13/40,lower,hidden,hidden,
+423,results,399,7/10,0,0,13/40,two,hidden,hidden,
+423,results,400,7/10,0,0,13/40,all,hidden,hidden,
+423,results,401,7/10,0,3/80,13/40,none,hidden,hidden,177 481
+423,results,402,7/10,0,3/80,13/40,lower,hidden,hidden,177 481
+423,results,403,7/10,0,3/80,13/40,two,hidden,hidden,
+423,results,404,7/10,0,3/80,13/40,all,hidden,hidden,
+423,results,405,7/10,0,7/80,13/40,none,hidden,hidden,177 481
+423,results,406,7/10,0,7/80,13/40,lower,hidden,hidden,177 481
+423,results,407,7/10,0,7/80,13/40,two,hidden,hidden,
+423,results,408,7/10,0,7/80,13/40,all,hidden,hidden,
+423,results,409,7/10,0,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,410,7/10,0,13/40,13/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,411,7/10,0,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,412,7/10,0,13/40,13/40,all,hidden,hidden,177 481 1425 1577
+423,results,413,7/10,1/10,1/10,13/40,none,hidden,hidden,177 481
+423,results,414,7/10,1/10,1/10,13/40,lower,hidden,hidden,177 481
+423,results,415,7/10,1/10,1/10,13/40,two,hidden,hidden,
+423,results,416,7/10,1/10,1/10,13/40,all,hidden,hidden,
+423,results,417,7/10,1/10,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,418,7/10,1/10,13/40,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,419,7/10,1/10,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,420,7/10,1/10,13/40,13/40,all,hidden,hidden,1425 1577
+423,results,421,7/10,3/10,3/10,13/40,none,hidden,hidden,177 481
+423,results,422,7/10,3/10,3/10,13/40,lower,hidden,hidden,177 481
+423,results,423,7/10,3/10,3/10,13/40,two,hidden,hidden,
+423,results,424,7/10,3/10,3/10,13/40,all,hidden,hidden,
+423,results,425,7/10,3/10,13/40,13/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,426,7/10,3/10,13/40,13/40,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,427,7/10,3/10,13/40,13/40,two,hidden,hidden,177 481 1425 1577 2205
+423,results,428,7/10,3/10,13/40,13/40,all,hidden,hidden,
+423,results,429,31/40,-31/80,-109/320,21/160,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,430,31/40,-31/80,-109/320,21/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,431,31/40,-31/80,-109/320,21/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,432,31/40,-31/80,-109/320,21/160,all,hidden,hidden,
+423,results,433,31/40,13/40,13/40,21/160,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,434,31/40,13/40,13/40,21/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,435,31/40,13/40,13/40,21/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,436,31/40,13/40,13/40,21/160,all,hidden,hidden,
+423,results,437,31/40,-31/80,-31/80,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,438,31/40,-31/80,-31/80,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,439,31/40,-31/80,-31/80,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,440,31/40,-31/80,-31/80,31/160,all,hidden,hidden,
+423,results,441,31/40,-31/80,-11/40,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,442,31/40,-31/80,-11/40,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,443,31/40,-31/80,-11/40,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,444,31/40,-31/80,-11/40,31/160,all,hidden,hidden,1425 1577
+423,results,445,31/40,-31/80,-9/80,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,446,31/40,-31/80,-9/80,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,447,31/40,-31/80,-9/80,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,448,31/40,-31/80,-9/80,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,449,31/40,-31/80,9/80,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,450,31/40,-31/80,9/80,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,451,31/40,-31/80,9/80,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,452,31/40,-31/80,9/80,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,453,31/40,-31/80,11/40,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,454,31/40,-31/80,11/40,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,455,31/40,-31/80,11/40,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,456,31/40,-31/80,11/40,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,457,31/40,-31/80,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,458,31/40,-31/80,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,459,31/40,-31/80,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,460,31/40,-31/80,119/320,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,461,31/40,-57/160,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,462,31/40,-57/160,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,463,31/40,-57/160,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,464,31/40,-57/160,119/320,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,465,31/40,-9/40,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,466,31/40,-9/40,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,467,31/40,-9/40,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,468,31/40,-9/40,119/320,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,469,31/40,0,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,470,31/40,0,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,471,31/40,0,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,472,31/40,0,119/320,31/160,all,hidden,hidden,177 481 1425 1577
+423,results,473,31/40,9/40,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,474,31/40,9/40,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,475,31/40,9/40,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,476,31/40,9/40,119/320,31/160,all,hidden,hidden,177 481
+423,results,477,31/40,13/40,119/320,31/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,478,31/40,13/40,119/320,31/160,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,479,31/40,13/40,119/320,31/160,two,hidden,hidden,177 481 1425 1577 2205
+423,results,480,31/40,13/40,119/320,31/160,all,hidden,hidden,
+423,results,481,31/40,-31/80,67/320,57/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,482,31/40,-31/80,67/320,57/160,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,483,31/40,-31/80,67/320,57/160,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,484,31/40,-31/80,67/320,57/160,all,hidden,hidden,177 481 1425 1577
+423,results,485,31/40,-9/40,-9/40,57/160,none,hidden,hidden,1425 1577
+423,results,486,31/40,-9/40,-9/40,57/160,lower,hidden,hidden,
+423,results,487,31/40,-9/40,-9/40,57/160,two,hidden,hidden,
+423,results,488,31/40,-9/40,-9/40,57/160,all,hidden,hidden,
+423,results,489,31/40,-9/40,-67/320,57/160,none,hidden,hidden,1425 1577
+423,results,490,31/40,-9/40,-67/320,57/160,lower,hidden,hidden,
+423,results,491,31/40,-9/40,-67/320,57/160,two,hidden,hidden,
+423,results,492,31/40,-9/40,-67/320,57/160,all,hidden,hidden,
+423,results,493,31/40,-9/40,31/320,57/160,none,hidden,hidden,177 481 1425 1577
+423,results,494,31/40,-9/40,31/320,57/160,lower,hidden,hidden,177 481 1425 1577
+423,results,495,31/40,-9/40,31/320,57/160,two,hidden,hidden,177 481 1425 1577
+423,results,496,31/40,-9/40,31/320,57/160,all,hidden,hidden,177 481 1425 1577
+423,results,497,31/40,-9/40,67/320,57/160,none,hidden,hidden,177 481 1425 1577
+423,results,498,31/40,-9/40,67/320,57/160,lower,hidden,hidden,177 481 1425 1577
+423,results,499,31/40,-9/40,67/320,57/160,two,hidden,hidden,177 481 1425 1577
+423,results,500,31/40,-9/40,67/320,57/160,all,hidden,hidden,177 481 1425 1577
+423,results,501,31/40,-9/40,11/40,57/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,502,31/40,-9/40,11/40,57/160,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,503,31/40,-9/40,11/40,57/160,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,504,31/40,-9/40,11/40,57/160,all,hidden,hidden,177 481 1425 1577
+423,results,505,31/40,-31/160,67/320,57/160,none,hidden,hidden,177 481 1425 1577
+423,results,506,31/40,-31/160,67/320,57/160,lower,hidden,hidden,177 481 1425 1577
+423,results,507,31/40,-31/160,67/320,57/160,two,hidden,hidden,177 481 1425 1577
+423,results,508,31/40,-31/160,67/320,57/160,all,hidden,hidden,177 481 1425 1577
+423,results,509,31/40,0,67/320,57/160,none,hidden,hidden,177 481
+423,results,510,31/40,0,67/320,57/160,lower,hidden,hidden,177 481
+423,results,511,31/40,0,67/320,57/160,two,hidden,hidden,
+423,results,512,31/40,0,67/320,57/160,all,hidden,hidden,
+423,results,513,31/40,9/40,9/40,57/160,none,hidden,hidden,177 481
+423,results,514,31/40,9/40,9/40,57/160,lower,hidden,hidden,177 481
+423,results,515,31/40,9/40,9/40,57/160,two,hidden,hidden,
+423,results,516,31/40,9/40,9/40,57/160,all,hidden,hidden,
+423,results,517,81/100,-81/200,-81/200,19/200,none,hidden,hidden,177 481 1425 1577 2205
+423,results,518,81/100,-81/200,-81/200,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,519,81/100,-81/200,-81/200,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,520,81/100,-81/200,-81/200,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,521,81/100,-81/200,-19/80,19/200,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,522,81/100,-81/200,-19/80,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,523,81/100,-81/200,-19/80,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,524,81/100,-81/200,-19/80,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,525,81/100,-81/200,-19/200,19/200,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,526,81/100,-81/200,-19/200,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,527,81/100,-81/200,-19/200,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,528,81/100,-81/200,-19/200,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,529,81/100,-81/200,19/200,19/200,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,530,81/100,-81/200,19/200,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,531,81/100,-81/200,19/200,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,532,81/100,-81/200,19/200,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,533,81/100,-81/200,19/80,19/200,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,534,81/100,-81/200,19/80,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,535,81/100,-81/200,19/80,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,536,81/100,-81/200,19/80,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,537,81/100,-81/200,157/400,19/200,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,538,81/100,-81/200,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,539,81/100,-81/200,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,540,81/100,-81/200,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,541,81/100,-19/50,157/400,19/200,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,542,81/100,-19/50,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,543,81/100,-19/50,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,544,81/100,-19/50,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,545,81/100,-19/100,157/400,19/200,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,546,81/100,-19/100,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,547,81/100,-19/100,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,548,81/100,-19/100,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,549,81/100,0,157/400,19/200,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,550,81/100,0,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,551,81/100,0,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,552,81/100,0,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,553,81/100,19/100,157/400,19/200,none,hidden,hidden,22 177 481 1425 1577 2205
+423,results,554,81/100,19/100,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,555,81/100,19/100,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,556,81/100,19/100,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,557,81/100,57/200,157/400,19/200,none,hidden,hidden,177 481 1425 1577 2205
+423,results,558,81/100,57/200,157/400,19/200,lower,hidden,hidden,177 481 1425 1577 2205
+423,results,559,81/100,57/200,157/400,19/200,two,hidden,hidden,177 481 1425 1577 2205
+423,results,560,81/100,57/200,157/400,19/200,all,hidden,hidden,177 481 1425 1577
+423,results,561,81/100,-81/200,-81/200,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,562,81/100,-81/200,-81/200,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,563,81/100,-81/200,-81/200,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,564,81/100,-81/200,-81/200,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,565,81/100,-81/200,-309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,566,81/100,-81/200,-309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,567,81/100,-81/200,-309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,568,81/100,-81/200,-309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,569,81/100,-81/200,-19/200,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,570,81/100,-81/200,-19/200,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,571,81/100,-81/200,-19/200,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,572,81/100,-81/200,-19/200,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,573,81/100,-81/200,19/200,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,574,81/100,-81/200,19/200,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,575,81/100,-81/200,19/200,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,576,81/100,-81/200,19/200,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,577,81/100,-81/200,57/200,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,578,81/100,-81/200,57/200,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,579,81/100,-81/200,57/200,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,580,81/100,-81/200,57/200,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,581,81/100,-81/200,309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,582,81/100,-81/200,309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,583,81/100,-81/200,309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,584,81/100,-81/200,309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,585,81/100,-19/50,309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,586,81/100,-19/50,309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,587,81/100,-19/50,309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,588,81/100,-19/50,309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,589,81/100,-19/100,309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,590,81/100,-19/100,309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,591,81/100,-19/100,309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,592,81/100,-19/100,309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,593,81/100,0,309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,594,81/100,0,309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,595,81/100,0,309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,596,81/100,0,309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,597,81/100,19/100,309/800,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,598,81/100,19/100,309/800,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,599,81/100,19/100,309/800,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,600,81/100,19/100,309/800,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,601,81/100,157/400,157/400,81/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,602,81/100,157/400,157/400,81/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,603,81/100,157/400,157/400,81/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,604,81/100,157/400,157/400,81/400,all,hidden,hidden,177 481 1425 1577
+423,results,605,81/100,-81/200,-81/200,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,606,81/100,-81/200,-81/200,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,607,81/100,-81/200,-81/200,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,608,81/100,-81/200,-81/200,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,609,81/100,-81/200,-19/200,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,610,81/100,-81/200,-19/200,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,611,81/100,-81/200,-19/200,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,612,81/100,-81/200,-19/200,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,613,81/100,-81/200,19/200,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,614,81/100,-81/200,19/200,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,615,81/100,-81/200,19/200,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,616,81/100,-81/200,19/200,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,617,81/100,-81/200,57/200,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,618,81/100,-81/200,57/200,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,619,81/100,-81/200,57/200,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,620,81/100,-81/200,57/200,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,621,81/100,-81/200,309/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,622,81/100,-81/200,309/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,623,81/100,-81/200,309/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,624,81/100,-81/200,309/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,625,81/100,-81/200,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,626,81/100,-81/200,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,627,81/100,-81/200,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,628,81/100,-81/200,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,629,81/100,-157/400,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,630,81/100,-157/400,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,631,81/100,-157/400,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,632,81/100,-157/400,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,633,81/100,-19/50,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,634,81/100,-19/50,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,635,81/100,-19/50,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,636,81/100,-19/50,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,637,81/100,-19/100,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,638,81/100,-19/100,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,639,81/100,-19/100,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,640,81/100,-19/100,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,641,81/100,0,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,642,81/100,0,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,643,81/100,0,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,644,81/100,0,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,645,81/100,19/100,319/800,91/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,646,81/100,19/100,319/800,91/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,647,81/100,19/100,319/800,91/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,648,81/100,19/100,319/800,91/400,all,hidden,hidden,177 481 1425 1577
+423,results,649,81/100,-81/200,69/200,31/100,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,650,81/100,-81/200,69/200,31/100,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,651,81/100,-81/200,69/200,31/100,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,652,81/100,-81/200,69/200,31/100,all,hidden,hidden,177 481 1425 1577
+423,results,653,81/100,-19/50,157/400,31/100,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,654,81/100,-19/50,157/400,31/100,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,655,81/100,-19/50,157/400,31/100,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,656,81/100,-19/50,157/400,31/100,all,hidden,hidden,177 481 1425 1577
+423,results,657,81/100,-81/200,-81/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,658,81/100,-81/200,-81/200,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,659,81/100,-81/200,-81/200,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,660,81/100,-81/200,-81/200,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,661,81/100,-81/200,-19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,662,81/100,-81/200,-19/200,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,663,81/100,-81/200,-19/200,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,664,81/100,-81/200,-19/200,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,665,81/100,-81/200,19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,666,81/100,-81/200,19/200,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,667,81/100,-81/200,19/200,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,668,81/100,-81/200,19/200,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,669,81/100,-81/200,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,670,81/100,-81/200,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,671,81/100,-81/200,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,672,81/100,-81/200,167/800,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,673,81/100,-81/200,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,674,81/100,-81/200,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,675,81/100,-81/200,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,676,81/100,-81/200,243/800,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,677,81/100,-81/200,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,678,81/100,-81/200,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,679,81/100,-81/200,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,680,81/100,-81/200,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,681,81/100,-19/50,-19/50,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,682,81/100,-19/50,-19/50,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,683,81/100,-19/50,-19/50,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,684,81/100,-19/50,-19/50,157/400,all,hidden,hidden,1425 1577
+423,results,685,81/100,-19/50,-19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,686,81/100,-19/50,-19/200,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,687,81/100,-19/50,-19/200,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,688,81/100,-19/50,-19/200,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,689,81/100,-19/50,19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,690,81/100,-19/50,19/200,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,691,81/100,-19/50,19/200,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,692,81/100,-19/50,19/200,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,693,81/100,-19/50,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,694,81/100,-19/50,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,695,81/100,-19/50,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,696,81/100,-19/50,167/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,697,81/100,-19/50,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,698,81/100,-19/50,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,699,81/100,-19/50,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,700,81/100,-19/50,243/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,701,81/100,-19/50,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,702,81/100,-19/50,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,703,81/100,-19/50,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,704,81/100,-19/50,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,705,81/100,-91/400,-91/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,706,81/100,-91/400,-91/400,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,707,81/100,-91/400,-91/400,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,708,81/100,-91/400,-91/400,157/400,all,hidden,hidden,1425 1577
+423,results,709,81/100,-91/400,-19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,710,81/100,-91/400,-19/200,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,711,81/100,-91/400,-19/200,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,712,81/100,-91/400,-19/200,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,713,81/100,-91/400,19/200,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,714,81/100,-91/400,19/200,157/400,lower,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,715,81/100,-91/400,19/200,157/400,two,hidden,hidden,177 481 1425 1577 1893 2205
+423,results,716,81/100,-91/400,19/200,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,717,81/100,-91/400,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,718,81/100,-91/400,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,719,81/100,-91/400,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,720,81/100,-91/400,167/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,721,81/100,-91/400,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,722,81/100,-91/400,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,723,81/100,-91/400,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,724,81/100,-91/400,243/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,725,81/100,-91/400,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,726,81/100,-91/400,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,727,81/100,-91/400,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,728,81/100,-91/400,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,729,81/100,-19/100,-19/100,157/400,none,hidden,hidden,1425 1577
+423,results,730,81/100,-19/100,-19/100,157/400,lower,hidden,hidden,
+423,results,731,81/100,-19/100,-19/100,157/400,two,hidden,hidden,
+423,results,732,81/100,-19/100,-19/100,157/400,all,hidden,hidden,
+423,results,733,81/100,-19/100,-19/200,157/400,none,hidden,hidden,1425 1577
+423,results,734,81/100,-19/100,-19/200,157/400,lower,hidden,hidden,
+423,results,735,81/100,-19/100,-19/200,157/400,two,hidden,hidden,
+423,results,736,81/100,-19/100,-19/200,157/400,all,hidden,hidden,
+423,results,737,81/100,-19/100,19/200,157/400,none,hidden,hidden,177 481 1425 1577
+423,results,738,81/100,-19/100,19/200,157/400,lower,hidden,hidden,177 481 1425 1577
+423,results,739,81/100,-19/100,19/200,157/400,two,hidden,hidden,177 481 1425 1577
+423,results,740,81/100,-19/100,19/200,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,741,81/100,-19/100,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,742,81/100,-19/100,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,743,81/100,-19/100,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,744,81/100,-19/100,167/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,745,81/100,-19/100,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,746,81/100,-19/100,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,747,81/100,-19/100,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,748,81/100,-19/100,243/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,749,81/100,-19/100,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,750,81/100,-19/100,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,751,81/100,-19/100,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,752,81/100,-19/100,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,753,81/100,0,0,157/400,none,hidden,hidden,
+423,results,754,81/100,0,0,157/400,lower,hidden,hidden,
+423,results,755,81/100,0,0,157/400,two,hidden,hidden,
+423,results,756,81/100,0,0,157/400,all,hidden,hidden,
+423,results,757,81/100,0,19/200,157/400,none,hidden,hidden,177 481
+423,results,758,81/100,0,19/200,157/400,lower,hidden,hidden,177 481
+423,results,759,81/100,0,19/200,157/400,two,hidden,hidden,
+423,results,760,81/100,0,19/200,157/400,all,hidden,hidden,
+423,results,761,81/100,0,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,762,81/100,0,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,763,81/100,0,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,764,81/100,0,167/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,765,81/100,0,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,766,81/100,0,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,767,81/100,0,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,768,81/100,0,243/800,157/400,all,hidden,hidden,177 481 1425 1577
+423,results,769,81/100,0,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,770,81/100,0,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,771,81/100,0,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,772,81/100,0,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,773,81/100,19/100,19/100,157/400,none,hidden,hidden,177 481
+423,results,774,81/100,19/100,19/100,157/400,lower,hidden,hidden,177 481
+423,results,775,81/100,19/100,19/100,157/400,two,hidden,hidden,
+423,results,776,81/100,19/100,19/100,157/400,all,hidden,hidden,
+423,results,777,81/100,19/100,167/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,778,81/100,19/100,167/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,779,81/100,19/100,167/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,780,81/100,19/100,167/800,157/400,all,hidden,hidden,177 481
+423,results,781,81/100,19/100,243/800,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,782,81/100,19/100,243/800,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,783,81/100,19/100,243/800,157/400,two,hidden,hidden,22 177 481 1425 1577 2205
+423,results,784,81/100,19/100,243/800,157/400,all,hidden,hidden,177 481
+423,results,785,81/100,19/100,157/400,157/400,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,786,81/100,19/100,157/400,157/400,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,787,81/100,19/100,157/400,157/400,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,788,81/100,19/100,157/400,157/400,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,789,6/7,-3/7,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,790,6/7,-3/7,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,791,6/7,-3/7,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,792,6/7,-3/7,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,793,6/7,-5/14,-5/14,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,794,6/7,-5/14,-5/14,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,795,6/7,-5/14,-5/14,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,796,6/7,-5/14,-5/14,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,797,6/7,-5/14,-1/14,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,798,6/7,-5/14,-1/14,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,799,6/7,-5/14,-1/14,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,800,6/7,-5/14,-1/14,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,801,6/7,-5/14,1/14,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,802,6/7,-5/14,1/14,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,803,6/7,-5/14,1/14,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,804,6/7,-5/14,1/14,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,805,6/7,-5/14,3/14,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,806,6/7,-5/14,3/14,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,807,6/7,-5/14,3/14,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,808,6/7,-5/14,3/14,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,809,6/7,-5/14,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,810,6/7,-5/14,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,811,6/7,-5/14,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,812,6/7,-5/14,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,813,6/7,-5/14,11/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,814,6/7,-5/14,11/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,815,6/7,-5/14,11/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,816,6/7,-5/14,11/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,817,6/7,-2/7,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,818,6/7,-2/7,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,819,6/7,-2/7,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,820,6/7,-2/7,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,821,6/7,-1/7,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,822,6/7,-1/7,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,823,6/7,-1/7,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,824,6/7,-1/7,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,825,6/7,0,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,826,6/7,0,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,827,6/7,0,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,828,6/7,0,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,829,6/7,1/7,9/28,5/14,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,830,6/7,1/7,9/28,5/14,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,831,6/7,1/7,9/28,5/14,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,832,6/7,1/7,9/28,5/14,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,833,9/10,-9/20,-9/20,11/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,834,9/10,-9/20,-9/20,11/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,835,9/10,-9/20,-9/20,11/40,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,836,9/10,-9/20,-9/20,11/40,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,837,9/10,3/8,3/8,11/40,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,838,9/10,3/8,3/8,11/40,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,839,9/10,3/8,3/8,11/40,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,results,840,9/10,3/8,3/8,11/40,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,1,4/5,-1/1000,1/1000,1/1000,none,hidden,hidden,177 481 1425 1577
+423,examples,2,4/5,-1/1000,1/1000,1/1000,lower,hidden,hidden,177 481 1425 1577
+423,examples,3,4/5,-1/1000,1/1000,1/1000,two,hidden,hidden,177 481 1425 1577
+423,examples,4,4/5,-1/1000,1/1000,1/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,5,4/5,-1/500,0,1/1000,none,hidden,hidden,1425 1577
+423,examples,6,4/5,-1/500,0,1/1000,lower,hidden,hidden,
+423,examples,7,4/5,-1/500,0,1/1000,two,hidden,hidden,
+423,examples,8,4/5,-1/500,0,1/1000,all,hidden,hidden,
+423,examples,9,4/5,0,1/500,1/1000,none,hidden,hidden,177 481
+423,examples,10,4/5,0,1/500,1/1000,lower,hidden,hidden,177 481
+423,examples,11,4/5,0,1/500,1/1000,two,hidden,hidden,
+423,examples,12,4/5,0,1/500,1/1000,all,hidden,hidden,
+423,examples,13,4/5,-3/1000,-1/1000,1/1000,none,hidden,hidden,1425 1577
+423,examples,14,4/5,-3/1000,-1/1000,1/1000,lower,hidden,hidden,
+423,examples,15,4/5,-3/1000,-1/1000,1/1000,two,hidden,hidden,
+423,examples,16,4/5,-3/1000,-1/1000,1/1000,all,hidden,hidden,
+423,examples,17,4/5,1/1000,3/1000,1/1000,none,hidden,hidden,177 481
+423,examples,18,4/5,1/1000,3/1000,1/1000,lower,hidden,hidden,177 481
+423,examples,19,4/5,1/1000,3/1000,1/1000,two,hidden,hidden,
+423,examples,20,4/5,1/1000,3/1000,1/1000,all,hidden,hidden,
+423,examples,21,4/5,0,0,1/1000,none,hidden,hidden,
+423,examples,22,4/5,0,0,1/1000,lower,hidden,hidden,
+423,examples,23,4/5,0,0,1/1000,two,hidden,hidden,
+423,examples,24,4/5,0,0,1/1000,all,hidden,hidden,
+423,examples,25,4/5,-1/5,0,1/1000,none,hidden,hidden,1425 1577
+423,examples,26,4/5,-1/5,0,1/1000,lower,hidden,hidden,
+423,examples,27,4/5,-1/5,0,1/1000,two,hidden,hidden,
+423,examples,28,4/5,-1/5,0,1/1000,all,hidden,hidden,
+423,examples,29,4/5,0,1/5,1/1000,none,hidden,hidden,177 481
+423,examples,30,4/5,0,1/5,1/1000,lower,hidden,hidden,177 481
+423,examples,31,4/5,0,1/5,1/1000,two,hidden,hidden,
+423,examples,32,4/5,0,1/5,1/1000,all,hidden,hidden,
+423,examples,33,4/5,-201/1000,-199/1000,1/1000,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,examples,34,4/5,-201/1000,-199/1000,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,35,4/5,-201/1000,-199/1000,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,36,4/5,-201/1000,-199/1000,1/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,37,4/5,199/1000,201/1000,1/1000,none,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,38,4/5,199/1000,201/1000,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,39,4/5,199/1000,201/1000,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,40,4/5,199/1000,201/1000,1/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,41,4/5,1/5,101/500,1/1000,none,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,42,4/5,1/5,101/500,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,43,4/5,1/5,101/500,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,44,4/5,1/5,101/500,1/1000,all,hidden,hidden,177 481
+423,examples,45,4/5,201/1000,203/1000,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,46,4/5,201/1000,203/1000,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,47,4/5,201/1000,203/1000,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,48,4/5,201/1000,203/1000,1/1000,all,hidden,hidden,177 481
+423,examples,49,4/5,-1/5,-1/5,1/1000,none,hidden,hidden,1425 1577
+423,examples,50,4/5,-1/5,-1/5,1/1000,lower,hidden,hidden,
+423,examples,51,4/5,-1/5,-1/5,1/1000,two,hidden,hidden,
+423,examples,52,4/5,-1/5,-1/5,1/1000,all,hidden,hidden,
+423,examples,53,4/5,1/5,1/5,1/1000,none,hidden,hidden,177 481
+423,examples,54,4/5,1/5,1/5,1/1000,lower,hidden,hidden,177 481
+423,examples,55,4/5,1/5,1/5,1/1000,two,hidden,hidden,
+423,examples,56,4/5,1/5,1/5,1/1000,all,hidden,hidden,
+423,examples,57,4/5,-3/10,-3/10,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,58,4/5,-3/10,-3/10,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,59,4/5,-3/10,-3/10,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,60,4/5,-3/10,-3/10,1/1000,all,hidden,hidden,1425 1577
+423,examples,61,4/5,3/10,3/10,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,62,4/5,3/10,3/10,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,63,4/5,3/10,3/10,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,64,4/5,3/10,3/10,1/1000,all,hidden,hidden,177 481
+423,examples,65,4/5,-2/5,-2/5,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,66,4/5,-2/5,-2/5,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,67,4/5,-2/5,-2/5,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,68,4/5,-2/5,-2/5,1/1000,all,hidden,hidden,
+423,examples,69,4/5,2/5,2/5,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,70,4/5,2/5,2/5,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,71,4/5,2/5,2/5,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,72,4/5,2/5,2/5,1/1000,all,hidden,hidden,
+423,examples,73,4/5,-2/5,-399/1000,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,74,4/5,-2/5,-399/1000,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,75,4/5,-2/5,-399/1000,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,76,4/5,-2/5,-399/1000,1/1000,all,hidden,hidden,1425 1577
+423,examples,77,4/5,399/1000,2/5,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,78,4/5,399/1000,2/5,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,79,4/5,399/1000,2/5,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,80,4/5,399/1000,2/5,1/1000,all,hidden,hidden,177 481
+423,examples,81,4/5,-2/5,2/5,0,none,hidden,hidden,
+423,examples,82,4/5,-2/5,2/5,0,lower,hidden,hidden,
+423,examples,83,4/5,-2/5,2/5,0,two,hidden,hidden,
+423,examples,84,4/5,-2/5,2/5,0,all,hidden,hidden,
+423,examples,85,4/5,0,201/1000,0,none,hidden,hidden,
+423,examples,86,4/5,0,201/1000,0,lower,hidden,hidden,
+423,examples,87,4/5,0,201/1000,0,two,hidden,hidden,
+423,examples,88,4/5,0,201/1000,0,all,hidden,hidden,
+423,examples,89,4/5,-2/5,2/5,1/1000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,90,4/5,-2/5,2/5,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,91,4/5,-2/5,2/5,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,92,4/5,-2/5,2/5,1/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,93,4/5,0,201/1000,1/1000,none,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,94,4/5,0,201/1000,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,95,4/5,0,201/1000,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,96,4/5,0,201/1000,1/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,97,4/5,-2/5,2/5,1/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,98,4/5,-2/5,2/5,1/5,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,99,4/5,-2/5,2/5,1/5,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,100,4/5,-2/5,2/5,1/5,all,hidden,hidden,177 481 1425 1577
+423,examples,101,4/5,0,201/1000,1/5,none,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,102,4/5,0,201/1000,1/5,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,103,4/5,0,201/1000,1/5,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,104,4/5,0,201/1000,1/5,all,hidden,hidden,177 481 1425 1577
+423,examples,105,4/5,-2/5,2/5,201/1000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,106,4/5,-2/5,2/5,201/1000,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,107,4/5,-2/5,2/5,201/1000,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,108,4/5,-2/5,2/5,201/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,109,4/5,0,201/1000,201/1000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,110,4/5,0,201/1000,201/1000,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,111,4/5,0,201/1000,201/1000,two,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,112,4/5,0,201/1000,201/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,113,4/5,-2/5,2/5,2/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,114,4/5,-2/5,2/5,2/5,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,115,4/5,-2/5,2/5,2/5,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,116,4/5,-2/5,2/5,2/5,all,hidden,hidden,177 481 1425 1577
+423,examples,117,4/5,0,201/1000,2/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,118,4/5,0,201/1000,2/5,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,119,4/5,0,201/1000,2/5,two,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,120,4/5,0,201/1000,2/5,all,hidden,hidden,177 481 1425 1577
+423,examples,121,749/1000,0,3/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,122,749/1000,0,3/10,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,123,749/1000,0,3/10,3/10,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,124,749/1000,0,3/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,examples,125,31/40,81/250,7/20,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,126,31/40,81/250,7/20,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,127,31/40,81/250,7/20,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,128,31/40,81/250,7/20,1/1000,all,hidden,hidden,177 481
+423,examples,129,9/10,3/10,2/5,199/1000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,130,9/10,3/10,2/5,199/1000,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,131,9/10,3/10,2/5,199/1000,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,132,9/10,3/10,2/5,199/1000,all,hidden,hidden,177 481 1425 1577
+423,examples,133,7/10,-1/3,-1/3,197/3000,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,examples,134,7/10,-1/3,-1/3,197/3000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,135,7/10,-1/3,-1/3,197/3000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,136,7/10,-1/3,-1/3,197/3000,all,hidden,hidden,
+423,examples,137,3/4,0,3/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,138,3/4,0,3/10,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,139,3/4,0,3/10,3/10,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,140,3/4,0,3/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,examples,141,31/40,13/40,7/20,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,142,31/40,13/40,7/20,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,143,31/40,13/40,7/20,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,144,31/40,13/40,7/20,1/1000,all,hidden,hidden,
+423,examples,145,9/10,3/10,2/5,1/5,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,146,9/10,3/10,2/5,1/5,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,147,9/10,3/10,2/5,1/5,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,148,9/10,3/10,2/5,1/5,all,hidden,hidden,177 481 1425 1577
+423,examples,149,7/10,-1/3,-1/3,1/15,none,hidden,hidden,177 481 1425 1577 1893 2205
+423,examples,150,7/10,-1/3,-1/3,1/15,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,151,7/10,-1/3,-1/3,1/15,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,152,7/10,-1/3,-1/3,1/15,all,hidden,hidden,
+423,examples,153,751/1000,0,3/10,3/10,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,154,751/1000,0,3/10,3/10,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,155,751/1000,0,3/10,3/10,two,hidden,hidden,22 177 481 1425 1577 2205
+423,examples,156,751/1000,0,3/10,3/10,all,hidden,hidden,177 481 1425 1577
+423,examples,157,31/40,163/500,7/20,1/1000,none,hidden,hidden,177 481 1425 1577 2205
+423,examples,158,31/40,163/500,7/20,1/1000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,159,31/40,163/500,7/20,1/1000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,160,31/40,163/500,7/20,1/1000,all,hidden,hidden,
+423,examples,161,9/10,3/10,2/5,201/1000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,162,9/10,3/10,2/5,201/1000,lower,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,163,9/10,3/10,2/5,201/1000,two,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,164,9/10,3/10,2/5,201/1000,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,165,7/10,-1/3,-1/3,203/3000,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+423,examples,166,7/10,-1/3,-1/3,203/3000,lower,hidden,hidden,177 481 1425 1577 2205
+423,examples,167,7/10,-1/3,-1/3,203/3000,two,hidden,hidden,177 481 1425 1577 2205
+423,examples,168,7/10,-1/3,-1/3,203/3000,all,hidden,hidden,
+423,examples,169,1/2,-1/4,1/4,1/4,none,hidden,hidden,
+423,examples,170,1/2,-1/4,1/4,1/4,lower,hidden,hidden,
+423,examples,171,1/2,-1/4,1/4,1/4,two,hidden,hidden,
+423,examples,172,1/2,-1/4,1/4,1/4,all,hidden,hidden,
+423,examples,173,2/3,-1/3,1/3,1/3,none,hidden,hidden,
+423,examples,174,2/3,-1/3,1/3,1/3,lower,hidden,hidden,
+423,examples,175,2/3,-1/3,1/3,1/3,two,hidden,hidden,
+423,examples,176,2/3,-1/3,1/3,1/3,all,hidden,hidden,
+423,examples,177,1,-1/2,1/2,1/2,none,hidden,hidden,
+423,examples,178,1,-1/2,1/2,1/2,lower,hidden,hidden,
+423,examples,179,1,-1/2,1/2,1/2,two,hidden,hidden,
+423,examples,180,1,-1/2,1/2,1/2,all,hidden,hidden,
+421,results,51,1/2,0,0,0,none,hidden,hidden,
+421,results,52,1/2,0,0,0,none,hidden,reported,
+421,results,53,1/2,0,0,0,none,hidden,negative,
+421,results,54,1/2,0,0,0,none,hidden,zero,
+421,results,55,1/2,0,0,0,none,hidden,positive,
+421,results,56,1/2,0,0,0,none,reported,hidden,
+421,results,57,1/2,0,0,0,none,reported,reported,
+421,results,58,1/2,0,0,0,none,reported,negative,
+421,results,59,1/2,0,0,0,none,reported,zero,
+421,results,60,1/2,0,0,0,none,reported,positive,
+421,results,61,1/2,0,0,0,none,negative,hidden,
+421,results,62,1/2,0,0,0,none,negative,reported,
+421,results,63,1/2,0,0,0,none,negative,negative,
+421,results,64,1/2,0,0,0,none,negative,zero,
+421,results,65,1/2,0,0,0,none,negative,positive,
+421,results,66,1/2,0,0,0,none,zero,hidden,
+421,results,67,1/2,0,0,0,none,zero,reported,
+421,results,68,1/2,0,0,0,none,zero,negative,
+421,results,69,1/2,0,0,0,none,zero,zero,
+421,results,70,1/2,0,0,0,none,zero,positive,
+421,results,71,1/2,0,0,0,none,positive,hidden,
+421,results,72,1/2,0,0,0,none,positive,reported,
+421,results,73,1/2,0,0,0,none,positive,negative,
+421,results,74,1/2,0,0,0,none,positive,zero,
+421,results,75,1/2,0,0,0,none,positive,positive,
+421,results,76,1/2,0,0,0,all,hidden,hidden,
+421,results,77,1/2,0,0,0,all,hidden,reported,
+421,results,78,1/2,0,0,0,all,hidden,negative,
+421,results,79,1/2,0,0,0,all,hidden,zero,
+421,results,80,1/2,0,0,0,all,hidden,positive,
+421,results,81,1/2,0,0,0,all,reported,hidden,
+421,results,82,1/2,0,0,0,all,reported,reported,
+421,results,83,1/2,0,0,0,all,reported,negative,
+421,results,84,1/2,0,0,0,all,reported,zero,
+421,results,85,1/2,0,0,0,all,reported,positive,
+421,results,86,1/2,0,0,0,all,negative,hidden,
+421,results,87,1/2,0,0,0,all,negative,reported,
+421,results,88,1/2,0,0,0,all,negative,negative,
+421,results,89,1/2,0,0,0,all,negative,zero,
+421,results,90,1/2,0,0,0,all,negative,positive,
+421,results,91,1/2,0,0,0,all,zero,hidden,
+421,results,92,1/2,0,0,0,all,zero,reported,
+421,results,93,1/2,0,0,0,all,zero,negative,
+421,results,94,1/2,0,0,0,all,zero,zero,
+421,results,95,1/2,0,0,0,all,zero,positive,
+421,results,96,1/2,0,0,0,all,positive,hidden,
+421,results,97,1/2,0,0,0,all,positive,reported,
+421,results,98,1/2,0,0,0,all,positive,negative,
+421,results,99,1/2,0,0,0,all,positive,zero,
+421,results,100,1/2,0,0,0,all,positive,positive,
+421,results,151,17/24,-1/32,1/32,31/96,none,hidden,hidden,177 481 1425 1577
+421,results,152,17/24,-1/32,1/32,31/96,none,hidden,reported,177 481 1425 1577
+421,results,153,17/24,-1/32,1/32,31/96,none,hidden,negative,177 481 1425 1577
+421,results,154,17/24,-1/32,1/32,31/96,none,hidden,zero,
+421,results,155,17/24,-1/32,1/32,31/96,none,hidden,positive,177 481 1425 1577
+421,results,156,17/24,-1/32,1/32,31/96,none,reported,hidden,177 481 1425 1577
+421,results,157,17/24,-1/32,1/32,31/96,none,reported,reported,177 481 1425 1577
+421,results,158,17/24,-1/32,1/32,31/96,none,reported,negative,177 481 1425 1577
+421,results,159,17/24,-1/32,1/32,31/96,none,reported,zero,
+421,results,160,17/24,-1/32,1/32,31/96,none,reported,positive,177 481 1425 1577
+421,results,161,17/24,-1/32,1/32,31/96,none,negative,hidden,1425 1577
+421,results,162,17/24,-1/32,1/32,31/96,none,negative,reported,1425 1577
+421,results,163,17/24,-1/32,1/32,31/96,none,negative,negative,1425 1577
+421,results,164,17/24,-1/32,1/32,31/96,none,negative,zero,
+421,results,165,17/24,-1/32,1/32,31/96,none,negative,positive,1425 1577
+421,results,166,17/24,-1/32,1/32,31/96,none,zero,hidden,
+421,results,167,17/24,-1/32,1/32,31/96,none,zero,reported,
+421,results,168,17/24,-1/32,1/32,31/96,none,zero,negative,
+421,results,169,17/24,-1/32,1/32,31/96,none,zero,zero,
+421,results,170,17/24,-1/32,1/32,31/96,none,zero,positive,
+421,results,171,17/24,-1/32,1/32,31/96,none,positive,hidden,177 481
+421,results,172,17/24,-1/32,1/32,31/96,none,positive,reported,177 481
+421,results,173,17/24,-1/32,1/32,31/96,none,positive,negative,177 481
+421,results,174,17/24,-1/32,1/32,31/96,none,positive,zero,
+421,results,175,17/24,-1/32,1/32,31/96,none,positive,positive,177 481
+421,results,176,17/24,-1/32,1/32,31/96,all,hidden,hidden,177 481 1425 1577
+421,results,177,17/24,-1/32,1/32,31/96,all,hidden,reported,177 481 1425 1577
+421,results,178,17/24,-1/32,1/32,31/96,all,hidden,negative,177 481 1425 1577
+421,results,179,17/24,-1/32,1/32,31/96,all,hidden,zero,
+421,results,180,17/24,-1/32,1/32,31/96,all,hidden,positive,177 481 1425 1577
+421,results,181,17/24,-1/32,1/32,31/96,all,reported,hidden,
+421,results,182,17/24,-1/32,1/32,31/96,all,reported,reported,
+421,results,183,17/24,-1/32,1/32,31/96,all,reported,negative,
+421,results,184,17/24,-1/32,1/32,31/96,all,reported,zero,
+421,results,185,17/24,-1/32,1/32,31/96,all,reported,positive,
+421,results,186,17/24,-1/32,1/32,31/96,all,negative,hidden,
+421,results,187,17/24,-1/32,1/32,31/96,all,negative,reported,
+421,results,188,17/24,-1/32,1/32,31/96,all,negative,negative,
+421,results,189,17/24,-1/32,1/32,31/96,all,negative,zero,
+421,results,190,17/24,-1/32,1/32,31/96,all,negative,positive,
+421,results,191,17/24,-1/32,1/32,31/96,all,zero,hidden,
+421,results,192,17/24,-1/32,1/32,31/96,all,zero,reported,
+421,results,193,17/24,-1/32,1/32,31/96,all,zero,negative,
+421,results,194,17/24,-1/32,1/32,31/96,all,zero,zero,
+421,results,195,17/24,-1/32,1/32,31/96,all,zero,positive,
+421,results,196,17/24,-1/32,1/32,31/96,all,positive,hidden,
+421,results,197,17/24,-1/32,1/32,31/96,all,positive,reported,
+421,results,198,17/24,-1/32,1/32,31/96,all,positive,negative,
+421,results,199,17/24,-1/32,1/32,31/96,all,positive,zero,
+421,results,200,17/24,-1/32,1/32,31/96,all,positive,positive,
+421,results,251,17/24,-3/32,3/32,65/192,none,hidden,hidden,177 481 1425 1577
+421,results,252,17/24,-3/32,3/32,65/192,none,hidden,reported,177 481 1425 1577
+421,results,253,17/24,-3/32,3/32,65/192,none,hidden,negative,177 481 1425 1577
+421,results,254,17/24,-3/32,3/32,65/192,none,hidden,zero,
+421,results,255,17/24,-3/32,3/32,65/192,none,hidden,positive,177 481 1425 1577
+421,results,256,17/24,-3/32,3/32,65/192,none,reported,hidden,177 481 1425 1577
+421,results,257,17/24,-3/32,3/32,65/192,none,reported,reported,177 481 1425 1577
+421,results,258,17/24,-3/32,3/32,65/192,none,reported,negative,177 481 1425 1577
+421,results,259,17/24,-3/32,3/32,65/192,none,reported,zero,
+421,results,260,17/24,-3/32,3/32,65/192,none,reported,positive,177 481 1425 1577
+421,results,261,17/24,-3/32,3/32,65/192,none,negative,hidden,1425 1577
+421,results,262,17/24,-3/32,3/32,65/192,none,negative,reported,1425 1577
+421,results,263,17/24,-3/32,3/32,65/192,none,negative,negative,1425 1577
+421,results,264,17/24,-3/32,3/32,65/192,none,negative,zero,
+421,results,265,17/24,-3/32,3/32,65/192,none,negative,positive,1425 1577
+421,results,266,17/24,-3/32,3/32,65/192,none,zero,hidden,
+421,results,267,17/24,-3/32,3/32,65/192,none,zero,reported,
+421,results,268,17/24,-3/32,3/32,65/192,none,zero,negative,
+421,results,269,17/24,-3/32,3/32,65/192,none,zero,zero,
+421,results,270,17/24,-3/32,3/32,65/192,none,zero,positive,
+421,results,271,17/24,-3/32,3/32,65/192,none,positive,hidden,177 481
+421,results,272,17/24,-3/32,3/32,65/192,none,positive,reported,177 481
+421,results,273,17/24,-3/32,3/32,65/192,none,positive,negative,177 481
+421,results,274,17/24,-3/32,3/32,65/192,none,positive,zero,
+421,results,275,17/24,-3/32,3/32,65/192,none,positive,positive,177 481
+421,results,276,17/24,-3/32,3/32,65/192,all,hidden,hidden,177 481 1425 1577
+421,results,277,17/24,-3/32,3/32,65/192,all,hidden,reported,177 481 1425 1577
+421,results,278,17/24,-3/32,3/32,65/192,all,hidden,negative,177 481 1425 1577
+421,results,279,17/24,-3/32,3/32,65/192,all,hidden,zero,
+421,results,280,17/24,-3/32,3/32,65/192,all,hidden,positive,177 481 1425 1577
+421,results,281,17/24,-3/32,3/32,65/192,all,reported,hidden,
+421,results,282,17/24,-3/32,3/32,65/192,all,reported,reported,
+421,results,283,17/24,-3/32,3/32,65/192,all,reported,negative,
+421,results,284,17/24,-3/32,3/32,65/192,all,reported,zero,
+421,results,285,17/24,-3/32,3/32,65/192,all,reported,positive,
+421,results,286,17/24,-3/32,3/32,65/192,all,negative,hidden,
+421,results,287,17/24,-3/32,3/32,65/192,all,negative,reported,
+421,results,288,17/24,-3/32,3/32,65/192,all,negative,negative,
+421,results,289,17/24,-3/32,3/32,65/192,all,negative,zero,
+421,results,290,17/24,-3/32,3/32,65/192,all,negative,positive,
+421,results,291,17/24,-3/32,3/32,65/192,all,zero,hidden,
+421,results,292,17/24,-3/32,3/32,65/192,all,zero,reported,
+421,results,293,17/24,-3/32,3/32,65/192,all,zero,negative,
+421,results,294,17/24,-3/32,3/32,65/192,all,zero,zero,
+421,results,295,17/24,-3/32,3/32,65/192,all,zero,positive,
+421,results,296,17/24,-3/32,3/32,65/192,all,positive,hidden,
+421,results,297,17/24,-3/32,3/32,65/192,all,positive,reported,
+421,results,298,17/24,-3/32,3/32,65/192,all,positive,negative,
+421,results,299,17/24,-3/32,3/32,65/192,all,positive,zero,
+421,results,300,17/24,-3/32,3/32,65/192,all,positive,positive,
+421,results,351,17/24,-31/96,31/96,31/96,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,352,17/24,-31/96,31/96,31/96,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,353,17/24,-31/96,31/96,31/96,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,354,17/24,-31/96,31/96,31/96,none,hidden,zero,
+421,results,355,17/24,-31/96,31/96,31/96,none,hidden,positive,177 481 1425 1577
+421,results,356,17/24,-31/96,31/96,31/96,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,357,17/24,-31/96,31/96,31/96,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,358,17/24,-31/96,31/96,31/96,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,359,17/24,-31/96,31/96,31/96,none,reported,zero,
+421,results,360,17/24,-31/96,31/96,31/96,none,reported,positive,177 481 1425 1577
+421,results,361,17/24,-31/96,31/96,31/96,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,362,17/24,-31/96,31/96,31/96,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,363,17/24,-31/96,31/96,31/96,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,364,17/24,-31/96,31/96,31/96,none,negative,zero,
+421,results,365,17/24,-31/96,31/96,31/96,none,negative,positive,177 481 1425 1577
+421,results,366,17/24,-31/96,31/96,31/96,none,zero,hidden,
+421,results,367,17/24,-31/96,31/96,31/96,none,zero,reported,
+421,results,368,17/24,-31/96,31/96,31/96,none,zero,negative,
+421,results,369,17/24,-31/96,31/96,31/96,none,zero,zero,
+421,results,370,17/24,-31/96,31/96,31/96,none,zero,positive,
+421,results,371,17/24,-31/96,31/96,31/96,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,372,17/24,-31/96,31/96,31/96,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,373,17/24,-31/96,31/96,31/96,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,374,17/24,-31/96,31/96,31/96,none,positive,zero,
+421,results,375,17/24,-31/96,31/96,31/96,none,positive,positive,177 481 1425 1577
+421,results,376,17/24,-31/96,31/96,31/96,all,hidden,hidden,177 481 1425 1577
+421,results,377,17/24,-31/96,31/96,31/96,all,hidden,reported,177 481 1425 1577
+421,results,378,17/24,-31/96,31/96,31/96,all,hidden,negative,177 481 1425 1577
+421,results,379,17/24,-31/96,31/96,31/96,all,hidden,zero,
+421,results,380,17/24,-31/96,31/96,31/96,all,hidden,positive,177 481 1425 1577
+421,results,381,17/24,-31/96,31/96,31/96,all,reported,hidden,177 481 1425 1577
+421,results,382,17/24,-31/96,31/96,31/96,all,reported,reported,177 481 1425 1577
+421,results,383,17/24,-31/96,31/96,31/96,all,reported,negative,177 481 1425 1577
+421,results,384,17/24,-31/96,31/96,31/96,all,reported,zero,
+421,results,385,17/24,-31/96,31/96,31/96,all,reported,positive,177 481 1425 1577
+421,results,386,17/24,-31/96,31/96,31/96,all,negative,hidden,177 481 1425 1577
+421,results,387,17/24,-31/96,31/96,31/96,all,negative,reported,177 481 1425 1577
+421,results,388,17/24,-31/96,31/96,31/96,all,negative,negative,177 481 1425 1577
+421,results,389,17/24,-31/96,31/96,31/96,all,negative,zero,
+421,results,390,17/24,-31/96,31/96,31/96,all,negative,positive,177 481 1425 1577
+421,results,391,17/24,-31/96,31/96,31/96,all,zero,hidden,
+421,results,392,17/24,-31/96,31/96,31/96,all,zero,reported,
+421,results,393,17/24,-31/96,31/96,31/96,all,zero,negative,
+421,results,394,17/24,-31/96,31/96,31/96,all,zero,zero,
+421,results,395,17/24,-31/96,31/96,31/96,all,zero,positive,
+421,results,396,17/24,-31/96,31/96,31/96,all,positive,hidden,177 481 1425 1577
+421,results,397,17/24,-31/96,31/96,31/96,all,positive,reported,177 481 1425 1577
+421,results,398,17/24,-31/96,31/96,31/96,all,positive,negative,177 481 1425 1577
+421,results,399,17/24,-31/96,31/96,31/96,all,positive,zero,
+421,results,400,17/24,-31/96,31/96,31/96,all,positive,positive,177 481 1425 1577
+421,results,451,17/24,-31/96,31/96,3/64,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,452,17/24,-31/96,31/96,3/64,none,hidden,reported,177 481 1425 1577 2205
+421,results,453,17/24,-31/96,31/96,3/64,none,hidden,negative,177 481 1425 1577 2205
+421,results,454,17/24,-31/96,31/96,3/64,none,hidden,zero,
+421,results,455,17/24,-31/96,31/96,3/64,none,hidden,positive,177 481 1425 1577
+421,results,456,17/24,-31/96,31/96,3/64,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,457,17/24,-31/96,31/96,3/64,none,reported,reported,177 481 1425 1577 2205
+421,results,458,17/24,-31/96,31/96,3/64,none,reported,negative,177 481 1425 1577 2205
+421,results,459,17/24,-31/96,31/96,3/64,none,reported,zero,
+421,results,460,17/24,-31/96,31/96,3/64,none,reported,positive,177 481 1425 1577
+421,results,461,17/24,-31/96,31/96,3/64,none,negative,hidden,177 481 1425 1577 1893 2205
+421,results,462,17/24,-31/96,31/96,3/64,none,negative,reported,177 481 1425 1577 2205
+421,results,463,17/24,-31/96,31/96,3/64,none,negative,negative,177 481 1425 1577 2205
+421,results,464,17/24,-31/96,31/96,3/64,none,negative,zero,
+421,results,465,17/24,-31/96,31/96,3/64,none,negative,positive,1425 1577
+421,results,466,17/24,-31/96,31/96,3/64,none,zero,hidden,
+421,results,467,17/24,-31/96,31/96,3/64,none,zero,reported,
+421,results,468,17/24,-31/96,31/96,3/64,none,zero,negative,
+421,results,469,17/24,-31/96,31/96,3/64,none,zero,zero,
+421,results,470,17/24,-31/96,31/96,3/64,none,zero,positive,
+421,results,471,17/24,-31/96,31/96,3/64,none,positive,hidden,22 177 481 1425 1577 2205
+421,results,472,17/24,-31/96,31/96,3/64,none,positive,reported,177 481 1425 1577 2205
+421,results,473,17/24,-31/96,31/96,3/64,none,positive,negative,177 481 1425 1577 2205
+421,results,474,17/24,-31/96,31/96,3/64,none,positive,zero,
+421,results,475,17/24,-31/96,31/96,3/64,none,positive,positive,177 481
+421,results,476,17/24,-31/96,31/96,3/64,all,hidden,hidden,177 481 1425 1577
+421,results,477,17/24,-31/96,31/96,3/64,all,hidden,reported,481 1577
+421,results,478,17/24,-31/96,31/96,3/64,all,hidden,negative,481 1577
+421,results,479,17/24,-31/96,31/96,3/64,all,hidden,zero,
+421,results,480,17/24,-31/96,31/96,3/64,all,hidden,positive,
+421,results,481,17/24,-31/96,31/96,3/64,all,reported,hidden,177 481 1425 1577
+421,results,482,17/24,-31/96,31/96,3/64,all,reported,reported,481 1577
+421,results,483,17/24,-31/96,31/96,3/64,all,reported,negative,481 1577
+421,results,484,17/24,-31/96,31/96,3/64,all,reported,zero,
+421,results,485,17/24,-31/96,31/96,3/64,all,reported,positive,
+421,results,486,17/24,-31/96,31/96,3/64,all,negative,hidden,177 481 1425 1577
+421,results,487,17/24,-31/96,31/96,3/64,all,negative,reported,481 1577
+421,results,488,17/24,-31/96,31/96,3/64,all,negative,negative,481 1577
+421,results,489,17/24,-31/96,31/96,3/64,all,negative,zero,
+421,results,490,17/24,-31/96,31/96,3/64,all,negative,positive,
+421,results,491,17/24,-31/96,31/96,3/64,all,zero,hidden,
+421,results,492,17/24,-31/96,31/96,3/64,all,zero,reported,
+421,results,493,17/24,-31/96,31/96,3/64,all,zero,negative,
+421,results,494,17/24,-31/96,31/96,3/64,all,zero,zero,
+421,results,495,17/24,-31/96,31/96,3/64,all,zero,positive,
+421,results,496,17/24,-31/96,31/96,3/64,all,positive,hidden,177 481 1425 1577
+421,results,497,17/24,-31/96,31/96,3/64,all,positive,reported,481 1577
+421,results,498,17/24,-31/96,31/96,3/64,all,positive,negative,481 1577
+421,results,499,17/24,-31/96,31/96,3/64,all,positive,zero,
+421,results,500,17/24,-31/96,31/96,3/64,all,positive,positive,
+421,results,551,17/24,-31/96,31/96,37/192,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,552,17/24,-31/96,31/96,37/192,none,hidden,reported,177 481 1425 1577 2205
+421,results,553,17/24,-31/96,31/96,37/192,none,hidden,negative,177 481 1425 1577 2205
+421,results,554,17/24,-31/96,31/96,37/192,none,hidden,zero,
+421,results,555,17/24,-31/96,31/96,37/192,none,hidden,positive,177 481 1425 1577
+421,results,556,17/24,-31/96,31/96,37/192,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,557,17/24,-31/96,31/96,37/192,none,reported,reported,177 481 1425 1577 2205
+421,results,558,17/24,-31/96,31/96,37/192,none,reported,negative,177 481 1425 1577 2205
+421,results,559,17/24,-31/96,31/96,37/192,none,reported,zero,
+421,results,560,17/24,-31/96,31/96,37/192,none,reported,positive,177 481 1425 1577
+421,results,561,17/24,-31/96,31/96,37/192,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,562,17/24,-31/96,31/96,37/192,none,negative,reported,177 481 1425 1577 2205
+421,results,563,17/24,-31/96,31/96,37/192,none,negative,negative,177 481 1425 1577 2205
+421,results,564,17/24,-31/96,31/96,37/192,none,negative,zero,
+421,results,565,17/24,-31/96,31/96,37/192,none,negative,positive,177 481 1425 1577
+421,results,566,17/24,-31/96,31/96,37/192,none,zero,hidden,
+421,results,567,17/24,-31/96,31/96,37/192,none,zero,reported,
+421,results,568,17/24,-31/96,31/96,37/192,none,zero,negative,
+421,results,569,17/24,-31/96,31/96,37/192,none,zero,zero,
+421,results,570,17/24,-31/96,31/96,37/192,none,zero,positive,
+421,results,571,17/24,-31/96,31/96,37/192,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,572,17/24,-31/96,31/96,37/192,none,positive,reported,177 481 1425 1577 2205
+421,results,573,17/24,-31/96,31/96,37/192,none,positive,negative,177 481 1425 1577 2205
+421,results,574,17/24,-31/96,31/96,37/192,none,positive,zero,
+421,results,575,17/24,-31/96,31/96,37/192,none,positive,positive,177 481 1425 1577
+421,results,576,17/24,-31/96,31/96,37/192,all,hidden,hidden,177 481 1425 1577
+421,results,577,17/24,-31/96,31/96,37/192,all,hidden,reported,481 1577
+421,results,578,17/24,-31/96,31/96,37/192,all,hidden,negative,481 1577
+421,results,579,17/24,-31/96,31/96,37/192,all,hidden,zero,
+421,results,580,17/24,-31/96,31/96,37/192,all,hidden,positive,
+421,results,581,17/24,-31/96,31/96,37/192,all,reported,hidden,177 481 1425 1577
+421,results,582,17/24,-31/96,31/96,37/192,all,reported,reported,481 1577
+421,results,583,17/24,-31/96,31/96,37/192,all,reported,negative,481 1577
+421,results,584,17/24,-31/96,31/96,37/192,all,reported,zero,
+421,results,585,17/24,-31/96,31/96,37/192,all,reported,positive,
+421,results,586,17/24,-31/96,31/96,37/192,all,negative,hidden,177 481 1425 1577
+421,results,587,17/24,-31/96,31/96,37/192,all,negative,reported,481 1577
+421,results,588,17/24,-31/96,31/96,37/192,all,negative,negative,481 1577
+421,results,589,17/24,-31/96,31/96,37/192,all,negative,zero,
+421,results,590,17/24,-31/96,31/96,37/192,all,negative,positive,
+421,results,591,17/24,-31/96,31/96,37/192,all,zero,hidden,
+421,results,592,17/24,-31/96,31/96,37/192,all,zero,reported,
+421,results,593,17/24,-31/96,31/96,37/192,all,zero,negative,
+421,results,594,17/24,-31/96,31/96,37/192,all,zero,zero,
+421,results,595,17/24,-31/96,31/96,37/192,all,zero,positive,
+421,results,596,17/24,-31/96,31/96,37/192,all,positive,hidden,177 481 1425 1577
+421,results,597,17/24,-31/96,31/96,37/192,all,positive,reported,481 1577
+421,results,598,17/24,-31/96,31/96,37/192,all,positive,negative,481 1577
+421,results,599,17/24,-31/96,31/96,37/192,all,positive,zero,
+421,results,600,17/24,-31/96,31/96,37/192,all,positive,positive,
+421,results,651,17/24,-1/32,1/32,53/192,none,hidden,hidden,177 481 1425 1577
+421,results,652,17/24,-1/32,1/32,53/192,none,hidden,reported,177 481 1425 1577
+421,results,653,17/24,-1/32,1/32,53/192,none,hidden,negative,177 481 1425 1577
+421,results,654,17/24,-1/32,1/32,53/192,none,hidden,zero,
+421,results,655,17/24,-1/32,1/32,53/192,none,hidden,positive,177 481 1425 1577
+421,results,656,17/24,-1/32,1/32,53/192,none,reported,hidden,177 481 1425 1577
+421,results,657,17/24,-1/32,1/32,53/192,none,reported,reported,177 481 1425 1577
+421,results,658,17/24,-1/32,1/32,53/192,none,reported,negative,177 481 1425 1577
+421,results,659,17/24,-1/32,1/32,53/192,none,reported,zero,
+421,results,660,17/24,-1/32,1/32,53/192,none,reported,positive,177 481 1425 1577
+421,results,661,17/24,-1/32,1/32,53/192,none,negative,hidden,1425 1577
+421,results,662,17/24,-1/32,1/32,53/192,none,negative,reported,1425 1577
+421,results,663,17/24,-1/32,1/32,53/192,none,negative,negative,1425 1577
+421,results,664,17/24,-1/32,1/32,53/192,none,negative,zero,
+421,results,665,17/24,-1/32,1/32,53/192,none,negative,positive,1425 1577
+421,results,666,17/24,-1/32,1/32,53/192,none,zero,hidden,
+421,results,667,17/24,-1/32,1/32,53/192,none,zero,reported,
+421,results,668,17/24,-1/32,1/32,53/192,none,zero,negative,
+421,results,669,17/24,-1/32,1/32,53/192,none,zero,zero,
+421,results,670,17/24,-1/32,1/32,53/192,none,zero,positive,
+421,results,671,17/24,-1/32,1/32,53/192,none,positive,hidden,177 481
+421,results,672,17/24,-1/32,1/32,53/192,none,positive,reported,177 481
+421,results,673,17/24,-1/32,1/32,53/192,none,positive,negative,177 481
+421,results,674,17/24,-1/32,1/32,53/192,none,positive,zero,
+421,results,675,17/24,-1/32,1/32,53/192,none,positive,positive,177 481
+421,results,676,17/24,-1/32,1/32,53/192,all,hidden,hidden,177 481 1425 1577
+421,results,677,17/24,-1/32,1/32,53/192,all,hidden,reported,481 1577
+421,results,678,17/24,-1/32,1/32,53/192,all,hidden,negative,481 1577
+421,results,679,17/24,-1/32,1/32,53/192,all,hidden,zero,
+421,results,680,17/24,-1/32,1/32,53/192,all,hidden,positive,
+421,results,681,17/24,-1/32,1/32,53/192,all,reported,hidden,
+421,results,682,17/24,-1/32,1/32,53/192,all,reported,reported,
+421,results,683,17/24,-1/32,1/32,53/192,all,reported,negative,
+421,results,684,17/24,-1/32,1/32,53/192,all,reported,zero,
+421,results,685,17/24,-1/32,1/32,53/192,all,reported,positive,
+421,results,686,17/24,-1/32,1/32,53/192,all,negative,hidden,
+421,results,687,17/24,-1/32,1/32,53/192,all,negative,reported,
+421,results,688,17/24,-1/32,1/32,53/192,all,negative,negative,
+421,results,689,17/24,-1/32,1/32,53/192,all,negative,zero,
+421,results,690,17/24,-1/32,1/32,53/192,all,negative,positive,
+421,results,691,17/24,-1/32,1/32,53/192,all,zero,hidden,
+421,results,692,17/24,-1/32,1/32,53/192,all,zero,reported,
+421,results,693,17/24,-1/32,1/32,53/192,all,zero,negative,
+421,results,694,17/24,-1/32,1/32,53/192,all,zero,zero,
+421,results,695,17/24,-1/32,1/32,53/192,all,zero,positive,
+421,results,696,17/24,-1/32,1/32,53/192,all,positive,hidden,
+421,results,697,17/24,-1/32,1/32,53/192,all,positive,reported,
+421,results,698,17/24,-1/32,1/32,53/192,all,positive,negative,
+421,results,699,17/24,-1/32,1/32,53/192,all,positive,zero,
+421,results,700,17/24,-1/32,1/32,53/192,all,positive,positive,
+421,results,751,17/24,-5/24,5/24,1/4,none,hidden,hidden,177 481 1425 1577
+421,results,752,17/24,-5/24,5/24,1/4,none,hidden,reported,177 481 1425 1577
+421,results,753,17/24,-5/24,5/24,1/4,none,hidden,negative,177 481 1425 1577
+421,results,754,17/24,-5/24,5/24,1/4,none,hidden,zero,
+421,results,755,17/24,-5/24,5/24,1/4,none,hidden,positive,177 481 1425 1577
+421,results,756,17/24,-5/24,5/24,1/4,none,reported,hidden,177 481 1425 1577
+421,results,757,17/24,-5/24,5/24,1/4,none,reported,reported,177 481 1425 1577
+421,results,758,17/24,-5/24,5/24,1/4,none,reported,negative,177 481 1425 1577
+421,results,759,17/24,-5/24,5/24,1/4,none,reported,zero,
+421,results,760,17/24,-5/24,5/24,1/4,none,reported,positive,177 481 1425 1577
+421,results,761,17/24,-5/24,5/24,1/4,none,negative,hidden,1425 1577
+421,results,762,17/24,-5/24,5/24,1/4,none,negative,reported,1425 1577
+421,results,763,17/24,-5/24,5/24,1/4,none,negative,negative,1425 1577
+421,results,764,17/24,-5/24,5/24,1/4,none,negative,zero,
+421,results,765,17/24,-5/24,5/24,1/4,none,negative,positive,1425 1577
+421,results,766,17/24,-5/24,5/24,1/4,none,zero,hidden,
+421,results,767,17/24,-5/24,5/24,1/4,none,zero,reported,
+421,results,768,17/24,-5/24,5/24,1/4,none,zero,negative,
+421,results,769,17/24,-5/24,5/24,1/4,none,zero,zero,
+421,results,770,17/24,-5/24,5/24,1/4,none,zero,positive,
+421,results,771,17/24,-5/24,5/24,1/4,none,positive,hidden,177 481
+421,results,772,17/24,-5/24,5/24,1/4,none,positive,reported,177 481
+421,results,773,17/24,-5/24,5/24,1/4,none,positive,negative,177 481
+421,results,774,17/24,-5/24,5/24,1/4,none,positive,zero,
+421,results,775,17/24,-5/24,5/24,1/4,none,positive,positive,177 481
+421,results,776,17/24,-5/24,5/24,1/4,all,hidden,hidden,177 481 1425 1577
+421,results,777,17/24,-5/24,5/24,1/4,all,hidden,reported,481 1577
+421,results,778,17/24,-5/24,5/24,1/4,all,hidden,negative,481 1577
+421,results,779,17/24,-5/24,5/24,1/4,all,hidden,zero,
+421,results,780,17/24,-5/24,5/24,1/4,all,hidden,positive,
+421,results,781,17/24,-5/24,5/24,1/4,all,reported,hidden,
+421,results,782,17/24,-5/24,5/24,1/4,all,reported,reported,
+421,results,783,17/24,-5/24,5/24,1/4,all,reported,negative,
+421,results,784,17/24,-5/24,5/24,1/4,all,reported,zero,
+421,results,785,17/24,-5/24,5/24,1/4,all,reported,positive,
+421,results,786,17/24,-5/24,5/24,1/4,all,negative,hidden,
+421,results,787,17/24,-5/24,5/24,1/4,all,negative,reported,
+421,results,788,17/24,-5/24,5/24,1/4,all,negative,negative,
+421,results,789,17/24,-5/24,5/24,1/4,all,negative,zero,
+421,results,790,17/24,-5/24,5/24,1/4,all,negative,positive,
+421,results,791,17/24,-5/24,5/24,1/4,all,zero,hidden,
+421,results,792,17/24,-5/24,5/24,1/4,all,zero,reported,
+421,results,793,17/24,-5/24,5/24,1/4,all,zero,negative,
+421,results,794,17/24,-5/24,5/24,1/4,all,zero,zero,
+421,results,795,17/24,-5/24,5/24,1/4,all,zero,positive,
+421,results,796,17/24,-5/24,5/24,1/4,all,positive,hidden,
+421,results,797,17/24,-5/24,5/24,1/4,all,positive,reported,
+421,results,798,17/24,-5/24,5/24,1/4,all,positive,negative,
+421,results,799,17/24,-5/24,5/24,1/4,all,positive,zero,
+421,results,800,17/24,-5/24,5/24,1/4,all,positive,positive,
+421,results,851,17/24,-1/32,1/32,25/192,none,hidden,hidden,177 481 1425 1577
+421,results,852,17/24,-1/32,1/32,25/192,none,hidden,reported,177 481 1425 1577
+421,results,853,17/24,-1/32,1/32,25/192,none,hidden,negative,481 1577
+421,results,854,17/24,-1/32,1/32,25/192,none,hidden,zero,
+421,results,855,17/24,-1/32,1/32,25/192,none,hidden,positive,177 481 1425 1577
+421,results,856,17/24,-1/32,1/32,25/192,none,reported,hidden,177 481 1425 1577
+421,results,857,17/24,-1/32,1/32,25/192,none,reported,reported,177 481 1425 1577
+421,results,858,17/24,-1/32,1/32,25/192,none,reported,negative,481 1577
+421,results,859,17/24,-1/32,1/32,25/192,none,reported,zero,
+421,results,860,17/24,-1/32,1/32,25/192,none,reported,positive,177 481 1425 1577
+421,results,861,17/24,-1/32,1/32,25/192,none,negative,hidden,1425 1577
+421,results,862,17/24,-1/32,1/32,25/192,none,negative,reported,1425 1577
+421,results,863,17/24,-1/32,1/32,25/192,none,negative,negative,1577
+421,results,864,17/24,-1/32,1/32,25/192,none,negative,zero,
+421,results,865,17/24,-1/32,1/32,25/192,none,negative,positive,1425 1577
+421,results,866,17/24,-1/32,1/32,25/192,none,zero,hidden,
+421,results,867,17/24,-1/32,1/32,25/192,none,zero,reported,
+421,results,868,17/24,-1/32,1/32,25/192,none,zero,negative,
+421,results,869,17/24,-1/32,1/32,25/192,none,zero,zero,
+421,results,870,17/24,-1/32,1/32,25/192,none,zero,positive,
+421,results,871,17/24,-1/32,1/32,25/192,none,positive,hidden,177 481
+421,results,872,17/24,-1/32,1/32,25/192,none,positive,reported,177 481
+421,results,873,17/24,-1/32,1/32,25/192,none,positive,negative,481
+421,results,874,17/24,-1/32,1/32,25/192,none,positive,zero,
+421,results,875,17/24,-1/32,1/32,25/192,none,positive,positive,177 481
+421,results,876,17/24,-1/32,1/32,25/192,all,hidden,hidden,177 481 1425 1577
+421,results,877,17/24,-1/32,1/32,25/192,all,hidden,reported,481 1577
+421,results,878,17/24,-1/32,1/32,25/192,all,hidden,negative,481 1577
+421,results,879,17/24,-1/32,1/32,25/192,all,hidden,zero,
+421,results,880,17/24,-1/32,1/32,25/192,all,hidden,positive,
+421,results,881,17/24,-1/32,1/32,25/192,all,reported,hidden,
+421,results,882,17/24,-1/32,1/32,25/192,all,reported,reported,
+421,results,883,17/24,-1/32,1/32,25/192,all,reported,negative,
+421,results,884,17/24,-1/32,1/32,25/192,all,reported,zero,
+421,results,885,17/24,-1/32,1/32,25/192,all,reported,positive,
+421,results,886,17/24,-1/32,1/32,25/192,all,negative,hidden,
+421,results,887,17/24,-1/32,1/32,25/192,all,negative,reported,
+421,results,888,17/24,-1/32,1/32,25/192,all,negative,negative,
+421,results,889,17/24,-1/32,1/32,25/192,all,negative,zero,
+421,results,890,17/24,-1/32,1/32,25/192,all,negative,positive,
+421,results,891,17/24,-1/32,1/32,25/192,all,zero,hidden,
+421,results,892,17/24,-1/32,1/32,25/192,all,zero,reported,
+421,results,893,17/24,-1/32,1/32,25/192,all,zero,negative,
+421,results,894,17/24,-1/32,1/32,25/192,all,zero,zero,
+421,results,895,17/24,-1/32,1/32,25/192,all,zero,positive,
+421,results,896,17/24,-1/32,1/32,25/192,all,positive,hidden,
+421,results,897,17/24,-1/32,1/32,25/192,all,positive,reported,
+421,results,898,17/24,-1/32,1/32,25/192,all,positive,negative,
+421,results,899,17/24,-1/32,1/32,25/192,all,positive,zero,
+421,results,900,17/24,-1/32,1/32,25/192,all,positive,positive,
+421,results,951,31/40,-11/40,11/40,1/4,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,952,31/40,-11/40,11/40,1/4,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,953,31/40,-11/40,11/40,1/4,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,954,31/40,-11/40,11/40,1/4,none,hidden,zero,
+421,results,955,31/40,-11/40,11/40,1/4,none,hidden,positive,177 481 1425 1577
+421,results,956,31/40,-11/40,11/40,1/4,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,957,31/40,-11/40,11/40,1/4,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,958,31/40,-11/40,11/40,1/4,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,959,31/40,-11/40,11/40,1/4,none,reported,zero,
+421,results,960,31/40,-11/40,11/40,1/4,none,reported,positive,177 481 1425 1577
+421,results,961,31/40,-11/40,11/40,1/4,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,962,31/40,-11/40,11/40,1/4,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,963,31/40,-11/40,11/40,1/4,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,964,31/40,-11/40,11/40,1/4,none,negative,zero,
+421,results,965,31/40,-11/40,11/40,1/4,none,negative,positive,177 481 1425 1577
+421,results,966,31/40,-11/40,11/40,1/4,none,zero,hidden,
+421,results,967,31/40,-11/40,11/40,1/4,none,zero,reported,
+421,results,968,31/40,-11/40,11/40,1/4,none,zero,negative,
+421,results,969,31/40,-11/40,11/40,1/4,none,zero,zero,
+421,results,970,31/40,-11/40,11/40,1/4,none,zero,positive,
+421,results,971,31/40,-11/40,11/40,1/4,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,972,31/40,-11/40,11/40,1/4,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,973,31/40,-11/40,11/40,1/4,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,974,31/40,-11/40,11/40,1/4,none,positive,zero,
+421,results,975,31/40,-11/40,11/40,1/4,none,positive,positive,177 481 1425 1577
+421,results,976,31/40,-11/40,11/40,1/4,all,hidden,hidden,177 481 1425 1577
+421,results,977,31/40,-11/40,11/40,1/4,all,hidden,reported,177 481 1425 1577
+421,results,978,31/40,-11/40,11/40,1/4,all,hidden,negative,177 481 1425 1577
+421,results,979,31/40,-11/40,11/40,1/4,all,hidden,zero,
+421,results,980,31/40,-11/40,11/40,1/4,all,hidden,positive,177 481 1425 1577
+421,results,981,31/40,-11/40,11/40,1/4,all,reported,hidden,177 481 1425 1577
+421,results,982,31/40,-11/40,11/40,1/4,all,reported,reported,177 481 1425 1577
+421,results,983,31/40,-11/40,11/40,1/4,all,reported,negative,177 481 1425 1577
+421,results,984,31/40,-11/40,11/40,1/4,all,reported,zero,
+421,results,985,31/40,-11/40,11/40,1/4,all,reported,positive,177 481 1425 1577
+421,results,986,31/40,-11/40,11/40,1/4,all,negative,hidden,177 481 1425 1577
+421,results,987,31/40,-11/40,11/40,1/4,all,negative,reported,177 481 1425 1577
+421,results,988,31/40,-11/40,11/40,1/4,all,negative,negative,177 481 1425 1577
+421,results,989,31/40,-11/40,11/40,1/4,all,negative,zero,
+421,results,990,31/40,-11/40,11/40,1/4,all,negative,positive,177 481 1425 1577
+421,results,991,31/40,-11/40,11/40,1/4,all,zero,hidden,
+421,results,992,31/40,-11/40,11/40,1/4,all,zero,reported,
+421,results,993,31/40,-11/40,11/40,1/4,all,zero,negative,
+421,results,994,31/40,-11/40,11/40,1/4,all,zero,zero,
+421,results,995,31/40,-11/40,11/40,1/4,all,zero,positive,
+421,results,996,31/40,-11/40,11/40,1/4,all,positive,hidden,177 481 1425 1577
+421,results,997,31/40,-11/40,11/40,1/4,all,positive,reported,177 481 1425 1577
+421,results,998,31/40,-11/40,11/40,1/4,all,positive,negative,177 481 1425 1577
+421,results,999,31/40,-11/40,11/40,1/4,all,positive,zero,
+421,results,1000,31/40,-11/40,11/40,1/4,all,positive,positive,177 481 1425 1577
+421,results,1051,49/60,-11/120,11/120,31/80,none,hidden,hidden,177 481 1425 1577
+421,results,1052,49/60,-11/120,11/120,31/80,none,hidden,reported,177 481 1425 1577
+421,results,1053,49/60,-11/120,11/120,31/80,none,hidden,negative,177 481 1425 1577
+421,results,1054,49/60,-11/120,11/120,31/80,none,hidden,zero,
+421,results,1055,49/60,-11/120,11/120,31/80,none,hidden,positive,177 481 1425 1577
+421,results,1056,49/60,-11/120,11/120,31/80,none,reported,hidden,177 481 1425 1577
+421,results,1057,49/60,-11/120,11/120,31/80,none,reported,reported,177 481 1425 1577
+421,results,1058,49/60,-11/120,11/120,31/80,none,reported,negative,177 481 1425 1577
+421,results,1059,49/60,-11/120,11/120,31/80,none,reported,zero,
+421,results,1060,49/60,-11/120,11/120,31/80,none,reported,positive,177 481 1425 1577
+421,results,1061,49/60,-11/120,11/120,31/80,none,negative,hidden,1425 1577
+421,results,1062,49/60,-11/120,11/120,31/80,none,negative,reported,1425 1577
+421,results,1063,49/60,-11/120,11/120,31/80,none,negative,negative,1425 1577
+421,results,1064,49/60,-11/120,11/120,31/80,none,negative,zero,
+421,results,1065,49/60,-11/120,11/120,31/80,none,negative,positive,1425 1577
+421,results,1066,49/60,-11/120,11/120,31/80,none,zero,hidden,
+421,results,1067,49/60,-11/120,11/120,31/80,none,zero,reported,
+421,results,1068,49/60,-11/120,11/120,31/80,none,zero,negative,
+421,results,1069,49/60,-11/120,11/120,31/80,none,zero,zero,
+421,results,1070,49/60,-11/120,11/120,31/80,none,zero,positive,
+421,results,1071,49/60,-11/120,11/120,31/80,none,positive,hidden,177 481
+421,results,1072,49/60,-11/120,11/120,31/80,none,positive,reported,177 481
+421,results,1073,49/60,-11/120,11/120,31/80,none,positive,negative,177 481
+421,results,1074,49/60,-11/120,11/120,31/80,none,positive,zero,
+421,results,1075,49/60,-11/120,11/120,31/80,none,positive,positive,177 481
+421,results,1076,49/60,-11/120,11/120,31/80,all,hidden,hidden,177 481 1425 1577
+421,results,1077,49/60,-11/120,11/120,31/80,all,hidden,reported,177 481 1425 1577
+421,results,1078,49/60,-11/120,11/120,31/80,all,hidden,negative,177 481 1425 1577
+421,results,1079,49/60,-11/120,11/120,31/80,all,hidden,zero,
+421,results,1080,49/60,-11/120,11/120,31/80,all,hidden,positive,177 481 1425 1577
+421,results,1081,49/60,-11/120,11/120,31/80,all,reported,hidden,
+421,results,1082,49/60,-11/120,11/120,31/80,all,reported,reported,
+421,results,1083,49/60,-11/120,11/120,31/80,all,reported,negative,
+421,results,1084,49/60,-11/120,11/120,31/80,all,reported,zero,
+421,results,1085,49/60,-11/120,11/120,31/80,all,reported,positive,
+421,results,1086,49/60,-11/120,11/120,31/80,all,negative,hidden,
+421,results,1087,49/60,-11/120,11/120,31/80,all,negative,reported,
+421,results,1088,49/60,-11/120,11/120,31/80,all,negative,negative,
+421,results,1089,49/60,-11/120,11/120,31/80,all,negative,zero,
+421,results,1090,49/60,-11/120,11/120,31/80,all,negative,positive,
+421,results,1091,49/60,-11/120,11/120,31/80,all,zero,hidden,
+421,results,1092,49/60,-11/120,11/120,31/80,all,zero,reported,
+421,results,1093,49/60,-11/120,11/120,31/80,all,zero,negative,
+421,results,1094,49/60,-11/120,11/120,31/80,all,zero,zero,
+421,results,1095,49/60,-11/120,11/120,31/80,all,zero,positive,
+421,results,1096,49/60,-11/120,11/120,31/80,all,positive,hidden,
+421,results,1097,49/60,-11/120,11/120,31/80,all,positive,reported,
+421,results,1098,49/60,-11/120,11/120,31/80,all,positive,negative,
+421,results,1099,49/60,-11/120,11/120,31/80,all,positive,zero,
+421,results,1100,49/60,-11/120,11/120,31/80,all,positive,positive,
+421,results,1151,49/60,-31/80,31/80,49/160,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1152,49/60,-31/80,31/80,49/160,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1153,49/60,-31/80,31/80,49/160,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1154,49/60,-31/80,31/80,49/160,none,hidden,zero,
+421,results,1155,49/60,-31/80,31/80,49/160,none,hidden,positive,177 481 1425 1577
+421,results,1156,49/60,-31/80,31/80,49/160,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1157,49/60,-31/80,31/80,49/160,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1158,49/60,-31/80,31/80,49/160,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1159,49/60,-31/80,31/80,49/160,none,reported,zero,
+421,results,1160,49/60,-31/80,31/80,49/160,none,reported,positive,177 481 1425 1577
+421,results,1161,49/60,-31/80,31/80,49/160,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1162,49/60,-31/80,31/80,49/160,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1163,49/60,-31/80,31/80,49/160,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1164,49/60,-31/80,31/80,49/160,none,negative,zero,
+421,results,1165,49/60,-31/80,31/80,49/160,none,negative,positive,177 481 1425 1577
+421,results,1166,49/60,-31/80,31/80,49/160,none,zero,hidden,
+421,results,1167,49/60,-31/80,31/80,49/160,none,zero,reported,
+421,results,1168,49/60,-31/80,31/80,49/160,none,zero,negative,
+421,results,1169,49/60,-31/80,31/80,49/160,none,zero,zero,
+421,results,1170,49/60,-31/80,31/80,49/160,none,zero,positive,
+421,results,1171,49/60,-31/80,31/80,49/160,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1172,49/60,-31/80,31/80,49/160,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1173,49/60,-31/80,31/80,49/160,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1174,49/60,-31/80,31/80,49/160,none,positive,zero,
+421,results,1175,49/60,-31/80,31/80,49/160,none,positive,positive,177 481 1425 1577
+421,results,1176,49/60,-31/80,31/80,49/160,all,hidden,hidden,177 481 1425 1577
+421,results,1177,49/60,-31/80,31/80,49/160,all,hidden,reported,177 481 1425 1577
+421,results,1178,49/60,-31/80,31/80,49/160,all,hidden,negative,177 481 1425 1577
+421,results,1179,49/60,-31/80,31/80,49/160,all,hidden,zero,
+421,results,1180,49/60,-31/80,31/80,49/160,all,hidden,positive,177 481 1425 1577
+421,results,1181,49/60,-31/80,31/80,49/160,all,reported,hidden,177 481 1425 1577
+421,results,1182,49/60,-31/80,31/80,49/160,all,reported,reported,177 481 1425 1577
+421,results,1183,49/60,-31/80,31/80,49/160,all,reported,negative,177 481 1425 1577
+421,results,1184,49/60,-31/80,31/80,49/160,all,reported,zero,
+421,results,1185,49/60,-31/80,31/80,49/160,all,reported,positive,177 481 1425 1577
+421,results,1186,49/60,-31/80,31/80,49/160,all,negative,hidden,177 481 1425 1577
+421,results,1187,49/60,-31/80,31/80,49/160,all,negative,reported,177 481 1425 1577
+421,results,1188,49/60,-31/80,31/80,49/160,all,negative,negative,177 481 1425 1577
+421,results,1189,49/60,-31/80,31/80,49/160,all,negative,zero,
+421,results,1190,49/60,-31/80,31/80,49/160,all,negative,positive,177 481 1425 1577
+421,results,1191,49/60,-31/80,31/80,49/160,all,zero,hidden,
+421,results,1192,49/60,-31/80,31/80,49/160,all,zero,reported,
+421,results,1193,49/60,-31/80,31/80,49/160,all,zero,negative,
+421,results,1194,49/60,-31/80,31/80,49/160,all,zero,zero,
+421,results,1195,49/60,-31/80,31/80,49/160,all,zero,positive,
+421,results,1196,49/60,-31/80,31/80,49/160,all,positive,hidden,177 481 1425 1577
+421,results,1197,49/60,-31/80,31/80,49/160,all,positive,reported,177 481 1425 1577
+421,results,1198,49/60,-31/80,31/80,49/160,all,positive,negative,177 481 1425 1577
+421,results,1199,49/60,-31/80,31/80,49/160,all,positive,zero,
+421,results,1200,49/60,-31/80,31/80,49/160,all,positive,positive,177 481 1425 1577
+421,results,1251,49/60,-31/80,31/80,31/80,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1252,49/60,-31/80,31/80,31/80,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1253,49/60,-31/80,31/80,31/80,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1254,49/60,-31/80,31/80,31/80,none,hidden,zero,
+421,results,1255,49/60,-31/80,31/80,31/80,none,hidden,positive,22 177 481 1425 1577 1893
+421,results,1256,49/60,-31/80,31/80,31/80,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1257,49/60,-31/80,31/80,31/80,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1258,49/60,-31/80,31/80,31/80,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1259,49/60,-31/80,31/80,31/80,none,reported,zero,
+421,results,1260,49/60,-31/80,31/80,31/80,none,reported,positive,22 177 481 1425 1577 1893
+421,results,1261,49/60,-31/80,31/80,31/80,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1262,49/60,-31/80,31/80,31/80,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1263,49/60,-31/80,31/80,31/80,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1264,49/60,-31/80,31/80,31/80,none,negative,zero,
+421,results,1265,49/60,-31/80,31/80,31/80,none,negative,positive,22 177 481 1425 1577 1893
+421,results,1266,49/60,-31/80,31/80,31/80,none,zero,hidden,
+421,results,1267,49/60,-31/80,31/80,31/80,none,zero,reported,
+421,results,1268,49/60,-31/80,31/80,31/80,none,zero,negative,
+421,results,1269,49/60,-31/80,31/80,31/80,none,zero,zero,
+421,results,1270,49/60,-31/80,31/80,31/80,none,zero,positive,
+421,results,1271,49/60,-31/80,31/80,31/80,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1272,49/60,-31/80,31/80,31/80,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1273,49/60,-31/80,31/80,31/80,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1274,49/60,-31/80,31/80,31/80,none,positive,zero,
+421,results,1275,49/60,-31/80,31/80,31/80,none,positive,positive,22 177 481 1425 1577 1893
+421,results,1276,49/60,-31/80,31/80,31/80,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1277,49/60,-31/80,31/80,31/80,all,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1278,49/60,-31/80,31/80,31/80,all,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1279,49/60,-31/80,31/80,31/80,all,hidden,zero,
+421,results,1280,49/60,-31/80,31/80,31/80,all,hidden,positive,22 177 481 1425 1577 1893
+421,results,1281,49/60,-31/80,31/80,31/80,all,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1282,49/60,-31/80,31/80,31/80,all,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1283,49/60,-31/80,31/80,31/80,all,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1284,49/60,-31/80,31/80,31/80,all,reported,zero,
+421,results,1285,49/60,-31/80,31/80,31/80,all,reported,positive,22 177 481 1425 1577 1893
+421,results,1286,49/60,-31/80,31/80,31/80,all,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1287,49/60,-31/80,31/80,31/80,all,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1288,49/60,-31/80,31/80,31/80,all,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1289,49/60,-31/80,31/80,31/80,all,negative,zero,
+421,results,1290,49/60,-31/80,31/80,31/80,all,negative,positive,177 481 1425 1577 1893
+421,results,1291,49/60,-31/80,31/80,31/80,all,zero,hidden,
+421,results,1292,49/60,-31/80,31/80,31/80,all,zero,reported,
+421,results,1293,49/60,-31/80,31/80,31/80,all,zero,negative,
+421,results,1294,49/60,-31/80,31/80,31/80,all,zero,zero,
+421,results,1295,49/60,-31/80,31/80,31/80,all,zero,positive,
+421,results,1296,49/60,-31/80,31/80,31/80,all,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1297,49/60,-31/80,31/80,31/80,all,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1298,49/60,-31/80,31/80,31/80,all,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1299,49/60,-31/80,31/80,31/80,all,positive,zero,
+421,results,1300,49/60,-31/80,31/80,31/80,all,positive,positive,22 177 481 1425 1577
+421,results,1351,49/60,-59/240,59/240,191/480,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1352,49/60,-59/240,59/240,191/480,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1353,49/60,-59/240,59/240,191/480,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1354,49/60,-59/240,59/240,191/480,none,hidden,zero,
+421,results,1355,49/60,-59/240,59/240,191/480,none,hidden,positive,22 177 481 1425 1577 1893
+421,results,1356,49/60,-59/240,59/240,191/480,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1357,49/60,-59/240,59/240,191/480,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1358,49/60,-59/240,59/240,191/480,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1359,49/60,-59/240,59/240,191/480,none,reported,zero,
+421,results,1360,49/60,-59/240,59/240,191/480,none,reported,positive,22 177 481 1425 1577 1893
+421,results,1361,49/60,-59/240,59/240,191/480,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1362,49/60,-59/240,59/240,191/480,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1363,49/60,-59/240,59/240,191/480,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1364,49/60,-59/240,59/240,191/480,none,negative,zero,
+421,results,1365,49/60,-59/240,59/240,191/480,none,negative,positive,22 177 481 1425 1577 1893
+421,results,1366,49/60,-59/240,59/240,191/480,none,zero,hidden,
+421,results,1367,49/60,-59/240,59/240,191/480,none,zero,reported,
+421,results,1368,49/60,-59/240,59/240,191/480,none,zero,negative,
+421,results,1369,49/60,-59/240,59/240,191/480,none,zero,zero,
+421,results,1370,49/60,-59/240,59/240,191/480,none,zero,positive,
+421,results,1371,49/60,-59/240,59/240,191/480,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1372,49/60,-59/240,59/240,191/480,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1373,49/60,-59/240,59/240,191/480,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1374,49/60,-59/240,59/240,191/480,none,positive,zero,
+421,results,1375,49/60,-59/240,59/240,191/480,none,positive,positive,22 177 481 1425 1577 1893
+421,results,1376,49/60,-59/240,59/240,191/480,all,hidden,hidden,177 481 1425 1577
+421,results,1377,49/60,-59/240,59/240,191/480,all,hidden,reported,177 481 1425 1577
+421,results,1378,49/60,-59/240,59/240,191/480,all,hidden,negative,177 481 1425 1577
+421,results,1379,49/60,-59/240,59/240,191/480,all,hidden,zero,
+421,results,1380,49/60,-59/240,59/240,191/480,all,hidden,positive,177 481 1425 1577
+421,results,1381,49/60,-59/240,59/240,191/480,all,reported,hidden,177 481 1425 1577
+421,results,1382,49/60,-59/240,59/240,191/480,all,reported,reported,177 481 1425 1577
+421,results,1383,49/60,-59/240,59/240,191/480,all,reported,negative,177 481 1425 1577
+421,results,1384,49/60,-59/240,59/240,191/480,all,reported,zero,
+421,results,1385,49/60,-59/240,59/240,191/480,all,reported,positive,177 481 1425 1577
+421,results,1386,49/60,-59/240,59/240,191/480,all,negative,hidden,177 481 1425 1577
+421,results,1387,49/60,-59/240,59/240,191/480,all,negative,reported,177 481 1425 1577
+421,results,1388,49/60,-59/240,59/240,191/480,all,negative,negative,177 481 1425 1577
+421,results,1389,49/60,-59/240,59/240,191/480,all,negative,zero,
+421,results,1390,49/60,-59/240,59/240,191/480,all,negative,positive,177 481 1425 1577
+421,results,1391,49/60,-59/240,59/240,191/480,all,zero,hidden,
+421,results,1392,49/60,-59/240,59/240,191/480,all,zero,reported,
+421,results,1393,49/60,-59/240,59/240,191/480,all,zero,negative,
+421,results,1394,49/60,-59/240,59/240,191/480,all,zero,zero,
+421,results,1395,49/60,-59/240,59/240,191/480,all,zero,positive,
+421,results,1396,49/60,-59/240,59/240,191/480,all,positive,hidden,177 481 1425 1577
+421,results,1397,49/60,-59/240,59/240,191/480,all,positive,reported,177 481 1425 1577
+421,results,1398,49/60,-59/240,59/240,191/480,all,positive,negative,177 481 1425 1577
+421,results,1399,49/60,-59/240,59/240,191/480,all,positive,zero,
+421,results,1400,49/60,-59/240,59/240,191/480,all,positive,positive,177 481 1425 1577
+421,results,1451,49/60,-31/80,31/80,103/480,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1452,49/60,-31/80,31/80,103/480,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1453,49/60,-31/80,31/80,103/480,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1454,49/60,-31/80,31/80,103/480,none,hidden,zero,
+421,results,1455,49/60,-31/80,31/80,103/480,none,hidden,positive,177 481 1425 1577
+421,results,1456,49/60,-31/80,31/80,103/480,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1457,49/60,-31/80,31/80,103/480,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1458,49/60,-31/80,31/80,103/480,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1459,49/60,-31/80,31/80,103/480,none,reported,zero,
+421,results,1460,49/60,-31/80,31/80,103/480,none,reported,positive,177 481 1425 1577
+421,results,1461,49/60,-31/80,31/80,103/480,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1462,49/60,-31/80,31/80,103/480,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1463,49/60,-31/80,31/80,103/480,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1464,49/60,-31/80,31/80,103/480,none,negative,zero,
+421,results,1465,49/60,-31/80,31/80,103/480,none,negative,positive,177 481 1425 1577
+421,results,1466,49/60,-31/80,31/80,103/480,none,zero,hidden,
+421,results,1467,49/60,-31/80,31/80,103/480,none,zero,reported,
+421,results,1468,49/60,-31/80,31/80,103/480,none,zero,negative,
+421,results,1469,49/60,-31/80,31/80,103/480,none,zero,zero,
+421,results,1470,49/60,-31/80,31/80,103/480,none,zero,positive,
+421,results,1471,49/60,-31/80,31/80,103/480,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1472,49/60,-31/80,31/80,103/480,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1473,49/60,-31/80,31/80,103/480,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1474,49/60,-31/80,31/80,103/480,none,positive,zero,
+421,results,1475,49/60,-31/80,31/80,103/480,none,positive,positive,177 481 1425 1577
+421,results,1476,49/60,-31/80,31/80,103/480,all,hidden,hidden,177 481 1425 1577
+421,results,1477,49/60,-31/80,31/80,103/480,all,hidden,reported,177 481 1425 1577
+421,results,1478,49/60,-31/80,31/80,103/480,all,hidden,negative,177 481 1425 1577
+421,results,1479,49/60,-31/80,31/80,103/480,all,hidden,zero,
+421,results,1480,49/60,-31/80,31/80,103/480,all,hidden,positive,177 481 1425 1577
+421,results,1481,49/60,-31/80,31/80,103/480,all,reported,hidden,177 481 1425 1577
+421,results,1482,49/60,-31/80,31/80,103/480,all,reported,reported,177 481 1425 1577
+421,results,1483,49/60,-31/80,31/80,103/480,all,reported,negative,177 481 1425 1577
+421,results,1484,49/60,-31/80,31/80,103/480,all,reported,zero,
+421,results,1485,49/60,-31/80,31/80,103/480,all,reported,positive,177 481 1425 1577
+421,results,1486,49/60,-31/80,31/80,103/480,all,negative,hidden,177 481 1425 1577
+421,results,1487,49/60,-31/80,31/80,103/480,all,negative,reported,177 481 1425 1577
+421,results,1488,49/60,-31/80,31/80,103/480,all,negative,negative,177 481 1425 1577
+421,results,1489,49/60,-31/80,31/80,103/480,all,negative,zero,
+421,results,1490,49/60,-31/80,31/80,103/480,all,negative,positive,177 481 1425 1577
+421,results,1491,49/60,-31/80,31/80,103/480,all,zero,hidden,
+421,results,1492,49/60,-31/80,31/80,103/480,all,zero,reported,
+421,results,1493,49/60,-31/80,31/80,103/480,all,zero,negative,
+421,results,1494,49/60,-31/80,31/80,103/480,all,zero,zero,
+421,results,1495,49/60,-31/80,31/80,103/480,all,zero,positive,
+421,results,1496,49/60,-31/80,31/80,103/480,all,positive,hidden,177 481 1425 1577
+421,results,1497,49/60,-31/80,31/80,103/480,all,positive,reported,177 481 1425 1577
+421,results,1498,49/60,-31/80,31/80,103/480,all,positive,negative,177 481 1425 1577
+421,results,1499,49/60,-31/80,31/80,103/480,all,positive,zero,
+421,results,1500,49/60,-31/80,31/80,103/480,all,positive,positive,177 481 1425 1577
+421,results,1551,49/60,-49/240,49/240,31/80,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1552,49/60,-49/240,49/240,31/80,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1553,49/60,-49/240,49/240,31/80,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1554,49/60,-49/240,49/240,31/80,none,hidden,zero,
+421,results,1555,49/60,-49/240,49/240,31/80,none,hidden,positive,22 177 481 1425 1577 1893
+421,results,1556,49/60,-49/240,49/240,31/80,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1557,49/60,-49/240,49/240,31/80,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1558,49/60,-49/240,49/240,31/80,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1559,49/60,-49/240,49/240,31/80,none,reported,zero,
+421,results,1560,49/60,-49/240,49/240,31/80,none,reported,positive,22 177 481 1425 1577 1893
+421,results,1561,49/60,-49/240,49/240,31/80,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1562,49/60,-49/240,49/240,31/80,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1563,49/60,-49/240,49/240,31/80,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1564,49/60,-49/240,49/240,31/80,none,negative,zero,
+421,results,1565,49/60,-49/240,49/240,31/80,none,negative,positive,177 481 1425 1577 1893
+421,results,1566,49/60,-49/240,49/240,31/80,none,zero,hidden,
+421,results,1567,49/60,-49/240,49/240,31/80,none,zero,reported,
+421,results,1568,49/60,-49/240,49/240,31/80,none,zero,negative,
+421,results,1569,49/60,-49/240,49/240,31/80,none,zero,zero,
+421,results,1570,49/60,-49/240,49/240,31/80,none,zero,positive,
+421,results,1571,49/60,-49/240,49/240,31/80,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1572,49/60,-49/240,49/240,31/80,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1573,49/60,-49/240,49/240,31/80,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1574,49/60,-49/240,49/240,31/80,none,positive,zero,
+421,results,1575,49/60,-49/240,49/240,31/80,none,positive,positive,22 177 481 1425 1577
+421,results,1576,49/60,-49/240,49/240,31/80,all,hidden,hidden,177 481 1425 1577
+421,results,1577,49/60,-49/240,49/240,31/80,all,hidden,reported,177 481 1425 1577
+421,results,1578,49/60,-49/240,49/240,31/80,all,hidden,negative,177 481 1425 1577
+421,results,1579,49/60,-49/240,49/240,31/80,all,hidden,zero,
+421,results,1580,49/60,-49/240,49/240,31/80,all,hidden,positive,177 481 1425 1577
+421,results,1581,49/60,-49/240,49/240,31/80,all,reported,hidden,177 481 1425 1577
+421,results,1582,49/60,-49/240,49/240,31/80,all,reported,reported,177 481 1425 1577
+421,results,1583,49/60,-49/240,49/240,31/80,all,reported,negative,177 481 1425 1577
+421,results,1584,49/60,-49/240,49/240,31/80,all,reported,zero,
+421,results,1585,49/60,-49/240,49/240,31/80,all,reported,positive,177 481 1425 1577
+421,results,1586,49/60,-49/240,49/240,31/80,all,negative,hidden,177 481 1425 1577
+421,results,1587,49/60,-49/240,49/240,31/80,all,negative,reported,177 481 1425 1577
+421,results,1588,49/60,-49/240,49/240,31/80,all,negative,negative,177 481 1425 1577
+421,results,1589,49/60,-49/240,49/240,31/80,all,negative,zero,
+421,results,1590,49/60,-49/240,49/240,31/80,all,negative,positive,177 481 1425 1577
+421,results,1591,49/60,-49/240,49/240,31/80,all,zero,hidden,
+421,results,1592,49/60,-49/240,49/240,31/80,all,zero,reported,
+421,results,1593,49/60,-49/240,49/240,31/80,all,zero,negative,
+421,results,1594,49/60,-49/240,49/240,31/80,all,zero,zero,
+421,results,1595,49/60,-49/240,49/240,31/80,all,zero,positive,
+421,results,1596,49/60,-49/240,49/240,31/80,all,positive,hidden,177 481 1425 1577
+421,results,1597,49/60,-49/240,49/240,31/80,all,positive,reported,177 481 1425 1577
+421,results,1598,49/60,-49/240,49/240,31/80,all,positive,negative,177 481 1425 1577
+421,results,1599,49/60,-49/240,49/240,31/80,all,positive,zero,
+421,results,1600,49/60,-49/240,49/240,31/80,all,positive,positive,177 481 1425 1577
+421,results,1651,49/60,-31/80,31/80,11/120,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1652,49/60,-31/80,31/80,11/120,none,hidden,reported,177 481 1425 1577 2205
+421,results,1653,49/60,-31/80,31/80,11/120,none,hidden,negative,177 481 1425 1577 2205
+421,results,1654,49/60,-31/80,31/80,11/120,none,hidden,zero,
+421,results,1655,49/60,-31/80,31/80,11/120,none,hidden,positive,177 481 1425 1577
+421,results,1656,49/60,-31/80,31/80,11/120,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1657,49/60,-31/80,31/80,11/120,none,reported,reported,177 481 1425 1577 2205
+421,results,1658,49/60,-31/80,31/80,11/120,none,reported,negative,177 481 1425 1577 2205
+421,results,1659,49/60,-31/80,31/80,11/120,none,reported,zero,
+421,results,1660,49/60,-31/80,31/80,11/120,none,reported,positive,177 481 1425 1577
+421,results,1661,49/60,-31/80,31/80,11/120,none,negative,hidden,177 481 1425 1577 1893 2205
+421,results,1662,49/60,-31/80,31/80,11/120,none,negative,reported,177 481 1425 1577 2205
+421,results,1663,49/60,-31/80,31/80,11/120,none,negative,negative,177 481 1425 1577 2205
+421,results,1664,49/60,-31/80,31/80,11/120,none,negative,zero,
+421,results,1665,49/60,-31/80,31/80,11/120,none,negative,positive,1425 1577
+421,results,1666,49/60,-31/80,31/80,11/120,none,zero,hidden,
+421,results,1667,49/60,-31/80,31/80,11/120,none,zero,reported,
+421,results,1668,49/60,-31/80,31/80,11/120,none,zero,negative,
+421,results,1669,49/60,-31/80,31/80,11/120,none,zero,zero,
+421,results,1670,49/60,-31/80,31/80,11/120,none,zero,positive,
+421,results,1671,49/60,-31/80,31/80,11/120,none,positive,hidden,22 177 481 1425 1577 2205
+421,results,1672,49/60,-31/80,31/80,11/120,none,positive,reported,177 481 1425 1577 2205
+421,results,1673,49/60,-31/80,31/80,11/120,none,positive,negative,177 481 1425 1577 2205
+421,results,1674,49/60,-31/80,31/80,11/120,none,positive,zero,
+421,results,1675,49/60,-31/80,31/80,11/120,none,positive,positive,177 481
+421,results,1676,49/60,-31/80,31/80,11/120,all,hidden,hidden,177 481 1425 1577
+421,results,1677,49/60,-31/80,31/80,11/120,all,hidden,reported,481 1577
+421,results,1678,49/60,-31/80,31/80,11/120,all,hidden,negative,481 1577
+421,results,1679,49/60,-31/80,31/80,11/120,all,hidden,zero,
+421,results,1680,49/60,-31/80,31/80,11/120,all,hidden,positive,
+421,results,1681,49/60,-31/80,31/80,11/120,all,reported,hidden,177 481 1425 1577
+421,results,1682,49/60,-31/80,31/80,11/120,all,reported,reported,481 1577
+421,results,1683,49/60,-31/80,31/80,11/120,all,reported,negative,481 1577
+421,results,1684,49/60,-31/80,31/80,11/120,all,reported,zero,
+421,results,1685,49/60,-31/80,31/80,11/120,all,reported,positive,
+421,results,1686,49/60,-31/80,31/80,11/120,all,negative,hidden,177 481 1425 1577
+421,results,1687,49/60,-31/80,31/80,11/120,all,negative,reported,481 1577
+421,results,1688,49/60,-31/80,31/80,11/120,all,negative,negative,481 1577
+421,results,1689,49/60,-31/80,31/80,11/120,all,negative,zero,
+421,results,1690,49/60,-31/80,31/80,11/120,all,negative,positive,
+421,results,1691,49/60,-31/80,31/80,11/120,all,zero,hidden,
+421,results,1692,49/60,-31/80,31/80,11/120,all,zero,reported,
+421,results,1693,49/60,-31/80,31/80,11/120,all,zero,negative,
+421,results,1694,49/60,-31/80,31/80,11/120,all,zero,zero,
+421,results,1695,49/60,-31/80,31/80,11/120,all,zero,positive,
+421,results,1696,49/60,-31/80,31/80,11/120,all,positive,hidden,177 481 1425 1577
+421,results,1697,49/60,-31/80,31/80,11/120,all,positive,reported,481 1577
+421,results,1698,49/60,-31/80,31/80,11/120,all,positive,negative,481 1577
+421,results,1699,49/60,-31/80,31/80,11/120,all,positive,zero,
+421,results,1700,49/60,-31/80,31/80,11/120,all,positive,positive,
+421,results,1751,71/84,-29/84,29/84,55/168,none,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1752,71/84,-29/84,29/84,55/168,none,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1753,71/84,-29/84,29/84,55/168,none,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1754,71/84,-29/84,29/84,55/168,none,hidden,zero,
+421,results,1755,71/84,-29/84,29/84,55/168,none,hidden,positive,22 177 481 1425 1577 1893
+421,results,1756,71/84,-29/84,29/84,55/168,none,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1757,71/84,-29/84,29/84,55/168,none,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1758,71/84,-29/84,29/84,55/168,none,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1759,71/84,-29/84,29/84,55/168,none,reported,zero,
+421,results,1760,71/84,-29/84,29/84,55/168,none,reported,positive,22 177 481 1425 1577 1893
+421,results,1761,71/84,-29/84,29/84,55/168,none,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1762,71/84,-29/84,29/84,55/168,none,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1763,71/84,-29/84,29/84,55/168,none,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1764,71/84,-29/84,29/84,55/168,none,negative,zero,
+421,results,1765,71/84,-29/84,29/84,55/168,none,negative,positive,177 481 1425 1577 1893
+421,results,1766,71/84,-29/84,29/84,55/168,none,zero,hidden,
+421,results,1767,71/84,-29/84,29/84,55/168,none,zero,reported,
+421,results,1768,71/84,-29/84,29/84,55/168,none,zero,negative,
+421,results,1769,71/84,-29/84,29/84,55/168,none,zero,zero,
+421,results,1770,71/84,-29/84,29/84,55/168,none,zero,positive,
+421,results,1771,71/84,-29/84,29/84,55/168,none,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1772,71/84,-29/84,29/84,55/168,none,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1773,71/84,-29/84,29/84,55/168,none,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1774,71/84,-29/84,29/84,55/168,none,positive,zero,
+421,results,1775,71/84,-29/84,29/84,55/168,none,positive,positive,22 177 481 1425 1577
+421,results,1776,71/84,-29/84,29/84,55/168,all,hidden,hidden,22 177 481 1425 1577 1893 2205
+421,results,1777,71/84,-29/84,29/84,55/168,all,hidden,reported,22 177 481 1425 1577 1893 2205
+421,results,1778,71/84,-29/84,29/84,55/168,all,hidden,negative,22 177 481 1425 1577 1893 2205
+421,results,1779,71/84,-29/84,29/84,55/168,all,hidden,zero,
+421,results,1780,71/84,-29/84,29/84,55/168,all,hidden,positive,22 177 481 1425 1577 1893
+421,results,1781,71/84,-29/84,29/84,55/168,all,reported,hidden,22 177 481 1425 1577 1893 2205
+421,results,1782,71/84,-29/84,29/84,55/168,all,reported,reported,22 177 481 1425 1577 1893 2205
+421,results,1783,71/84,-29/84,29/84,55/168,all,reported,negative,22 177 481 1425 1577 1893 2205
+421,results,1784,71/84,-29/84,29/84,55/168,all,reported,zero,
+421,results,1785,71/84,-29/84,29/84,55/168,all,reported,positive,22 177 481 1425 1577 1893
+421,results,1786,71/84,-29/84,29/84,55/168,all,negative,hidden,22 177 481 1425 1577 1893 2205
+421,results,1787,71/84,-29/84,29/84,55/168,all,negative,reported,22 177 481 1425 1577 1893 2205
+421,results,1788,71/84,-29/84,29/84,55/168,all,negative,negative,22 177 481 1425 1577 1893 2205
+421,results,1789,71/84,-29/84,29/84,55/168,all,negative,zero,
+421,results,1790,71/84,-29/84,29/84,55/168,all,negative,positive,177 481 1425 1577 1893
+421,results,1791,71/84,-29/84,29/84,55/168,all,zero,hidden,
+421,results,1792,71/84,-29/84,29/84,55/168,all,zero,reported,
+421,results,1793,71/84,-29/84,29/84,55/168,all,zero,negative,
+421,results,1794,71/84,-29/84,29/84,55/168,all,zero,zero,
+421,results,1795,71/84,-29/84,29/84,55/168,all,zero,positive,
+421,results,1796,71/84,-29/84,29/84,55/168,all,positive,hidden,22 177 481 1425 1577 1893 2205
+421,results,1797,71/84,-29/84,29/84,55/168,all,positive,reported,22 177 481 1425 1577 1893 2205
+421,results,1798,71/84,-29/84,29/84,55/168,all,positive,negative,22 177 481 1425 1577 1893 2205
+421,results,1799,71/84,-29/84,29/84,55/168,all,positive,zero,
+421,results,1800,71/84,-29/84,29/84,55/168,all,positive,positive,22 177 481 1425 1577

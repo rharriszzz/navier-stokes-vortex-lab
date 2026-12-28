@@ -1,0 +1,141 @@
+geometry,choice,lag_sign,condition
+22,all,hidden,a < -2w and ν > 2w or b > 2w and ν > 2w
+22,all,negative,a < -2w and ν > 2w or b > 2w and ν > 2w
+22,all,positive,ν > 2w and b > 2w and ν > a
+22,all,reported,a < -2w and ν > 2w or b > 2w and ν > 2w
+22,all,zero,never
+22,lower,hidden,a < -2w and ν > w or b > w and a < δ-2w and ν > w
+22,lower,negative,a < -2w and ν > w or b > w and a < δ-2w and ν > w
+22,lower,positive,ν > 2w and b > w and ν > a
+22,lower,reported,a < -2w and ν > w or b > w and a < δ-2w and ν > w
+22,lower,zero,never
+22,none,hidden,a < -w and ν > w or b > w and ν > w or b > w and a-ν < w or a < -w and ν-a > δ-w
+22,none,negative,a < -w and ν > w or b > w and ν > w
+22,none,positive,ν > 2w and ν-a > δ-w or ν > 2w and b > w and a-ν < w
+22,none,reported,a < -w and ν > w or b > w and ν > w
+22,none,zero,never
+22,two,hidden,a < -2w and ν > w and δ > 3w or b > w and a < δ-2w and ν > w and δ > 3w
+22,two,negative,a < -2w and ν > w and δ > 3w or b > w and a < δ-2w and ν > w and δ > 3w
+22,two,positive,ν > 2w and b > w and ν > a
+22,two,reported,a < -2w and ν > w and δ > 3w or b > w and a < δ-2w and ν > w and δ > 3w
+22,two,zero,never
+177,all,hidden,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+177,all,negative,a < -2w and ν > w or b > w and a < δ-2w and ν > w or a < 0 and b > 0 and ν > w or a < -w and b > -w and ν > w
+177,all,positive,a < -2w and ν > w or b > w and a < δ-2w and ν > w or a < 0 and b > 0 and ν > w or a < -w and b > -w and ν > w
+177,all,reported,a < -2w and ν > w or b > w and a < δ-2w and ν > w or a < 0 and b > 0 and ν > w or a < -w and b > -w and ν > w
+177,all,zero,never
+177,lower,hidden,a < -w or b > 0
+177,lower,negative,a < -w or b > 0 and b+ν > w
+177,lower,positive,b > w and ν > w or a < -w and ν > w or b > 0 and a-ν < w or a < -w and ν-a > δ-w
+177,lower,reported,a < -w or b > 0
+177,lower,zero,never
+177,none,hidden,a < -w or b > 0
+177,none,negative,a < -w or b > 0 and b+ν > w
+177,none,positive,b > w and ν > w or a < -w and ν > w or b > 0 and a-ν < w or a < -w and ν-a > δ-w
+177,none,reported,a < -w or b > 0
+177,none,zero,never
+177,two,hidden,a < -w or b > w or a < 0 and b > 0
+177,two,negative,a < -w or b > w or a < 0 and b > 0 and ν > w
+177,two,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b > 0 and ν > w
+177,two,reported,a < -w or b > w or a < 0 and b > 0 and ν > w
+177,two,zero,never
+481,all,hidden,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+481,all,negative,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+481,all,positive,a < -2w and ν > w or b > w and a < δ-2w and ν > w or a < 0 and b > 0 and ν > w or a < -w and b > -w and ν > w
+481,all,reported,a < -2w or b > w and a < δ-2w or a < 0 and b > 0 or a < -w and b > -w
+481,all,zero,never
+481,lower,hidden,a < -w or b > 0
+481,lower,negative,a < -w or b > 0 and b+ν > w or b > 0 and a < δ-2w
+481,lower,positive,b > w and ν > w or a < -w and ν > w or b > 0 and a-ν < w or a < -w and ν-a > δ-w
+481,lower,reported,a < -w or b > 0
+481,lower,zero,never
+481,none,hidden,a < -w or b > 0
+481,none,negative,a < -w or b > 0
+481,none,positive,b > w and ν > w or a < -w and ν > w or b > 0 and a-ν < w or a < -w and ν-a > δ-w
+481,none,reported,a < -w or b > 0
+481,none,zero,never
+481,two,hidden,a < -w or b > w or a < 0 and b > 0
+481,two,negative,a < -w or b > w or a < 0 and b > 0
+481,two,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b > 0 and ν > w
+481,two,reported,a < -w or b > w or a < 0 and b > 0
+481,two,zero,never
+1425,all,hidden,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1425,all,negative,b > 2w and ν > w or a < -w and b > 2w-δ and ν > w or b > 0 and a < 0 and ν > w or b > w and a < w and ν > w
+1425,all,positive,b > 2w and ν > w or a < -w and b > 2w-δ and ν > w or b > 0 and a < 0 and ν > w or b > w and a < w and ν > w
+1425,all,reported,b > 2w and ν > w or a < -w and b > 2w-δ and ν > w or b > 0 and a < 0 and ν > w or b > w and a < w and ν > w
+1425,all,zero,never
+1425,lower,hidden,a < -w or b > w or a < 0 and b > 0
+1425,lower,negative,a < -w or b > w or a < 0 and b > 0 and ν > w
+1425,lower,positive,a < 0 and b > 0 or a < -w and ν > w or b > w and ν > w
+1425,lower,reported,a < -w or b > w or a < 0 and b > 0
+1425,lower,zero,never
+1425,none,hidden,b > w or a < 0
+1425,none,negative,b > w or a < 0 and ν-a > w
+1425,none,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b+ν > -w or b > w and b+ν > δ-w
+1425,none,reported,b > w or a < 0
+1425,none,zero,never
+1425,two,hidden,a < -w or b > w or a < 0 and b > 0
+1425,two,negative,a < -w or b > w or a < 0 and b > 0 and ν > w
+1425,two,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b > 0 and ν > w
+1425,two,reported,a < -w or b > w or a < 0 and b > 0 and ν > w
+1425,two,zero,never
+1577,all,hidden,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1577,all,negative,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1577,all,positive,b > 2w and ν > w or a < -w and b > 2w-δ and ν > w or b > 0 and a < 0 and ν > w or b > w and a < w and ν > w
+1577,all,reported,b > 2w or a < -w and b > 2w-δ or b > 0 and a < 0 or b > w and a < w
+1577,all,zero,never
+1577,lower,hidden,a < -w or b > w or a < 0 and b > 0
+1577,lower,negative,a < -w or b > w or a < 0 and b > 0
+1577,lower,positive,a < 0 and b > 0 or a < -w and ν > w or b > w and ν > w
+1577,lower,reported,a < -w or b > w or a < 0 and b > 0
+1577,lower,zero,never
+1577,none,hidden,b > w or a < 0
+1577,none,negative,b > w or a < 0
+1577,none,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b+ν > -w or b > w and b+ν > δ-w
+1577,none,reported,b > w or a < 0
+1577,none,zero,never
+1577,two,hidden,a < -w or b > w or a < 0 and b > 0
+1577,two,negative,a < -w or b > w or a < 0 and b > 0
+1577,two,positive,a < -w and ν > w or b > w and ν > w or a < 0 and b > 0 and ν > w
+1577,two,reported,a < -w or b > w or a < 0 and b > 0
+1577,two,zero,never
+1893,all,hidden,a < -2w and ν > 2w or b > 2w and ν > 2w
+1893,all,negative,a < -2w and ν > 2w or b > 2w and ν > 2w
+1893,all,positive,ν > 2w and a < -2w and b > -ν
+1893,all,reported,a < -2w and ν > 2w or b > 2w and ν > 2w
+1893,all,zero,never
+1893,lower,hidden,a < -w and ν > w or b > w and ν > w
+1893,lower,negative,a < -w and ν > w or b > w and ν > w
+1893,lower,positive,ν > 2w and b+ν > δ-w or ν > 2w and a < -w and b+ν > -w
+1893,lower,reported,a < -w and ν > w or b > w and ν > w
+1893,lower,zero,never
+1893,none,hidden,b > w and ν > w or a < -w and ν > w or a < -w and b+ν > -w or b > w and b+ν > δ-w
+1893,none,negative,a < -w and ν > w or b > w and ν > w
+1893,none,positive,ν > 2w and b+ν > δ-w or ν > 2w and a < -w and b+ν > -w
+1893,none,reported,a < -w and ν > w or b > w and ν > w
+1893,none,zero,never
+1893,two,hidden,b > 2w and ν > w and δ > 3w or a < -w and b > 2w-δ and ν > w and δ > 3w
+1893,two,negative,b > 2w and ν > w and δ > 3w or a < -w and b > 2w-δ and ν > w and δ > 3w
+1893,two,positive,ν > 2w and a < -w and b > -ν
+1893,two,reported,b > 2w and ν > w and δ > 3w or a < -w and b > 2w-δ and ν > w and δ > 3w
+1893,two,zero,never
+2205,all,hidden,a < -2w and ν > 2w or b > 2w and ν > 2w
+2205,all,negative,a < -2w and ν > 2w or b > 2w and ν > 2w
+2205,all,positive,never
+2205,all,reported,a < -2w and ν > 2w or b > 2w and ν > 2w
+2205,all,zero,never
+2205,lower,hidden,a < -w or b > w
+2205,lower,negative,a < -w or b > w
+2205,lower,positive,never
+2205,lower,reported,a < -w or b > w
+2205,lower,zero,never
+2205,none,hidden,a < -w or b > w
+2205,none,negative,a < -w or b > w
+2205,none,positive,never
+2205,none,reported,a < -w or b > w
+2205,none,zero,never
+2205,two,hidden,a < -w or b > w
+2205,two,negative,a < -w or b > w
+2205,two,positive,never
+2205,two,reported,a < -w or b > w
+2205,two,zero,never
