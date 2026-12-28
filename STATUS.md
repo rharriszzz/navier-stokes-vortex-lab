@@ -2,7 +2,7 @@
 
 **[Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md)**
 
-An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
+The [illustrated overview](docs/physics-first/OVERVIEW.md) covers the findings, the next measurement and the long-term goals. The entries below give the supporting studies, newest first. [Next calculation](SESSION_HANDOFF.md#next-task) · [Milestone for updating main](PROJECT_DIRECTION.md#when-to-update-main)
 
 **Scientific R427 · 28 December 2026.** [Which counts will work before the offset is read?](docs/physics-first/RING_LAG_PLAN.md) On the 0.8 µm grid, choose counts using the independent bound alone if one choice must work for **every reading** and the error radius is positive. For center shifts in [−0.35,−0.25] µm and true offsets of magnitude at most 0.25 µm, four counts with an exact offset separate all three Narrow comparisons with signed circulation changes. With any positive error, two different offsets can both report zero and leave all three unresolved. These are limits on the modeled records. · [Next task](SESSION_HANDOFF.md#next-task)
 

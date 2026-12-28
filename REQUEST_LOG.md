@@ -13828,3 +13828,53 @@ User request
 - This request log preserves 25 earlier IDs and dates as public summaries. Personal status excerpts, system logs and access troubleshooting remain in the private copy. [WORK_SESSIONS.md](WORK_SESSIONS.md#r314-interrupted--2026-12-17t214549z--r315-stop-and-r316-reconciliation) records the pause before resumption. [SESSION_HANDOFF.md](SESSION_HANDOFF.md) updates the current guidance and ownership record.
 
 Checked the [ten timing records](#r385--2026-12-23--where-did-the-time-go-in-ten-completed-studies), all 27 recorded R353 decisions against the saved 32-point estimates, nine cases for the clock example, 109 added local links and the six-file publication diff. The research task and its limits are unchanged. No scientific run, new experiment, transfer or merge. Use `/new` after verified publication because the documentation review is complete. Then send `Continue` for the [joint sign and finite reading comparison](SESSION_HANDOFF.md#next-task).
+
+## R432 · 2026-12-28 · Project overview and README link
+
+User request
+
+> is there an md file that says what we have done so far, what we plan to do next, and what the ultimate goals are, and is part of it mentioned in the readme, with a link to the full description?  If so, please update it, or do it, if not.
+
+**Started.** Check the existing overview, goals, results and research handoff. Update the reader's guide and give the README a short summary with a direct link to the full description. Verify the evidence, links and agreement with the active next task. Documentation only.
+
+## R433 · 2026-12-28 · Publish the project overview update
+
+User request
+
+> yes, do it.
+
+**Started.** In response to the publication question for R432, commit and push the verified overview, README and request and handoff records to the current research branch. Leave the default branch unchanged. Verify the delivered commit and working tree.
+
+## R434 · 2026-12-28 · Why publish on the research branch?
+
+User request
+
+> why are you leaving main unchanged?
+
+**Started.** Explain the publication scope and check what visitors see on the default branch. Compare the tips and the implications for the README links. This question does not change the pending R432–R433 documentation task.
+
+## R435 · 2026-12-28 · Define a milestone for updating main
+
+User request
+
+> Ok please plan a goalpost , that once we reach it, we can update main.
+
+**Started.** Define a concrete milestone for the next main update. Tie it to the existing joint measurement question, its evidence and independent checks, and a review of the complete branch before publication. Preserve the current scientific task and stop conditions. This request plans the update, with main staying at its present revision for now.
+
+## R436 · 2026-12-28 · How many steps to reach the milestone?
+
+User request
+
+> This next goalpost, is it one step, or should I do new, and ask you to do as many steps as are needed to acheive it?
+
+**Started.** Explain how many bounded research tasks the planned milestone needs, which prompt to use, when to stop and how publishing the result on main differs from checking readiness.
+
+**R432 outcome · 28 December 2026.** The [illustrated project overview](docs/physics-first/OVERVIEW.md) already existed. Moved the results, next comparison and physical goals to its opening. The [README](README.md) summarizes the question, nine modeled releases and proposed measurement. All 149 earlier entries remain intact in an expandable section. Updated [STATUS.md](STATUS.md), the [research index](docs/physics-first/README.md), [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md#when-to-update-main), [SESSION_HANDOFF.md](SESSION_HANDOFF.md#next-task) and this log. The model shows slower spreading in all nine releases and initial shrinkage in six. The duration and physical limit remain unknown. Repeated launches and independent calibration are separate experimental questions.
+
+**R433 outcome · 28 December 2026.** The authorized publication covers these seven Markdown files on `research/water-vortex-limits`. Verified R431 delivery `13b172a` against the tracking and live tips. Checked 36,919 R339–R427 entries and 29 R374 interruption hashes against disk and Git. Cross-checked the [single-ring result](docs/physics-first/r291/ring_summary.json), [area rates](docs/physics-first/r349/rates.csv), [nine estimates](docs/physics-first/r366/comparison.csv) and [offset examples](docs/physics-first/r427/worked.csv). Rendered the five reader pages and checked repository links, figures and anchors, including the added log and handoff text. Checked that the original scientific task and limits are intact. No new numerical run, scientific replay, full test suite, hardware work or ownership transfer.
+
+**R434 outcome · 28 December 2026.** The public default branch showed [scientific R351](docs/physics-first/RING_SIDES.md) at `f502a37`. At the start of this update, it was an ancestor of `13b172a` with 107 subsequent research commits and no changes unique to `main`. A fast-forward would carry the intervening reports, code and evidence together. The research branch is the authorized destination for this documentation update. Leave `main` unchanged.
+
+**R435 outcome · 28 December 2026.** The [planned milestone](PROJECT_DIRECTION.md#when-to-update-main) asks what to record when the direction of the offset and a reading with bounded error must agree on the same pair of explanations. It includes two worked examples, independent verification, a clean replay and a review of the candidate branch. A verified absence of improvement counts. A failed check leaves the milestone open. Publication to `main` is a separate decision.
+
+**R436 outcome · 28 December 2026.** Use `/new` after verified publication because the plan and starting evidence are saved. Send `Continue` for the [one bounded research step](SESSION_HANDOFF.md#next-task), including its checks, report and readiness decision. No unattended run is needed. Keep all original stopping conditions.

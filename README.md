@@ -1,8 +1,15 @@
 # navier-stokes-vortex-lab
 
-**[Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md)**
+**How narrow can a water vortex get, how long can it stay narrow, and what sets the limit?**
 
-An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
+Picture two rings of spinning water approaching each other, like smoke rings in air. In [nine modeled releases](docs/physics-first/RING_SENSITIVITY.md), the partner always slowed the spread of rotation on the near side of the first ring. In six cases the area holding half the original swirl began to shrink. We still need to find out how long that lasts and whether we can measure it in a tank.
+
+**Next we’ll test how reliably one map of water velocities can show that slowing.** If the scales used to trace the two sides of a ring don’t quite line up, does knowing the direction of the offset help us spot a misleading estimate?
+
+**[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Next calculation](SESSION_HANDOFF.md#next-task) · [Milestone for updating main](PROJECT_DIRECTION.md#when-to-update-main) · [Run the animation](#quick-start)
+
+<details>
+<summary>Browse the research notes and figures, newest first</summary>
 
 **Scientific R427 · 28 December 2026.** [Which counts will work before the offset is read?](docs/physics-first/RING_LAG_PLAN.md) On the 0.8 µm grid, choose counts using the independent bound alone if one choice must work for **every reading** and the error radius is positive. For center shifts in [−0.35,−0.25] µm and true offsets of magnitude at most 0.25 µm, four counts with an exact offset separate all three Narrow comparisons with signed circulation changes. With any positive error, two different offsets can both report zero and leave all three unresolved. These are limits on the modeled records. · [Next task](SESSION_HANDOFF.md#next-task)
 
@@ -302,6 +309,8 @@ An illustrated summary of what a single ring taught us, why a millimetre matters
 
 **Active research, November 2026.** How tightly can ordinary water concentrate a vortex before viscosity, loss of coherence or a change in material behaviour takes over? On WSL2 daisy the installed SU2 water solver now reproduces the travel speed and amplitude of a 10 Pa pressure wave. [Acoustic result and installation](docs/physics-first/ACOUSTIC_RESULT.md) · [10 Pa and 100 Pa energy comparison](docs/physics-first/ACOUSTIC_100PA.md). The first vortex benchmark is a 10 mm core left to spread for five seconds. In the finite-cylinder reference its peak moved to 11.186 mm, with the loss of kinetic energy accounted for by viscosity. [Result and figure](docs/physics-first/SPREADING_RESULT.md). [Physics-first plan](docs/physics-first/README.md) · [Project direction](PROJECT_DIRECTION.md) · [Review and next task](SESSION_HANDOFF.md#next-task)
 
+</details>
+
 ## Earlier visualization and boundary-control work
 
 A reproducible POV-Ray + Python visualization project for a **finite-scale laboratory analogue** of a contracting, stretching, swirling Navier–Stokes flow with localized oscillatory perturbations.
@@ -329,8 +338,10 @@ experimental mechanism. See [PROJECT_TRACKS.md](PROJECT_TRACKS.md),
 [PHYSICAL_REALIZABILITY_PLAN.md](PHYSICAL_REALIZABILITY_PLAN.md), and
 [CONTROL_RESEARCH_ROADMAP.md](CONTROL_RESEARCH_ROADMAP.md).
 
-For the current goals, progress, open physical questions, and intended data
-for a separate movie, read [STATUS.md](STATUS.md).
+The [project status](STATUS.md) records the studies and the evidence behind
+the [original animation](STATUS.md#what-the-current-movie-actually-shows).
+The [project overview](docs/physics-first/OVERVIEW.md) explains how the
+current water experiments grew out of that work.
 
 For an overview of the proposed water experiment, read
 [Water experiment: feasibility, physical limits and cost](docs/realizability/WATER_EXPERIMENT_FEASIBILITY_AND_COST.md).

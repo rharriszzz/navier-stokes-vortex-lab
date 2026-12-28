@@ -1,5 +1,17 @@
 # Current session handoff
 
+**R432–R436 · 28 December 2026 · Project overview and next milestone** · [Illustrated overview](docs/physics-first/OVERVIEW.md) · [Next task](#next-task) · [When to update main](PROJECT_DIRECTION.md#when-to-update-main)
+
+**One research step remains before deciding whether to update `main`.** Test the direction and reading of the same vertical offset together. Report which reference counts suffice on the ten modeled 9 mm maps and when ambiguity remains. A verified negative result counts. An incomplete replay or failed independent check leaves the milestone open. The [scientific R427 result](docs/physics-first/RING_LAG_PLAN.md) and its limits are unchanged.
+
+The [README](README.md) now leads to the project goals, results and next measurement. The [research index](docs/physics-first/README.md), [status](STATUS.md) and [project direction](PROJECT_DIRECTION.md) link to the overview and the milestone. This handoff and the [request log](REQUEST_LOG.md#r432--2026-12-28--project-overview-and-readme-link) record the scope. Checks cover the saved evidence, rendered Markdown, local links and branch history. No new scientific run, replay or experiment.
+
+For [work in water](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water), test whether the launch geometry and core profiles repeat at equal ages. Separately check whether known displacements could establish the offset direction independently of the reading. The documentation review adds no physical evidence.
+
+After verified publication use `/new`, then send `Continue`. The written plan is complete. One ordinary continuation includes the comparison, its checks, the report and a decision on readiness. R433 authorizes this documentation update on the research branch. R435 plans a later update to `main`.
+
+### Historical R431 handoff
+
 **R431 · 28 December 2026 · Documentation and backup** · [Latest scientific result](docs/physics-first/RING_LAG_PLAN.md) · [Next task](#next-task)
 
 The six documents that differed locally at R428 now have a shared version. [PROJECT_DIRECTION.md](PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water) collects 52 dated model notes. For production, check whether gap, tilt, circulation and core profiles repeat at a common age across launches. For measurement, check whether a known displacement through the filled tank can verify the offset sign independently near zero and the wrap. This review adds no experimental evidence.
@@ -3616,6 +3628,16 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+| Field | R432–R436 · Scientific R427 unchanged |
+|---|---|
+| Owner | PC/WSL2 retains ownership. Mac released. No transfer. |
+| Checkout | One registered worktree, no stashes. Private archive outside Git. |
+| Branch | `research/water-vortex-limits` tracks its matching branch on `origin`. Verified R431 at `13b172a`. The default branch remains at `f502a37` (scientific R351). Check the documentation delivery against the tracking and live tips. |
+| Runtime | Documentation only. No scientific worker, reservation or new attempt. Existing limits stand. |
+| Next task | Use `/new` and `Continue` for the [joint sign and reading test](#next-task) and the [readiness decision](PROJECT_DIRECTION.md#when-to-update-main). |
+
+### Historical R431 checkout
+
 | Field | R431 complete · Scientific R427 unchanged |
 |---|---|
 | Owner | PC/WSL2 retains ownership. Mac released. No transfer. |
@@ -4427,6 +4449,8 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+**One bounded step to the [main update milestone](PROJECT_DIRECTION.md#when-to-update-main).** Keep the comparison and all checks below together. Explain the practical rule and both worked examples in the [overview](docs/physics-first/OVERVIEW.md#what-we-want-to-measure-next), update the [README](README.md) and record the outcome against the milestone in [project direction](PROJECT_DIRECTION.md#when-to-update-main). After verified research publication, report the candidate commit, the live branch comparison and any remaining blocker. Respect the [scope of an ordinary continuation](docs/workflow/SESSION_PROTOCOL.md#short-continuation-request) and any explicit instructions about `main`. Stop at this decision.
 
 **What does a reliable sign add to a reading with finite error?** At [center shifts from −0.35 to −0.25 µm](docs/physics-first/r427/REPLAY.md#worked-narrow-records) with the true offset bounded by 0.25 µm, an exact value separates all three Narrow comparisons with four counts. The sign alone and a reading with any positive error each permit all three matches. The examples use different pairs of offsets. Determine what happens when both measurements must agree on the **same pair**.
 

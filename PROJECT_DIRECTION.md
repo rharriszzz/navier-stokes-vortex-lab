@@ -2,7 +2,23 @@
 
 **[Can one vortex ring make another tighten?](docs/physics-first/OVERVIEW.md)**
 
-An illustrated summary of what a single ring taught us, why a millimetre matters in the proposed two-ring experiment and how we are checking the water calculations. [Next calculation](SESSION_HANDOFF.md#next-task)
+The [illustrated overview](docs/physics-first/OVERVIEW.md) explains what we have learned, the next measurement and the long-term goal of finding a physical limit in water. [Next calculation](SESSION_HANDOFF.md#next-task) · [Water experiment questions](#what-is-hardest-to-do-in-water)
+
+## When to update main
+
+**Planned milestone · 28 December 2026 · One research step remains.** At the [last update to main](docs/physics-first/RING_SIDES.md), comparing the two sides of one ring captured most of the slowing caused by the other. Since then we have tested how accurately one velocity map can measure it and how tracing the outlines can mislead us. The next useful stopping point is a rule for **what to record and when the record is still ambiguous**.
+
+The [next task](SESSION_HANDOFF.md#next-task) includes the calculation, verification and report. Evaluate these three questions at its conclusion.
+
+1. **What should we save?** For the ten modeled 9 mm maps on the 0.8 µm recording grid, compare a reliable direction of the vertical offset, a reading with a known error bound, and both together. Require the same pair of offsets to satisfy both observations. Say when zero, one, two or four reference counts suffice for every possible reading and when even four leave a match. Show the answer for [both examples](docs/physics-first/RING_LAG_PLAN.md#a-reading-of-zero). One allows a center shift from −0.35 to −0.25 µm and a true offset up to 0.25 µm in magnitude. The other allows a shift from −0.001 to +0.001 µm and an offset up to 0.20 µm in magnitude.
+2. **Can we reproduce the answer?** Require the independent check and clean replay specified in the handoff, including the [R427 baseline](docs/physics-first/r427/REPLAY.md#clean-replay), the new tables, tests and figure. Explain the result in the [overview](docs/physics-first/OVERVIEW.md) and link the evidence from the [README](README.md). State the limits of these model results for a tank experiment.
+3. **Is the branch ready?** Verify the published research commit against its live tip. Check the changes since the live `main` tip, including earlier studies, for scope, private material and working links. Report the exact candidate commit and whether `main` can advance to it without merging divergent histories.
+
+A verified finding that the extra measurement **does not help** meets the scientific milestone. A failed control, unresolved discrepancy or incomplete replay leaves it open. Keep the existing stop conditions. Do not extend the calculation to get a more favorable result.
+
+**Publication decision.** Record the readiness decision at that checkpoint. Plain `Continue` publishes to the research branch. With authorization to update `main`, recheck both tips and fast-forward `main` to the reviewed commit if it still descends from the live default branch. Verify both remote tips and the README links afterward. Keep working on the research branch. If the histories diverge, preserve both and report the difference.
+
+## Research record
 
 **Scientific R427 · 28 December 2026.** [Which counts will work before the offset is read?](docs/physics-first/RING_LAG_PLAN.md) On the 0.8 µm grid, choose counts using the independent bound alone if one choice must work for **every reading** and the error radius is positive. For center shifts in [−0.35,−0.25] µm and true offsets of magnitude at most 0.25 µm, four counts with an exact offset separate all three Narrow comparisons with signed circulation changes. With any positive error, two different offsets can both report zero and leave all three unresolved. These are limits on the modeled records. · [Next task](SESSION_HANDOFF.md#next-task)
 

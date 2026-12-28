@@ -1,18 +1,60 @@
 # Can one vortex ring make another tighten?
 
-*Water vortex research · 28 December 2026*
+*Project overview · 28 December 2026 · Through [scientific R427](RING_LAG_PLAN.md)*
+
+[Results so far](#what-we-have-learned) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
-**Can the motion of two approaching rings supply enough stretch to overcome viscosity?** At an 8 mm gap the area enclosing half the original swirl starts shrinking. At 9 mm it starts growing. We see the same signs both with a circle and when the boundary can change shape. We have yet to show how long either effect lasts. A calculation with just one ring showed us how easily we could mistake a change of shape for concentration.
+## What we have learned
+
+**A second ring can reverse the initial spreading in our constant-density model.** We have yet to establish how long the effect lasts or demonstrate it in a tank.
+
+The project began with an [animation](../../STATUS.md#what-the-current-movie-actually-shows) in which we prescribed how the water moved. To find out what the water would do on its own, we simulated [one freely moving ring](#the-same-ring-gave-us-two-answers). After 20 milliseconds it looked thinner from one direction, yet its effective cross-sectional area had **grown by 1.46%**. The ring had flattened.
+
+For two rings we asked a more specific question. On the side facing the other ring, how much area does it take to enclose **half the original circulation**, a measure of the swirl? We compared each launch with the same ring released alone.
+
+| Modeled release | Initial change in that area | What happens at first |
+|---|---:|---|
+| Ring alone | +8.78 mm²/s | Rotation spreads out. |
+| Second ring 8 mm away | −1.38 mm²/s | Stretching wins and the area shrinks. |
+| Second ring 9 mm away | +0.50 mm²/s | The area still grows, much more slowly. |
+
+The two paired releases differ by just one millimetre in the distance between the core centerlines. At 9 mm the partner reduces the growth rate by **8.28 mm²/s**, leaving **0.50 mm²/s** of growth. That is why measuring a large slowing alone cannot tell us whether the core shrinks. Across [nine launch conditions](RING_SENSITIVITY.md), the partner slowed spreading every time and reversed it in six cases.
+
+## What we want to measure next
+
+Can we estimate the slowing from **one map of water velocities**? We compare the sides of the ring facing toward and away from its partner. With [known outlines and ideal velocity readings](RING_MEAN_TRANSFER.md), a calibrated estimate came within 1% of the modeled slowing in all nine releases. In a real image, two people might draw the outlines differently.
+
+Imagine drawing the outlines twice. In [one example](RING_LAG_PLAN.md#a-reading-of-zero), the saved measurements fit two very different stories. In one, both estimates are within 1% of the modeled slowing. In the other, no single slowing could explain both estimates to within 1%.
+
+The vertical scales used on the two sides are slightly offset. A reading of zero can hide a tiny shift in either direction. Knowing the direction would distinguish the two stories in that example. In another, both shifts have the same direction.
+
+We can keep extra information by counting grid steps between reference marks. On ten modeled maps at a 9 mm gap, a particular offset reading can help. But if we must [choose the counts in advance](RING_LAG_PLAN.md) to cover every possible reading, even a tiny allowance for error means we need as many counts as if we knew only the calibration limits.
+
+**Our next test combines both clues.** Could the same two explanations fit both the offset reading and an independent check of its direction? We want to know which counts to save and when even the full record leaves the answer ambiguous. [Calculation and checks](../../SESSION_HANDOFF.md#next-task) · [Milestone for updating main](../../PROJECT_DIRECTION.md#when-to-update-main)
+
+## What would count as success?
+
+We want to measure **how small a coherent core gets, how long it stays narrow and what limits it**. To [claim sustained contraction](r291/PROTOCOL.md), we would need to see a segment stretch and spin faster while retaining its circulation in less area. The evidence must persist for at least three consecutive observations, with uncertainty below a quarter of each claimed change. If the core splits, we stop reporting one width for it.
+
+The first experimental goal is to measure slower spreading against a matched single ring. Longer term, we want to compare [freely moving rings](INTERACTING_VORTICES.md) with flows driven by [moving walls, pumps or ports](../../PROJECT_TRACKS.md#track-b--physical-realizability-and-boundary-control). How much further can the core tighten for a measured input of energy?
+
+For ordinary water near 20 °C and atmospheric pressure, we want to identify **which limit comes first and at what size, speed and pressure**. Viscosity may win, the core may break up, or low pressure may allow vapour bubbles to form. The [full water model](PHYSICAL_MODEL.md) must also account for compression, sound and heating. A measured limit would be a useful result even if sustained tightening proves unreachable. We make no claim about a mathematical singularity.
+
+## From the model to the tank
+
+- **Producing the flow.** Can we [repeat a launch](RING_PREPARATION.md)? We would fire each nozzle separately and then both together. Compare tilt, circulation and core profiles at the same age, plus the gap in paired runs. At an 8 mm gap, [reducing the core scale from 2.0 to 1.8 mm](#how-much-does-the-release-matter) reversed the predicted shrinkage.
+- **Measuring the flow.** Test known displacements through the filled tank, especially near zero and where the scale repeats. Keep the raw positions and both ends of each calibration interval. Check drift, horizontal alignment and independent tracings separately. [Open questions about the apparatus](../../PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water)
+- **Predicting duration.** Our calculations reproduced [sound propagation](LIQUID_IMEX.md) and [viscous slowing between layers](VISCOUS_WATER_2D.md) in simpler tests. In [rotating water](DISK_MASS_BALANCE.md), the error in how quickly the water gained or lost spin exceeded our tolerance. Before following the pair in three dimensions, check one ring against the existing reference and account for pressure, circulation, momentum and energy. Compare the pair and the isolated control at equal ages as grid spacing, time step and launch conditions vary.
+
+The studies below explain how we arrived at these tests. [Why the solver checks matter](#why-we-tested-water-that-moves-in-a-straight-line) · [Earlier project assessment](../../PROJECT_ASSESSMENT.md) · [Repository guide](../../README.md)
+
+## The same ring gave us two answers
 
 ![Cutaway of a simulated vortex ring at 20 milliseconds. Its minor width fell 2.94%, its major width grew 6.10% and its effective area grew 1.46%.](../figures/ring-section.png)
 
 *We cut away a quarter of the simulated ring to show its core. Orange marks the strongest local rotation. The ring itself remained intact. The percentages compare the full cross section with its shape at release.* [How the figure was made](#about-the-figure)
-
-[Project retrospective · What would convince me that a water vortex tightened?](../../PROJECT_ASSESSMENT.md)
-
-## The same ring gave us two answers
 
 We followed one ring for 20 milliseconds in a viscous, constant-density simulation using water properties at 20 °C. The ring started with a radius of 15 mm and a characteristic core radius of 2 mm. Its strongest rotation traveled **1.63 mm**. [Single-ring calculation](RING_EVOLUTION.md)
 
@@ -409,17 +451,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 **Moving the water between cells still changes the pressure reading.** With exact motion, using the neighbors cut the [false rate of pressure change](WATER_COVARIANCE_RATE.md) from 65.31 to 0.0442 Pa/s. With the usual centered rule for moving mass and energy it fell from 261.10 to 195.84 Pa/s. Using [four cells to move mass and energy](WATER_FOURTH.md) across each face brought the remaining error down to **0.445 Pa/s**. The cooler patch moved at the correct speed with no false torque in the two-cell check.
 
-## What we want to measure next
-
-**Could two measurements together resolve more?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what changes if a separate measurement gives the true sign of the offset as well as a reading with a bounded error. Test known displacements through the filled tank near zero and across the half-step wrap. Keep raw positions and both endpoints. Check drift, horizontal alignment and independent redrawing separately.
-
-**Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
-
-**Following the rings over time is harder.** The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. We still need to show that the water calculation can follow a rotating core while accounting for pressure, circulation, momentum and energy. Check a single three-dimensional ring against the existing reference before comparing two rings with the isolated control, varying grid spacing, time step and release geometry. A tank experiment would use measured water velocities to make the same comparisons.
-
-**The goal is a number with a physical explanation.** How small does the core get, for how long, and what stops it? We would look for a stretch of the ring that lengthens and spins faster while the same circulation occupies less area than at release. If it merely spreads more slowly, that is a different outcome worth measuring. If the core splits, we stop assigning it a single width.
-
-The longer-term question is whether viscosity, instability, a pressure drop sufficient to form vapour, or another physical limit intervenes first. We want to compare freely moving rings with flows driven by measurable work at a boundary. So far, the evidence comes from calculations. We have yet to establish a limiting size or demonstrate contraction in a tank. This is a study of finite, measurable scales. It makes no claim about mathematical singularities. [Water model and limits](PHYSICAL_MODEL.md) · [Experiment design](INTERACTING_VORTICES.md)
+The [remaining pressure test](../../SESSION_HANDOFF.md#deferred-translation) is on hold. [Return to the next measurement](#what-we-want-to-measure-next) · [What a tank experiment would require](#from-the-model-to-the-tank)
 
 ## About the figure
 
