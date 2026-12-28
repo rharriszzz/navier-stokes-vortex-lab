@@ -2,7 +2,9 @@
 
 **[Can one vortex ring make another tighten?](OVERVIEW.md)**
 
-The [illustrated overview](OVERVIEW.md) explains what we have learned about tightening, how we plan to measure slower spreading and what would count as success in water. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Milestone for updating main](../../PROJECT_DIRECTION.md#when-to-update-main)
+The [illustrated overview](OVERVIEW.md) explains what we have learned about tightening, how we plan to measure slower spreading and what would count as success in water. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+
+**Scientific R428 · 28 December 2026.** [When does knowing the sign help?](RING_LAG_JOINT.md) With signed circulation changes, a separate sign and four counts distinguish the three Narrow comparisons through **0.025 µm** of reading error for center shifts from −0.35 to −0.25 µm and true offsets bounded by 0.25 µm. Near zero, for shifts from −0.001 to +0.001 µm and a 0.20 µm bound, two counts and the sign suffice at every error radius. These are model limits on a 0.8 µm grid. [Figure](r428/lag_joint.png) · [Rule and reader](r428/REPLAY.md#reader) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Scientific R427 · 28 December 2026.** [Which counts will work before the offset is read?](RING_LAG_PLAN.md) On the 0.8 µm grid, choose counts using the independent bound alone if one choice must work for **every reading** and the error radius is positive. For center shifts in [−0.35,−0.25] µm and true offsets of magnitude at most 0.25 µm, four counts with an exact offset separate all three Narrow comparisons with signed circulation changes. With any positive error, two different offsets can both report zero and leave all three unresolved. These are limits on the modeled records. · [Next task](../../SESSION_HANDOFF.md#next-task)
 

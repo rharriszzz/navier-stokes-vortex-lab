@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 28 December 2026 · Through [scientific R427](RING_LAG_PLAN.md)*
+*Project overview · 28 December 2026 · Through [scientific R428](RING_LAG_JOINT.md)*
 
 [Results so far](#what-we-have-learned) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -26,13 +26,22 @@ The two paired releases differ by just one millimetre in the distance between th
 
 Can we estimate the slowing from **one map of water velocities**? We compare the sides of the ring facing toward and away from its partner. With [known outlines and ideal velocity readings](RING_MEAN_TRANSFER.md), a calibrated estimate came within 1% of the modeled slowing in all nine releases. In a real image, two people might draw the outlines differently.
 
-Imagine drawing the outlines twice. In [one example](RING_LAG_PLAN.md#a-reading-of-zero), the saved measurements fit two very different stories. In one, both estimates are within 1% of the modeled slowing. In the other, no single slowing could explain both estimates to within 1%.
+Imagine tracing the same outlines twice. In one pair of drawings both estimates come within 1% of the modeled slowing. In another, no one value of slowing could put both estimates within 1%. If these pairs can leave exactly the same saved measurements, we can’t tell them apart.
 
-The vertical scales used on the two sides are slightly offset. A reading of zero can hide a tiny shift in either direction. Knowing the direction would distinguish the two stories in that example. In another, both shifts have the same direction.
+The vertical scales on the facing and far sides can be slightly offset. [A reading of zero](RING_LAG_PLAN.md#a-reading-of-zero) can hide tiny offsets in opposite directions. A separate check of the direction rules out that explanation. Other offsets with the same sign can still fit the drawings. The useful question is whether **the same two offsets can explain both observations**.
 
-We can keep extra information by counting grid steps between reference marks. On ten modeled maps at a 9 mm gap, a particular offset reading can help. But if we must [choose the counts in advance](RING_LAG_PLAN.md) to cover every possible reading, even a tiny allowance for error means we need as many counts as if we knew only the calibration limits.
+**What to save.** On ten modeled maps with a 9 mm gap, keep the two starting heights, four signed movements and the changes in circulation on both sides, including their signs. That leaves three comparisons, one on each of the maps called Narrow. On the 0.8 µm grid, count steps in the 1 µm gaps below and above each reference center. Choose which counts to keep before seeing the offset reading. Each center can be displaced by −s from its local zero.
 
-**Our next test combines both clues.** Could the same two explanations fit both the offset reading and an independent check of its direction? We want to know which counts to save and when even the full record leaves the answer ambiguous. [Calculation and checks](../../SESSION_HANDOFF.md#next-task) · [Milestone for updating main](../../PROJECT_DIRECTION.md#when-to-update-main)
+| Range of s (µm) | Largest true offset magnitude | What distinguishes all three comparisons for every reading? |
+|---|---:|---|
+| −0.35 to −0.25 | 0.25 µm | Save all four counts and check the sign separately. Reading error may reach **0.025 µm**, including equality. |
+| −0.001 to +0.001 | 0.20 µm | Save lower facing and upper far and check the sign. These two counts suffice at every reading error from 0 to 0.4 µm. |
+
+In the first case the sign alone and a reading with any positive error each leave all three comparisons ambiguous. At any radius above the limit, all three comparisons can again match. At 0.0255 µm the reason is easy to see. Two negative offsets, −0.2005 and −0.1495 µm, can both read −0.175 µm. In the second case one count can still match even with an exact reading. With positions alone and unknown horizontal alignment, all four counts can fail in both examples.
+
+The [recording rule](RING_LAG_JOINT.md#choosing-counts-for-another-interval) also tells when zero or one count suffices. For any positive offset bound, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. These are limits on modeled records. They establish no accuracy for a camera in water.
+
+**Next we’ll ask what happens when the direction is uncertain near zero.** Which counts would still work if the calibration could report that the direction is unresolved? [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Worked examples and figure](#when-do-we-need-both-measurements) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -45,7 +54,7 @@ For ordinary water near 20 °C and atmospheric pressure, we want to identify **w
 ## From the model to the tank
 
 - **Producing the flow.** Can we [repeat a launch](RING_PREPARATION.md)? We would fire each nozzle separately and then both together. Compare tilt, circulation and core profiles at the same age, plus the gap in paired runs. At an 8 mm gap, [reducing the core scale from 2.0 to 1.8 mm](#how-much-does-the-release-matter) reversed the predicted shrinkage.
-- **Measuring the flow.** Test known displacements through the filled tank, especially near zero and where the scale repeats. Keep the raw positions and both ends of each calibration interval. Check drift, horizontal alignment and independent tracings separately. [Open questions about the apparatus](../../PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water)
+- **Measuring the flow.** Use known displacements through the filled tank to check the sign separately from the reading. Approach zero and the half-step wrap from both directions and mark where the sign is uncertain. Keep the raw positions and both ends of each calibration interval. Check drift, horizontal alignment and independent tracings separately. [Open questions about the apparatus](../../PROJECT_DIRECTION.md#what-is-hardest-to-do-in-water)
 - **Predicting duration.** Our calculations reproduced [sound propagation](LIQUID_IMEX.md) and [viscous slowing between layers](VISCOUS_WATER_2D.md) in simpler tests. In [rotating water](DISK_MASS_BALANCE.md), the error in how quickly the water gained or lost spin exceeded our tolerance. Before following the pair in three dimensions, check one ring against the existing reference and account for pressure, circulation, momentum and energy. Compare the pair and the isolated control at equal ages as grid spacing, time step and launch conditions vary.
 
 The studies below explain how we arrived at these tests. [Why the solver checks matter](#why-we-tested-water-that-moves-in-a-straight-line) · [Earlier project assessment](../../PROJECT_ASSESSMENT.md) · [Repository guide](../../README.md)
@@ -363,6 +372,18 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 **Which counts should we save before we know the reading?** Suppose calibration independently bounds the true offset. If one choice must work for [every possible reading](RING_LAG_PLAN.md), a later measurement with any positive error radius leaves the minimum unchanged from using that bound alone. For example, shift the centers by −s with s between −0.35 and −0.25 µm and limit the true offset magnitude to 0.25 µm. Four counts with an exact offset separate the three Narrow comparisons with circulation. Allow even a tiny positive error and two offsets on opposite sides of zero can both give a reading of zero. All four counts can agree.
 
 ![On the three Narrow maps, four counts with an exact value work through a bound of 0.25 µm and with the exact sign through 0.20 µm. With positive reading error even four can fail at every positive bound for this center interval.](r427/lag_plan.png)
+
+## When do we need both measurements?
+
+In the [joint test](RING_LAG_JOINT.md) the direction must be the sign of the true offset. The number on the instrument can cross zero or wrap around the end of the scale. The same two explanations must fit both observations, every saved mark and both signed changes in circulation.
+
+![For shifts from −0.35 to −0.25 µm, both observations and four counts separate through 0.025 µm error. Across zero, two counts and a reliable sign suffice. Open circles show the limiting negative offsets.](r428/lag_joint.png)
+
+**A. Why does the boundary work?** With four counts, the closest negative offsets approach −0.200 µm from below and −0.150 µm from above. A tie goes to the higher grid mark, so neither limiting value can close the gap. Positive offsets leave the same gap. The two true offsets must differ by more than 0.050 µm. A single reading within 0.025 µm of each would require a difference of at most 0.050 µm.
+
+**B. Why keep the upper far count?** At a common true offset of +0.0005 µm the two pairs can give count lists (2, 1, 2, 1) and (2, 1, 1, 2), ordered lower and upper facing, then lower and upper far. The first count agrees and the last differs. The [full comparison](r428/REPLAY.md#worked-narrow-records) checks every allowed record, including the boundary where the scale wraps.
+
+[Choose counts on another map](r428/REPLAY.md#reader) · [What this asks of a tank experiment](RING_LAG_JOINT.md#what-is-hardest-to-do-in-water)
 
 ## How much does the release matter?
 
