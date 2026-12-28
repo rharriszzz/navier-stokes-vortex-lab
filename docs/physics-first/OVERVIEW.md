@@ -318,6 +318,10 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![With circulation, the maximum error radius for separation falls to zero at the edges of each interval. A fixed center shift of −0.300 µm still allows matches with two different offsets.](r426/lag_arc.png)
 
+**Which counts should we save before we know the reading?** Suppose calibration independently bounds the true offset. If one choice must work for [every possible reading](RING_LAG_PLAN.md), a later measurement with any positive error radius leaves the minimum unchanged from using that bound alone. For example, shift the centers by −s with s between −0.35 and −0.25 µm and limit the true offset magnitude to 0.25 µm. Four counts with an exact offset separate the three Narrow comparisons with circulation. Allow even a tiny positive error and two offsets on opposite sides of zero can both give a reading of zero. All four counts can agree.
+
+![On the three Narrow maps, four counts with an exact value work through a bound of 0.25 µm and with the exact sign through 0.20 µm. With positive reading error even four can fail at every positive bound for this center interval.](r427/lag_plan.png)
+
 ## How much does the release matter?
 
 Keep the 8 mm gap but reduce the initial core scale from 2 to 1.8 mm. The area containing half the starting circulation now **grows by 0.56 mm²/s** at release. That ring on its own would spread at **8.77 mm²/s**. The partner still makes a large difference.
@@ -407,7 +411,7 @@ That second rule remains a diagnostic. A calculation intended to tell us what ma
 
 ## What we want to measure next
 
-**Which counts should we save before we know the reading?** If an independent calibration bounds the true offset, the [next calculation](../../SESSION_HANDOFF.md#next-task) asks how much uncertainty in a later reading still separates the records for every possible result. In a filled tank I would use known displacements near zero and across the wrap, retain raw positions and both endpoints, and check drift, horizontal alignment and independent redrawing separately. For the flow itself I would compare gap, tilt, circulation and core profiles at a common age across launches.
+**Could two measurements together resolve more?** The [next calculation](../../SESSION_HANDOFF.md#next-task) asks what changes if a separate measurement gives the true sign of the offset as well as a reading with a bounded error. Test known displacements through the filled tank near zero and across the half-step wrap. Keep raw positions and both endpoints. Check drift, horizontal alignment and independent redrawing separately.
 
 **Can we repeat the launch?** Compare the gap, tilt, circulation and core profiles at the same age. The calculations above reuse the same maps, so they cannot tell us how consistently we can produce the flow.
 
