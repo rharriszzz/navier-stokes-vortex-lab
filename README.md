@@ -20,10 +20,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **What if we already have the reading?** In one [modeled example](docs/physics-first/RING_LAG_REPORT.md), the direction is unresolved throughout. At zero even four reference counts can agree. At +0.025 µm two saved counts distinguish the tracings. At +0.026 µm one does. The [reader](docs/physics-first/r430/REPLAY.md#reader) checks what we can conclude from the fields we kept.
 
+**Where does “unresolved” end?** The two edges can be at [different distances from zero](docs/physics-first/RING_LAG_EDGES.md). At one modeled reading, admitting a single additional offset changes the minimum from one saved count to four. Compare known displacements on both sides of an independently checked zero before relying on either edge.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R431 · 29 December 2026 UTC.** [Can unequal edges change which saved counts suffice?](docs/physics-first/RING_LAG_EDGES.md) Yes. In a modeled Narrow example with both signed changes in circulation, keep the unresolved reading +0.35 µm, error at most 0.25 µm and the positive edge at +0.10 µm. At a negative edge of −0.199 µm one count suffices. At −0.200 µm four are needed because one extra true offset becomes possible at the wrap. [Figure](docs/physics-first/r431/lag_edges.png) · [Edge pairs and reading ranges](docs/physics-first/r431/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R430 · 29 December 2026 UTC.** [What can one calibration report tell us?](docs/physics-first/RING_LAG_REPORT.md) An unresolved direction can still come with a decisive reading. In one modeled Narrow example with both signed circulation changes, a band of ±0.05 µm and reading error up to 0.025 µm, all four counts can match at zero. At +0.025 µm two counts suffice. At +0.026 µm one suffices. The audit uses only the fields actually saved. [Figure](docs/physics-first/r430/lag_report.png) · [Reading ranges and examples](docs/physics-first/r430/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

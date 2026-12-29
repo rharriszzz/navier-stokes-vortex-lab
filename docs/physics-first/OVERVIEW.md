@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 29 December 2026 UTC · Through [scientific R430](RING_LAG_REPORT.md)*
+*Project overview · 29 December 2026 UTC · Through [scientific R431](RING_LAG_EDGES.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -76,7 +76,7 @@ In the first case the sign alone and a reading with any positive error each leav
 
 There are still useful choices. For any positive bound on the true offset, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. The [count table](r429/REPLAY.md#all-ten-maps) gives the other ranges.
 
-**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The next question is whether the two edges of the unresolved band are equally far from zero. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. The next question is what we can conclude when calibration only brackets each edge. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -443,6 +443,18 @@ In B the center shift lies between −0.001 and +0.001 µm. At a reading of +0.0
 These are exact boundaries in the model. The tank check would repeat known displacements through zero, each edge and the wrap from both directions. Compare the raw positions, calibration endpoints and both answers. Check the zero independently before interpreting unequal distances to the two edges.
 
 [Audit a saved record](r430/REPLAY.md#reader) · [Every direction in both examples](RING_LAG_REPORT.md#how-to-use-the-reading) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## What if the two edges are at different distances from zero?
+
+An unresolved answer includes both edges of its band. Suppose the instrument also reads +0.35 µm with error at most 0.25 µm. Use the second Narrow example above, with a true offset of magnitude at most 0.20 µm. Keep both signed changes in circulation.
+
+![In example B, with the positive edge at +0.10 µm, moving the negative edge from −0.199 to −0.200 µm raises the minimum from one count to four. In A, only the negative edge matters.](r431/lag_edges.png)
+
+Why can one point matter so much? The reading reaches from +0.10 to +0.60 µm. Each grid step is 0.8 µm, so the upper end gives the same alignment as −0.20 µm. That is the only negative point within the true bound. With the positive edge at +0.10 µm and the negative one at −0.199 µm, only +0.10 µm remains possible. At −0.200 µm the extra point lets two different offsets produce identical starts, movements and two saved counts. Four counts distinguish them.
+
+A tank check would pair known opposite displacements about an independently checked zero. Record the answers at both edges and the wrap from both directions. Repeat later to see whether the boundaries move. The example gives no measured threshold for a camera.
+
+[The saved marks](r431/REPLAY.md#the-two-offsets-in-example-b) · [Check the full edge ranges](r431/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_EDGES.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
