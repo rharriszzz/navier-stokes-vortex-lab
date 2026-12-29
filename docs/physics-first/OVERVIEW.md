@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 28 December 2026 · Through [scientific R429](RING_LAG_BAND.md)*
+*Project overview · 29 December 2026 UTC · Through [scientific R430](RING_LAG_REPORT.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -76,7 +76,7 @@ In the first case the sign alone and a reading with any positive error each leav
 
 There are still useful choices. For any positive bound on the true offset, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. The [count table](r429/REPLAY.md#all-ten-maps) gives the other ranges.
 
-**Next we’ll ask what we can conclude once we have an actual report.** A choice can fail to protect us against every possible reading and still be enough for the reading we received. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The next question is whether the two edges of the unresolved band are equally far from zero. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -431,6 +431,18 @@ Take true offsets of +0.0005 and −0.0005 µm. They can both give the [same rep
 **What should we check in the tank?** Move a reference by known amounts through the filled tank. Approach zero and both edges from both directions. Repeat at the half-step where the scale wraps. Keep both calibration endpoints, the raw positions, the direction and the numerical reading. Look separately for a shifted zero, drift, horizontal misalignment and differences between independent tracings.
 
 [Choose counts for another shift interval](r429/REPLAY.md#reader) · [Why widening the band cannot improve the guarantee](r429/REPLAY.md#widening-the-band)
+
+## What can one calibration report tell us?
+
+Suppose the instrument says “unresolved” and we also know its numerical reading. In the [two Narrow examples](RING_LAG_REPORT.md), keep both signed circulation changes, the two starting heights and four movements. For illustration let the unresolved band extend 0.05 µm each way and allow 0.025 µm of reading error.
+
+![The two examples share an open interval around zero where four counts can still match. A magnified view shows that in B two counts suffice at +0.025 µm and one at +0.026.](r430/lag_report.png)
+
+In B the center shift lies between −0.001 and +0.001 µm. At a reading of +0.025 µm, true offsets from zero to +0.05 are possible. An accurate and an incompatible pair of drawings can agree on the lower facing count. Keeping the upper far count too would separate them. At +0.026 µm the allowed offsets start at +0.001. That endpoint is just enough to rule out the lower facing match. If we kept only that count, the second tracing can be distinguished and the first remains ambiguous.
+
+These are exact boundaries in the model. The tank check would repeat known displacements through zero, each edge and the wrap from both directions. Compare the raw positions, calibration endpoints and both answers. Check the zero independently before interpreting unequal distances to the two edges.
+
+[Audit a saved record](r430/REPLAY.md#reader) · [Every direction in both examples](RING_LAG_REPORT.md#how-to-use-the-reading) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
