@@ -14,14 +14,16 @@ One [simulated ring](docs/physics-first/OVERVIEW.md#the-same-ring-gave-us-two-an
 
 *Why one view can fool us.* The arrows show how the cross section starts changing in the model. Moving the rings just 1 mm farther apart reverses the change in area. [How we measured both widths](docs/physics-first/RING_WIDTH.md)
 
-**What should we record when tracing the rings?** In our [latest model test](docs/physics-first/RING_LAG_JOINT.md), two tracings could give misleading estimates of the slowing. Even with the changes in circulation saved, a reading of the offset between the two vertical scales could leave three comparisons unresolved. We could distinguish all three through **0.025 µm** of reading error by saving four reference counts and independently checking which scale leads. [See both examples](docs/physics-first/OVERVIEW.md#what-we-want-to-measure-next).
+**How much can we trust a reading of zero?** Two tracings can give incompatible estimates of the slowing. In one [model test](docs/physics-first/RING_LAG_JOINT.md), saving four reference counts, both signed changes in circulation and which vertical scale leads distinguished all three remaining comparisons through **0.025 µm** of reading error.
 
-Next we’ll ask what happens when the scales are so close that we can’t reliably tell which one leads.
+That result depends on knowing the direction even for tiny offsets. If the instrument reports [“unresolved” near zero](docs/physics-first/RING_LAG_BAND.md), opposite offsets can both read zero. In [both examples](docs/physics-first/OVERVIEW.md#what-if-the-direction-is-unresolved-near-zero), any positive reading error can then defeat the guarantee. Next we’ll ask what one particular direction report and reading tell us about the tracings we saved.
 
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R429 · 28 December 2026.** [What if the direction is unresolved near zero?](docs/physics-first/RING_LAG_BAND.md) Two offsets on opposite sides of zero can both give an unresolved direction and a reading of zero. In both Narrow examples, any positive band and any positive reading error can leave all three signed comparisons ambiguous even with four counts. Across the ten modeled maps the least counts for every report then depend only on the true offset bound and the shift interval. [Figure](docs/physics-first/r429/lag_band.png) · [Rule and reader](docs/physics-first/r429/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R428 · 28 December 2026.** [When does knowing the sign help?](docs/physics-first/RING_LAG_JOINT.md) With signed circulation changes, a separate sign and four counts distinguish the three Narrow comparisons through **0.025 µm** of reading error for center shifts from −0.35 to −0.25 µm and true offsets bounded by 0.25 µm. Near zero, for shifts from −0.001 to +0.001 µm and a 0.20 µm bound, two counts and the sign suffice at every error radius. These are model limits on a 0.8 µm grid. [Figure](docs/physics-first/r428/lag_joint.png) · [Rule and reader](docs/physics-first/r428/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
