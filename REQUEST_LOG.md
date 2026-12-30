@@ -14054,3 +14054,11 @@ For production compare gap, tilt, circulation and core profiles at a common age 
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Retain daisy. Mac released. No transfer. `released: no`. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Synchronized at 7357eb147494dcbd689c0495f15bb98c847f64a2 and verified published start a02f080a14294a313dd7ace0b7a73d31c1ed1945. No outstanding scientific worker or reservation. Scoped delivery and verification pending on the research branch only. Keep `main` at `ac54afd`.
 
 Use `/new` after verified publication because the paired calibration proof and examples are saved. Send `Continue` on daisy. The [next task](SESSION_HANDOFF.md#next-task) asks how closely the opposite step magnitudes must agree. Use a fixed bound on their difference, recover the equal and independent limits, check sharp thresholds, assignments, certificates and the clean replay. Stop at that comparison or an earlier prerequisite, scientific, resource, ownership or decision stop. Use GPT-6.3 Astra at high reasoning. Recommend xhigh for difficult threshold proofs or GPT-6.2 Sol at medium for routine packaging after agreement.
+
+## R446 · 2026-12-30 · How closely must opposite calibration steps agree?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R433. Verify the archive and reproduce R432 from a fresh export before new science. Allow a common upper bound on the difference in magnitudes within each calibration pair, one fixed band throughout and one observed record. Find exact thresholds including endpoints for the history, target and matches with each saved choice. Check both Narrow examples, equal and independent limits, tight edge ranges, simultaneous attainment, assignments and disjoint certificates independently. Supply reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Keep all scientific, resource, ownership and stopping conditions. Publish the scoped start and delivery on the research branch only.
