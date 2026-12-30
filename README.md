@@ -22,10 +22,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Where does “unresolved” end?** The two edges can be at [different distances from zero](docs/physics-first/RING_LAG_EDGES.md). At one modeled reading, admitting a single additional offset changes the minimum from one saved count to four. Compare known displacements on both sides of an independently checked zero before relying on either edge.
 
+**How can we check those edges?** Move a reference in opposite directions from zero. If both moves cover the same distance, [both readings must allow that distance](docs/physics-first/RING_LAG_STEPS.md). In the modeled example this rules out the extra offset and one saved count suffices. We still need to verify the actual displacements through the filled tank.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R432 · 30 December 2026 UTC.** [Can paired calibration steps settle a saved record?](docs/physics-first/RING_LAG_STEPS.md) In two modeled Narrow examples with both signed circulation changes, equal and opposite steps narrow the possible edges of the unresolved band. In A two saved counts suffice where even four could otherwise agree. In B one suffices where four would otherwise be needed. The actual step magnitudes must be checked through the filled tank. [Figure](docs/physics-first/r432/lag_steps.png) · [Reader and examples](docs/physics-first/r432/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R431 · 29 December 2026 UTC.** [Can unequal edges change which saved counts suffice?](docs/physics-first/RING_LAG_EDGES.md) Yes. In a modeled Narrow example with both signed changes in circulation, keep the unresolved reading +0.35 µm, error at most 0.25 µm and the positive edge at +0.10 µm. At a negative edge of −0.199 µm one count suffices. At −0.200 µm four are needed because one extra true offset becomes possible at the wrap. [Figure](docs/physics-first/r431/lag_edges.png) · [Edge pairs and reading ranges](docs/physics-first/r431/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

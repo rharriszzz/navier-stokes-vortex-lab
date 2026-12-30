@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 29 December 2026 UTC · Through [scientific R431](RING_LAG_EDGES.md)*
+*Project overview · 30 December 2026 UTC · Through [scientific R432](RING_LAG_STEPS.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -76,7 +76,7 @@ In the first case the sign alone and a reading with any positive error each leav
 
 There are still useful choices. For any positive bound on the true offset, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. The [count table](r429/REPLAY.md#all-ten-maps) gives the other ranges.
 
-**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. The next question is what we can conclude when calibration only brackets each edge. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. [Equal and opposite calibration steps](#what-if-we-can-only-bracket-the-calibration-steps) can settle the question even when we know only a range for each edge. We still need to know how closely the two steps must agree. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -455,6 +455,18 @@ Why can one point matter so much? The reading reaches from +0.10 to +0.60 µm. E
 A tank check would pair known opposite displacements about an independently checked zero. Record the answers at both edges and the wrap from both directions. Repeat later to see whether the boundaries move. The example gives no measured threshold for a camera.
 
 [The saved marks](r431/REPLAY.md#the-two-offsets-in-example-b) · [Check the full edge ranges](r431/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_EDGES.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## What if we can only bracket the calibration steps?
+
+Start from a checked zero. Move the reference one way, then move it the same distance the other way from zero. In the [Narrow example above](RING_LAG_STEPS.md#b--one-count-can-suffice), suppose both directions are unresolved at exactly 0.10 µm. Each edge must be at least that far from zero.
+
+Now suppose a second pair of steps resolves both signs. The positive reading allows a distance of 0.15 to 0.20 µm. The negative reading allows 0.15 to 0.25 µm. Since the steps have the same magnitude, **neither can exceed 0.20 µm**. Both signs resolved, so each edge must be strictly closer than that. The extra negative point at −0.20 µm drops out. The lower facing count alone suffices.
+
+![Sharing one distance between opposite steps changes what we can conclude. In A two saved counts suffice. In B one suffices and admitting the excluded endpoint would raise the minimum to four.](r432/lag_steps.png)
+
+Checking each reading separately would allow two different distances. That would leave us needing four counts in B. In the other example even four might agree. In water we would need to measure both displacements through the filled tank and keep their raw positions. Matching commands alone cannot establish that the pattern moved the same distance both ways. How closely would the distances have to agree?
+
+[Check a saved record](r432/REPLAY.md#reader) · [When two pairs contradict each other](r432/REPLAY.md#what-separate-bounds-lose) · [What is hardest to do in water?](RING_LAG_STEPS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 

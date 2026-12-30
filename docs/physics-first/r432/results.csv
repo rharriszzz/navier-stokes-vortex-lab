@@ -1,0 +1,2081 @@
+scenario,mode,piece,choice,geometries,witnesses
+A-before,paired,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,paired,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,paired,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,paired,1,all,1425 1577,11 12
+A-before,paired,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-before,paired,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-before,paired,2,two,177 481 1893 2205,13 14 6 17
+A-before,paired,2,all,,
+A-before,paired,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-before,paired,3,lower,1425 1577 1893 2205,21 22 23 24
+A-before,paired,3,two,1893 2205,23 24
+A-before,paired,3,all,,
+A-before,paired,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,paired,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,paired,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,paired,0,all,1425 1577,11 12
+A-before,separate,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,separate,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,separate,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,separate,1,all,1425 1577,11 12
+A-before,separate,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-before,separate,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-before,separate,2,two,177 481 1893 2205,13 14 6 17
+A-before,separate,2,all,,
+A-before,separate,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-before,separate,3,lower,1425 1577 1893 2205,21 22 23 24
+A-before,separate,3,two,1893 2205,23 24
+A-before,separate,3,all,,
+A-before,separate,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,separate,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,separate,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,separate,0,all,1425 1577,11 12
+A-before,bounds,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,bounds,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,bounds,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,bounds,1,all,1425 1577,11 12
+A-before,bounds,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-before,bounds,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-before,bounds,2,two,177 481 1893 2205,13 14 6 17
+A-before,bounds,2,all,,
+A-before,bounds,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-before,bounds,3,lower,1425 1577 1893 2205,21 22 23 24
+A-before,bounds,3,two,1893 2205,23 24
+A-before,bounds,3,all,,
+A-before,bounds,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,bounds,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,bounds,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,bounds,0,all,1425 1577,11 12
+A-before,closed,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,closed,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,closed,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,closed,1,all,1425 1577,11 12
+A-before,closed,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-before,closed,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-before,closed,2,two,177 481 1893 2205,13 14 6 17
+A-before,closed,2,all,,
+A-before,closed,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-before,closed,3,lower,1425 1577 1893 2205,21 22 23 24
+A-before,closed,3,two,1893 2205,23 24
+A-before,closed,3,all,,
+A-before,closed,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-before,closed,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-before,closed,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-before,closed,0,all,1425 1577,11 12
+A-paired,paired,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,paired,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,paired,1,two,177 481 1893 2205,13 14 6 17
+A-paired,paired,1,all,,
+A-paired,paired,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,paired,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,paired,0,two,177 481 1893 2205,13 14 6 17
+A-paired,paired,0,all,,
+A-paired,separate,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-paired,separate,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-paired,separate,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-paired,separate,1,all,1425 1577,11 12
+A-paired,separate,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,separate,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,separate,2,two,177 481 1893 2205,13 14 6 17
+A-paired,separate,2,all,,
+A-paired,separate,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-paired,separate,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-paired,separate,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-paired,separate,0,all,1425 1577,11 12
+A-paired,bounds,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,bounds,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,bounds,1,two,177 481 1893 2205,13 14 6 17
+A-paired,bounds,1,all,,
+A-paired,bounds,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,bounds,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,bounds,0,two,177 481 1893 2205,13 14 6 17
+A-paired,bounds,0,all,,
+A-paired,closed,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,closed,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,closed,1,two,177 481 1893 2205,13 14 6 17
+A-paired,closed,1,all,,
+A-paired,closed,2,none,22 1425 1577 1893 2205,1 18 19 6 17
+A-paired,closed,2,lower,1425 1577 1893 2205,18 19 6 17
+A-paired,closed,2,two,1893 2205,6 17
+A-paired,closed,2,all,,
+A-paired,closed,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-paired,closed,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-paired,closed,0,two,177 481 1893 2205,13 14 6 17
+A-paired,closed,0,all,,
+A-floor,paired,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,paired,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,paired,1,two,177 481 1893 2205,13 14 6 17
+A-floor,paired,1,all,,
+A-floor,paired,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-floor,paired,2,lower,1425 1577 1893 2205,21 22 23 24
+A-floor,paired,2,two,1893 2205,23 24
+A-floor,paired,2,all,,
+A-floor,paired,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,paired,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,paired,0,two,177 481 1893 2205,13 14 6 17
+A-floor,paired,0,all,,
+A-floor,separate,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-floor,separate,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-floor,separate,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-floor,separate,1,all,1425 1577,11 12
+A-floor,separate,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,separate,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,separate,2,two,177 481 1893 2205,13 14 6 17
+A-floor,separate,2,all,,
+A-floor,separate,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-floor,separate,3,lower,1425 1577 1893 2205,21 22 23 24
+A-floor,separate,3,two,1893 2205,23 24
+A-floor,separate,3,all,,
+A-floor,separate,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-floor,separate,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-floor,separate,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-floor,separate,0,all,1425 1577,11 12
+A-floor,bounds,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,bounds,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,bounds,1,two,177 481 1893 2205,13 14 6 17
+A-floor,bounds,1,all,,
+A-floor,bounds,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-floor,bounds,2,lower,1425 1577 1893 2205,21 22 23 24
+A-floor,bounds,2,two,1893 2205,23 24
+A-floor,bounds,2,all,,
+A-floor,bounds,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,bounds,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,bounds,0,two,177 481 1893 2205,13 14 6 17
+A-floor,bounds,0,all,,
+A-floor,closed,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,closed,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,closed,1,two,177 481 1893 2205,13 14 6 17
+A-floor,closed,1,all,,
+A-floor,closed,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-floor,closed,2,lower,1425 1577 1893 2205,21 22 23 24
+A-floor,closed,2,two,1893 2205,23 24
+A-floor,closed,2,all,,
+A-floor,closed,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-floor,closed,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-floor,closed,0,two,177 481 1893 2205,13 14 6 17
+A-floor,closed,0,all,,
+A-exact,paired,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,paired,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,paired,1,two,177 481 1893 2205,13 14 6 17
+A-exact,paired,1,all,,
+A-exact,paired,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,paired,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,paired,0,two,177 481 1893 2205,13 14 6 17
+A-exact,paired,0,all,,
+A-exact,separate,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,separate,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,separate,1,two,177 481 1893 2205,13 14 6 17
+A-exact,separate,1,all,,
+A-exact,separate,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,separate,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,separate,0,two,177 481 1893 2205,13 14 6 17
+A-exact,separate,0,all,,
+A-exact,bounds,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,bounds,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,bounds,1,two,177 481 1893 2205,13 14 6 17
+A-exact,bounds,1,all,,
+A-exact,bounds,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,bounds,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,bounds,0,two,177 481 1893 2205,13 14 6 17
+A-exact,bounds,0,all,,
+A-exact,closed,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,closed,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,closed,1,two,177 481 1893 2205,13 14 6 17
+A-exact,closed,1,all,,
+A-exact,closed,2,none,22 1425 1577 1893 2205,1 18 19 6 17
+A-exact,closed,2,lower,1425 1577 1893 2205,18 19 6 17
+A-exact,closed,2,two,1893 2205,6 17
+A-exact,closed,2,all,,
+A-exact,closed,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-exact,closed,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-exact,closed,0,two,177 481 1893 2205,13 14 6 17
+A-exact,closed,0,all,,
+A-below,paired,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,paired,1,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,paired,1,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,paired,1,all,1425 1577,27 28
+A-below,paired,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-below,paired,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-below,paired,2,two,177 481 1893 2205,13 14 6 17
+A-below,paired,2,all,,
+A-below,paired,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,paired,0,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,paired,0,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,paired,0,all,1425 1577,27 28
+A-below,separate,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,separate,1,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,separate,1,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,separate,1,all,1425 1577,27 28
+A-below,separate,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-below,separate,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-below,separate,2,two,177 481 1893 2205,13 14 6 17
+A-below,separate,2,all,,
+A-below,separate,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,separate,0,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,separate,0,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,separate,0,all,1425 1577,27 28
+A-below,bounds,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,bounds,1,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,bounds,1,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,bounds,1,all,1425 1577,27 28
+A-below,bounds,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-below,bounds,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-below,bounds,2,two,177 481 1893 2205,13 14 6 17
+A-below,bounds,2,all,,
+A-below,bounds,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,bounds,0,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,bounds,0,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,bounds,0,all,1425 1577,27 28
+A-below,closed,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,closed,1,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,closed,1,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,closed,1,all,1425 1577,27 28
+A-below,closed,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-below,closed,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-below,closed,2,two,177 481 1893 2205,13 14 6 17
+A-below,closed,2,all,,
+A-below,closed,3,none,22 1425 1577 1893 2205,1 18 19 6 17
+A-below,closed,3,lower,1425 1577 1893 2205,18 19 6 17
+A-below,closed,3,two,1893 2205,6 17
+A-below,closed,3,all,,
+A-below,closed,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-below,closed,0,lower,177 481 1425 1577 1893 2205,2 3 25 9 6 7
+A-below,closed,0,two,177 481 1425 1577 1893 2205,2 3 25 26 6 7
+A-below,closed,0,all,1425 1577,27 28
+A-limit,paired,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,paired,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,paired,1,two,177 481 1893 2205,13 14 6 17
+A-limit,paired,1,all,,
+A-limit,paired,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-limit,paired,2,lower,1425 1577 1893 2205,21 22 23 24
+A-limit,paired,2,two,1893 2205,23 24
+A-limit,paired,2,all,,
+A-limit,paired,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,paired,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,paired,0,two,177 481 1893 2205,13 14 6 17
+A-limit,paired,0,all,,
+A-limit,separate,1,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-limit,separate,1,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-limit,separate,1,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-limit,separate,1,all,1425 1577,11 12
+A-limit,separate,2,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,separate,2,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,separate,2,two,177 481 1893 2205,13 14 6 17
+A-limit,separate,2,all,,
+A-limit,separate,3,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-limit,separate,3,lower,1425 1577 1893 2205,21 22 23 24
+A-limit,separate,3,two,1893 2205,23 24
+A-limit,separate,3,all,,
+A-limit,separate,0,none,22 177 481 1425 1577 1893 2205,1 2 3 4 5 6 7
+A-limit,separate,0,lower,177 481 1425 1577 1893 2205,2 3 8 9 6 7
+A-limit,separate,0,two,177 481 1425 1577 1893 2205,2 3 8 10 6 7
+A-limit,separate,0,all,1425 1577,11 12
+A-limit,bounds,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,bounds,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,bounds,1,two,177 481 1893 2205,13 14 6 17
+A-limit,bounds,1,all,,
+A-limit,bounds,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-limit,bounds,2,lower,1425 1577 1893 2205,21 22 23 24
+A-limit,bounds,2,two,1893 2205,23 24
+A-limit,bounds,2,all,,
+A-limit,bounds,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,bounds,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,bounds,0,two,177 481 1893 2205,13 14 6 17
+A-limit,bounds,0,all,,
+A-limit,closed,1,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,closed,1,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,closed,1,two,177 481 1893 2205,13 14 6 17
+A-limit,closed,1,all,,
+A-limit,closed,2,none,22 1425 1577 1893 2205,20 21 22 23 24
+A-limit,closed,2,lower,1425 1577 1893 2205,21 22 23 24
+A-limit,closed,2,two,1893 2205,23 24
+A-limit,closed,2,all,,
+A-limit,closed,0,none,22 177 481 1425 1577 1893 2205,1 13 14 15 16 6 17
+A-limit,closed,0,lower,177 481 1425 1577 1893 2205,13 14 18 19 6 17
+A-limit,closed,0,two,177 481 1893 2205,13 14 6 17
+A-limit,closed,0,all,,
+A-isolated,paired,1,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,paired,1,lower,177 481 1577 2205,2 3 9 7
+A-isolated,paired,1,two,177 481 2205,2 3 7
+A-isolated,paired,1,all,,
+A-isolated,paired,0,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,paired,0,lower,177 481 1577 2205,2 3 9 7
+A-isolated,paired,0,two,177 481 2205,2 3 7
+A-isolated,paired,0,all,,
+A-isolated,separate,1,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,separate,1,lower,177 481 1577 2205,2 3 9 7
+A-isolated,separate,1,two,177 481 2205,2 3 7
+A-isolated,separate,1,all,,
+A-isolated,separate,0,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,separate,0,lower,177 481 1577 2205,2 3 9 7
+A-isolated,separate,0,two,177 481 2205,2 3 7
+A-isolated,separate,0,all,,
+A-isolated,bounds,1,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,bounds,1,lower,177 481 1577 2205,2 3 9 7
+A-isolated,bounds,1,two,177 481 2205,2 3 7
+A-isolated,bounds,1,all,,
+A-isolated,bounds,0,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,bounds,0,lower,177 481 1577 2205,2 3 9 7
+A-isolated,bounds,0,two,177 481 2205,2 3 7
+A-isolated,bounds,0,all,,
+A-isolated,closed,1,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,closed,1,lower,177 481 1577 2205,2 3 9 7
+A-isolated,closed,1,two,177 481 2205,2 3 7
+A-isolated,closed,1,all,,
+A-isolated,closed,0,none,177 481 1425 1577 2205,2 3 4 5 7
+A-isolated,closed,0,lower,177 481 1577 2205,2 3 9 7
+A-isolated,closed,0,two,177 481 2205,2 3 7
+A-isolated,closed,0,all,,
+A-both,paired,2,none,177 481 1425 1577,29 30 31 32
+A-both,paired,2,lower,177 481 1425 1577,29 30 31 32
+A-both,paired,2,two,177 481 1425 1577,29 30 33 34
+A-both,paired,2,all,,
+A-both,paired,3,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-both,paired,3,lower,1425 1577 1893 2205,36 37 38 39
+A-both,paired,3,two,1893 2205,38 39
+A-both,paired,3,all,,
+A-both,paired,4,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,paired,4,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,paired,4,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,paired,4,all,1425 1577,40 41
+A-both,paired,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,paired,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,paired,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,paired,0,all,1425 1577,40 41
+A-both,separate,2,none,177 481 1425 1577,29 30 31 32
+A-both,separate,2,lower,177 481 1425 1577,29 30 31 32
+A-both,separate,2,two,177 481 1425 1577,29 30 33 34
+A-both,separate,2,all,,
+A-both,separate,3,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-both,separate,3,lower,1425 1577 1893 2205,36 37 38 39
+A-both,separate,3,two,1893 2205,38 39
+A-both,separate,3,all,,
+A-both,separate,4,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,separate,4,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,separate,4,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,separate,4,all,1425 1577,40 41
+A-both,separate,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,separate,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,separate,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,separate,0,all,1425 1577,40 41
+A-both,bounds,2,none,177 481 1425 1577,29 30 31 32
+A-both,bounds,2,lower,177 481 1425 1577,29 30 31 32
+A-both,bounds,2,two,177 481 1425 1577,29 30 33 34
+A-both,bounds,2,all,,
+A-both,bounds,3,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-both,bounds,3,lower,1425 1577 1893 2205,36 37 38 39
+A-both,bounds,3,two,1893 2205,38 39
+A-both,bounds,3,all,,
+A-both,bounds,4,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,bounds,4,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,bounds,4,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,bounds,4,all,1425 1577,40 41
+A-both,bounds,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,bounds,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,bounds,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,bounds,0,all,1425 1577,40 41
+A-both,closed,2,none,177 481 1425 1577,29 30 31 32
+A-both,closed,2,lower,177 481 1425 1577,29 30 31 32
+A-both,closed,2,two,177 481 1425 1577,29 30 33 34
+A-both,closed,2,all,,
+A-both,closed,3,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-both,closed,3,lower,1425 1577 1893 2205,36 37 38 39
+A-both,closed,3,two,1893 2205,38 39
+A-both,closed,3,all,,
+A-both,closed,4,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,closed,4,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,closed,4,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,closed,4,all,1425 1577,40 41
+A-both,closed,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-both,closed,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-both,closed,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-both,closed,0,all,1425 1577,40 41
+A-negative-only,paired,1,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,paired,1,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,paired,1,two,1893 2205,38 39
+A-negative-only,paired,1,all,,
+A-negative-only,paired,0,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,paired,0,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,paired,0,two,1893 2205,38 39
+A-negative-only,paired,0,all,,
+A-negative-only,separate,1,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,separate,1,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,separate,1,two,1893 2205,38 39
+A-negative-only,separate,1,all,,
+A-negative-only,separate,0,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,separate,0,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,separate,0,two,1893 2205,38 39
+A-negative-only,separate,0,all,,
+A-negative-only,bounds,1,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,bounds,1,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,bounds,1,two,1893 2205,38 39
+A-negative-only,bounds,1,all,,
+A-negative-only,bounds,0,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,bounds,0,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,bounds,0,two,1893 2205,38 39
+A-negative-only,bounds,0,all,,
+A-negative-only,closed,1,none,22 1425 1577 1893 2205,35 36 37 38 39
+A-negative-only,closed,1,lower,1425 1577 1893 2205,36 37 38 39
+A-negative-only,closed,1,two,1893 2205,38 39
+A-negative-only,closed,1,all,,
+A-negative-only,closed,2,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-negative-only,closed,2,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-negative-only,closed,2,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-negative-only,closed,2,all,1425 1577,40 41
+A-negative-only,closed,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-negative-only,closed,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-negative-only,closed,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-negative-only,closed,0,all,1425 1577,40 41
+A-positive-only,paired,1,none,177 481 1425 1577,29 30 31 32
+A-positive-only,paired,1,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,paired,1,two,177 481 1425 1577,29 30 33 34
+A-positive-only,paired,1,all,,
+A-positive-only,paired,0,none,177 481 1425 1577,29 30 31 32
+A-positive-only,paired,0,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,paired,0,two,177 481 1425 1577,29 30 33 34
+A-positive-only,paired,0,all,,
+A-positive-only,separate,1,none,177 481 1425 1577,29 30 31 32
+A-positive-only,separate,1,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,separate,1,two,177 481 1425 1577,29 30 33 34
+A-positive-only,separate,1,all,,
+A-positive-only,separate,0,none,177 481 1425 1577,29 30 31 32
+A-positive-only,separate,0,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,separate,0,two,177 481 1425 1577,29 30 33 34
+A-positive-only,separate,0,all,,
+A-positive-only,bounds,1,none,177 481 1425 1577,29 30 31 32
+A-positive-only,bounds,1,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,bounds,1,two,177 481 1425 1577,29 30 33 34
+A-positive-only,bounds,1,all,,
+A-positive-only,bounds,0,none,177 481 1425 1577,29 30 31 32
+A-positive-only,bounds,0,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,bounds,0,two,177 481 1425 1577,29 30 33 34
+A-positive-only,bounds,0,all,,
+A-positive-only,closed,1,none,177 481 1425 1577,29 30 31 32
+A-positive-only,closed,1,lower,177 481 1425 1577,29 30 31 32
+A-positive-only,closed,1,two,177 481 1425 1577,29 30 33 34
+A-positive-only,closed,1,all,,
+A-positive-only,closed,2,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-positive-only,closed,2,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-positive-only,closed,2,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-positive-only,closed,2,all,1425 1577,40 41
+A-positive-only,closed,0,none,22 177 481 1425 1577 1893 2205,35 29 30 36 37 38 39
+A-positive-only,closed,0,lower,177 481 1425 1577 1893 2205,29 30 36 37 38 39
+A-positive-only,closed,0,two,177 481 1425 1577 1893 2205,29 30 33 34 38 39
+A-positive-only,closed,0,all,1425 1577,40 41
+B-before,paired,2,none,177 481 1425 1577,42 43 44 45
+B-before,paired,2,lower,1577,46
+B-before,paired,2,two,,
+B-before,paired,2,all,,
+B-before,paired,3,none,481 1577,47 48
+B-before,paired,3,lower,481 1577,47 49
+B-before,paired,3,two,481 1577,50 49
+B-before,paired,3,all,481 1577,50 49
+B-before,paired,4,none,177 481 1425 1577,42 47 44 48
+B-before,paired,4,lower,177 481 1425 1577,51 47 52 49
+B-before,paired,4,two,177 481 1425 1577,53 50 54 49
+B-before,paired,4,all,481 1577,50 49
+B-before,paired,0,none,177 481 1425 1577,42 47 44 48
+B-before,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-before,paired,0,two,177 481 1425 1577,53 50 54 49
+B-before,paired,0,all,481 1577,50 49
+B-before,separate,2,none,177 481 1425 1577,42 43 44 45
+B-before,separate,2,lower,1577,46
+B-before,separate,2,two,,
+B-before,separate,2,all,,
+B-before,separate,3,none,481 1577,47 48
+B-before,separate,3,lower,481 1577,47 49
+B-before,separate,3,two,481 1577,50 49
+B-before,separate,3,all,481 1577,50 49
+B-before,separate,4,none,177 481 1425 1577,42 47 44 48
+B-before,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-before,separate,4,two,177 481 1425 1577,53 50 54 49
+B-before,separate,4,all,481 1577,50 49
+B-before,separate,0,none,177 481 1425 1577,42 47 44 48
+B-before,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-before,separate,0,two,177 481 1425 1577,53 50 54 49
+B-before,separate,0,all,481 1577,50 49
+B-before,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-before,bounds,2,lower,1577,46
+B-before,bounds,2,two,,
+B-before,bounds,2,all,,
+B-before,bounds,3,none,481 1577,47 48
+B-before,bounds,3,lower,481 1577,47 49
+B-before,bounds,3,two,481 1577,50 49
+B-before,bounds,3,all,481 1577,50 49
+B-before,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-before,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-before,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-before,bounds,4,all,481 1577,50 49
+B-before,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-before,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-before,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-before,bounds,0,all,481 1577,50 49
+B-before,closed,2,none,177 481 1425 1577,42 43 44 45
+B-before,closed,2,lower,1577,46
+B-before,closed,2,two,,
+B-before,closed,2,all,,
+B-before,closed,3,none,481 1577,47 48
+B-before,closed,3,lower,481 1577,47 49
+B-before,closed,3,two,481 1577,50 49
+B-before,closed,3,all,481 1577,50 49
+B-before,closed,4,none,177 481 1425 1577,42 47 44 48
+B-before,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-before,closed,4,two,177 481 1425 1577,53 50 54 49
+B-before,closed,4,all,481 1577,50 49
+B-before,closed,0,none,177 481 1425 1577,42 47 44 48
+B-before,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-before,closed,0,two,177 481 1425 1577,53 50 54 49
+B-before,closed,0,all,481 1577,50 49
+B-paired,paired,1,none,177 481 1425 1577,55 56 57 58
+B-paired,paired,1,lower,1577,59
+B-paired,paired,1,two,,
+B-paired,paired,1,all,,
+B-paired,paired,0,none,177 481 1425 1577,55 56 57 58
+B-paired,paired,0,lower,1577,59
+B-paired,paired,0,two,,
+B-paired,paired,0,all,,
+B-paired,separate,1,none,177 481 1425 1577,55 56 57 58
+B-paired,separate,1,lower,1577,59
+B-paired,separate,1,two,,
+B-paired,separate,1,all,,
+B-paired,separate,2,none,177 481 1425 1577,55 47 57 48
+B-paired,separate,2,lower,177 481 1425 1577,60 47 61 49
+B-paired,separate,2,two,177 481 1425 1577,62 50 63 49
+B-paired,separate,2,all,481 1577,50 49
+B-paired,separate,0,none,177 481 1425 1577,55 47 57 48
+B-paired,separate,0,lower,177 481 1425 1577,60 47 61 49
+B-paired,separate,0,two,177 481 1425 1577,62 50 63 49
+B-paired,separate,0,all,481 1577,50 49
+B-paired,bounds,1,none,177 481 1425 1577,55 56 57 58
+B-paired,bounds,1,lower,1577,59
+B-paired,bounds,1,two,,
+B-paired,bounds,1,all,,
+B-paired,bounds,0,none,177 481 1425 1577,55 56 57 58
+B-paired,bounds,0,lower,1577,59
+B-paired,bounds,0,two,,
+B-paired,bounds,0,all,,
+B-paired,closed,1,none,177 481 1425 1577,55 56 57 58
+B-paired,closed,1,lower,1577,59
+B-paired,closed,1,two,,
+B-paired,closed,1,all,,
+B-paired,closed,2,none,177 481 1425 1577,55 47 57 48
+B-paired,closed,2,lower,177 481 1425 1577,60 47 61 49
+B-paired,closed,2,two,177 481 1425 1577,62 50 63 49
+B-paired,closed,2,all,481 1577,50 49
+B-paired,closed,0,none,177 481 1425 1577,55 47 57 48
+B-paired,closed,0,lower,177 481 1425 1577,60 47 61 49
+B-paired,closed,0,two,177 481 1425 1577,62 50 63 49
+B-paired,closed,0,all,481 1577,50 49
+B-exact,paired,1,none,177 481 1425 1577,55 56 57 58
+B-exact,paired,1,lower,1577,59
+B-exact,paired,1,two,,
+B-exact,paired,1,all,,
+B-exact,paired,0,none,177 481 1425 1577,55 56 57 58
+B-exact,paired,0,lower,1577,59
+B-exact,paired,0,two,,
+B-exact,paired,0,all,,
+B-exact,separate,1,none,177 481 1425 1577,55 56 57 58
+B-exact,separate,1,lower,1577,59
+B-exact,separate,1,two,,
+B-exact,separate,1,all,,
+B-exact,separate,0,none,177 481 1425 1577,55 56 57 58
+B-exact,separate,0,lower,1577,59
+B-exact,separate,0,two,,
+B-exact,separate,0,all,,
+B-exact,bounds,1,none,177 481 1425 1577,55 56 57 58
+B-exact,bounds,1,lower,1577,59
+B-exact,bounds,1,two,,
+B-exact,bounds,1,all,,
+B-exact,bounds,0,none,177 481 1425 1577,55 56 57 58
+B-exact,bounds,0,lower,1577,59
+B-exact,bounds,0,two,,
+B-exact,bounds,0,all,,
+B-exact,closed,1,none,177 481 1425 1577,55 56 57 58
+B-exact,closed,1,lower,1577,59
+B-exact,closed,1,two,,
+B-exact,closed,1,all,,
+B-exact,closed,2,none,177 481 1425 1577,55 47 57 48
+B-exact,closed,2,lower,177 481 1425 1577,60 47 61 49
+B-exact,closed,2,two,177 481 1425 1577,62 50 63 49
+B-exact,closed,2,all,481 1577,50 49
+B-exact,closed,0,none,177 481 1425 1577,55 47 57 48
+B-exact,closed,0,lower,177 481 1425 1577,60 47 61 49
+B-exact,closed,0,two,177 481 1425 1577,62 50 63 49
+B-exact,closed,0,all,481 1577,50 49
+B-above,paired,1,none,177 481 1425 1577,64 65 66 67
+B-above,paired,1,lower,1577,68
+B-above,paired,1,two,,
+B-above,paired,1,all,,
+B-above,paired,2,none,177 481 1425 1577,64 47 66 48
+B-above,paired,2,lower,177 481 1425 1577,69 47 70 49
+B-above,paired,2,two,177 481 1425 1577,71 50 72 49
+B-above,paired,2,all,481 1577,50 49
+B-above,paired,0,none,177 481 1425 1577,64 47 66 48
+B-above,paired,0,lower,177 481 1425 1577,69 47 70 49
+B-above,paired,0,two,177 481 1425 1577,71 50 72 49
+B-above,paired,0,all,481 1577,50 49
+B-above,separate,1,none,177 481 1425 1577,64 65 66 67
+B-above,separate,1,lower,1577,68
+B-above,separate,1,two,,
+B-above,separate,1,all,,
+B-above,separate,2,none,177 481 1425 1577,64 47 66 48
+B-above,separate,2,lower,177 481 1425 1577,69 47 70 49
+B-above,separate,2,two,177 481 1425 1577,71 50 72 49
+B-above,separate,2,all,481 1577,50 49
+B-above,separate,0,none,177 481 1425 1577,64 47 66 48
+B-above,separate,0,lower,177 481 1425 1577,69 47 70 49
+B-above,separate,0,two,177 481 1425 1577,71 50 72 49
+B-above,separate,0,all,481 1577,50 49
+B-above,bounds,1,none,177 481 1425 1577,64 65 66 67
+B-above,bounds,1,lower,1577,68
+B-above,bounds,1,two,,
+B-above,bounds,1,all,,
+B-above,bounds,2,none,177 481 1425 1577,64 47 66 48
+B-above,bounds,2,lower,177 481 1425 1577,69 47 70 49
+B-above,bounds,2,two,177 481 1425 1577,71 50 72 49
+B-above,bounds,2,all,481 1577,50 49
+B-above,bounds,0,none,177 481 1425 1577,64 47 66 48
+B-above,bounds,0,lower,177 481 1425 1577,69 47 70 49
+B-above,bounds,0,two,177 481 1425 1577,71 50 72 49
+B-above,bounds,0,all,481 1577,50 49
+B-above,closed,1,none,177 481 1425 1577,64 65 66 67
+B-above,closed,1,lower,1577,68
+B-above,closed,1,two,,
+B-above,closed,1,all,,
+B-above,closed,2,none,177 481 1425 1577,64 47 66 48
+B-above,closed,2,lower,177 481 1425 1577,69 47 70 49
+B-above,closed,2,two,177 481 1425 1577,71 50 72 49
+B-above,closed,2,all,481 1577,50 49
+B-above,closed,0,none,177 481 1425 1577,64 47 66 48
+B-above,closed,0,lower,177 481 1425 1577,69 47 70 49
+B-above,closed,0,two,177 481 1425 1577,71 50 72 49
+B-above,closed,0,all,481 1577,50 49
+B-reached,paired,1,none,177 481 1425 1577,42 47 44 48
+B-reached,paired,1,lower,177 481 1425 1577,51 47 52 49
+B-reached,paired,1,two,177 481 1425 1577,53 50 54 49
+B-reached,paired,1,all,481 1577,50 49
+B-reached,paired,0,none,177 481 1425 1577,42 47 44 48
+B-reached,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-reached,paired,0,two,177 481 1425 1577,53 50 54 49
+B-reached,paired,0,all,481 1577,50 49
+B-reached,separate,1,none,177 481 1425 1577,42 47 44 48
+B-reached,separate,1,lower,177 481 1425 1577,51 47 52 49
+B-reached,separate,1,two,177 481 1425 1577,53 50 54 49
+B-reached,separate,1,all,481 1577,50 49
+B-reached,separate,0,none,177 481 1425 1577,42 47 44 48
+B-reached,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-reached,separate,0,two,177 481 1425 1577,53 50 54 49
+B-reached,separate,0,all,481 1577,50 49
+B-reached,bounds,1,none,177 481 1425 1577,42 47 44 48
+B-reached,bounds,1,lower,177 481 1425 1577,51 47 52 49
+B-reached,bounds,1,two,177 481 1425 1577,53 50 54 49
+B-reached,bounds,1,all,481 1577,50 49
+B-reached,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-reached,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-reached,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-reached,bounds,0,all,481 1577,50 49
+B-reached,closed,1,none,177 481 1425 1577,42 47 44 48
+B-reached,closed,1,lower,177 481 1425 1577,51 47 52 49
+B-reached,closed,1,two,177 481 1425 1577,53 50 54 49
+B-reached,closed,1,all,481 1577,50 49
+B-reached,closed,0,none,177 481 1425 1577,42 47 44 48
+B-reached,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-reached,closed,0,two,177 481 1425 1577,53 50 54 49
+B-reached,closed,0,all,481 1577,50 49
+B-more-error,paired,1,none,177 481 1425 1577,73 74 75 76
+B-more-error,paired,1,lower,177 481 1425 1577,77 74 78 79
+B-more-error,paired,1,two,177 481 1425 1577,80 81 82 79
+B-more-error,paired,1,all,177 481 1425 1577,83 81 84 79
+B-more-error,paired,0,none,177 481 1425 1577,73 74 75 76
+B-more-error,paired,0,lower,177 481 1425 1577,77 74 78 79
+B-more-error,paired,0,two,177 481 1425 1577,80 81 82 79
+B-more-error,paired,0,all,177 481 1425 1577,83 81 84 79
+B-more-error,separate,1,none,177 481 1425 1577,73 74 75 76
+B-more-error,separate,1,lower,177 481 1425 1577,77 74 78 79
+B-more-error,separate,1,two,177 481 1425 1577,80 81 82 79
+B-more-error,separate,1,all,177 481 1425 1577,83 81 84 79
+B-more-error,separate,0,none,177 481 1425 1577,73 74 75 76
+B-more-error,separate,0,lower,177 481 1425 1577,77 74 78 79
+B-more-error,separate,0,two,177 481 1425 1577,80 81 82 79
+B-more-error,separate,0,all,177 481 1425 1577,83 81 84 79
+B-more-error,bounds,1,none,177 481 1425 1577,73 74 75 76
+B-more-error,bounds,1,lower,177 481 1425 1577,77 74 78 79
+B-more-error,bounds,1,two,177 481 1425 1577,80 81 82 79
+B-more-error,bounds,1,all,177 481 1425 1577,83 81 84 79
+B-more-error,bounds,0,none,177 481 1425 1577,73 74 75 76
+B-more-error,bounds,0,lower,177 481 1425 1577,77 74 78 79
+B-more-error,bounds,0,two,177 481 1425 1577,80 81 82 79
+B-more-error,bounds,0,all,177 481 1425 1577,83 81 84 79
+B-more-error,closed,1,none,177 481 1425 1577,73 74 75 76
+B-more-error,closed,1,lower,177 481 1425 1577,77 74 78 79
+B-more-error,closed,1,two,177 481 1425 1577,80 81 82 79
+B-more-error,closed,1,all,177 481 1425 1577,83 81 84 79
+B-more-error,closed,0,none,177 481 1425 1577,73 74 75 76
+B-more-error,closed,0,lower,177 481 1425 1577,77 74 78 79
+B-more-error,closed,0,two,177 481 1425 1577,80 81 82 79
+B-more-error,closed,0,all,177 481 1425 1577,83 81 84 79
+B-reflected,paired,1,none,177 481 1425 1577,85 86 87 88
+B-reflected,paired,1,lower,177 481 1425 1577,89 86 90 91
+B-reflected,paired,1,two,481 1577,92 91
+B-reflected,paired,1,all,481 1577,92 91
+B-reflected,paired,0,none,177 481 1425 1577,85 86 87 88
+B-reflected,paired,0,lower,177 481 1425 1577,89 86 90 91
+B-reflected,paired,0,two,481 1577,92 91
+B-reflected,paired,0,all,481 1577,92 91
+B-reflected,separate,1,none,177 481 1425 1577,85 86 87 88
+B-reflected,separate,1,lower,177 481 1425 1577,89 86 90 91
+B-reflected,separate,1,two,481 1577,92 91
+B-reflected,separate,1,all,481 1577,92 91
+B-reflected,separate,0,none,177 481 1425 1577,85 86 87 88
+B-reflected,separate,0,lower,177 481 1425 1577,89 86 90 91
+B-reflected,separate,0,two,481 1577,92 91
+B-reflected,separate,0,all,481 1577,92 91
+B-reflected,bounds,1,none,177 481 1425 1577,85 86 87 88
+B-reflected,bounds,1,lower,177 481 1425 1577,89 86 90 91
+B-reflected,bounds,1,two,481 1577,92 91
+B-reflected,bounds,1,all,481 1577,92 91
+B-reflected,bounds,0,none,177 481 1425 1577,85 86 87 88
+B-reflected,bounds,0,lower,177 481 1425 1577,89 86 90 91
+B-reflected,bounds,0,two,481 1577,92 91
+B-reflected,bounds,0,all,481 1577,92 91
+B-reflected,closed,1,none,177 481 1425 1577,85 86 87 88
+B-reflected,closed,1,lower,177 481 1425 1577,89 86 90 91
+B-reflected,closed,1,two,481 1577,92 91
+B-reflected,closed,1,all,481 1577,92 91
+B-reflected,closed,0,none,177 481 1425 1577,85 86 87 88
+B-reflected,closed,0,lower,177 481 1425 1577,89 86 90 91
+B-reflected,closed,0,two,481 1577,92 91
+B-reflected,closed,0,all,481 1577,92 91
+B-impossible,separate,2,none,481 1577,93 94
+B-impossible,separate,2,lower,481 1577,93 95
+B-impossible,separate,2,two,481 1577,96 95
+B-impossible,separate,2,all,481 1577,96 95
+B-impossible,separate,0,none,481 1577,93 94
+B-impossible,separate,0,lower,481 1577,93 95
+B-impossible,separate,0,two,481 1577,96 95
+B-impossible,separate,0,all,481 1577,96 95
+B-impossible,closed,2,none,481 1577,93 94
+B-impossible,closed,2,lower,481 1577,93 95
+B-impossible,closed,2,two,481 1577,96 95
+B-impossible,closed,2,all,481 1577,96 95
+B-impossible,closed,0,none,481 1577,93 94
+B-impossible,closed,0,lower,481 1577,93 95
+B-impossible,closed,0,two,481 1577,96 95
+B-impossible,closed,0,all,481 1577,96 95
+B-strict,paired,1,none,481 1577,93 94
+B-strict,paired,1,lower,481 1577,93 95
+B-strict,paired,1,two,481 1577,96 95
+B-strict,paired,1,all,481 1577,96 95
+B-strict,paired,0,none,481 1577,93 94
+B-strict,paired,0,lower,481 1577,93 95
+B-strict,paired,0,two,481 1577,96 95
+B-strict,paired,0,all,481 1577,96 95
+B-strict,separate,1,none,481 1577,93 94
+B-strict,separate,1,lower,481 1577,93 95
+B-strict,separate,1,two,481 1577,96 95
+B-strict,separate,1,all,481 1577,96 95
+B-strict,separate,0,none,481 1577,93 94
+B-strict,separate,0,lower,481 1577,93 95
+B-strict,separate,0,two,481 1577,96 95
+B-strict,separate,0,all,481 1577,96 95
+B-strict,bounds,1,none,481 1577,93 94
+B-strict,bounds,1,lower,481 1577,93 95
+B-strict,bounds,1,two,481 1577,96 95
+B-strict,bounds,1,all,481 1577,96 95
+B-strict,bounds,0,none,481 1577,93 94
+B-strict,bounds,0,lower,481 1577,93 95
+B-strict,bounds,0,two,481 1577,96 95
+B-strict,bounds,0,all,481 1577,96 95
+B-strict,closed,1,none,481 1577,93 94
+B-strict,closed,1,lower,481 1577,93 95
+B-strict,closed,1,two,481 1577,96 95
+B-strict,closed,1,all,481 1577,96 95
+B-strict,closed,0,none,481 1577,93 94
+B-strict,closed,0,lower,481 1577,93 95
+B-strict,closed,0,two,481 1577,96 95
+B-strict,closed,0,all,481 1577,96 95
+B-one-point,paired,1,none,177 481 1425 1577,55 56 57 58
+B-one-point,paired,1,lower,1577,59
+B-one-point,paired,1,two,,
+B-one-point,paired,1,all,,
+B-one-point,paired,0,none,177 481 1425 1577,55 56 57 58
+B-one-point,paired,0,lower,1577,59
+B-one-point,paired,0,two,,
+B-one-point,paired,0,all,,
+B-one-point,separate,1,none,177 481 1425 1577,55 56 57 58
+B-one-point,separate,1,lower,1577,59
+B-one-point,separate,1,two,,
+B-one-point,separate,1,all,,
+B-one-point,separate,2,none,177 481 1425 1577,55 47 57 48
+B-one-point,separate,2,lower,177 481 1425 1577,60 47 61 49
+B-one-point,separate,2,two,177 481 1425 1577,62 50 63 49
+B-one-point,separate,2,all,481 1577,50 49
+B-one-point,separate,0,none,177 481 1425 1577,55 47 57 48
+B-one-point,separate,0,lower,177 481 1425 1577,60 47 61 49
+B-one-point,separate,0,two,177 481 1425 1577,62 50 63 49
+B-one-point,separate,0,all,481 1577,50 49
+B-one-point,bounds,1,none,177 481 1425 1577,55 56 57 58
+B-one-point,bounds,1,lower,1577,59
+B-one-point,bounds,1,two,,
+B-one-point,bounds,1,all,,
+B-one-point,bounds,0,none,177 481 1425 1577,55 56 57 58
+B-one-point,bounds,0,lower,1577,59
+B-one-point,bounds,0,two,,
+B-one-point,bounds,0,all,,
+B-one-point,closed,1,none,177 481 1425 1577,55 56 57 58
+B-one-point,closed,1,lower,1577,59
+B-one-point,closed,1,two,,
+B-one-point,closed,1,all,,
+B-one-point,closed,2,none,177 481 1425 1577,55 47 57 48
+B-one-point,closed,2,lower,177 481 1425 1577,60 47 61 49
+B-one-point,closed,2,two,177 481 1425 1577,62 50 63 49
+B-one-point,closed,2,all,481 1577,50 49
+B-one-point,closed,0,none,177 481 1425 1577,55 47 57 48
+B-one-point,closed,0,lower,177 481 1425 1577,60 47 61 49
+B-one-point,closed,0,two,177 481 1425 1577,62 50 63 49
+B-one-point,closed,0,all,481 1577,50 49
+B-no-point,separate,1,none,177 481 1425 1577,55 56 57 58
+B-no-point,separate,1,lower,1577,59
+B-no-point,separate,1,two,,
+B-no-point,separate,1,all,,
+B-no-point,separate,2,none,177 481 1425 1577,55 47 57 48
+B-no-point,separate,2,lower,177 481 1425 1577,60 47 61 49
+B-no-point,separate,2,two,177 481 1425 1577,62 50 63 49
+B-no-point,separate,2,all,481 1577,50 49
+B-no-point,separate,0,none,177 481 1425 1577,55 47 57 48
+B-no-point,separate,0,lower,177 481 1425 1577,60 47 61 49
+B-no-point,separate,0,two,177 481 1425 1577,62 50 63 49
+B-no-point,separate,0,all,481 1577,50 49
+B-ordered,paired,2,none,177 481 1425 1577,42 43 44 45
+B-ordered,paired,2,lower,1577,46
+B-ordered,paired,2,two,,
+B-ordered,paired,2,all,,
+B-ordered,paired,3,none,177 481 1425 1577,42 47 44 48
+B-ordered,paired,3,lower,177 481 1425 1577,51 47 52 49
+B-ordered,paired,3,two,177 481 1425 1577,53 50 54 49
+B-ordered,paired,3,all,481 1577,50 49
+B-ordered,paired,0,none,177 481 1425 1577,42 47 44 48
+B-ordered,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-ordered,paired,0,two,177 481 1425 1577,53 50 54 49
+B-ordered,paired,0,all,481 1577,50 49
+B-ordered,separate,2,none,177 481 1425 1577,42 43 44 45
+B-ordered,separate,2,lower,1577,46
+B-ordered,separate,2,two,,
+B-ordered,separate,2,all,,
+B-ordered,separate,3,none,481 1577,47 48
+B-ordered,separate,3,lower,481 1577,47 49
+B-ordered,separate,3,two,481 1577,50 49
+B-ordered,separate,3,all,481 1577,50 49
+B-ordered,separate,4,none,177 481 1425 1577,42 47 44 48
+B-ordered,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-ordered,separate,4,two,177 481 1425 1577,53 50 54 49
+B-ordered,separate,4,all,481 1577,50 49
+B-ordered,separate,0,none,177 481 1425 1577,42 47 44 48
+B-ordered,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-ordered,separate,0,two,177 481 1425 1577,53 50 54 49
+B-ordered,separate,0,all,481 1577,50 49
+B-ordered,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-ordered,bounds,2,lower,1577,46
+B-ordered,bounds,2,two,,
+B-ordered,bounds,2,all,,
+B-ordered,bounds,3,none,481 1577,47 48
+B-ordered,bounds,3,lower,481 1577,47 49
+B-ordered,bounds,3,two,481 1577,50 49
+B-ordered,bounds,3,all,481 1577,50 49
+B-ordered,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-ordered,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-ordered,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-ordered,bounds,4,all,481 1577,50 49
+B-ordered,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-ordered,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-ordered,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-ordered,bounds,0,all,481 1577,50 49
+B-ordered,closed,2,none,177 481 1425 1577,42 43 44 45
+B-ordered,closed,2,lower,1577,46
+B-ordered,closed,2,two,,
+B-ordered,closed,2,all,,
+B-ordered,closed,3,none,481 1577,47 48
+B-ordered,closed,3,lower,481 1577,47 49
+B-ordered,closed,3,two,481 1577,50 49
+B-ordered,closed,3,all,481 1577,50 49
+B-ordered,closed,4,none,177 481 1425 1577,42 47 44 48
+B-ordered,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-ordered,closed,4,two,177 481 1425 1577,53 50 54 49
+B-ordered,closed,4,all,481 1577,50 49
+B-ordered,closed,0,none,177 481 1425 1577,42 47 44 48
+B-ordered,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-ordered,closed,0,two,177 481 1425 1577,53 50 54 49
+B-ordered,closed,0,all,481 1577,50 49
+B-reverse,paired,2,none,177 481 1425 1577,55 56 57 58
+B-reverse,paired,2,lower,1577,59
+B-reverse,paired,2,two,,
+B-reverse,paired,2,all,,
+B-reverse,paired,3,none,481 1577,47 48
+B-reverse,paired,3,lower,481 1577,47 49
+B-reverse,paired,3,two,481 1577,50 49
+B-reverse,paired,3,all,481 1577,50 49
+B-reverse,paired,4,none,177 481 1425 1577,42 47 44 48
+B-reverse,paired,4,lower,177 481 1425 1577,51 47 52 49
+B-reverse,paired,4,two,177 481 1425 1577,53 50 54 49
+B-reverse,paired,4,all,481 1577,50 49
+B-reverse,paired,0,none,177 481 1425 1577,42 47 44 48
+B-reverse,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-reverse,paired,0,two,177 481 1425 1577,53 50 54 49
+B-reverse,paired,0,all,481 1577,50 49
+B-reverse,separate,2,none,177 481 1425 1577,42 43 44 45
+B-reverse,separate,2,lower,1577,46
+B-reverse,separate,2,two,,
+B-reverse,separate,2,all,,
+B-reverse,separate,3,none,481 1577,47 48
+B-reverse,separate,3,lower,481 1577,47 49
+B-reverse,separate,3,two,481 1577,50 49
+B-reverse,separate,3,all,481 1577,50 49
+B-reverse,separate,4,none,177 481 1425 1577,42 47 44 48
+B-reverse,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-reverse,separate,4,two,177 481 1425 1577,53 50 54 49
+B-reverse,separate,4,all,481 1577,50 49
+B-reverse,separate,0,none,177 481 1425 1577,42 47 44 48
+B-reverse,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-reverse,separate,0,two,177 481 1425 1577,53 50 54 49
+B-reverse,separate,0,all,481 1577,50 49
+B-reverse,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-reverse,bounds,2,lower,1577,46
+B-reverse,bounds,2,two,,
+B-reverse,bounds,2,all,,
+B-reverse,bounds,3,none,481 1577,47 48
+B-reverse,bounds,3,lower,481 1577,47 49
+B-reverse,bounds,3,two,481 1577,50 49
+B-reverse,bounds,3,all,481 1577,50 49
+B-reverse,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-reverse,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-reverse,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-reverse,bounds,4,all,481 1577,50 49
+B-reverse,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-reverse,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-reverse,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-reverse,bounds,0,all,481 1577,50 49
+B-reverse,closed,2,none,177 481 1425 1577,42 43 44 45
+B-reverse,closed,2,lower,1577,46
+B-reverse,closed,2,two,,
+B-reverse,closed,2,all,,
+B-reverse,closed,3,none,481 1577,47 48
+B-reverse,closed,3,lower,481 1577,47 49
+B-reverse,closed,3,two,481 1577,50 49
+B-reverse,closed,3,all,481 1577,50 49
+B-reverse,closed,4,none,177 481 1425 1577,42 47 44 48
+B-reverse,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-reverse,closed,4,two,177 481 1425 1577,53 50 54 49
+B-reverse,closed,4,all,481 1577,50 49
+B-reverse,closed,0,none,177 481 1425 1577,42 47 44 48
+B-reverse,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-reverse,closed,0,two,177 481 1425 1577,53 50 54 49
+B-reverse,closed,0,all,481 1577,50 49
+B-repeat,paired,2,none,177 481 1425 1577,42 43 44 45
+B-repeat,paired,2,lower,1577,46
+B-repeat,paired,2,two,,
+B-repeat,paired,2,all,,
+B-repeat,paired,3,none,177 481 1425 1577,42 47 44 48
+B-repeat,paired,3,lower,177 481 1425 1577,51 47 52 49
+B-repeat,paired,3,two,177 481 1425 1577,53 50 54 49
+B-repeat,paired,3,all,481 1577,50 49
+B-repeat,paired,0,none,177 481 1425 1577,42 47 44 48
+B-repeat,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-repeat,paired,0,two,177 481 1425 1577,53 50 54 49
+B-repeat,paired,0,all,481 1577,50 49
+B-repeat,separate,2,none,177 481 1425 1577,42 43 44 45
+B-repeat,separate,2,lower,1577,46
+B-repeat,separate,2,two,,
+B-repeat,separate,2,all,,
+B-repeat,separate,3,none,481 1577,47 48
+B-repeat,separate,3,lower,481 1577,47 49
+B-repeat,separate,3,two,481 1577,50 49
+B-repeat,separate,3,all,481 1577,50 49
+B-repeat,separate,4,none,177 481 1425 1577,42 47 44 48
+B-repeat,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-repeat,separate,4,two,177 481 1425 1577,53 50 54 49
+B-repeat,separate,4,all,481 1577,50 49
+B-repeat,separate,0,none,177 481 1425 1577,42 47 44 48
+B-repeat,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-repeat,separate,0,two,177 481 1425 1577,53 50 54 49
+B-repeat,separate,0,all,481 1577,50 49
+B-repeat,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-repeat,bounds,2,lower,1577,46
+B-repeat,bounds,2,two,,
+B-repeat,bounds,2,all,,
+B-repeat,bounds,3,none,481 1577,47 48
+B-repeat,bounds,3,lower,481 1577,47 49
+B-repeat,bounds,3,two,481 1577,50 49
+B-repeat,bounds,3,all,481 1577,50 49
+B-repeat,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-repeat,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-repeat,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-repeat,bounds,4,all,481 1577,50 49
+B-repeat,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-repeat,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-repeat,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-repeat,bounds,0,all,481 1577,50 49
+B-repeat,closed,2,none,177 481 1425 1577,42 43 44 45
+B-repeat,closed,2,lower,1577,46
+B-repeat,closed,2,two,,
+B-repeat,closed,2,all,,
+B-repeat,closed,3,none,481 1577,47 48
+B-repeat,closed,3,lower,481 1577,47 49
+B-repeat,closed,3,two,481 1577,50 49
+B-repeat,closed,3,all,481 1577,50 49
+B-repeat,closed,4,none,177 481 1425 1577,42 47 44 48
+B-repeat,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-repeat,closed,4,two,177 481 1425 1577,53 50 54 49
+B-repeat,closed,4,all,481 1577,50 49
+B-repeat,closed,0,none,177 481 1425 1577,42 47 44 48
+B-repeat,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-repeat,closed,0,two,177 481 1425 1577,53 50 54 49
+B-repeat,closed,0,all,481 1577,50 49
+B-contradiction,separate,2,none,177 481 1425 1577,42 43 44 45
+B-contradiction,separate,2,lower,1577,46
+B-contradiction,separate,2,two,,
+B-contradiction,separate,2,all,,
+B-contradiction,separate,3,none,481 1577,47 48
+B-contradiction,separate,3,lower,481 1577,47 49
+B-contradiction,separate,3,two,481 1577,50 49
+B-contradiction,separate,3,all,481 1577,50 49
+B-contradiction,separate,4,none,177 481 1425 1577,42 47 44 48
+B-contradiction,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-contradiction,separate,4,two,177 481 1425 1577,53 50 54 49
+B-contradiction,separate,4,all,481 1577,50 49
+B-contradiction,separate,0,none,177 481 1425 1577,42 47 44 48
+B-contradiction,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-contradiction,separate,0,two,177 481 1425 1577,53 50 54 49
+B-contradiction,separate,0,all,481 1577,50 49
+B-different,paired,1,none,177 481 1425 1577,42 43 44 45
+B-different,paired,1,lower,1577,46
+B-different,paired,1,two,,
+B-different,paired,1,all,,
+B-different,paired,0,none,177 481 1425 1577,42 43 44 45
+B-different,paired,0,lower,1577,46
+B-different,paired,0,two,,
+B-different,paired,0,all,,
+B-different,separate,1,none,177 481 1425 1577,42 43 44 45
+B-different,separate,1,lower,1577,46
+B-different,separate,1,two,,
+B-different,separate,1,all,,
+B-different,separate,0,none,177 481 1425 1577,42 43 44 45
+B-different,separate,0,lower,1577,46
+B-different,separate,0,two,,
+B-different,separate,0,all,,
+B-different,bounds,1,none,177 481 1425 1577,42 43 44 45
+B-different,bounds,1,lower,1577,46
+B-different,bounds,1,two,,
+B-different,bounds,1,all,,
+B-different,bounds,0,none,177 481 1425 1577,42 43 44 45
+B-different,bounds,0,lower,1577,46
+B-different,bounds,0,two,,
+B-different,bounds,0,all,,
+B-different,closed,1,none,177 481 1425 1577,42 43 44 45
+B-different,closed,1,lower,1577,46
+B-different,closed,1,two,,
+B-different,closed,1,all,,
+B-different,closed,0,none,177 481 1425 1577,42 43 44 45
+B-different,closed,0,lower,1577,46
+B-different,closed,0,two,,
+B-different,closed,0,all,,
+B-three-pieces,paired,3,none,177 481 1425 1577,55 56 57 58
+B-three-pieces,paired,3,lower,1577,59
+B-three-pieces,paired,3,two,,
+B-three-pieces,paired,3,all,,
+B-three-pieces,paired,4,none,481 1577,47 48
+B-three-pieces,paired,4,lower,481 1577,47 49
+B-three-pieces,paired,4,two,481 1577,50 49
+B-three-pieces,paired,4,all,481 1577,50 49
+B-three-pieces,paired,5,none,177 481 1425 1577,97 47 98 48
+B-three-pieces,paired,5,lower,177 481 1425 1577,99 47 100 49
+B-three-pieces,paired,5,two,177 481 1425 1577,101 50 102 49
+B-three-pieces,paired,5,all,481 1577,50 49
+B-three-pieces,paired,6,none,481 1577,47 48
+B-three-pieces,paired,6,lower,481 1577,47 49
+B-three-pieces,paired,6,two,481 1577,50 49
+B-three-pieces,paired,6,all,481 1577,50 49
+B-three-pieces,paired,7,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,paired,7,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,paired,7,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,paired,7,all,481 1577,50 49
+B-three-pieces,paired,0,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,paired,0,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,paired,0,all,481 1577,50 49
+B-three-pieces,separate,2,none,177 481 1425 1577,42 43 44 45
+B-three-pieces,separate,2,lower,1577,46
+B-three-pieces,separate,2,two,,
+B-three-pieces,separate,2,all,,
+B-three-pieces,separate,3,none,481 1577,47 48
+B-three-pieces,separate,3,lower,481 1577,47 49
+B-three-pieces,separate,3,two,481 1577,50 49
+B-three-pieces,separate,3,all,481 1577,50 49
+B-three-pieces,separate,4,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,separate,4,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,separate,4,all,481 1577,50 49
+B-three-pieces,separate,0,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,separate,0,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,separate,0,all,481 1577,50 49
+B-three-pieces,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-three-pieces,bounds,2,lower,1577,46
+B-three-pieces,bounds,2,two,,
+B-three-pieces,bounds,2,all,,
+B-three-pieces,bounds,3,none,481 1577,47 48
+B-three-pieces,bounds,3,lower,481 1577,47 49
+B-three-pieces,bounds,3,two,481 1577,50 49
+B-three-pieces,bounds,3,all,481 1577,50 49
+B-three-pieces,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,bounds,4,all,481 1577,50 49
+B-three-pieces,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,bounds,0,all,481 1577,50 49
+B-three-pieces,closed,2,none,177 481 1425 1577,42 43 44 45
+B-three-pieces,closed,2,lower,1577,46
+B-three-pieces,closed,2,two,,
+B-three-pieces,closed,2,all,,
+B-three-pieces,closed,3,none,481 1577,47 48
+B-three-pieces,closed,3,lower,481 1577,47 49
+B-three-pieces,closed,3,two,481 1577,50 49
+B-three-pieces,closed,3,all,481 1577,50 49
+B-three-pieces,closed,4,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,closed,4,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,closed,4,all,481 1577,50 49
+B-three-pieces,closed,0,none,177 481 1425 1577,42 47 44 48
+B-three-pieces,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-three-pieces,closed,0,two,177 481 1425 1577,53 50 54 49
+B-three-pieces,closed,0,all,481 1577,50 49
+B-three-reflected,paired,2,none,177 481 1425 1577,103 104 105 106
+B-three-reflected,paired,2,lower,1577,107
+B-three-reflected,paired,2,two,,
+B-three-reflected,paired,2,all,,
+B-three-reflected,paired,3,none,177 481 1425 1577,42 43 44 45
+B-three-reflected,paired,3,lower,1577,46
+B-three-reflected,paired,3,two,,
+B-three-reflected,paired,3,all,,
+B-three-reflected,paired,4,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,paired,4,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,paired,4,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,paired,4,all,481 1577,50 49
+B-three-reflected,paired,5,none,177 481 1425 1577,42 43 44 45
+B-three-reflected,paired,5,lower,1577,46
+B-three-reflected,paired,5,two,,
+B-three-reflected,paired,5,all,,
+B-three-reflected,paired,6,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,paired,6,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,paired,6,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,paired,6,all,481 1577,50 49
+B-three-reflected,paired,0,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,paired,0,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,paired,0,all,481 1577,50 49
+B-three-reflected,separate,2,none,177 481 1425 1577,42 43 44 45
+B-three-reflected,separate,2,lower,1577,46
+B-three-reflected,separate,2,two,,
+B-three-reflected,separate,2,all,,
+B-three-reflected,separate,3,none,481 1577,47 48
+B-three-reflected,separate,3,lower,481 1577,47 49
+B-three-reflected,separate,3,two,481 1577,50 49
+B-three-reflected,separate,3,all,481 1577,50 49
+B-three-reflected,separate,4,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,separate,4,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,separate,4,all,481 1577,50 49
+B-three-reflected,separate,0,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,separate,0,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,separate,0,all,481 1577,50 49
+B-three-reflected,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-three-reflected,bounds,2,lower,1577,46
+B-three-reflected,bounds,2,two,,
+B-three-reflected,bounds,2,all,,
+B-three-reflected,bounds,3,none,481 1577,47 48
+B-three-reflected,bounds,3,lower,481 1577,47 49
+B-three-reflected,bounds,3,two,481 1577,50 49
+B-three-reflected,bounds,3,all,481 1577,50 49
+B-three-reflected,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,bounds,4,all,481 1577,50 49
+B-three-reflected,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,bounds,0,all,481 1577,50 49
+B-three-reflected,closed,2,none,177 481 1425 1577,42 43 44 45
+B-three-reflected,closed,2,lower,1577,46
+B-three-reflected,closed,2,two,,
+B-three-reflected,closed,2,all,,
+B-three-reflected,closed,3,none,481 1577,47 48
+B-three-reflected,closed,3,lower,481 1577,47 49
+B-three-reflected,closed,3,two,481 1577,50 49
+B-three-reflected,closed,3,all,481 1577,50 49
+B-three-reflected,closed,4,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,closed,4,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,closed,4,all,481 1577,50 49
+B-three-reflected,closed,0,none,177 481 1425 1577,42 47 44 48
+B-three-reflected,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-three-reflected,closed,0,two,177 481 1425 1577,53 50 54 49
+B-three-reflected,closed,0,all,481 1577,50 49
+B-half-option,paired,1,none,177 481 1425 1577,42 43 44 45
+B-half-option,paired,1,lower,1577,46
+B-half-option,paired,1,two,,
+B-half-option,paired,1,all,,
+B-half-option,paired,2,none,177 481 1425 1577,42 47 44 48
+B-half-option,paired,2,lower,177 481 1425 1577,51 47 52 49
+B-half-option,paired,2,two,177 481 1425 1577,53 50 54 49
+B-half-option,paired,2,all,481 1577,50 49
+B-half-option,paired,3,none,481 1577,47 48
+B-half-option,paired,3,lower,481 1577,47 49
+B-half-option,paired,3,two,481 1577,50 49
+B-half-option,paired,3,all,481 1577,50 49
+B-half-option,paired,4,none,177 481 1425 1577,42 47 44 48
+B-half-option,paired,4,lower,177 481 1425 1577,51 47 52 49
+B-half-option,paired,4,two,177 481 1425 1577,53 50 54 49
+B-half-option,paired,4,all,481 1577,50 49
+B-half-option,paired,0,none,177 481 1425 1577,42 47 44 48
+B-half-option,paired,0,lower,177 481 1425 1577,51 47 52 49
+B-half-option,paired,0,two,177 481 1425 1577,53 50 54 49
+B-half-option,paired,0,all,481 1577,50 49
+B-half-option,separate,1,none,177 481 1425 1577,42 43 44 45
+B-half-option,separate,1,lower,1577,46
+B-half-option,separate,1,two,,
+B-half-option,separate,1,all,,
+B-half-option,separate,2,none,177 481 1425 1577,42 47 44 48
+B-half-option,separate,2,lower,177 481 1425 1577,51 47 52 49
+B-half-option,separate,2,two,177 481 1425 1577,53 50 54 49
+B-half-option,separate,2,all,481 1577,50 49
+B-half-option,separate,3,none,481 1577,47 48
+B-half-option,separate,3,lower,481 1577,47 49
+B-half-option,separate,3,two,481 1577,50 49
+B-half-option,separate,3,all,481 1577,50 49
+B-half-option,separate,4,none,177 481 1425 1577,42 47 44 48
+B-half-option,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-half-option,separate,4,two,177 481 1425 1577,53 50 54 49
+B-half-option,separate,4,all,481 1577,50 49
+B-half-option,separate,0,none,177 481 1425 1577,42 47 44 48
+B-half-option,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-half-option,separate,0,two,177 481 1425 1577,53 50 54 49
+B-half-option,separate,0,all,481 1577,50 49
+B-half-option,bounds,2,none,177 481 1425 1577,42 43 44 45
+B-half-option,bounds,2,lower,1577,46
+B-half-option,bounds,2,two,,
+B-half-option,bounds,2,all,,
+B-half-option,bounds,3,none,481 1577,47 48
+B-half-option,bounds,3,lower,481 1577,47 49
+B-half-option,bounds,3,two,481 1577,50 49
+B-half-option,bounds,3,all,481 1577,50 49
+B-half-option,bounds,4,none,177 481 1425 1577,42 47 44 48
+B-half-option,bounds,4,lower,177 481 1425 1577,51 47 52 49
+B-half-option,bounds,4,two,177 481 1425 1577,53 50 54 49
+B-half-option,bounds,4,all,481 1577,50 49
+B-half-option,bounds,0,none,177 481 1425 1577,42 47 44 48
+B-half-option,bounds,0,lower,177 481 1425 1577,51 47 52 49
+B-half-option,bounds,0,two,177 481 1425 1577,53 50 54 49
+B-half-option,bounds,0,all,481 1577,50 49
+B-half-option,closed,2,none,177 481 1425 1577,42 43 44 45
+B-half-option,closed,2,lower,1577,46
+B-half-option,closed,2,two,,
+B-half-option,closed,2,all,,
+B-half-option,closed,3,none,481 1577,47 48
+B-half-option,closed,3,lower,481 1577,47 49
+B-half-option,closed,3,two,481 1577,50 49
+B-half-option,closed,3,all,481 1577,50 49
+B-half-option,closed,4,none,177 481 1425 1577,42 47 44 48
+B-half-option,closed,4,lower,177 481 1425 1577,51 47 52 49
+B-half-option,closed,4,two,177 481 1425 1577,53 50 54 49
+B-half-option,closed,4,all,481 1577,50 49
+B-half-option,closed,0,none,177 481 1425 1577,42 47 44 48
+B-half-option,closed,0,lower,177 481 1425 1577,51 47 52 49
+B-half-option,closed,0,two,177 481 1425 1577,53 50 54 49
+B-half-option,closed,0,all,481 1577,50 49
+B-wrong-sign,separate,2,none,177 481 1425 1577,42 43 44 45
+B-wrong-sign,separate,2,lower,1577,46
+B-wrong-sign,separate,2,two,,
+B-wrong-sign,separate,2,all,,
+B-wrong-sign,separate,3,none,481 1577,47 48
+B-wrong-sign,separate,3,lower,481 1577,47 49
+B-wrong-sign,separate,3,two,481 1577,50 49
+B-wrong-sign,separate,3,all,481 1577,50 49
+B-wrong-sign,separate,4,none,177 481 1425 1577,42 47 44 48
+B-wrong-sign,separate,4,lower,177 481 1425 1577,51 47 52 49
+B-wrong-sign,separate,4,two,177 481 1425 1577,53 50 54 49
+B-wrong-sign,separate,4,all,481 1577,50 49
+B-wrong-sign,separate,0,none,177 481 1425 1577,42 47 44 48
+B-wrong-sign,separate,0,lower,177 481 1425 1577,51 47 52 49
+B-wrong-sign,separate,0,two,177 481 1425 1577,53 50 54 49
+B-wrong-sign,separate,0,all,481 1577,50 49
+A-near-zero,paired,1,none,,
+A-near-zero,paired,1,lower,,
+A-near-zero,paired,1,two,,
+A-near-zero,paired,1,all,,
+A-near-zero,paired,2,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,paired,2,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,2,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,2,all,1577,114
+A-near-zero,paired,3,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,paired,3,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,3,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,3,all,1425 1577,115 114
+A-near-zero,paired,0,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,paired,0,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,0,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,paired,0,all,1425 1577,115 114
+A-near-zero,separate,1,none,,
+A-near-zero,separate,1,lower,,
+A-near-zero,separate,1,two,,
+A-near-zero,separate,1,all,,
+A-near-zero,separate,2,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,separate,2,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,2,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,2,all,1577,114
+A-near-zero,separate,3,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,separate,3,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,3,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,3,all,1425 1577,115 114
+A-near-zero,separate,0,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,separate,0,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,0,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,separate,0,all,1425 1577,115 114
+A-near-zero,bounds,1,none,,
+A-near-zero,bounds,1,lower,,
+A-near-zero,bounds,1,two,,
+A-near-zero,bounds,1,all,,
+A-near-zero,bounds,2,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,bounds,2,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,2,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,2,all,1577,114
+A-near-zero,bounds,3,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,bounds,3,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,3,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,3,all,1425 1577,115 114
+A-near-zero,bounds,0,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,bounds,0,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,0,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,bounds,0,all,1425 1577,115 114
+A-near-zero,closed,1,none,,
+A-near-zero,closed,1,lower,,
+A-near-zero,closed,1,two,,
+A-near-zero,closed,1,all,,
+A-near-zero,closed,2,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,closed,2,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,2,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,2,all,1577,114
+A-near-zero,closed,3,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,closed,3,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,3,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,3,all,1425 1577,115 114
+A-near-zero,closed,0,none,177 481 1425 1577 2205,108 109 110 111 112
+A-near-zero,closed,0,lower,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,0,two,177 481 1425 1577 2205,108 113 110 111 112
+A-near-zero,closed,0,all,1425 1577,115 114
+A-at-zero,paired,1,none,,
+A-at-zero,paired,1,lower,,
+A-at-zero,paired,1,two,,
+A-at-zero,paired,1,all,,
+A-at-zero,paired,0,none,,
+A-at-zero,paired,0,lower,,
+A-at-zero,paired,0,two,,
+A-at-zero,paired,0,all,,
+A-at-zero,separate,1,none,,
+A-at-zero,separate,1,lower,,
+A-at-zero,separate,1,two,,
+A-at-zero,separate,1,all,,
+A-at-zero,separate,0,none,,
+A-at-zero,separate,0,lower,,
+A-at-zero,separate,0,two,,
+A-at-zero,separate,0,all,,
+A-at-zero,bounds,1,none,,
+A-at-zero,bounds,1,lower,,
+A-at-zero,bounds,1,two,,
+A-at-zero,bounds,1,all,,
+A-at-zero,bounds,0,none,,
+A-at-zero,bounds,0,lower,,
+A-at-zero,bounds,0,two,,
+A-at-zero,bounds,0,all,,
+A-at-zero,closed,1,none,,
+A-at-zero,closed,1,lower,,
+A-at-zero,closed,1,two,,
+A-at-zero,closed,1,all,,
+A-at-zero,closed,0,none,,
+A-at-zero,closed,0,lower,,
+A-at-zero,closed,0,two,,
+A-at-zero,closed,0,all,,
+B-near-zero,paired,1,none,,
+B-near-zero,paired,1,lower,,
+B-near-zero,paired,1,two,,
+B-near-zero,paired,1,all,,
+B-near-zero,paired,2,none,177 481 1425 1577,116 117 118 119
+B-near-zero,paired,2,lower,177 481 1425 1577,120 121 122 123
+B-near-zero,paired,2,two,,
+B-near-zero,paired,2,all,,
+B-near-zero,paired,3,none,481 1577,124 125
+B-near-zero,paired,3,lower,481 1577,124 126
+B-near-zero,paired,3,two,481 1577,127 126
+B-near-zero,paired,3,all,481 1577,128 129
+B-near-zero,paired,4,none,177 481 1425 1577,116 124 118 125
+B-near-zero,paired,4,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,paired,4,two,177 481 1425 1577,130 127 131 126
+B-near-zero,paired,4,all,177 481 1425 1577,130 128 131 129
+B-near-zero,paired,0,none,177 481 1425 1577,116 124 118 125
+B-near-zero,paired,0,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,paired,0,two,177 481 1425 1577,130 127 131 126
+B-near-zero,paired,0,all,177 481 1425 1577,130 128 131 129
+B-near-zero,separate,1,none,,
+B-near-zero,separate,1,lower,,
+B-near-zero,separate,1,two,,
+B-near-zero,separate,1,all,,
+B-near-zero,separate,2,none,177 481 1425 1577,116 117 118 119
+B-near-zero,separate,2,lower,177 481 1425 1577,120 121 122 123
+B-near-zero,separate,2,two,,
+B-near-zero,separate,2,all,,
+B-near-zero,separate,3,none,481 1577,124 125
+B-near-zero,separate,3,lower,481 1577,124 126
+B-near-zero,separate,3,two,481 1577,127 126
+B-near-zero,separate,3,all,481 1577,128 129
+B-near-zero,separate,4,none,177 481 1425 1577,116 124 118 125
+B-near-zero,separate,4,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,separate,4,two,177 481 1425 1577,130 127 131 126
+B-near-zero,separate,4,all,177 481 1425 1577,130 128 131 129
+B-near-zero,separate,0,none,177 481 1425 1577,116 124 118 125
+B-near-zero,separate,0,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,separate,0,two,177 481 1425 1577,130 127 131 126
+B-near-zero,separate,0,all,177 481 1425 1577,130 128 131 129
+B-near-zero,bounds,1,none,,
+B-near-zero,bounds,1,lower,,
+B-near-zero,bounds,1,two,,
+B-near-zero,bounds,1,all,,
+B-near-zero,bounds,2,none,177 481 1425 1577,116 117 118 119
+B-near-zero,bounds,2,lower,177 481 1425 1577,120 121 122 123
+B-near-zero,bounds,2,two,,
+B-near-zero,bounds,2,all,,
+B-near-zero,bounds,3,none,481 1577,124 125
+B-near-zero,bounds,3,lower,481 1577,124 126
+B-near-zero,bounds,3,two,481 1577,127 126
+B-near-zero,bounds,3,all,481 1577,128 129
+B-near-zero,bounds,4,none,177 481 1425 1577,116 124 118 125
+B-near-zero,bounds,4,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,bounds,4,two,177 481 1425 1577,130 127 131 126
+B-near-zero,bounds,4,all,177 481 1425 1577,130 128 131 129
+B-near-zero,bounds,0,none,177 481 1425 1577,116 124 118 125
+B-near-zero,bounds,0,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,bounds,0,two,177 481 1425 1577,130 127 131 126
+B-near-zero,bounds,0,all,177 481 1425 1577,130 128 131 129
+B-near-zero,closed,1,none,,
+B-near-zero,closed,1,lower,,
+B-near-zero,closed,1,two,,
+B-near-zero,closed,1,all,,
+B-near-zero,closed,2,none,177 481 1425 1577,116 117 118 119
+B-near-zero,closed,2,lower,177 481 1425 1577,120 121 122 123
+B-near-zero,closed,2,two,,
+B-near-zero,closed,2,all,,
+B-near-zero,closed,3,none,481 1577,124 125
+B-near-zero,closed,3,lower,481 1577,124 126
+B-near-zero,closed,3,two,481 1577,127 126
+B-near-zero,closed,3,all,481 1577,128 129
+B-near-zero,closed,4,none,177 481 1425 1577,116 124 118 125
+B-near-zero,closed,4,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,closed,4,two,177 481 1425 1577,130 127 131 126
+B-near-zero,closed,4,all,177 481 1425 1577,130 128 131 129
+B-near-zero,closed,0,none,177 481 1425 1577,116 124 118 125
+B-near-zero,closed,0,lower,177 481 1425 1577,120 124 122 126
+B-near-zero,closed,0,two,177 481 1425 1577,130 127 131 126
+B-near-zero,closed,0,all,177 481 1425 1577,130 128 131 129
+B-at-zero,paired,1,none,,
+B-at-zero,paired,1,lower,,
+B-at-zero,paired,1,two,,
+B-at-zero,paired,1,all,,
+B-at-zero,paired,0,none,,
+B-at-zero,paired,0,lower,,
+B-at-zero,paired,0,two,,
+B-at-zero,paired,0,all,,
+B-at-zero,separate,1,none,,
+B-at-zero,separate,1,lower,,
+B-at-zero,separate,1,two,,
+B-at-zero,separate,1,all,,
+B-at-zero,separate,0,none,,
+B-at-zero,separate,0,lower,,
+B-at-zero,separate,0,two,,
+B-at-zero,separate,0,all,,
+B-at-zero,bounds,1,none,,
+B-at-zero,bounds,1,lower,,
+B-at-zero,bounds,1,two,,
+B-at-zero,bounds,1,all,,
+B-at-zero,bounds,0,none,,
+B-at-zero,bounds,0,lower,,
+B-at-zero,bounds,0,two,,
+B-at-zero,bounds,0,all,,
+B-at-zero,closed,1,none,,
+B-at-zero,closed,1,lower,,
+B-at-zero,closed,1,two,,
+B-at-zero,closed,1,all,,
+B-at-zero,closed,0,none,,
+B-at-zero,closed,0,lower,,
+B-at-zero,closed,0,two,,
+B-at-zero,closed,0,all,,
+half-negative,paired,1,none,,
+half-negative,paired,1,lower,,
+half-negative,paired,1,two,,
+half-negative,paired,1,all,,
+half-negative,paired,0,none,,
+half-negative,paired,0,lower,,
+half-negative,paired,0,two,,
+half-negative,paired,0,all,,
+half-negative,separate,1,none,,
+half-negative,separate,1,lower,,
+half-negative,separate,1,two,,
+half-negative,separate,1,all,,
+half-negative,separate,0,none,,
+half-negative,separate,0,lower,,
+half-negative,separate,0,two,,
+half-negative,separate,0,all,,
+half-negative,bounds,1,none,,
+half-negative,bounds,1,lower,,
+half-negative,bounds,1,two,,
+half-negative,bounds,1,all,,
+half-negative,bounds,0,none,,
+half-negative,bounds,0,lower,,
+half-negative,bounds,0,two,,
+half-negative,bounds,0,all,,
+half-negative,closed,1,none,,
+half-negative,closed,1,lower,,
+half-negative,closed,1,two,,
+half-negative,closed,1,all,,
+half-negative,closed,0,none,,
+half-negative,closed,0,lower,,
+half-negative,closed,0,two,,
+half-negative,closed,0,all,,
+half-unresolved,paired,1,none,,
+half-unresolved,paired,1,lower,,
+half-unresolved,paired,1,two,,
+half-unresolved,paired,1,all,,
+half-unresolved,paired,0,none,,
+half-unresolved,paired,0,lower,,
+half-unresolved,paired,0,two,,
+half-unresolved,paired,0,all,,
+half-unresolved,separate,1,none,,
+half-unresolved,separate,1,lower,,
+half-unresolved,separate,1,two,,
+half-unresolved,separate,1,all,,
+half-unresolved,separate,0,none,,
+half-unresolved,separate,0,lower,,
+half-unresolved,separate,0,two,,
+half-unresolved,separate,0,all,,
+half-unresolved,bounds,1,none,,
+half-unresolved,bounds,1,lower,,
+half-unresolved,bounds,1,two,,
+half-unresolved,bounds,1,all,,
+half-unresolved,bounds,0,none,,
+half-unresolved,bounds,0,lower,,
+half-unresolved,bounds,0,two,,
+half-unresolved,bounds,0,all,,
+half-unresolved,closed,1,none,,
+half-unresolved,closed,1,lower,,
+half-unresolved,closed,1,two,,
+half-unresolved,closed,1,all,,
+half-unresolved,closed,0,none,,
+half-unresolved,closed,0,lower,,
+half-unresolved,closed,0,two,,
+half-unresolved,closed,0,all,,
+beside-half,paired,1,none,,
+beside-half,paired,1,lower,,
+beside-half,paired,1,two,,
+beside-half,paired,1,all,,
+beside-half,paired,0,none,,
+beside-half,paired,0,lower,,
+beside-half,paired,0,two,,
+beside-half,paired,0,all,,
+beside-half,separate,1,none,,
+beside-half,separate,1,lower,,
+beside-half,separate,1,two,,
+beside-half,separate,1,all,,
+beside-half,separate,0,none,,
+beside-half,separate,0,lower,,
+beside-half,separate,0,two,,
+beside-half,separate,0,all,,
+beside-half,bounds,1,none,,
+beside-half,bounds,1,lower,,
+beside-half,bounds,1,two,,
+beside-half,bounds,1,all,,
+beside-half,bounds,0,none,,
+beside-half,bounds,0,lower,,
+beside-half,bounds,0,two,,
+beside-half,bounds,0,all,,
+beside-half,closed,1,none,,
+beside-half,closed,1,lower,,
+beside-half,closed,1,two,,
+beside-half,closed,1,all,,
+beside-half,closed,0,none,,
+beside-half,closed,0,lower,,
+beside-half,closed,0,two,,
+beside-half,closed,0,all,,
+zero-bound,paired,1,none,,
+zero-bound,paired,1,lower,,
+zero-bound,paired,1,two,,
+zero-bound,paired,1,all,,
+zero-bound,paired,0,none,,
+zero-bound,paired,0,lower,,
+zero-bound,paired,0,two,,
+zero-bound,paired,0,all,,
+zero-bound,separate,1,none,,
+zero-bound,separate,1,lower,,
+zero-bound,separate,1,two,,
+zero-bound,separate,1,all,,
+zero-bound,separate,0,none,,
+zero-bound,separate,0,lower,,
+zero-bound,separate,0,two,,
+zero-bound,separate,0,all,,
+zero-bound,bounds,1,none,,
+zero-bound,bounds,1,lower,,
+zero-bound,bounds,1,two,,
+zero-bound,bounds,1,all,,
+zero-bound,bounds,0,none,,
+zero-bound,bounds,0,lower,,
+zero-bound,bounds,0,two,,
+zero-bound,bounds,0,all,,
+zero-bound,closed,1,none,,
+zero-bound,closed,1,lower,,
+zero-bound,closed,1,two,,
+zero-bound,closed,1,all,,
+zero-bound,closed,0,none,,
+zero-bound,closed,0,lower,,
+zero-bound,closed,0,two,,
+zero-bound,closed,0,all,,
+full-error,paired,1,none,177 481 1425 1577,132 133 134 135
+full-error,paired,1,lower,177 481 1425 1577,136 137 138 139
+full-error,paired,1,two,,
+full-error,paired,1,all,,
+full-error,paired,2,none,177 481 1425 1577,140 141 142 143
+full-error,paired,2,lower,177 481 1425 1577,144 145 146 147
+full-error,paired,2,two,177 481 1425 1577,148 149 150 151
+full-error,paired,2,all,177 481 1425 1577,148 149 152 153
+full-error,paired,3,none,22 177 481 1425 1577 1893 2205,154 155 156 157 158 159 160
+full-error,paired,3,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,paired,3,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,paired,3,all,177 481 1425 1577,161 156 162 163
+full-error,paired,4,none,22 177 481 1425 1577 1893 2205,164 155 156 157 158 165 160
+full-error,paired,4,lower,22 177 481 1425 1577 1893 2205,166 155 156 157 158 167 160
+full-error,paired,4,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,paired,4,all,177 481 1425 1577,148 156 152 163
+full-error,paired,5,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,paired,5,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,paired,5,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,paired,5,all,177 481 1425 1577,169 170 171 172
+full-error,paired,0,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,paired,0,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,paired,0,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,paired,0,all,177 481 1425 1577,169 170 171 172
+full-error,separate,1,none,,
+full-error,separate,1,lower,,
+full-error,separate,1,two,,
+full-error,separate,1,all,,
+full-error,separate,2,none,177 481 1425 1577,132 133 134 135
+full-error,separate,2,lower,177 481 1425 1577,136 137 138 139
+full-error,separate,2,two,,
+full-error,separate,2,all,,
+full-error,separate,3,none,177 481 1425 1577,140 141 142 143
+full-error,separate,3,lower,177 481 1425 1577,144 145 146 147
+full-error,separate,3,two,177 481 1425 1577,148 149 150 151
+full-error,separate,3,all,177 481 1425 1577,148 149 152 153
+full-error,separate,4,none,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,4,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,4,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,4,all,481 1577,156 163
+full-error,separate,5,none,22 177 481 1425 1577 1893 2205,176 155 156 157 158 177 160
+full-error,separate,5,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,5,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,5,all,177 481 1425 1577,178 156 179 163
+full-error,separate,6,none,22 177 481 1425 1577 1893 2205,164 155 156 157 158 165 160
+full-error,separate,6,lower,22 177 481 1425 1577 1893 2205,166 155 156 157 158 167 160
+full-error,separate,6,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,separate,6,all,177 481 1425 1577,148 156 152 163
+full-error,separate,7,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,separate,7,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,separate,7,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,separate,7,all,177 481 1425 1577,169 170 171 172
+full-error,separate,0,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,separate,0,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,separate,0,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,separate,0,all,177 481 1425 1577,169 170 171 172
+full-error,bounds,1,none,177 481 1425 1577,132 133 134 135
+full-error,bounds,1,lower,177 481 1425 1577,136 137 138 139
+full-error,bounds,1,two,,
+full-error,bounds,1,all,,
+full-error,bounds,2,none,177 481 1425 1577,140 141 142 143
+full-error,bounds,2,lower,177 481 1425 1577,144 145 146 147
+full-error,bounds,2,two,177 481 1425 1577,148 149 150 151
+full-error,bounds,2,all,177 481 1425 1577,148 149 152 153
+full-error,bounds,3,none,22 177 481 1425 1577 1893 2205,176 155 156 157 158 177 160
+full-error,bounds,3,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,bounds,3,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,bounds,3,all,177 481 1425 1577,178 156 179 163
+full-error,bounds,4,none,22 177 481 1425 1577 1893 2205,164 155 156 157 158 165 160
+full-error,bounds,4,lower,22 177 481 1425 1577 1893 2205,166 155 156 157 158 167 160
+full-error,bounds,4,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,bounds,4,all,177 481 1425 1577,148 156 152 163
+full-error,bounds,5,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,bounds,5,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,bounds,5,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,bounds,5,all,177 481 1425 1577,169 170 171 172
+full-error,bounds,0,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,bounds,0,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,bounds,0,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,bounds,0,all,177 481 1425 1577,169 170 171 172
+full-error,closed,1,none,,
+full-error,closed,1,lower,,
+full-error,closed,1,two,,
+full-error,closed,1,all,,
+full-error,closed,2,none,177 481 1425 1577,132 133 134 135
+full-error,closed,2,lower,177 481 1425 1577,136 137 138 139
+full-error,closed,2,two,,
+full-error,closed,2,all,,
+full-error,closed,3,none,177 481 1425 1577,140 141 142 143
+full-error,closed,3,lower,177 481 1425 1577,144 145 146 147
+full-error,closed,3,two,177 481 1425 1577,148 149 150 151
+full-error,closed,3,all,177 481 1425 1577,148 149 152 153
+full-error,closed,4,none,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,4,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,4,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,4,all,481 1577,156 163
+full-error,closed,5,none,22 177 481 1425 1577 1893 2205,176 155 156 157 158 177 160
+full-error,closed,5,lower,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,5,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,5,all,177 481 1425 1577,178 156 179 163
+full-error,closed,6,none,22 177 481 1425 1577 1893 2205,164 155 156 157 158 165 160
+full-error,closed,6,lower,22 177 481 1425 1577 1893 2205,166 155 156 157 158 167 160
+full-error,closed,6,two,177 481 1425 1577 2205,155 156 157 158 160
+full-error,closed,6,all,177 481 1425 1577,148 156 152 163
+full-error,closed,7,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,closed,7,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,closed,7,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,closed,7,all,177 481 1425 1577,169 170 171 172
+full-error,closed,0,none,22 177 481 1425 1577 1893 2205,168 169 170 171 172 173 174
+full-error,closed,0,lower,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,closed,0,two,22 177 481 1425 1577 1893 2205,175 169 170 171 172 173 174
+full-error,closed,0,all,177 481 1425 1577,169 170 171 172
+fixed-22,paired,1,none,,
+fixed-22,paired,1,lower,,
+fixed-22,paired,1,two,,
+fixed-22,paired,1,all,,
+fixed-22,paired,2,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,2,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,2,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,2,all,481,181
+fixed-22,paired,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,3,all,177 481,185 181
+fixed-22,paired,0,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,paired,0,all,177 481,185 181
+fixed-22,separate,1,none,,
+fixed-22,separate,1,lower,,
+fixed-22,separate,1,two,,
+fixed-22,separate,1,all,,
+fixed-22,separate,2,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,2,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,2,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,2,all,481,181
+fixed-22,separate,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,3,all,177 481,185 181
+fixed-22,separate,0,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,separate,0,all,177 481,185 181
+fixed-22,bounds,1,none,,
+fixed-22,bounds,1,lower,,
+fixed-22,bounds,1,two,,
+fixed-22,bounds,1,all,,
+fixed-22,bounds,2,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,2,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,2,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,2,all,481,181
+fixed-22,bounds,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,3,all,177 481,185 181
+fixed-22,bounds,0,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,bounds,0,all,177 481,185 181
+fixed-22,closed,1,none,,
+fixed-22,closed,1,lower,,
+fixed-22,closed,1,two,,
+fixed-22,closed,1,all,,
+fixed-22,closed,2,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,2,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,2,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,2,all,481,181
+fixed-22,closed,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,3,all,177 481,185 181
+fixed-22,closed,0,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22,closed,0,all,177 481,185 181
+fixed-22-above,paired,1,none,,
+fixed-22-above,paired,1,lower,,
+fixed-22-above,paired,1,two,,
+fixed-22-above,paired,1,all,,
+fixed-22-above,paired,2,none,177 481,186 187
+fixed-22-above,paired,2,lower,177 481,188 189
+fixed-22-above,paired,2,two,,
+fixed-22-above,paired,2,all,,
+fixed-22-above,paired,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,3,all,481,181
+fixed-22-above,paired,4,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,4,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,4,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,4,all,177 481,185 181
+fixed-22-above,paired,5,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,paired,5,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,5,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,5,all,177 481,191 181
+fixed-22-above,paired,0,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,paired,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,paired,0,all,177 481,191 181
+fixed-22-above,separate,1,none,,
+fixed-22-above,separate,1,lower,,
+fixed-22-above,separate,1,two,,
+fixed-22-above,separate,1,all,,
+fixed-22-above,separate,2,none,177 481,186 187
+fixed-22-above,separate,2,lower,177 481,188 189
+fixed-22-above,separate,2,two,,
+fixed-22-above,separate,2,all,,
+fixed-22-above,separate,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,3,all,481,181
+fixed-22-above,separate,4,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,4,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,4,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,4,all,177 481,185 181
+fixed-22-above,separate,5,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,separate,5,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,5,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,5,all,177 481,191 181
+fixed-22-above,separate,0,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,separate,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,separate,0,all,177 481,191 181
+fixed-22-above,bounds,1,none,,
+fixed-22-above,bounds,1,lower,,
+fixed-22-above,bounds,1,two,,
+fixed-22-above,bounds,1,all,,
+fixed-22-above,bounds,2,none,177 481,186 187
+fixed-22-above,bounds,2,lower,177 481,188 189
+fixed-22-above,bounds,2,two,,
+fixed-22-above,bounds,2,all,,
+fixed-22-above,bounds,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,3,all,481,181
+fixed-22-above,bounds,4,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,4,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,4,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,4,all,177 481,185 181
+fixed-22-above,bounds,5,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,bounds,5,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,5,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,5,all,177 481,191 181
+fixed-22-above,bounds,0,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,bounds,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,bounds,0,all,177 481,191 181
+fixed-22-above,closed,1,none,,
+fixed-22-above,closed,1,lower,,
+fixed-22-above,closed,1,two,,
+fixed-22-above,closed,1,all,,
+fixed-22-above,closed,2,none,177 481,186 187
+fixed-22-above,closed,2,lower,177 481,188 189
+fixed-22-above,closed,2,two,,
+fixed-22-above,closed,2,all,,
+fixed-22-above,closed,3,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,3,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,3,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,3,all,481,181
+fixed-22-above,closed,4,none,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,4,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,4,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,4,all,177 481,185 181
+fixed-22-above,closed,5,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,closed,5,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,5,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,5,all,177 481,191 181
+fixed-22-above,closed,0,none,22 177 481 1425 1577 2205,190 180 181 182 183 184
+fixed-22-above,closed,0,lower,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,0,two,177 481 1425 1577 2205,180 181 182 183 184
+fixed-22-above,closed,0,all,177 481,191 181
+fixed-1893,paired,1,none,,
+fixed-1893,paired,1,lower,,
+fixed-1893,paired,1,two,,
+fixed-1893,paired,1,all,,
+fixed-1893,paired,2,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,paired,2,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,2,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,2,all,1577,198
+fixed-1893,paired,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,paired,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,3,all,1425 1577,199 198
+fixed-1893,paired,0,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,paired,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,paired,0,all,1425 1577,199 198
+fixed-1893,separate,1,none,,
+fixed-1893,separate,1,lower,,
+fixed-1893,separate,1,two,,
+fixed-1893,separate,1,all,,
+fixed-1893,separate,2,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,separate,2,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,2,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,2,all,1577,198
+fixed-1893,separate,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,separate,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,3,all,1425 1577,199 198
+fixed-1893,separate,0,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,separate,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,separate,0,all,1425 1577,199 198
+fixed-1893,bounds,1,none,,
+fixed-1893,bounds,1,lower,,
+fixed-1893,bounds,1,two,,
+fixed-1893,bounds,1,all,,
+fixed-1893,bounds,2,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,bounds,2,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,2,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,2,all,1577,198
+fixed-1893,bounds,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,bounds,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,3,all,1425 1577,199 198
+fixed-1893,bounds,0,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,bounds,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,bounds,0,all,1425 1577,199 198
+fixed-1893,closed,1,none,,
+fixed-1893,closed,1,lower,,
+fixed-1893,closed,1,two,,
+fixed-1893,closed,1,all,,
+fixed-1893,closed,2,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,closed,2,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,2,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,2,all,1577,198
+fixed-1893,closed,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,closed,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,3,all,1425 1577,199 198
+fixed-1893,closed,0,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893,closed,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893,closed,0,all,1425 1577,199 198
+fixed-1893-above,paired,1,none,,
+fixed-1893-above,paired,1,lower,,
+fixed-1893-above,paired,1,two,,
+fixed-1893-above,paired,1,all,,
+fixed-1893-above,paired,2,none,1425 1577,200 201
+fixed-1893-above,paired,2,lower,,
+fixed-1893-above,paired,2,two,,
+fixed-1893-above,paired,2,all,,
+fixed-1893-above,paired,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,paired,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,3,all,1577,198
+fixed-1893-above,paired,4,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,paired,4,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,4,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,4,all,1425 1577,199 198
+fixed-1893-above,paired,5,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,paired,5,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,5,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,5,all,1425 1577,203 198
+fixed-1893-above,paired,0,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,paired,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,paired,0,all,1425 1577,203 198
+fixed-1893-above,separate,1,none,,
+fixed-1893-above,separate,1,lower,,
+fixed-1893-above,separate,1,two,,
+fixed-1893-above,separate,1,all,,
+fixed-1893-above,separate,2,none,1425 1577,200 201
+fixed-1893-above,separate,2,lower,,
+fixed-1893-above,separate,2,two,,
+fixed-1893-above,separate,2,all,,
+fixed-1893-above,separate,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,separate,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,3,all,1577,198
+fixed-1893-above,separate,4,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,separate,4,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,4,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,4,all,1425 1577,199 198
+fixed-1893-above,separate,5,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,separate,5,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,5,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,5,all,1425 1577,203 198
+fixed-1893-above,separate,0,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,separate,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,separate,0,all,1425 1577,203 198
+fixed-1893-above,bounds,1,none,,
+fixed-1893-above,bounds,1,lower,,
+fixed-1893-above,bounds,1,two,,
+fixed-1893-above,bounds,1,all,,
+fixed-1893-above,bounds,2,none,1425 1577,200 201
+fixed-1893-above,bounds,2,lower,,
+fixed-1893-above,bounds,2,two,,
+fixed-1893-above,bounds,2,all,,
+fixed-1893-above,bounds,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,bounds,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,3,all,1577,198
+fixed-1893-above,bounds,4,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,bounds,4,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,4,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,4,all,1425 1577,199 198
+fixed-1893-above,bounds,5,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,bounds,5,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,5,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,5,all,1425 1577,203 198
+fixed-1893-above,bounds,0,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,bounds,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,bounds,0,all,1425 1577,203 198
+fixed-1893-above,closed,1,none,,
+fixed-1893-above,closed,1,lower,,
+fixed-1893-above,closed,1,two,,
+fixed-1893-above,closed,1,all,,
+fixed-1893-above,closed,2,none,1425 1577,200 201
+fixed-1893-above,closed,2,lower,,
+fixed-1893-above,closed,2,two,,
+fixed-1893-above,closed,2,all,,
+fixed-1893-above,closed,3,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,closed,3,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,3,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,3,all,1577,198
+fixed-1893-above,closed,4,none,177 481 1425 1577 2205,192 193 194 195 196
+fixed-1893-above,closed,4,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,4,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,4,all,1425 1577,199 198
+fixed-1893-above,closed,5,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,closed,5,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,5,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,5,all,1425 1577,203 198
+fixed-1893-above,closed,0,none,177 481 1425 1577 1893 2205,192 193 194 195 202 196
+fixed-1893-above,closed,0,lower,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,0,two,177 481 1425 1577 2205,192 197 194 195 196
+fixed-1893-above,closed,0,all,1425 1577,203 198
