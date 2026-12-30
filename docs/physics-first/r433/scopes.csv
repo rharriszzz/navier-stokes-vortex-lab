@@ -1,0 +1,89 @@
+scope,problem,case,width_mm,measurement,horizontal,eligible_orders,eligible_comparisons,geometries,order_ids
+1,pairs,lower,0.0,position,hidden,2340,1170,22 177 481 1425 1577 1893 2205,22 177 481 1425 1577 1893 2205
+2,pairs,lower,0.0,position,known,2340,1170,22 177 1425 1893 2205,22 177 1425 1893 2205
+3,pairs,lower,0.0,combined,hidden,9,9,,
+4,pairs,lower,0.0,combined,known,9,9,,
+5,pairs,lower,0.5,position,hidden,2940,1470,22 481 1425 1577 1893 2205,2366 2775 4045 4251 4675 5095
+6,pairs,lower,0.5,position,known,2940,1470,22 1425 1893 2205,2366 4045 4675 5095
+7,pairs,lower,0.5,combined,hidden,17,17,,
+8,pairs,lower,0.5,combined,known,17,17,,
+9,pairs,upper,0.0,position,hidden,3150,1575,22 177 481 1425 1577 1893 2205,5306 5515 5925 7195 7401 7825 8245
+10,pairs,upper,0.0,position,known,3150,1575,22 177 1425 1893 2205,5306 5515 7195 7825 8245
+11,pairs,upper,0.0,combined,hidden,0,0,,
+12,pairs,upper,0.0,combined,known,0,0,,
+13,pairs,upper,0.5,position,hidden,2940,1470,22 481 1425 1577 1893 2205,8456 8865 10135 10341 10765 11185
+14,pairs,upper,0.5,position,known,2940,1470,22 1425 1893 2205,8456 10135 10765 11185
+15,pairs,upper,0.5,combined,hidden,0,0,,
+16,pairs,upper,0.5,combined,known,0,0,,
+17,pairs,narrow,0.0,position,hidden,3150,1575,22 177 481 1425 1577 1893 2205,11396 11605 12015 13285 13491 13915 14335
+18,pairs,narrow,0.0,position,known,3150,1575,22 177 1425 1893 2205,11396 11605 13285 13915 14335
+19,pairs,narrow,0.0,combined,hidden,112,112,1425,13285
+20,pairs,narrow,0.0,combined,known,112,112,1425,13285
+21,pairs,narrow,0.1875,position,hidden,3150,1575,22 177 481 1425 1577 1893 2205,14546 14755 15165 16435 16641 17065 17485
+22,pairs,narrow,0.1875,position,known,3150,1575,22 177 1425 1893 2205,14546 14755 16435 17065 17485
+23,pairs,narrow,0.1875,combined,hidden,112,112,1425,16435
+24,pairs,narrow,0.1875,combined,known,112,112,1425,16435
+25,pairs,narrow,0.5,position,hidden,2940,1470,22 481 1425 1577 1893 2205,17696 18105 19375 19581 20005 20425
+26,pairs,narrow,0.5,position,known,2940,1470,22 1425 1893 2205,17696 19375 20005 20425
+27,pairs,narrow,0.5,combined,hidden,105,105,1425,19375
+28,pairs,narrow,0.5,combined,known,105,105,1425,19375
+29,pairs,wide,0.0,position,hidden,3150,1575,22 177 481 1425 1577 1893 2205,20636 20845 21255 22525 22731 23155 23575
+30,pairs,wide,0.0,position,known,3150,1575,22 177 1425 1893 2205,20636 20845 22525 23155 23575
+31,pairs,wide,0.0,combined,hidden,8,8,,
+32,pairs,wide,0.0,combined,known,8,8,,
+33,pairs,wide,0.46875,position,hidden,3150,1575,22 177 481 1425 1577 1893 2205,23786 23995 24405 25675 25881 26305 26725
+34,pairs,wide,0.46875,position,known,3150,1575,22 177 1425 1893 2205,23786 23995 25675 26305 26725
+35,pairs,wide,0.46875,combined,hidden,8,8,,
+36,pairs,wide,0.46875,combined,known,8,8,,
+37,pairs,wide,0.5,position,hidden,2940,1470,22 481 1425 1577 1893 2205,26936 27345 28615 28821 29245 29665
+38,pairs,wide,0.5,position,known,2940,1470,22 1425 1893 2205,26936 28615 29245 29665
+39,pairs,wide,0.5,combined,hidden,6,6,,
+40,pairs,wide,0.5,combined,known,6,6,,
+41,pairs,all,,position,hidden,29850,14925,22 177 481 1425 1577 1893 2205,22 177 481 1425 1577 1893 2205 2366 2775 4045 4251 4675 5095 5306 5515 5925 7195 7401 7825 8245 8456 8865 10135 10341 10765 11185 11396 11605 12015 13285 13491 13915 14335 14546 14755 15165 16435 16641 17065 17485 17696 18105 19375 19581 20005 20425 20636 20845 21255 22525 22731 23155 23575 23786 23995 24405 25675 25881 26305 26725 26936 27345 28615 28821 29245 29665
+42,pairs,all,,position,known,29850,14925,22 177 1425 1893 2205,22 177 1425 1893 2205 2366 4045 4675 5095 5306 5515 7195 7825 8245 8456 10135 10765 11185 11396 11605 13285 13915 14335 14546 14755 16435 17065 17485 17696 19375 20005 20425 20636 20845 22525 23155 23575 23786 23995 25675 26305 26725 26936 28615 29245 29665
+43,pairs,all,,combined,hidden,377,377,1425,13285 16435 19375
+44,pairs,all,,combined,known,377,377,1425,13285 16435 19375
+45,original,lower,0.0,position,hidden,120,120,,
+46,original,lower,0.0,position,known,120,120,,
+47,original,lower,0.0,combined,hidden,3,3,,
+48,original,lower,0.0,combined,known,3,3,,
+49,original,lower,0.5,position,hidden,140,140,,
+50,original,lower,0.5,position,known,140,140,,
+51,original,lower,0.5,combined,hidden,4,4,,
+52,original,lower,0.5,combined,known,4,4,,
+53,original,upper,0.0,position,hidden,140,140,,
+54,original,upper,0.0,position,known,140,140,,
+55,original,upper,0.0,combined,hidden,0,0,,
+56,original,upper,0.0,combined,known,0,0,,
+57,original,upper,0.5,position,hidden,140,140,,
+58,original,upper,0.5,position,known,140,140,,
+59,original,upper,0.5,combined,hidden,0,0,,
+60,original,upper,0.5,combined,known,0,0,,
+61,original,narrow,0.0,position,hidden,140,140,,
+62,original,narrow,0.0,position,known,140,140,,
+63,original,narrow,0.0,combined,hidden,10,10,,
+64,original,narrow,0.0,combined,known,10,10,,
+65,original,narrow,0.1875,position,hidden,140,140,,
+66,original,narrow,0.1875,position,known,140,140,,
+67,original,narrow,0.1875,combined,hidden,10,10,,
+68,original,narrow,0.1875,combined,known,10,10,,
+69,original,narrow,0.5,position,hidden,140,140,,
+70,original,narrow,0.5,position,known,140,140,,
+71,original,narrow,0.5,combined,hidden,10,10,,
+72,original,narrow,0.5,combined,known,10,10,,
+73,original,wide,0.0,position,hidden,140,140,,
+74,original,wide,0.0,position,known,140,140,,
+75,original,wide,0.0,combined,hidden,4,4,,
+76,original,wide,0.0,combined,known,4,4,,
+77,original,wide,0.46875,position,hidden,140,140,,
+78,original,wide,0.46875,position,known,140,140,,
+79,original,wide,0.46875,combined,hidden,4,4,,
+80,original,wide,0.46875,combined,known,4,4,,
+81,original,wide,0.5,position,hidden,140,140,,
+82,original,wide,0.5,position,known,140,140,,
+83,original,wide,0.5,combined,hidden,4,4,,
+84,original,wide,0.5,combined,known,4,4,,
+85,original,all,,position,hidden,1380,1380,,
+86,original,all,,position,known,1380,1380,,
+87,original,all,,combined,hidden,49,49,,
+88,original,all,,combined,known,49,49,,

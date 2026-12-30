@@ -22,12 +22,16 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Where does “unresolved” end?** The two edges can be at [different distances from zero](docs/physics-first/RING_LAG_EDGES.md). At one modeled reading, admitting a single additional offset changes the minimum from one saved count to four. Compare known displacements on both sides of an independently checked zero before relying on either edge.
 
-**How can we check those edges?** Move a reference in opposite directions from zero. If both moves cover the same distance, [both readings must allow that distance](docs/physics-first/RING_LAG_STEPS.md). In the modeled example this rules out the extra offset and one saved count suffices. We still need to verify the actual displacements through the filled tank.
+**How can we check those edges?** Move a reference in opposite directions from zero. If both moves cover the same distance, [both readings must allow that distance](docs/physics-first/RING_LAG_STEPS.md). In the modeled example this rules out the extra offset and one saved count suffices.
+
+**How close is close enough?** In that example, allowing [any difference between the moves](docs/physics-first/RING_LAG_MISMATCH.md) brings back the extra offset. Four counts are needed again. A tighter calibration reading protects the one-count result through **0.02 µm** of mismatch. We still need to check both endpoints and the zero through the filled tank.
 
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R433 · 30 December 2026 UTC.** [How closely must opposite calibration steps agree?](docs/physics-first/RING_LAG_MISMATCH.md) With the original Narrow readings and both signed circulation changes, any positive allowance for mismatch removes the guarantee. In A even four counts can agree. In B the minimum rises from one to four. With other readings, the same targets retain the smaller choices through 0.02 µm in one test and strictly below 0.04 µm in another. [Figure](docs/physics-first/r433/lag_mismatch.png) · [Reader and thresholds](docs/physics-first/r433/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R432 · 30 December 2026 UTC.** [Can paired calibration steps settle a saved record?](docs/physics-first/RING_LAG_STEPS.md) In two modeled Narrow examples with both signed circulation changes, equal and opposite steps narrow the possible edges of the unresolved band. In A two saved counts suffice where even four could otherwise agree. In B one suffices where four would otherwise be needed. The actual step magnitudes must be checked through the filled tank. [Figure](docs/physics-first/r432/lag_steps.png) · [Reader and examples](docs/physics-first/r432/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

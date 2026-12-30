@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 30 December 2026 UTC · Through [scientific R432](RING_LAG_STEPS.md)*
+*Project overview · 30 December 2026 UTC · Through [scientific R433](RING_LAG_MISMATCH.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -76,7 +76,7 @@ In the first case the sign alone and a reading with any positive error each leav
 
 There are still useful choices. For any positive bound on the true offset, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. The [count table](r429/REPLAY.md#all-ten-maps) gives the other ranges.
 
-**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. [Equal and opposite calibration steps](#what-if-we-can-only-bracket-the-calibration-steps) can settle the question even when we know only a range for each edge. We still need to know how closely the two steps must agree. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. [Equal and opposite calibration steps](#what-if-we-can-only-bracket-the-calibration-steps) can settle the question even when we know only a range for each edge. In both original examples [any positive allowance for unequal steps](#how-closely-must-the-two-steps-agree) removes that guarantee. Other calibration readings can give a positive margin. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -467,6 +467,18 @@ Now suppose a second pair of steps resolves both signs. The positive reading all
 Checking each reading separately would allow two different distances. That would leave us needing four counts in B. In the other example even four might agree. In water we would need to measure both displacements through the filled tank and keep their raw positions. Matching commands alone cannot establish that the pattern moved the same distance both ways. How closely would the distances have to agree?
 
 [Check a saved record](r432/REPLAY.md#reader) · [When two pairs contradict each other](r432/REPLAY.md#what-separate-bounds-lose) · [What is hardest to do in water?](RING_LAG_STEPS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## How closely must the two steps agree?
+
+In B above, let the positive step be 0.200 µm and the negative one 0.201 µm. Each fits its own reading. A negative edge exactly 0.20 µm from zero would let the negative step resolve, while the target at −0.20 µm still counts as unresolved. The lone negative point returns and the lower facing count no longer suffices. The same argument works for [any positive mismatch allowance](RING_LAG_MISMATCH.md).
+
+We can keep the target and change the calibration reading. Suppose the positive step can be at most 0.18 µm. If the two distances differ by at most 0.02 µm, the negative step cannot exceed 0.20 µm. Since that step resolved, the edge must be strictly closer. **One count suffices through 0.02 µm**, including equality.
+
+![The original records have no positive margin for unequal steps. Other readings can protect the same count choices through 0.02 µm or strictly below 0.04 µm. A separate example distinguishes when the history, target and a four-count match become possible.](r433/lag_mismatch.png)
+
+Why save the raw positions in the tank? If the zero we use moves to the right, the distance to the right endpoint gets shorter and the distance to the left endpoint gets longer. A zero error can therefore enter the difference twice. Check the zero, both endpoints, the approach direction and changes over time. These examples give no measured camera accuracy.
+
+[Check a record](r433/REPLAY.md#reader) · [Why equality matters](r433/REPLAY.md#isolated-contacts) · [What is hardest to do in water?](RING_LAG_MISMATCH.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
