@@ -14110,3 +14110,11 @@ Stopped at the shared zero comparison. No full historical suite, new sample, rel
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Retain daisy. Mac released. No transfer. `released: no`. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Synchronized at 31a1dcb36c6913914d0a3efe46a93ec2c1571bc8 and verified published start d351de123e77adfb68dca45f60f084cfdfc8df5f. One worktree, no stashes. Research delivery and verification pending at this entry. Keep main at ac54afd21fb1fd893b7393c23997c08b201dbf80.
 
 Use `/new` after verified publication because the shared-zero proof, reader and examples are saved. Send `Continue` on daisy. The [next task](SESSION_HANDOFF.md#next-task) asks how far the physical zero could move between consecutive checks before the decision changes. Recover R434, vary only the per-transition bound and verify sharp thresholds, actual assignments, simultaneous attainment, certificates and the clean replay. Stop at that comparison or an earlier prerequisite, scientific, resource, ownership or decision stop. Use GPT-6.3 Astra at high reasoning. Recommend xhigh for a difficult proof of ordered constraints or simultaneous attainment and GPT-6.2 Sol at medium for routine packaging after agreement.
+
+## R448 · 2026-12-30 · How far can the zero move between consecutive checks?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R435. Verify the archive and reproduce R434 from a fresh export before new science. At fixed zero radius and mismatch cap vary the maximum change in the zero position between successive calibration pairs. Keep their order, one fixed direction band, one saved record and separate fixed phase and direction references. Find exact thresholds and contact flags, check reversal and reordering, edge ranges and simultaneous attainment, including both Narrow records and the 26-order example. Verify actual assignments, order identities, minima and certificates independently. Supply reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Preserve the scientific, resource, ownership and stopping conditions. Publish the scoped start and delivery on the research branch only.
