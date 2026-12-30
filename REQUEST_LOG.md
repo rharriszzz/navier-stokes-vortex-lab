@@ -14078,3 +14078,11 @@ For production compare gap, tilt, circulation and core profiles at a common age 
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Retain daisy. Mac released. No transfer. `released: no`. On research/water-vortex-limits tracking origin/research/water-vortex-limits. Synchronized at f55ef5a77b9ff4c13ac76579bcd39d76a22c66e0 and verified published start 7667c19b9155bd2b5cb754c54cbfd2737fd7b85e. One worktree, no stashes. Research delivery and verification pending at this entry. Keep main at ac54afd21fb1fd893b7393c23997c08b201dbf80.
 
 Use `/new` after verified publication because the mismatch analysis and reproducible examples are saved. Send `Continue` on daisy. The [next task](SESSION_HANDOFF.md#next-task) asks how one common uncertain zero position on the displacement scale constrains the raw endpoints for a saved record. Recover R433, check sharp feasibility and match thresholds, assignments, certificates and the clean replay. Stop at that comparison or an earlier prerequisite, scientific, resource, ownership or decision stop. Use GPT-6.3 Astra at high reasoning. Recommend xhigh if the common zero and edge proof is difficult or GPT-6.2 Sol at medium for routine packaging after agreement.
+
+## R447 · 2026-12-30 · One shared zero position in the calibration checks
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R434. Verify the archive and reproduce R433 from a fresh export before new science. Use the raw endpoint intervals and a fixed mismatch cap. Determine the sharp limits as the uncertainty in one common zero position varies, keeping one direction band and a separate fixed phase reference. Compare a zero per pair, both Narrow records, the limiting cases, tight edge ranges and simultaneous attainment. Verify assignments, order identities, minima and certificates independently. Supply a reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Preserve all scientific, resource, ownership and stopping conditions. Publish the scoped start and delivery on the research branch only.
