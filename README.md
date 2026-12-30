@@ -26,10 +26,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **How close is close enough?** In that example, allowing [any difference between the moves](docs/physics-first/RING_LAG_MISMATCH.md) brings back the extra offset. Four counts are needed again. A tighter calibration reading protects the one-count result through **0.02 µm** of mismatch. We still need to check both endpoints and the zero through the filled tank.
 
+**Did both checks start from the same zero?** In a [new calibration of that record](docs/physics-first/RING_LAG_ZERO.md), moving the zero shortens one displacement and lengthens the other. Their sum stays fixed. With both signed changes in circulation, saving the lower facing count then rules out a match. If the two checks can use different zeros within ±0.02 µm, four counts are needed. Save both endpoint positions and the timed zero checks.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R434 · 30 December 2026 UTC.** [Can one checked zero change what we need to save?](docs/physics-first/RING_LAG_ZERO.md) In the new calibration of Narrow B, keep both signed changes in circulation and allow ±0.02 µm uncertainty in the zero position. One saved count suffices if both checks use the same zero. Separate zeros require four. Keeping only the range of each edge loses that distinction. In another modeled record, 26 disjoint comparisons can match across settings, at most 20 at one setting. [Figure](docs/physics-first/r434/lag_zero.png) · [Reader and thresholds](docs/physics-first/r434/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R433 · 30 December 2026 UTC.** [How closely must opposite calibration steps agree?](docs/physics-first/RING_LAG_MISMATCH.md) With the original Narrow readings and both signed circulation changes, any positive allowance for mismatch removes the guarantee. In A even four counts can agree. In B the minimum rises from one to four. With other readings, the same targets retain the smaller choices through 0.02 µm in one test and strictly below 0.04 µm in another. [Figure](docs/physics-first/r433/lag_mismatch.png) · [Reader and thresholds](docs/physics-first/r433/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
