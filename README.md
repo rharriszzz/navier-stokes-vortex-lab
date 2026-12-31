@@ -30,10 +30,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Could the zero move and come back?** In [a five-check example](docs/physics-first/RING_LAG_SEQUENCE.md), the same exact zero at both ends leaves room for motion in between. At 0.015 µm per transition, putting the informative check in the middle gives it twice as much room to move as putting it second. That changes the least number of counts to save from one to four.
 
+**Which zero reading matters most?** In [that five-check model](docs/physics-first/RING_LAG_READINGS.md), a reading of zero at the middle check with ±0.020 µm uncertainty is enough to protect the one-count decision. Four perfect zero readings at the other checks cannot do that on their own. A bound on how far the zero moved can lose the location that mattered.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R436 · 31 December 2026 UTC.** [Which zero reading matters most?](docs/physics-first/RING_LAG_READINGS.md) In the five-check Narrow B model, keep positions and both signed changes in circulation. A middle reading of 0 ± 0.020 µm lets one saved count suffice. Even exact readings of 0 at the other four checks leave us needing four counts if we miss the middle. With all five readings at 0, keeping just the sharp limit on motion cuts the one-count margin from 0.020 to 0.005 µm of reading error. [Figure](docs/physics-first/r436/lag_readings.png) · [Reader and thresholds](docs/physics-first/r436/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R435 · 31 December 2026 UTC.** [How far can the zero move between checks?](docs/physics-first/RING_LAG_SEQUENCE.md) The same five observations can require one saved count or four. In modeled Narrow B, keep both signed changes in circulation, fix the zero at the beginning and end, and allow 0.015 µm of motion per transition. One count suffices with the informative check second or fourth. Put it third and four are needed. A return to the starting position can hide a larger excursion in the middle. [Figure](docs/physics-first/r435/lag_sequence.png) · [Reader and thresholds](docs/physics-first/r435/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

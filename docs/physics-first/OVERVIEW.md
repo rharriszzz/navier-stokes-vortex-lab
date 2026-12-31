@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 31 December 2026 UTC · Through [scientific R435](RING_LAG_SEQUENCE.md)*
+*Project overview · 31 December 2026 UTC · Through [scientific R436](RING_LAG_READINGS.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -515,6 +515,20 @@ The informative check ends the backward step at −0.18 µm. For a misleading ma
 That gives us a question to ask of the tank measurements. Did independent zero readings, taken through the filled tank at each check, constrain the motion closely enough? Keep the readings, their uncertainties and times. A fit shows that a particular sequence could have happened. Returning to the start alone leaves the middle in doubt.
 
 [Worked example](RING_LAG_SEQUENCE.md) · [Follow one match](r435/REPLAY.md#follow-one-match-from-the-raw-record) · [Check a record](r435/REPLAY.md#reader) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## Which zero reading matters most?
+
+Keep the informative check in the middle. Now let each of the five checks have its own independent reading of the physical zero. Keep positions and both signed changes in circulation. Suppose every zero reading is **0 ± 0.010 µm**.
+
+One fit keeps the zero stationary. Another goes from +0.010 to −0.010 µm in a single step. Both give the same answer for the record. The middle zero cannot exceed +0.020 µm, so **one count suffices**.
+
+![Two sequences of five zero positions. The larger change stays inside all the reading intervals. A smaller change can reach a position that permits a match only after the individual readings are discarded. The lower plot shows the error limits protecting one count.](r436/lag_readings.png)
+
+What if we kept only the largest possible change, 0.020 µm? The red sequence changes by at most 0.015 µm per step but reaches +0.0275 µm in the middle. A misleading match then becomes possible. Four counts are needed under that weaker description of the calibration.
+
+**The middle reading alone protects one count through an error of 0.020 µm.** Exact readings at all four other checks cannot do that if the middle one is missing. This gives a practical reason to keep the readings and their uncertainties alongside the raw positions and times. It leaves open whether the same physical zero can be located that closely through water, or whether one error might affect all the readings.
+
+[Worked example](RING_LAG_READINGS.md) · [Why equality matters](r436/REPLAY.md#why-contact-matters) · [Check a record](r436/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_READINGS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
