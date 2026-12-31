@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 30 December 2026 UTC · Through [scientific R434](RING_LAG_ZERO.md)*
+*Project overview · 31 December 2026 UTC · Through [scientific R435](RING_LAG_SEQUENCE.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -78,7 +78,11 @@ There are still useful choices. For any positive bound on the true offset, with 
 
 **What can we conclude from one reading?** In the second example an [unresolved direction](#what-can-one-calibration-report-tell-us) can still come with a reading that rules out every match. Which counts we actually saved matters. The [two edges](#what-if-the-two-edges-are-at-different-distances-from-zero) need not be equally far from zero. [Equal and opposite calibration steps](#what-if-we-can-only-bracket-the-calibration-steps) can settle the question even when we know only a range for each edge. In both original examples [any positive allowance for unequal steps](#how-closely-must-the-two-steps-agree) removes that guarantee. Other calibration readings can give a positive margin.
 
-**Why keep the positions as well as the distances?** When every displacement starts from [one physical zero](#did-the-reference-stay-at-the-same-zero), we can test whether a single position explains all the observations. In one example this reduces the requirement from four saved counts to one. Keep the endpoint positions and the time of every zero check. [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**Why keep the positions as well as the distances?** When every displacement starts from [one physical zero](#did-the-reference-stay-at-the-same-zero), we can test whether a single position explains all the observations. In one example this reduces the requirement from four saved counts to one. Keep the endpoint positions and the time of every zero check.
+
+**Why keep the order?** A reference can move and return by the last check. In [a five-check example](#could-the-zero-move-and-come-back), the same observations can call for one count or four depending on which comes third.
+
+[Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -495,6 +499,22 @@ The second plot asks how many comparisons could match at the same setting. With 
 We can check whether one zero fits the raw endpoints. To establish how stable it really was, repeat the zero check through the filled tank, keep the times and directions of approach, and compare the readings. The examples give no measured accuracy in water.
 
 [Check a record](r434/REPLAY.md#reader) · [Which shortcuts survive](r434/REPLAY.md#which-shortcuts-survive) · [What is hardest to do in water?](RING_LAG_ZERO.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## Could the zero move and come back?
+
+In the two checks above, a match with the lower count needs the first zero below +0.01 µm and the second above +0.01 µm. They can be as close as we like on opposite sides of that point. [Any positive allowance for motion](r435/REPLAY.md#the-narrow-b-corner) can therefore change the decision from one count to four.
+
+A different calibration of the same Narrow B reading has a margin we can calculate. Keep both signed changes in circulation. Make five checks, fixing the zero exactly at the beginning and end. One of the three interior checks tells us how far the negative edge can be from zero. The other two leave room for motion.
+
+Suppose the zero can move by at most 0.015 µm between checks. At the second check it can be at most 0.015 µm from the starting position. At the fourth it has to be within that same distance to get back in time. **At the middle check it can be twice as far away.**
+
+![Two orders of the same five observations. The allowed zero reaches 0.015 µm at check two and 0.030 µm at check three. Moving the informative check from second to third changes the minimum from one count to four.](r435/lag_sequence.png)
+
+The informative check ends the backward step at −0.18 µm. For a misleading match, that step must have traveled **more than** 0.20 µm. Its starting position must therefore be above +0.02 µm. Only the middle check can reach it. At exactly +0.02 µm the step would be too short to resolve against the required edge.
+
+That gives us a question to ask of the tank measurements. Did independent zero readings, taken through the filled tank at each check, constrain the motion closely enough? Keep the readings, their uncertainties and times. A fit shows that a particular sequence could have happened. Returning to the start alone leaves the middle in doubt.
+
+[Worked example](RING_LAG_SEQUENCE.md) · [Follow one match](r435/REPLAY.md#follow-one-match-from-the-raw-record) · [Check a record](r435/REPLAY.md#reader) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 

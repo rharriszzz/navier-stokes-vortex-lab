@@ -28,10 +28,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Did both checks start from the same zero?** In a [new calibration of that record](docs/physics-first/RING_LAG_ZERO.md), moving the zero shortens one displacement and lengthens the other. Their sum stays fixed. With both signed changes in circulation, saving the lower facing count then rules out a match. If the two checks can use different zeros within ±0.02 µm, four counts are needed. Save both endpoint positions and the timed zero checks.
 
+**Could the zero move and come back?** In [a five-check example](docs/physics-first/RING_LAG_SEQUENCE.md), the same exact zero at both ends leaves room for motion in between. At 0.015 µm per transition, putting the informative check in the middle gives it twice as much room to move as putting it second. That changes the least number of counts to save from one to four.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R435 · 31 December 2026 UTC.** [How far can the zero move between checks?](docs/physics-first/RING_LAG_SEQUENCE.md) The same five observations can require one saved count or four. In modeled Narrow B, keep both signed changes in circulation, fix the zero at the beginning and end, and allow 0.015 µm of motion per transition. One count suffices with the informative check second or fourth. Put it third and four are needed. A return to the starting position can hide a larger excursion in the middle. [Figure](docs/physics-first/r435/lag_sequence.png) · [Reader and thresholds](docs/physics-first/r435/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R434 · 30 December 2026 UTC.** [Can one checked zero change what we need to save?](docs/physics-first/RING_LAG_ZERO.md) In the new calibration of Narrow B, keep both signed changes in circulation and allow ±0.02 µm uncertainty in the zero position. One saved count suffices if both checks use the same zero. Separate zeros require four. Keeping only the range of each edge loses that distinction. In another modeled record, 26 disjoint comparisons can match across settings, at most 20 at one setting. [Figure](docs/physics-first/r434/lag_zero.png) · [Reader and thresholds](docs/physics-first/r434/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
