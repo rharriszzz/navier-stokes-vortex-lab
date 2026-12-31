@@ -14192,3 +14192,11 @@ Stopped at independent readings. No full historical suite, new sample, release, 
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Retain daisy. Mac released. No transfer. `released: no`. On `research/water-vortex-limits` tracking `origin/research/water-vortex-limits`. Synchronized at 652c7aa8d9384996c905d4738c388820509541b6. Verified the published start 46d429df7f2fcee18445173b08424a034666024c. One worktree, no stashes or remaining scientific workers. Scoped research delivery and verification pending at this entry. Leave `main` at ac54afd21fb1fd893b7393c23997c08b201dbf80.
 
 Use `/new` after verified publication because the comparison, proof, reader and replay are saved. Send `Continue` on daisy for [the next task](SESSION_HANDOFF.md#next-task). Test the effect of a shared error in the zero readings. Recover R436. Fix independent error and vary only the bound on one common additive correction. Compare with independent corrections and verify sharp motion and saved-count decisions. Stop at that comparison or an earlier prerequisite, scientific, resource, ownership or decision stop. Use GPT-6.3 Astra at high reasoning, xhigh for difficult proofs. Use GPT-6.2 Sol at medium for routine replay and packaging after agreement. Return to Astra at high for a discrepancy or new scientific judgment.
+
+## R452 · 2026-12-31 · What if one error affects every reading of the physical zero?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R437. Verify the archive and reproduce R436 in a fresh disk export before new science. At fixed independent error vary only the bound on one additive correction shared across the linear zero readings. Compare with separate corrections. Determine sharp motion limits with contact and exact history, target, match and saved-count decisions. Check the continuum independently, including actual assignments, order identities, signed links, simultaneous attainment, minima and certificates. Provide reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow in water separately. Keep the scientific, ownership, resource and stopping conditions. Publish the scoped start and delivery only on the research branch.
