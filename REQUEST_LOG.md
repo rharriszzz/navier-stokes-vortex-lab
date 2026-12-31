@@ -14118,3 +14118,11 @@ User request
 > continue
 
 **Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R435. Verify the archive and reproduce R434 from a fresh export before new science. At fixed zero radius and mismatch cap vary the maximum change in the zero position between successive calibration pairs. Keep their order, one fixed direction band, one saved record and separate fixed phase and direction references. Find exact thresholds and contact flags, check reversal and reordering, edge ranges and simultaneous attainment, including both Narrow records and the 26-order example. Verify actual assignments, order identities, minima and certificates independently. Supply reader, figure, tables, tests and clean replay. Revisit producing and measuring the flow separately. Preserve the scientific, resource, ownership and stopping conditions. Publish the scoped start and delivery on the research branch only.
+
+## R449 · 2026-12-31 · Check the interrupted R448 step
+
+User request
+
+> the previous step may have been interrupted.
+
+**In progress.** Check what survived on daisy, preserve it and recover the unfinished same-owner R448 comparison (scientific R435). The R448 start at `cfb3d5d` is published, with no completion. The 38 untracked files are all in the R435 scope. No pull over local work. Confirm the last verified results and process state from repository and workload evidence. Finish only the existing comparison and its checks and delivery under R448's authorization if the recorded gates permit. No new continuation, transfer, allocation or change to main.
