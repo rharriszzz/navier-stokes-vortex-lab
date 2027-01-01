@@ -14226,3 +14226,11 @@ Stopped at the shared correction comparison. No full historical suite, new sampl
 PC/WSL2 daisy, rharris, Linux x86_64, /home/rharris/git/navier-stokes-vortex-lab. Retain daisy. Mac released. No transfer. `released: no`. On `research/water-vortex-limits` tracking `origin/research/water-vortex-limits`. Synchronized at 032dc7261e447cccbbb587ea9d4d3b0ca6149ac5. Verified published start 6aeeb491386f5cb8dab94d9c4d4a627d39dfa55f. One worktree, no stashes or remaining scientific workers. Scoped research delivery and verification pending at this entry. Leave `main` at ac54afd21fb1fd893b7393c23997c08b201dbf80.
 
 Use `/new` after verified publication because the comparison, proof, reader and replay are saved. Send `Continue` on daisy for [the next task](SESSION_HANDOFF.md#next-task). Recover R437. Test how the results change if one scale offset affects both raw endpoints as well as the zero indications. Keep the physical radius fixed independently. Verify motion and saved decisions for every bound. Stop at this comparison or an earlier prerequisite, scientific, resource, ownership or decision stop. Use GPT-6.3 Astra at high reasoning, xhigh for difficult proofs about shared corrections and simultaneous matches. Use GPT-6.2 Sol at medium for routine replay and packaging after agreement. Return to Astra at high if a check disagrees or the scientific interpretation changes.
+
+## R454 · 2027-01-01 UTC · Which scale supplies the endpoints?
+
+User request
+
+> continue
+
+**Started.** One [bounded comparison](SESSION_HANDOFF.md#next-task) on daisy, scientific R438. Preserve the local R453 entry and handoff separately. Verified byte-for-byte recovery before the clean fast-forward pull at `dd002a5`. Recover R437 in full before new science. Compare one common additive correction to the zero indications alone with applying it to both endpoints at every check as well. Hold the physical radius fixed independently. Vary only the correction bound. Test translation, sharp motion and contact, saved decisions, order identities, actual assignments, simultaneous matches, certificates and minima. Supply a reader, figure, tables, independent tests and clean replay. Revisit production and measurement in water separately. Stop at this comparison or an earlier recorded stop. Publish the scoped start and delivery on the research branch only.
