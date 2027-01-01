@@ -2,9 +2,13 @@
 
 *Project overview · 1 January 2027 UTC · Through [scientific R438](RING_LAG_REFERENCE.md)*
 
-[Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
+[Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Measurement goal](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
+
+**[What can a picture of a vortex miss?](../literature/2027-01-01/LOOPS.md)** Two flows can give the same average velocity on every square we measure and the same circulation around the core. Different amounts of water can still cross its outline. In the [Lower placement with full squares](RING_VELOCITY.md#which-reading-leaves-the-least-room), our estimate of the slowing falls short by 0.93448%. At a 9 mm gap that leaves [0.05817 percentage points](r379/summary.csv) before the 1% limit after allowing four times the numerical sensitivity. [Next we want to bound what the readings miss](../../SESSION_HANDOFF.md#next-task).
+
+**[The 2026 literature](../literature/2027-01-01/README.md) adds a warning about measuring a core.** In an idealized inviscid [ring collision](../literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) spin intensifies while the wake takes more of the circulation. Track how much of the original circulation remains in the section, including when its contour first stops closing. To produce the rings, check repeatability at the same age. [The new wall controls](../literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) can vary over a whole patch. The papers leave the capabilities of a real port open.
 
 ## What we have learned
 
@@ -36,7 +40,7 @@ I’d look for three results, in order.
 
 **How much harder would it be to shrink the radius severalfold?** In a [separate calculation for a straight vortex](README.md#dimensional-estimates), the stretching rate needed just to hold the radius of fastest swirl steady is about 0.05 per second at 10 mm, 0.56 at 3 mm and 5 at 1 mm. Holding a tenth of the radius takes [100 times the stretching rate](README.md#reference-b--what-stretching-would-have-to-supply) in that model. These are three hypothetical flows. We have yet to show a way to get from one to the next.
 
-Our [next calculation](#what-we-want-to-measure-next) tackles one measurement problem in the first test. Predicting how long the pair can tighten is a separate challenge. Our [rotating-water calculation](DISK_MASS_BALANCE.md) still misses an accuracy target for the rate of spin. We need to resolve that error and [check one ring in three dimensions](RING_EVOLUTION_DESIGN.md#qualification-before-a-pair-run) before trusting a prediction for two.
+Our [measurement study](#what-we-want-to-measure-next) tackles one measurement problem in the first test. Predicting how long the pair can tighten is a separate challenge. Our [rotating-water calculation](DISK_MASS_BALANCE.md) still misses an accuracy target for the rate of spin. We need to resolve that error and [check one ring in three dimensions](RING_EVOLUTION_DESIGN.md#qualification-before-a-pair-run) before trusting a prediction for two.
 
 ## What might go wrong first?
 
@@ -86,7 +90,7 @@ There are still useful choices. For any positive bound on the true offset, with 
 
 **Which scale located the endpoints?** A displacement cancels from a difference if both positions use the same scale. But an independent reference may limit where the zero can actually be. In [two examples](#which-scale-located-the-endpoints) that distinction decides whether one count suffices or we need four, even when the possible motions agree exactly.
 
-[Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+[Next task](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 
@@ -398,11 +402,11 @@ Per unit distance along flight, changing separation at fixed midpoint has about 
 
 ![The lower facing gap and upper far gap separate all comparisons here. Four choices of readings work with positions alone, and ten work with both signed circulation changes.](r422/gaps.png)
 
-**What if calibration gives a range?** Keep the two starting heights and four signed movements. At 0.8 µm spacing the same two reference counts separate the groups when the shift lies anywhere from 0 to 0.2 µm, or anywhere from −0.2 to 0 µm. [Crossing zero](RING_INTERVALS.md) changes the answer. Even with all four counts, a range from −0.001 to +0.001 µm can leave 36 conflicts, three with both signed circulation changes. A range of the same width starting at zero leaves none. Keep both endpoints and test known displacements through the filled tank. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**What if calibration gives a range?** Keep the two starting heights and four signed movements. At 0.8 µm spacing the same two reference counts separate the groups when the shift lies anywhere from 0 to 0.2 µm, or anywhere from −0.2 to 0 µm. [Crossing zero](RING_INTERVALS.md) changes the answer. Even with all four counts, a range from −0.001 to +0.001 µm can leave 36 conflicts, three with both signed circulation changes. A range of the same width starting at zero leaves none. Keep both endpoints and test known displacements through the filled tank. [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ![Equal widths can leave different numbers of conflicting records. At 0.8 µm spacing, an exact shift of −0.3 µm still leaves three conflicts with both signed circulation changes.](r423/intervals.png)
 
-**Can we tell which vertical grid leads?** Suppose the center shift could be anywhere from −0.001 to +0.001 µm at 0.8 µm spacing. Keep both starting heights, four movements and the two chosen counts. [Saving the sign of the alignment difference](RING_LAG_SIGN.md) rules out all three circulation matches if the difference is at most 0.2 µm. With known horizontal alignment it also rules out every position match. With unknown horizontal alignment, 20 position matches remain even with all four counts and a difference as small as 0.001 µm. Test whether calibration through the filled tank can resolve the sign near zero and the half-step wrap. [Next calculation](../../SESSION_HANDOFF.md#next-task)
+**Can we tell which vertical grid leads?** Suppose the center shift could be anywhere from −0.001 to +0.001 µm at 0.8 µm spacing. Keep both starting heights, four movements and the two chosen counts. [Saving the sign of the alignment difference](RING_LAG_SIGN.md) rules out all three circulation matches if the difference is at most 0.2 µm. With known horizontal alignment it also rules out every position match. With unknown horizontal alignment, 20 position matches remain even with all four counts and a difference as small as 0.001 µm. Test whether calibration through the filled tank can resolve the sign near zero and the half-step wrap. [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ![One record gives one step above the far center and the other gives two. Saving this count, the lower facing count and the sign rules out all three circulation conflicts through a 0.2 µm allowance.](r424/lag_sign.png)
 
@@ -452,7 +456,7 @@ In B the center shift lies between −0.001 and +0.001 µm. At a reading of +0.0
 
 These are exact boundaries in the model. The tank check would repeat known displacements through zero, each edge and the wrap from both directions. Compare the raw positions, calibration endpoints and both answers. Check the zero independently before interpreting unequal distances to the two edges.
 
-[Audit a saved record](r430/REPLAY.md#reader) · [Every direction in both examples](RING_LAG_REPORT.md#how-to-use-the-reading) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Audit a saved record](r430/REPLAY.md#reader) · [Every direction in both examples](RING_LAG_REPORT.md#how-to-use-the-reading) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## What if the two edges are at different distances from zero?
 
@@ -464,7 +468,7 @@ Why can one point matter so much? The reading reaches from +0.10 to +0.60 µm. E
 
 A tank check would pair known opposite displacements about an independently checked zero. Record the answers at both edges and the wrap from both directions. Repeat later to see whether the boundaries move. The example gives no measured threshold for a camera.
 
-[The saved marks](r431/REPLAY.md#the-two-offsets-in-example-b) · [Check the full edge ranges](r431/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_EDGES.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[The saved marks](r431/REPLAY.md#the-two-offsets-in-example-b) · [Check the full edge ranges](r431/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_EDGES.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## What if we can only bracket the calibration steps?
 
@@ -476,7 +480,7 @@ Now suppose a second pair of steps resolves both signs. The positive reading all
 
 Checking each reading separately would allow two different distances. That would leave us needing four counts in B. In the other example even four might agree. In water we would need to measure both displacements through the filled tank and keep their raw positions. Matching commands alone cannot establish that the pattern moved the same distance both ways. How closely would the distances have to agree?
 
-[Check a saved record](r432/REPLAY.md#reader) · [When two pairs contradict each other](r432/REPLAY.md#what-separate-bounds-lose) · [What is hardest to do in water?](RING_LAG_STEPS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Check a saved record](r432/REPLAY.md#reader) · [When two pairs contradict each other](r432/REPLAY.md#what-separate-bounds-lose) · [What is hardest to do in water?](RING_LAG_STEPS.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## How closely must the two steps agree?
 
@@ -488,7 +492,7 @@ We can keep the target and change the calibration reading. Suppose the positive 
 
 Why save the raw positions in the tank? If the zero we use moves to the right, the distance to the right endpoint gets shorter and the distance to the left endpoint gets longer. A zero error can therefore enter the difference twice. Check the zero, both endpoints, the approach direction and changes over time. These examples give no measured camera accuracy.
 
-[Check a record](r433/REPLAY.md#reader) · [Why equality matters](r433/REPLAY.md#isolated-contacts) · [What is hardest to do in water?](RING_LAG_MISMATCH.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Check a record](r433/REPLAY.md#reader) · [Why equality matters](r433/REPLAY.md#isolated-contacts) · [What is hardest to do in water?](RING_LAG_MISMATCH.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## Did the reference stay at the same zero?
 
@@ -502,7 +506,7 @@ The second plot asks how many comparisons could match at the same setting. With 
 
 We can check whether one zero fits the raw endpoints. To establish how stable it really was, repeat the zero check through the filled tank, keep the times and directions of approach, and compare the readings. The examples give no measured accuracy in water.
 
-[Check a record](r434/REPLAY.md#reader) · [Which shortcuts survive](r434/REPLAY.md#which-shortcuts-survive) · [What is hardest to do in water?](RING_LAG_ZERO.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Check a record](r434/REPLAY.md#reader) · [Which shortcuts survive](r434/REPLAY.md#which-shortcuts-survive) · [What is hardest to do in water?](RING_LAG_ZERO.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## Could the zero move and come back?
 
@@ -518,7 +522,7 @@ The informative check ends the backward step at −0.18 µm. For a misleading ma
 
 That gives us a question to ask of the tank measurements. Did independent zero readings, taken through the filled tank at each check, constrain the motion closely enough? Keep the readings, their uncertainties and times. A fit shows that a particular sequence could have happened. Returning to the start alone leaves the middle in doubt.
 
-[Worked example](RING_LAG_SEQUENCE.md) · [Follow one match](r435/REPLAY.md#follow-one-match-from-the-raw-record) · [Check a record](r435/REPLAY.md#reader) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Worked example](RING_LAG_SEQUENCE.md) · [Follow one match](r435/REPLAY.md#follow-one-match-from-the-raw-record) · [Check a record](r435/REPLAY.md#reader) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## Which zero reading matters most?
 
@@ -532,7 +536,7 @@ What if we kept only the largest possible change, 0.020 µm? The red sequence ch
 
 **The middle reading alone protects one count through an error of 0.020 µm.** Exact readings at all four other checks cannot do that if the middle one is missing. This gives a practical reason to keep the readings and their uncertainties alongside the raw positions and times. It leaves open whether the same physical zero can be located that closely through water, or whether one error might affect all the readings.
 
-[Worked example](RING_LAG_READINGS.md) · [Why equality matters](r436/REPLAY.md#why-contact-matters) · [Check a record](r436/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_READINGS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Worked example](RING_LAG_READINGS.md) · [Why equality matters](r436/REPLAY.md#why-contact-matters) · [Check a record](r436/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_READINGS.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## What if every zero reading shares one error?
 
@@ -546,7 +550,7 @@ If each reading can take a separate correction, the middle zero can reach +0.025
 
 **Which readings would we keep?** At these allowances, keep the middle reading and a reading at either fixed end. The [test of all 32 subsets](r437/REPLAY.md#which-readings-to-keep) also explains why the middle reading on its own no longer suffices. For a tank record, keep the raw positions and how each was measured. If the endpoints and zero are read on the same scale, its offset may affect both.
 
-[Worked example](RING_LAG_BIAS.md) · [Why the sign of a change matters](r437/REPLAY.md#the-same-absolute-changes) · [Check a record](r437/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_BIAS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Worked example](RING_LAG_BIAS.md) · [Why the sign of a change matters](r437/REPLAY.md#the-same-absolute-changes) · [Check a record](r437/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_BIAS.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## Which scale located the endpoints?
 
@@ -562,7 +566,7 @@ On the left the zero can rise from +0.005 to +0.015 µm. That crosses the blue l
 
 Within each plot the two interpretations agree on **every possible physical path and correction** before the record is tested. Even a perfect list of possible movements would leave out which scale the endpoints came from. For a tank check, record the reference for each position, including how we established the physical limit.
 
-[Worked examples](RING_LAG_REFERENCE.md) · [Missing readings](r438/REPLAY.md#an-unread-middle) · [Check a record](r438/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_REFERENCE.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+[Worked examples](RING_LAG_REFERENCE.md) · [Missing readings](r438/REPLAY.md#an-unread-middle) · [Check a record](r438/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_REFERENCE.md#what-is-hardest-to-do-in-water) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 

@@ -4,6 +4,10 @@
 
 Picture two rings of spinning water approaching each other, like smoke rings in air. Can one stretch the other enough to make its core tighten and spin faster?
 
+**1 January 2027 · [What can a picture of a vortex miss?](docs/literature/2027-01-01/LOOPS.md)** Two flows can give exactly the same average velocity in every measured square and the same circulation around a core, yet differ in how much water crosses its outline. [Next we want to bound the difference](SESSION_HANDOFF.md#next-task) for one existing 9 mm example.
+
+**[What changed in Navier–Stokes research in 2026?](docs/literature/2027-01-01/README.md)** Two groups report singularities from smooth initial motion with no external force. For the tank, a [study of colliding rings](docs/literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) points to a different risk. A core can spin faster while losing circulation to its wake. [Read and search offline](docs/literature/2027-01-01/index.html) · [Which wall inputs do the proofs use?](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use)
+
 **[Research highlights](docs/physics-first/OVERVIEW.md#what-we-have-learned)** · **[How far we have to go](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water)** · **[What might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first)** · [Run the animation](#quick-start)
 
 One [simulated ring](docs/physics-first/OVERVIEW.md#the-same-ring-gave-us-two-answers) looked thinner from one direction while its effective cross-sectional area grew **1.46% in 20 milliseconds**. Adding a second ring slowed the initial spreading in [all nine modeled releases](docs/physics-first/RING_SENSITIVITY.md). In six, the area holding half the original circulation began to shrink.
@@ -36,7 +40,7 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Did the same scale locate the endpoints too?** If so, its displacement cancels when we subtract two readings. The zero still has to fit inside a physical interval located independently. In [two modeled examples](docs/physics-first/RING_LAG_REFERENCE.md), we can agree on every possible motion of the zero and still disagree about whether to save one count or four. Keep the source of each position along with its value.
 
-**[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
+**[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next task](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
