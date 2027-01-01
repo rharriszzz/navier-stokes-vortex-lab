@@ -106,6 +106,83 @@ append an INTERRUPTED note with checkpoints/process state and keep its STARTED
 record open. `released: no` on a completed task retains the machine as next
 owner; it does not mean the old agent should continue running.
 
+## Prevent idle sleep on daisy
+
+For every active turn on this project in WSL on daisy, ask **Windows**
+to keep running while allowing the display to turn off. After the
+read-only ownership checks, use the working checkout, including when
+the actual work will run in a disk export.
+
+```sh
+python3 -ISB docs/workflow/keep_awake.py start
+```
+
+Expect `active`, `power=AC`, `system_required=1` and the remaining seconds.
+The request covers this checkout and Codex thread across shell calls.
+Start again on resume or after compaction. The same command renews it.
+Use `status` to check without extending it. Before a batch, cover its
+full expected duration with margin. For example, use
+`python3 -ISB docs/workflow/keep_awake.py start --minutes 180` for a
+two-hour replay. Renew before expiry at ordinary command boundaries
+throughout longer work, including unattended work. The default is
+30 minutes per renewal with a maximum of 240. These are limits on an
+abandoned power request, separate from user time targets and worker
+limits. Never interrupt a running check to renew.
+
+Keep the request through checks, authorized publication and delivery of
+the reply, including when reporting a blocker or handoff. **As the last
+command before the final reply**, replace the long request in this
+checkout and thread with a two-minute one.
+
+```sh
+python3 -ISB docs/workflow/keep_awake.py start --minutes 2
+```
+
+Expect `active` and about 120 seconds left. Send the reply while the
+request is still active. Windows releases it at the deadline. If work
+continues, renew with the normal duration. On 1 January daisy went to
+sleep [25 milliseconds after the request ended](REPLAY_SIGNALS.md#sleep-while-sending-the-reply).
+Immediate release can delay the reply for hours.
+
+For an explicit release or an idle wait with no message left to deliver,
+use the following command and verify `released` or `inactive`.
+
+```sh
+python3 -ISB docs/workflow/keep_awake.py stop
+```
+
+The [WSL helper](keep_awake.py) owns a pipe to a
+[Windows process](keep_awake.ps1). Closing the pipe releases the request.
+Windows also expires the request on its own clock if WSL freezes.
+No installation, admin rights, display request, input simulation or
+power-plan edit is needed.
+The helper runs separately from the timed callers, limits, signal
+observer and scientific environment. Run it from the main checkout
+even after changing to scratch. A different thread or terminal has
+its own request.
+
+If activation fails, check WSL interop and report the missing protection.
+If power is on battery or unknown, report the limitation before relying
+on unattended operation. [Windows can end the request](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-powersetrequest)
+on battery in Modern Standby or when the user requests sleep. Respect
+explicit sleep, lid and power actions. Keep the original clock checks,
+time limits and attempt rules in all cases.
+
+To test activation, renewal, shortening for delivery, isolation, normal
+release, loss of the owner and host expiry during a pause, use the opt-in
+[workflow tests](../../tests/test_keep_awake.py). They start disposable
+power requests on this PC and leave the current thread's request alone.
+
+```sh
+VORTEX_POWER_TEST=1 python3 -BS -m unittest tests.test_keep_awake tests.test_replay_signals
+```
+
+In R454 the [first clean marks10 timing](../physics-first/r438/resources.txt)
+included 25,851.462179 s of Windows Modern Standby sleep on AC. The
+two WSL elapsed clocks missed almost all that time. See the
+[clock investigation](REPLAY_SIGNALS.md#when-the-wall-and-elapsed-clocks-disagree)
+for how to check a recurrence.
+
 ## When to check a time target
 
 **R395 · 24 December 2026.** For a timed run, record the original UTC
