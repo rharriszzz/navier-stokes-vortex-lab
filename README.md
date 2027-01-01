@@ -34,10 +34,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **What if the same scale is off every time?** Suppose it may shift each reading by up to 0.015 µm on top of an individual error of 0.010 µm. In [the five-check model](docs/physics-first/RING_LAG_BIAS.md), the raw positions at either end fix the zero there. Reading it at that end limits the error shared with the middle reading. One count still suffices. If each reading can shift separately, four are needed.
 
+**Did the same scale locate the endpoints too?** If so, its displacement cancels when we subtract two readings. The zero still has to fit inside a physical interval located independently. In [two modeled examples](docs/physics-first/RING_LAG_REFERENCE.md), we can agree on every possible motion of the zero and still disagree about whether to save one count or four. Keep the source of each position along with its value.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R438 · 1 January 2027 UTC.** [Which scale located the endpoints?](docs/physics-first/RING_LAG_REFERENCE.md) In two modeled Narrow B examples the physical zero can follow exactly the same paths under either calibration. Keep positions and both signed changes in circulation. In the first example, reading the endpoints on the same scale as the zero reduces the minimum from four counts to one. In the second, an independently fixed physical interval reverses that result. [Figure](docs/physics-first/r438/lag_reference.png) · [Reader and thresholds](docs/physics-first/r438/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R437 · 31 December 2026 UTC.** [When does a shared error help?](docs/physics-first/RING_LAG_BIAS.md) In modeled Narrow B, keep positions and both signed changes in circulation. All five zero readings indicate 0 with individual uncertainty of ±0.010 µm. Allow another ±0.015 µm for an offset in the scale. With one offset throughout, the middle reading and either fixed end check protect a single saved count. With separate offsets, four counts are needed. Even knowing every possible absolute change [can hide a decisive difference in direction](docs/physics-first/r437/REPLAY.md#the-same-absolute-changes). [Figure](docs/physics-first/r437/lag_bias.png) · [Reader and thresholds](docs/physics-first/r437/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

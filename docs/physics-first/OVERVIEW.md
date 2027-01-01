@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 31 December 2026 UTC · Through [scientific R437](RING_LAG_BIAS.md)*
+*Project overview · 1 January 2027 UTC · Through [scientific R438](RING_LAG_REFERENCE.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -83,6 +83,8 @@ There are still useful choices. For any positive bound on the true offset, with 
 **Why keep the order?** A reference can move and return by the last check. In [a five-check example](#could-the-zero-move-and-come-back), the same observations can call for one count or four depending on which comes third.
 
 **Why keep the source of each error?** In [that same record](#what-if-every-zero-reading-shares-one-error), one fixed end check can help us interpret the middle reading if both readings share an unknown scale offset. Let the two offsets vary independently and the number of counts we need rises from one to four.
+
+**Which scale located the endpoints?** A displacement cancels from a difference if both positions use the same scale. But an independent reference may limit where the zero can actually be. In [two examples](#which-scale-located-the-endpoints) that distinction decides whether one count suffices or we need four, even when the possible motions agree exactly.
 
 [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
@@ -545,6 +547,22 @@ If each reading can take a separate correction, the middle zero can reach +0.025
 **Which readings would we keep?** At these allowances, keep the middle reading and a reading at either fixed end. The [test of all 32 subsets](r437/REPLAY.md#which-readings-to-keep) also explains why the middle reading on its own no longer suffices. For a tank record, keep the raw positions and how each was measured. If the endpoints and zero are read on the same scale, its offset may affect both.
 
 [Worked example](RING_LAG_BIAS.md) · [Why the sign of a change matters](r437/REPLAY.md#the-same-absolute-changes) · [Check a record](r437/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_BIAS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## Which scale located the endpoints?
+
+Suppose we read both ends of a calibration step on the same scale as the zero. If the scale shifts, all three readings shift together. The difference between an endpoint and the zero stays the same. In the five-check example above the middle reading now suffices on its own. It tells us how far the zero can lie from the two indicated endpoints.
+
+There is a catch. The physical zero still has to fit inside an interval located independently of that scale. To see why this matters, take two checks that both read 0. Keep both signed changes in circulation. In these examples we need four counts if the first zero can fall strictly below a threshold and the second strictly above it. Otherwise one count suffices.
+
+![Two plots of possible physical zero positions against the common correction. On the left the fixed threshold alone can be crossed. On the right the threshold that moves with the scale alone can be crossed.](r438/lag_reference.png)
+
+Choose one correction along the horizontal axis. The two checks can use any heights in the same shaded vertical slice. The solid blue line applies when another reference located the endpoints. The dashed line applies when the same scale located them.
+
+On the left the zero can rise from +0.005 to +0.015 µm. That crosses the blue line. A correction of +0.010 µm puts the dashed line beyond reach. On the right the physical zero can never rise above +0.010 µm. It can only touch the blue line. But the correction can bring the dashed line down to +0.005 µm, where the zero can cross it.
+
+Within each plot the two interpretations agree on **every possible physical path and correction** before the record is tested. Even a perfect list of possible movements would leave out which scale the endpoints came from. For a tank check, record the reference for each position, including how we established the physical limit.
+
+[Worked examples](RING_LAG_REFERENCE.md) · [Missing readings](r438/REPLAY.md#an-unread-middle) · [Check a record](r438/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_REFERENCE.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 
