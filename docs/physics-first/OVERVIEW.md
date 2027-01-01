@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 1 January 2027 UTC · Through [scientific R438](RING_LAG_REFERENCE.md)*
+*Project overview · [1 January 2027 highlights](WHAT_A_MAP_MISSES.md) · Detailed studies through [scientific R438](RING_LAG_REFERENCE.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Measurement goal](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 

@@ -1,6 +1,6 @@
 # Current session handoff
 
-**R460 · 1 January 2027 UTC · [What a velocity map can miss](docs/literature/2027-01-01/LOOPS.md)** · [Literature review](docs/literature/2027-01-01/README.md) · [Wall controls](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) · [Offline reader](docs/literature/2027-01-01/index.html) · [Catalogue](docs/literature/2027-01-01/papers.csv) · [Next task](#next-task)
+**R460 · 1 January 2027 UTC · [What a velocity map can miss](docs/literature/2027-01-01/LOOPS.md)** · [Highlights and strategy](docs/physics-first/WHAT_A_MAP_MISSES.md) · [Literature review](docs/literature/2027-01-01/README.md) · [Wall controls](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) · [Offline reader](docs/literature/2027-01-01/index.html) · [Catalogue](docs/literature/2027-01-01/papers.csv) · [Next task](#next-task)
 
 **Recommendation.** The owner requested recent literature in place of the next calculation and authorized useful publication. Keep further reading targeted. The wall comparison is complete. Next, [check how much flow one map can hide](#next-task) at the existing 9 mm gap. The [independent-zero comparison](#deferred-independent-zero-comparison-after-r438) remains deferred. No new scientific calculation has begun. After verifying both publications use **`/new`**, then `Continue` on daisy, because this is a saved boundary between the review and a separate measurement study. No outstanding owner decision, open Continue session or transfer.
 

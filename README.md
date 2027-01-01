@@ -4,7 +4,7 @@
 
 Picture two rings of spinning water approaching each other, like smoke rings in air. Can one stretch the other enough to make its core tighten and spin faster?
 
-**1 January 2027 · [What can a picture of a vortex miss?](docs/literature/2027-01-01/LOOPS.md)** Two flows can give exactly the same average velocity in every measured square and the same circulation around a core, yet differ in how much water crosses its outline. [Next we want to bound the difference](SESSION_HANDOFF.md#next-task) for one existing 9 mm example.
+**1 January 2027 · [What can a picture of a vortex miss?](docs/physics-first/WHAT_A_MAP_MISSES.md)** [Two flows](docs/literature/2027-01-01/LOOPS.md) can give exactly the same average velocity in every measured square and the same circulation around a core, yet differ in how much water crosses its outline. [Next we want to bound the difference](SESSION_HANDOFF.md#next-task) for one existing 9 mm example.
 
 **[What changed in Navier–Stokes research in 2026?](docs/literature/2027-01-01/README.md)** Two groups report singularities from smooth initial motion with no external force. For the tank, a [study of colliding rings](docs/literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) points to a different risk. A core can spin faster while losing circulation to its wake. [Read and search offline](docs/literature/2027-01-01/index.html) · [Which wall inputs do the proofs use?](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use)
 
