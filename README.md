@@ -32,10 +32,14 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 **Which zero reading matters most?** In [that five-check model](docs/physics-first/RING_LAG_READINGS.md), a reading of zero at the middle check with ±0.020 µm uncertainty is enough to protect the one-count decision. Four perfect zero readings at the other checks cannot do that on their own. A bound on how far the zero moved can lose the location that mattered.
 
+**What if the same scale is off every time?** Suppose it may shift each reading by up to 0.015 µm on top of an individual error of 0.010 µm. In [the five-check model](docs/physics-first/RING_LAG_BIAS.md), the raw positions at either end fix the zero there. Reading it at that end limits the error shared with the middle reading. One count still suffices. If each reading can shift separately, four are needed.
+
 **[Read the illustrated project overview](docs/physics-first/OVERVIEW.md)** · [Earlier retrospective](PROJECT_ASSESSMENT.md) · [Next calculation](SESSION_HANDOFF.md#next-task) · [Research milestone](PROJECT_DIRECTION.md#when-to-update-main)
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R437 · 31 December 2026 UTC.** [When does a shared error help?](docs/physics-first/RING_LAG_BIAS.md) In modeled Narrow B, keep positions and both signed changes in circulation. All five zero readings indicate 0 with individual uncertainty of ±0.010 µm. Allow another ±0.015 µm for an offset in the scale. With one offset throughout, the middle reading and either fixed end check protect a single saved count. With separate offsets, four counts are needed. Even knowing every possible absolute change [can hide a decisive difference in direction](docs/physics-first/r437/REPLAY.md#the-same-absolute-changes). [Figure](docs/physics-first/r437/lag_bias.png) · [Reader and thresholds](docs/physics-first/r437/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R436 · 31 December 2026 UTC.** [Which zero reading matters most?](docs/physics-first/RING_LAG_READINGS.md) In the five-check Narrow B model, keep positions and both signed changes in circulation. A middle reading of 0 ± 0.020 µm lets one saved count suffice. Even exact readings of 0 at the other four checks leave us needing four counts if we miss the middle. With all five readings at 0, keeping just the sharp limit on motion cuts the one-count margin from 0.020 to 0.005 µm of reading error. [Figure](docs/physics-first/r436/lag_readings.png) · [Reader and thresholds](docs/physics-first/r436/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

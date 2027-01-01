@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 31 December 2026 UTC · Through [scientific R436](RING_LAG_READINGS.md)*
+*Project overview · 31 December 2026 UTC · Through [scientific R437](RING_LAG_BIAS.md)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -81,6 +81,8 @@ There are still useful choices. For any positive bound on the true offset, with 
 **Why keep the positions as well as the distances?** When every displacement starts from [one physical zero](#did-the-reference-stay-at-the-same-zero), we can test whether a single position explains all the observations. In one example this reduces the requirement from four saved counts to one. Keep the endpoint positions and the time of every zero check.
 
 **Why keep the order?** A reference can move and return by the last check. In [a five-check example](#could-the-zero-move-and-come-back), the same observations can call for one count or four depending on which comes third.
+
+**Why keep the source of each error?** In [that same record](#what-if-every-zero-reading-shares-one-error), one fixed end check can help us interpret the middle reading if both readings share an unknown scale offset. Let the two offsets vary independently and the number of counts we need rises from one to four.
 
 [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Reliable sign](#when-do-we-need-both-measurements) · [Unresolved direction](#what-if-the-direction-is-unresolved-near-zero) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
@@ -529,6 +531,20 @@ What if we kept only the largest possible change, 0.020 µm? The red sequence ch
 **The middle reading alone protects one count through an error of 0.020 µm.** Exact readings at all four other checks cannot do that if the middle one is missing. This gives a practical reason to keep the readings and their uncertainties alongside the raw positions and times. It leaves open whether the same physical zero can be located that closely through water, or whether one error might affect all the readings.
 
 [Worked example](RING_LAG_READINGS.md) · [Why equality matters](r436/REPLAY.md#why-contact-matters) · [Check a record](r436/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_READINGS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
+
+## What if every zero reading shares one error?
+
+Suppose the same scale is used to read the zero at all five checks. We know its offset only to **±0.015 µm**. Each reading still has a separate allowance of **±0.010 µm**. Could a true middle position above +0.020 µm now appear to be 0?
+
+The raw endpoint positions independently fix the zero at the first and last checks. The scale also reads 0 there. So the shared correction has to fit inside ±0.010 µm. Otherwise the individual error at an end would have to exceed its allowance. Add the middle reading’s own allowance and the middle zero can just reach +0.020 µm. The misleading match needs it to go farther. **One saved count still suffices.**
+
+![A sequence with the middle zero at +0.02375 µm fits separate corrections. The correction needed there falls outside the interval allowed by the end checks. The bottom plot shows when the minimum increases from one to four saved counts.](r437/lag_bias.png)
+
+If each reading can take a separate correction, the middle zero can reach +0.025 µm and we need four counts. We also need four if the correction is shared but both end checks locate the zero only to ±0.010 µm. In that last case the largest possible change between consecutive checks stays at 0.020 µm. A shared shift can move both ends of a difference together.
+
+**Which readings would we keep?** At these allowances, keep the middle reading and a reading at either fixed end. The [test of all 32 subsets](r437/REPLAY.md#which-readings-to-keep) also explains why the middle reading on its own no longer suffices. For a tank record, keep the raw positions and how each was measured. If the endpoints and zero are read on the same scale, its offset may affect both.
+
+[Worked example](RING_LAG_BIAS.md) · [Why the sign of a change matters](r437/REPLAY.md#the-same-absolute-changes) · [Check a record](r437/REPLAY.md#reader) · [What is hardest to do in water?](RING_LAG_BIAS.md#what-is-hardest-to-do-in-water) · [Next calculation](../../SESSION_HANDOFF.md#next-task)
 
 ## How much does the release matter?
 

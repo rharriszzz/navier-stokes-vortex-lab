@@ -1,0 +1,1011 @@
+Scientific R437 · Request R452 · 31 December 2026 to 1 January 2027 UTC
+When does a shared error in the zero readings help?
+PC/WSL2 daisy, rharris, Linux x86_64. Same owner, no transfer.
+research/water-vortex-limits, synchronized at
+032dc7261e447cccbbb587ea9d4d3b0ca6149ac5.
+Published start 6aeeb491386f5cb8dab94d9c4d4a627d39dfa55f.
+No one-use reservation or historical allocation.
+
+One bounded comparison. Local ext4 disk scratch and raw logs outside Git.
+One numerical thread, 1,536 MiB address space, 420 s per command and phase.
+Separate sequential callers. Preserve each result before the next caller.
+See REPLAY.md, replay.sh and ../r387/phases.sh. Numerical Python 3.12.16,
+NumPy 2.5.5, SciPy 1.17.1. Plot Python 3.14.4, NumPy 2.3.5, Matplotlib
+3.10.7+dfsg1 with Agg. Extended checks and reader use the numerical
+Python with -BS. GNU time reports seconds, peak RSS in KiB and exit code.
+Phase totals include their components. Recorded UTC, realtime,
+monotonic and boot clocks for bounded callers. The maximum clock
+differences in the totals compare these three elapsed clocks.
+Memory event counters unchanged in accepted runs. The optional daisy
+signal observer passed seven disposable tests three times. Used
+it for traces, the repeated R436 starts, R437 starts and all
+extended parts in both replays and in development.
+
+R436 prerequisite replay
+2026-12-31T19:13:15.022048+00:00 through 2026-12-31T21:08:04.699537+00:00
+Before new science compared 49,702 entries and 29 R374 interruption
+hashes on disk, in Git and in a fresh export of the published start.
+Rechecked after the phases and after the extended checks. Verified
+every generated product, all seven sets of extended counters and both
+digests of the 120 reader commands. Also parsed the printed answers.
+The 1,624 target thresholds in that tally plus 66 calibration-only
+thresholds are the 1,690 grouped together in the earlier record.
+49702 entries + 29 R374 interruption hashes, 2422 data paths, 2390 distinct hashes, 197 source paths
+Verified disk, export and Git 6aeeb491386f5cb8dab94d9c4d4a627d39dfa55f including sources 2424 paths, 2392 distinct blobs.
+Inputs 1531 plan 1f22f04d5cc4cc3c16a7eb0e545fed5b01261c2b21112bf7a6679473688af38d manifest 3622f93c7e182a366ed4ad92a7073bf577ec27c76f41d0a34f95b49b0dcea54f
+Results 43 manifest cb9fcabfc8b03a6a9bc0f63c01f33607a058b8d84d55bed8006de7cfb05d3065
+120 reader commands, 98 named cases, 98 in examples, 23 phases, 63 extended commands, 2 front page invocations
+24 tables, 159799 rows, every count matches
+167 links and fragments verified. Headers, tables and whitespace checked.
+
+Check                         seconds      KiB RSS exit
+export436                     1.92        170,668    0
+before436                     1.01         33,444    0
+env436                        0.07         28,744    0
+plot436                       0.16         50,792    0
+signaltests436                0.52         16,556    0
+preservation436               0.25         27,976    0
+reverify436                   2.08         33,376    0
+signalagain436                0.60         16,268    0
+review436                     0.34         24,172    0
+repeatcheck436                0.19         28,044    0
+phase_totals436               0.56         26,396    0
+after_phases436               1.79         33,336    0
+extra_totals436               0.04         14,592    0
+commands436                  20.17         30,436    0
+printed436                    1.90         87,568    0
+after_extended436             2.22         33,360    0
+
+Interrupted R436 starts caller
+The first invocation started at 2026-12-31T19:35:01.205189Z.
+The outer caller returned 143 without an end record, outer timing
+or diagnostic. Its last stdout write was at 19:36:56.969629339Z.
+That write is not a completion time. No sender, cause, elapsed time
+or outer peak is inferred. Both verification messages, 10 inner timers
+with exit zero and 39 complete matching products survived. No worker
+remained. Cgroup memory events were all zero. There was no indication
+of a time or memory refusal or failed scientific check.
+
+Kept all 66 files, including the incomplete caller evidence, on local
+disk. SHA-256 of the preserved inventory
+d8f84c5a5a1e2b633a02b8500cae873f5153dd849f207e826ff4e8fe5cf49202
+Rechecked identity, owner, boot, environment, processes, live tips,
+archive, 358 products in the seven earlier phases and the signal
+observer. Repeated only this ordinary phase in a fresh output
+directory with the same limits and the observer. Its 39 products
+and 10 inner logs agreed byte for byte. Only this complete call
+enters the phase totals. The UTC span includes the interruption.
+66 files preserved, SHA-256 of record d8f84c5a5a1e2b633a02b8500cae873f5153dd849f207e826ff4e8fe5cf49202
+prerequisites 0 identical products 12 component timers
+maps 54 identical products 8 component timers
+traces 51 identical products 8 component timers
+comparisons 74 identical products 14 component timers
+response 101 identical products 25 component timers
+rounding 37 identical products 10 component timers
+recording 41 identical products 10 component timers
+starts 39 identical products 10 component timers
+Previous complete phases: 358 products.
+Repeated all 39 products and 10 inner logs byte for byte.
+
+R436 phase timings and verification
+prerequisites               286.06      1,265,176    0
+  2056                      102.37      1,265,176    0
+  46                         26.13        208,276    0
+  54                         36.53        199,708    0
+  55                          4.52        138,580    0
+  52                          4.77        127,368    0
+  60                         18.64        156,008    0
+  64                         15.99        179,344    0
+  71                         38.87        187,976    0
+  65                          3.41        145,836    0
+  67                         12.80        149,316    0
+  76                          6.00        197,500    0
+  91                         10.15        216,156    0
+maps                        114.98        106,068    0
+  r379                       38.29        106,068    0
+  r379_plot                   1.11         87,244    0
+  r380                       21.83        102,708    0
+  r380_plot                   0.70         89,376    0
+  r381                       23.35        102,928    0
+  r381_plot                   0.43         86,688    0
+  r382                       22.16        104,148    0
+  r382_plot                   0.54         86,620    0
+traces                      301.93        119,664    0
+  r383                       86.98         94,472    0
+  r383_plot                   2.60         88,076    0
+  r384                       34.66        111,316    0
+  r384_plot                   1.65         88,760    0
+  r385                       37.06        119,280    0
+  r385_plot                   1.45         86,412    0
+  r386                       44.11        119,664    0
+  r386_plot                   1.57         84,472    0
+comparisons                 235.31        169,904    0
+  r387                       46.00        124,444    0
+  r387_plot                   0.58         90,444    0
+  r388                        3.34        111,192    0
+  r388_plot                   0.40         92,576    0
+  r389                       95.58        156,096    0
+  r389_plot                   0.43         87,584    0
+  r390                        1.55         96,436    0
+  r390_plot                   0.41         85,756    0
+  r391                        2.33        103,128    0
+  r391_plot                   0.51         85,876    0
+  r392                       27.45        129,972    0
+  r392_plot                   0.45         89,012    0
+  r393                       50.21        169,904    0
+  r393_plot                   0.41         90,536    0
+response                    146.89        296,612    0
+  r394                       71.10        233,588    0
+  r394_plot                   0.59         88,616    0
+  r395                        1.59        107,740    0
+  r395_plot                   0.43         88,872    0
+  r396                        1.90        106,332    0
+  r396_plot                   0.47         92,956    0
+  r397                        2.00        109,772    0
+  r397_plot                   0.44         87,364    0
+  r398                        3.34        109,880    0
+  r398_plot                   0.45         87,652    0
+  r399                       10.97        110,356    0
+  r399_plot                   0.48         88,732    0
+  r400                        3.53        110,320    0
+  r400_plot                   0.47         92,336    0
+  r401                        3.92        111,008    0
+  r401_plot                   0.44         88,336    0
+  r402                        4.64        131,720    0
+  r402_plot                   0.42         88,800    0
+  r403                        6.18        179,928    0
+  r403_plot                   0.38         85,412    0
+  r404                        8.32        268,312    0
+  r404_plot                   0.42         84,952    0
+  r405                       10.41        296,612    0
+  r405_plot                   0.37         82,776    0
+  audit                       7.89         88,104    0
+rounding                     89.15        297,036    0
+  r406                       10.81        297,036    0
+  r406_plot                   0.59         86,868    0
+  r407                       11.91        293,672    0
+  r407_plot                   0.47         86,100    0
+  r408                       17.95        291,600    0
+  r408_plot                   0.89         87,380    0
+  r409                       19.23        289,528    0
+  r409_plot                   0.68         83,796    0
+  r410                       19.55        285,608    0
+  r410_plot                   0.55         83,520    0
+recording                   118.09        297,036    0
+  r411                       19.80        285,392    0
+  r411_plot                   0.91         82,972    0
+  r412                       24.12        286,868    0
+  r412_plot                   0.62         83,296    0
+  r413                       20.64        285,800    0
+  r413_plot                   0.57         82,532    0
+  r414                       21.34        287,456    0
+  r414_plot                   0.49         80,896    0
+  r415                       22.66        297,036    0
+  r415_plot                   0.35         81,444    0
+starts                      243.40        297,228    0
+  r416                       28.22        296,944    0
+  r416_plot                   1.76         81,608    0
+  r417                       28.65        297,228    0
+  r417_plot                   1.30         82,908    0
+  r418                       30.80        297,132    0
+  r418_plot                   1.37         83,352    0
+  r419                       31.38        297,208    0
+  r419_plot                   1.35         82,296    0
+  r420                       32.59        297,184    0
+  r420_plot                   1.33         82,700    0
+intervals                    90.63        298,460    0
+  r421                       25.12        298,384    0
+  r421_plot                   0.47         86,208    0
+  r422                       28.47        298,344    0
+  r422_plot                   0.38         85,396    0
+  r423                       30.22        298,460    0
+  r423_plot                   0.36         84,260    0
+lag_sign                     47.71        298,640    0
+  r424                       41.62        298,640    0
+  r424_plot                   0.54         91,116    0
+exact_lag                    71.61        311,784    0
+  r425                       65.52        311,784    0
+  r425_plot                   0.50         87,508    0
+lag_arc                      84.36        334,896    0
+  r426                       78.15        334,896    0
+  r426_plot                   0.58         89,936    0
+lag_plan                    114.30        334,620    0
+  r427                      108.15        334,620    0
+  r427_plot                   0.52         87,980    0
+lag_joint                   126.87        360,124    0
+  r428                      120.82        360,124    0
+  r428_plot                   0.47         83,492    0
+lag_band                    139.55        376,332    0
+  r429                      133.27        376,332    0
+  r429_plot                   0.48         84,376    0
+lag_report                  140.97        392,872    0
+  r430                      134.79        392,872    0
+  r430_plot                   0.48         84,776    0
+lag_edges                   148.10        415,164    0
+  r431                      141.55        415,164    0
+  r431_plot                   0.57         85,864    0
+lag_steps                   153.18        427,508    0
+  r432                      146.72        427,508    0
+  r432_plot                   0.53         87,068    0
+lag_mismatch                153.06        428,936    0
+  r433                      146.97        428,936    0
+  r433_plot                   0.51         87,984    0
+lag_zero                    165.35        445,780    0
+  r434                      159.11        445,780    0
+  r434_plot                   0.58         95,720    0
+lag_sequence                169.59        489,228    0
+  r435                      163.33        489,228    0
+  r435_plot                   0.57         93,684    0
+lag_readings                217.57        564,828    0
+  r436                      211.28        564,828    0
+  r436_plot                   0.67        117,512    0
+tests                       303.43      1,264,972    0
+  2056                      103.69      1,264,972    0
+  46                         26.45        208,500    0
+  54                         34.81        199,456    0
+  55                          4.50        138,412    0
+  52                          4.72        127,340    0
+  60                         18.52        156,008    0
+  64                         15.94        179,192    0
+  71                         40.61        187,968    0
+  65                          3.07        145,456    0
+  67                         11.66        149,296    0
+  76                          5.69        197,544    0
+  91                          9.76        216,448    0
+  105                        18.29        317,944    0
+Total                      3662.09      1,265,176    0
+23 parts. 2 observed. Max clock difference 0.000476 s.
+2026-12-31T19:13:27.368929+00:00 to 2026-12-31T20:17:11.683702+00:00
+23 phases, 142 component timers, 632 identical products.
+Tests {'prerequisites': [2056, 46, 54, 55, 52, 60, 64, 71, 65, 67, 76, 91], 'tests': [2056, 46, 54, 55, 52, 60, 64, 71, 65, 67, 76, 91, 105]} prerequisites 2757 targeted 2862
+Archive ('48128', '1531', '43')
+R375 and R376 {'r375': 7, 'r376': 6} direct tables {'r375': 798, 'r376': 268} rows. R405 18924 exact optima with primal and dual checks, including 11528 interior h.
+Tables {'assignments': 16870, 'bands': 2834, 'by_map': 47168, 'cases': 98, 'changes': 1151, 'constraints': 1111, 'endpoints': 98, 'extremes': 3532, 'fits': 1296, 'motion': 715, 'offsets': 7424, 'onsets': 34496, 'orders': 2744, 'pieces': 6959, 'positions': 3788, 'profiles': 395, 'ranges': 668, 'results': 23628, 'scopes': 88, 'steps': 231, 'summary': 2860, 'tiles': 396, 'windows': 701, 'witnesses': 548} rows 159799
+
+R436 extended checks
+lattice0                     14.75        177,224    0
+lattice1                     24.26        202,796    0
+lattice2                     25.87        209,752    0
+ranks0                       21.67        155,688    0
+ranks1                       21.66        157,272    0
+ranks2                       21.82        157,140    0
+ranks3                       22.01        157,420    0
+ranks4                       21.90        156,908    0
+ranks5                       21.10        157,596    0
+ranks6                       21.60        156,848    0
+ranks7                       20.58        157,044    0
+history0                     27.25        172,352    0
+history1                     29.74        175,896    0
+cross0                       34.73        159,428    0
+cross1                       28.23        155,392    0
+cross2                       32.01        162,452    0
+cross3                       28.75        157,768    0
+cross4                       33.62        163,620    0
+cross5                       32.24        158,556    0
+cross6                       32.20        157,376    0
+cross7                       30.95        163,552    0
+cross8                       34.91        160,636    0
+cross9                       38.10        163,912    0
+spacings0                    30.73        225,864    0
+spacings1                    28.19        227,584    0
+spacings2                    30.21        233,144    0
+spacings3                    28.68        228,852    0
+spacings4                    28.61        228,212    0
+spacings5                    28.88        233,180    0
+spacings6                    28.92        230,048    0
+spacings7                    29.66        233,564    0
+marks0                       54.34        265,684    0
+marks1                       47.51        250,972    0
+marks2                       95.50        309,100    0
+marks3                       59.79        310,476    0
+marks4                       54.16        261,640    0
+marks5                       47.69        254,696    0
+marks6                       96.00        309,856    0
+marks7                       62.38        310,272    0
+marks8                       53.30        265,680    0
+marks9                       48.21        254,024    0
+marks10                      93.44        308,908    0
+marks11                      60.28        311,504    0
+marks12                      53.36        265,828    0
+marks13                      50.43        251,696    0
+marks14                      94.91        309,660    0
+marks15                      62.78        312,880    0
+marks16                      52.57        260,496    0
+marks17                      48.04        253,320    0
+marks18                      95.83        309,372    0
+marks19                      60.12        309,324    0
+marks20                      53.26        265,492    0
+marks21                      49.15        255,292    0
+marks22                      92.52        307,732    0
+marks23                      61.31        313,872    0
+reader0                      99.30        203,528    0
+reader1                      89.33        203,288    0
+reader2                      78.37        203,072    0
+reader3                      72.16        201,936    0
+reader4                      57.29        201,780    0
+reader5                      59.63        199,896    0
+reader6                      66.52        201,632    0
+reader7                      95.37        202,652    0
+Total                      3018.68        313,872    0
+63 parts. 63 observed. Max clock difference 0.000025 s.
+2026-12-31T20:17:17.658994+00:00 to 2026-12-31T21:07:40.184783+00:00
+lattice {'positions': 21060, 'allowed': 3324, 'histories': 46656, 'probes': 793152, 'witnesses': 31114, 'open_max': 3024, 'limits': 381828, 'strict_limits': 64314, 'strict': 2800, 'positive': 26633, 'different_order': 11622}
+ranks {'windows': 10804, 'directions': 97236, 'histories': 291708, 'feasible': 66961, 'disconnected': 2736, 'points': 19232, 'strict': 433, 'limits': 133922, 'witnesses': 66961, 'open_max': 923}
+history {'sharp': 8606, 'intervals': 25905, 'histories': 7884, 'strict': 611, 'repeats': 216, 'positive': 2561, 'possible': 3416, 'witnesses': 9637, 'open_max': 3020}
+cross {'histories': 22638, 'strict': 12770, 'positive': 43798, 'tiles': 239904, 'stages': 118678, 'cells': 316982, 'assignments': 409340, 'missed': 35770, 'no_joint': 395, 'possible': 196990, 'different_sharp': 2989, 'new_target_sharp': 1481, 'different_closed': 76, 'new_target_closed': 32, 'different_intervals': 274, 'new_target_intervals': 147}
+spacings {'histories': 4096, 'tiles': 43432, 'stages': 30407, 'cells': 76972, 'different_sharp': 424, 'new_target_sharp': 313, 'different_closed': 0, 'new_target_closed': 0, 'different_intervals': 27, 'new_target_intervals': 20, 'sharp': 7056, 'intervals': 14200, 'observations': 12946, 'omitted': 1852, 'repeated': 41, 'displaced': 373, 'equal_cap': 201, 'free_cap': 1400, 'bands': 26398, 'strict': 2363, 'positive': 25125, 'assignments': 82687, 'missed': 17768, 'no_joint': 0, 'possible': 36883, 'witnesses': 7452, 'given': 3723, 'moving': 2602, 'open_max': 245, 'permutations': 1771, 'different_limit': 1004}
+marks {'witnesses': 106025, 'missing': 45440, 'at_reading': 444, 'unresolved': 53121, 'at_bound': 72653, 'moving': 99786, 'exact': 26831, 'observations': 318075, 'tile_witnesses': 200201, 'extra_reports': 6458, 'no_joint': 0, 'excluded': 1402477, 'constructed': 1566223, 'distinct': 67155, 'across_wrap': 8342, 'opposite': 58517, 'positive': 26452, 'extra_matches': 25269, 'negative': 26452}
+reader {'headers': 54955, 'formulae': 232099, 'assignments': 1469700, 'unequal': 193875, 'transitions': 851376, 'nonzero': 380130, 'lost': 116038, 'extremes': 97254, 'differences': 77317, 'positions': 87137, 'supports': 87011, 'calibrations': 715, 'thresholds': 1251584, 'intervals': 382144, 'no_joint_list': 4412, 'no_joint_maxima': 2208, 'mixed': 44714, 'orders': 1167129, 'tiles': 525984, 'offsets': 441930, 'queries': 54240, 'no_signed_circulation_link': 17152, 'examples': 1035394, 'products': 140712, 'impossible_history': 63232, 'impossible_target': 8064}
+Verified all seven R436 families against the archive.
+
+R436 documented commands
+120 commands, 872432 stdout bytes, ef76451687ec5f0c238ad6feeef8406d002a69d4902b1932587abaf4f05071f5
+120 documented commands, output SHA256 3b9c594c48b4d33d8c59fa63b60b17f1617275c8c1420d1dfa45439b27e139be
+Both R436 hashes match.
+
+Checked every printed command against raw paths, marks, endpoints, profiles and eligible orders. {'commands': 120, 'headers': 119, 'formulae': 490, 'assignments': 2541, 'unequal': 271, 'lost': 329, 'transitions': 1485, 'nonzero': 616, 'extremes': 224, 'differences': 168, 'blocks': 338, 'thresholds': 1624, 'timeline_rows': 484, 'maxima_rows': 456, 'supports': 54, 'regions': 366, 'tiles': 786, 'offsets': 641, 'products': 196, 'examples': 287, 'positions': 63}
+
+R437 binding and development
+Bound plan and inputs at 2026-12-31T21:11:57.022780+00:00
+Plan SHA-256 05f7f50ae117790007a7fb39a7c3f29ed2d729e172e4901239d6b32c0e441155
+1,575 inputs. Manifest SHA-256
+c018d688fcba0fd977a9083dad601b4a2db67f51771ad7076709f558da00f95f
+Reconstructed all 24 R436 tables with 159,799 data rows field by field.
+Preserved 31,230 order identities, signed links, joint products, common
+numerical assignments, exclusions and residuals. Rechecked 66 positional
+candidates in seven geometries, 3,344 matching and cover certificates
+and 8,976 earlier minima. Compared the draft build from the recovered
+inputs with a fresh full calculation. All 26 tables matched byte for
+byte. The clean replay starts again from the bound archive. Inspected
+the figure visually.
+
+One scratch display helper imported an unused earlier table function
+under -BS. Import stopped on missing NumPy before any calculation.
+Retained the traceback and timer (exit 1, 0.12 s, peak 20,148 KiB).
+No worker started. Removed the unused import in a fresh helper. The
+examples then ran with -BS. No numerical test or resource limit changed.
+The first focused test pass used 96 tests, the archive pass used 25.
+Ten more tests cover the direction example and exact totals. Then
+ran the 131 together. Factored the printed assignment check for reuse
+by the extended reader and the check of documented commands.
+
+Check                         seconds      KiB RSS exit
+bind437                       0.50          9,064    0
+recover437                  210.31        614,184    0
+examples437                   9.39        100,496    0
+first437                     10.59        154,004    0
+tables437                    70.62        477,744    0
+query437                      0.19         20,792    0
+full437                     279.50        743,688    0
+fullcmp437                    0.12          7,644    0
+archive437                   28.36        374,664    0
+read_sample437                6.33        229,228    0
+prext437                      0.47         85,108    0
+plot437                       1.05        132,564    0
+facts437                      0.57         75,864    0
+unit437                       6.93        171,908    0
+replay_check437               0.00          7,688    0
+precheck437                   0.02         13,164    0
+newtests437                  35.30        471,456    0
+commanddev437                27.88         30,768    0
+
+Initial independent comparison, 534 complete models
+Counter({'witness': 4622, 'positions': 2612, 'changes': 2612, 'lower': 2612, 'upper': 2612, 'offsets': 1085, 'history': 534, 'target tiles': 534, 'regions': 534, 'profiles': 534})
+
+R437 reader development outputs
+151 commands, 1170881 stdout bytes, 0f4f14d818da1374d0d192864077afcf696718f97906bf6a4101a63181437fa4
+151 documented commands, output SHA256 7642e943a85ff3814e4821200647f62d3d978696001f29f2f34ff19cbf54a6b4
+
+R437 development extended checks
+lattice0                     12.14        173,420    0
+lattice1                     26.49        215,956    0
+lattice2                     29.24        229,256    0
+ranks0                       25.69        195,980    0
+ranks1                       21.37        192,688    0
+ranks2                       24.83        194,964    0
+ranks3                       24.15        195,336    0
+ranks4                       22.94        193,588    0
+ranks5                       22.83        195,396    0
+ranks6                       26.28        195,656    0
+ranks7                       20.56        192,856    0
+ranks8                       26.39        195,212    0
+ranks9                       23.53        196,124    0
+ranks10                      22.41        193,056    0
+ranks11                      22.35        195,336    0
+history0                     28.66        196,008    0
+history1                     28.69        196,812    0
+history2                     27.98        197,000    0
+history3                     28.83        197,896    0
+cross0                       33.16        174,440    0
+cross1                       27.38        172,460    0
+cross2                       36.87        174,828    0
+cross3                       34.75        173,996    0
+cross4                       38.56        177,316    0
+cross5                       28.97        173,460    0
+cross6                       33.12        170,328    0
+cross7                       32.10        177,380    0
+cross8                       30.49        179,348    0
+cross9                       28.84        170,064    0
+cross10                      35.26        176,564    0
+cross11                      38.71        181,028    0
+cross12                      26.86        170,660    0
+cross13                      33.17        180,508    0
+cross14                      31.93        179,304    0
+cross15                      31.68        175,468    0
+spacings0                    14.21        208,312    0
+spacings1                    14.03        209,932    0
+spacings2                    16.23        217,072    0
+spacings3                    15.38        215,540    0
+spacings4                    14.08        207,800    0
+spacings5                    16.07        219,248    0
+spacings6                    14.85        211,024    0
+spacings7                    14.54        210,380    0
+spacings8                    15.86        215,036    0
+spacings9                    14.55        211,736    0
+spacings10                   14.60        209,240    0
+spacings11                   16.26        219,088    0
+marks0                       58.92        265,244    0
+marks1                       51.41        252,892    0
+marks2                       96.95        313,884    0
+marks3                       61.21        300,048    0
+marks4                       58.24        266,376    0
+marks5                       50.42        253,828    0
+marks6                       95.61        315,104    0
+marks7                       62.81        303,284    0
+marks8                       59.26        266,788    0
+marks9                       51.86        253,264    0
+marks10                      97.18        314,276    0
+marks11                      60.29        301,244    0
+marks12                      57.44        266,716    0
+marks13                      50.49        254,248    0
+marks14                      96.57        314,036    0
+marks15                      63.84        302,652    0
+marks16                      57.60        267,876    0
+marks17                      49.98        252,488    0
+marks18                      94.88        313,512    0
+marks19                      63.13        302,664    0
+marks20                      58.51        266,548    0
+marks21                      50.74        253,532    0
+marks22                      97.37        313,952    0
+marks23                      65.88        303,488    0
+marks24                      61.27        268,324    0
+marks25                      52.09        254,084    0
+marks26                      97.96        313,984    0
+marks27                      62.61        302,160    0
+marks28                      58.89        266,576    0
+marks29                      51.51        254,268    0
+marks30                     100.18        313,400    0
+marks31                      65.24        302,228    0
+marks32                      58.54        266,676    0
+marks33                      51.79        253,108    0
+marks34                      98.78        313,988    0
+marks35                      64.74        303,312    0
+marks36                      59.26        266,776    0
+marks37                      52.09        254,268    0
+marks38                      97.50        314,032    0
+marks39                      66.31        304,020    0
+reader0                      40.48        246,880    0
+reader1                      34.73        243,924    0
+reader2                      34.15        244,620    0
+reader3                      41.16        247,308    0
+reader4                      49.81        249,952    0
+reader5                      39.80        247,700    0
+reader6                      35.16        245,456    0
+reader7                      35.90        247,360    0
+reader8                      36.24        246,660    0
+reader9                      39.68        248,336    0
+reader10                     46.90        250,452    0
+reader11                     42.16        248,264    0
+reader12                     49.99        252,488    0
+reader13                     59.24        254,008    0
+reader14                     56.54        253,084    0
+reader15                     49.43        251,356    0
+reader16                     42.58        249,108    0
+reader17                     50.55        254,876    0
+reader18                     48.17        251,588    0
+reader19                     41.01        245,212    0
+reader20                     45.13        249,088    0
+reader21                     37.13        245,068    0
+reader22                     38.84        246,500    0
+reader23                     35.62        243,124    0
+Total                      4907.62        315,104    0
+111 parts. 111 observed. Max clock difference 0.000026 s.
+2026-12-31T21:25:24.388664+00:00 to 2026-12-31T22:50:37.132083+00:00
+lattice {'positions': 124740, 'allowed': 18884, 'histories': 46656, 'probes': 793152, 'witnesses': 18157, 'excluded_paths': 0, 'open_max': 1597, 'limits': 279183, 'strict_limits': 35512, 'strict': 916, 'positive': 8543, 'different_order': 5898}
+ranks {'windows': 10804, 'directions': 97236, 'histories': 291708, 'feasible': 55005, 'disconnected': 1984, 'points': 17618, 'strict': 157, 'limits': 110010, 'witnesses': 55005, 'excluded_paths': 0, 'open_max': 992}
+history {'histories': 7884, 'repeats': 216, 'profiles': 11049, 'regions': 15768, 'strict': 449, 'positive': 2108, 'possible': 6593, 'witnesses': 19330, 'excluded_paths': 2844, 'open_max': 5968}
+cross {'histories': 61677, 'strict': 13966, 'positive': 38662, 'tiles': 326808, 'stages': 151217, 'cells': 416278, 'witnesses': 519704, 'excluded_paths': 67431, 'assignments': 519704, 'no_joint': 272, 'possible': 258647, 'different_union': 18927, 'extra_target': 17933, 'extra_history': 19655}
+spacings {'histories': 4096, 'tiles': 21716, 'stages': 12089, 'cells': 32300, 'different_union': 1499, 'extra_target': 1494, 'extra_history': 1854, 'observations': 12946, 'omitted': 1852, 'repeated': 41, 'displaced': 373, 'equal_cap': 201, 'free_cap': 1400, 'profiles': 10156, 'regions': 8192, 'bands': 41960, 'strict': 764, 'positive': 6923, 'witnesses': 52176, 'excluded_paths': 7270, 'assignments': 38855, 'no_joint': 0, 'possible': 17420, 'incompatible': 988, 'given': 6458, 'moving': 4216, 'open_max': 498, 'permutations_shared': 1771, 'different_limit_shared': 932, 'permutations_separate': 1771, 'different_limit_separate': 952}
+marks {'missing': 45440, 'exact_zeros': 35587, 'unresolved': 53121, 'at_bound': 72653, 'moving': 99786, 'exact': 26831, 'observations': 318075, 'witnesses': 611702, 'excluded_paths': 44063, 'tile_witnesses': 399652, 'extra_reports': 12888, 'no_joint': 0, 'excluded': 2805021, 'changed': 16, 'positive': 26452, 'constructed': 3132379, 'distinct': 134303, 'across_wrap': 16665, 'opposite': 117027, 'negative': 26452, 'extra_matches': 50471}
+reader {'headers': 157248, 'formulae': 526694, 'corrections': 444561, 'residuals': 2835762, 'assignments': 3004998, 'unequal': 359887, 'transitions': 1782387, 'nonzero': 746061, 'excluded': 217511, 'extremes': 553600, 'differences': 440770, 'positions': 503364, 'supports': 500112, 'calibrations': 2176, 'thresholds': 1792512, 'intervals': 505408, 'no_joint_list': 2612, 'no_joint_maxima': 1152, 'mixed': 53978, 'orders': 1484495, 'tiles': 675893, 'offsets': 566678, 'queries': 155072, 'no_signed_circulation_link': 22912, 'examples': 1328026, 'products': 181164, 'impossible_history': 66624, 'impossible_target': 11360}
+
+R437 development verification
+Check                         seconds      KiB RSS exit
+devtotals437                  0.07         14,508    0
+printeddev437                 2.13         92,292    0
+mutations437                  0.67         89,148    0
+manifest437                   0.08          8,664    0
+review437                     0.91         25,512    0
+
+Output SHA-256 0f4f14d818da1374d0d192864077afcf696718f97906bf6a4101a63181437fa4
+Commands and output SHA-256 7642e943a85ff3814e4821200647f62d3d978696001f29f2f34ff19cbf54a6b4
+Verified every reader example. {'headers': 151, 'formulae': 541, 'corrections': 399, 'residuals': 2788, 'assignments': 3056, 'unequal': 280, 'transitions': 1922, 'nonzero': 742, 'excluded': 194, 'extremes': 546, 'differences': 496, 'thresholds': 1464, 'maxima_rows': 363, 'timeline_rows': 439, 'regions': 292, 'tiles': 575, 'offsets': 471, 'blocks': 302, 'commands': 151, 'products': 166, 'examples': 213, 'calibration_onsets': 54, 'positions': 230, 'supports': 264}
+Local negative controls for the command checker. Read cases 009, 060,
+074 and 098 unchanged. Then change one field in memory at a time
+and require rejection, keeping the captured outputs intact.
+rejected 9 Possible u · [-0.01, 0.01]
+rejected 9 lower >0.01
+rejected 9 shared never, separate 0.01375
+rejected 9 residual 0.00875
+rejected 9 r+ 0.18, r− -0.18
+rejected 9 z 0.02375
+rejected 9 Signed changes · 0 0.02375 -0.02375 0
+rejected 9 m < 0.2, p ≥ 0.1
+rejected 60 26/26/20
+rejected 60 all maxima together · tile 5
+rejected 74 D < 0.04 | z1−z2
+rejected 74 every fit has D < 0.04
+rejected 98 union order IDs 13285
+rejected 98 recorded steps (0, 2, 0, -1)
+rejected 98 link 76    product 1/1
+rejected 98 far -0.000280286887
+Verified the four originals and rejected all 16 single-field changes.
+Inputs 1575 plan 05f7f50ae117790007a7fb39a7c3f29ed2d729e172e4901239d6b32c0e441155 manifest c018d688fcba0fd977a9083dad601b4a2db67f51771ad7076709f558da00f95f
+Results 45 manifest 23e29cf6295ed718dcba3b77f7cf2490455fcd594c9660c5e009e6e601255764
+151 reader commands, 267 named cases, 72 in examples, 25 phases, 111 extended commands, 2 front page invocations
+26 tables, 284273 rows, every count matches
+168 links and fragments verified. Headers, tables and whitespace checked.
+
+R437 clean replay
+Fresh disk export of candidate tree 0ef5ff98fb4a92fc3b087a14e668326bdfc0dd77
+Based on the published start with the 45 result paths and their
+manifest in resources.txt. This timing record, navigation and lifecycle
+updates are outside those hashes. Ordered result manifest SHA-256
+23e29cf6295ed718dcba3b77f7cf2490455fcd594c9660c5e009e6e601255764
+
+Compared 51,322 entries plus the 29 R374 interruption hashes on disk,
+in Git and in the fresh export before the phases, after the phases
+and after the extended checks. Verified 49,702 earlier entries,
+29 interruption hashes, 1,575 inputs and 45 results at both ends
+of every phase. Checked every regenerated file independently.
+51322 entries + 29 R374 interruption hashes, 2468 data paths, 2435 distinct hashes, 199 source paths
+Verified disk, export and Git 0ef5ff98fb4a92fc3b087a14e668326bdfc0dd77 including sources 2470 paths, 2437 distinct blobs.
+Inputs 1575 plan 05f7f50ae117790007a7fb39a7c3f29ed2d729e172e4901239d6b32c0e441155 manifest c018d688fcba0fd977a9083dad601b4a2db67f51771ad7076709f558da00f95f
+Results 45 manifest 23e29cf6295ed718dcba3b77f7cf2490455fcd594c9660c5e009e6e601255764
+151 reader commands, 267 named cases, 72 in examples, 25 phases, 111 extended commands, 2 front page invocations
+26 tables, 284273 rows, every count matches
+168 links and fragments verified. Headers, tables and whitespace checked.
+
+Check                         seconds      KiB RSS exit
+export437                     2.28        173,424    0
+before437                     1.14         34,832    0
+reviewclean437                0.46         25,608    0
+phase_totals437               0.76         28,872    0
+after_phases437               1.73         35,072    0
+extra_totals437               0.19         14,720    0
+commands437                  29.88         92,548    0
+cmpcommands437                0.05         12,976    0
+after_extended437             3.53         34,948    0
+
+R437 phase timings and verification
+prerequisites               303.79      1,265,656    0
+  2056                      105.03      1,265,656    0
+  46                         26.82        207,892    0
+  54                         35.31        199,452    0
+  55                          4.61        138,080    0
+  52                          4.77        127,580    0
+  60                         19.13        156,136    0
+  64                         15.80        179,044    0
+  71                         39.01        187,812    0
+  65                          3.14        145,776    0
+  67                         12.07        149,832    0
+  76                          5.50        197,652    0
+  91                          9.36        216,684    0
+  105                        17.54        317,412    0
+maps                        103.63        106,212    0
+  r379                       34.67        106,212    0
+  r379_plot                   0.95         87,596    0
+  r380                       18.02        102,744    0
+  r380_plot                   0.45         89,472    0
+  r381                       22.43        103,144    0
+  r381_plot                   0.41         86,580    0
+  r382                       20.83        103,968    0
+  r382_plot                   0.40         87,252    0
+traces                      285.34        121,820    0
+  r383                       78.31        121,820    0
+  r383_plot                   1.89         88,340    0
+  r384                       33.26        111,724    0
+  r384_plot                   1.52         88,860    0
+  r385                       37.25        119,508    0
+  r385_plot                   1.41         86,812    0
+  r386                       41.93        119,984    0
+  r386_plot                   1.44         84,708    0
+comparisons                 238.42        169,636    0
+  r387                       47.53        124,592    0
+  r387_plot                   0.52         90,328    0
+  r388                        3.57        110,796    0
+  r388_plot                   0.44         93,812    0
+  r389                       97.51        156,252    0
+  r389_plot                   0.38         87,012    0
+  r390                        1.47         97,100    0
+  r390_plot                   0.37         85,612    0
+  r391                        2.20        103,520    0
+  r391_plot                   0.39         85,928    0
+  r392                       26.26        130,372    0
+  r392_plot                   0.41         89,776    0
+  r393                       50.93        169,636    0
+  r393_plot                   0.42         89,636    0
+response                    144.56        296,872    0
+  r394                       72.45        233,284    0
+  r394_plot                   0.54         88,500    0
+  r395                        1.50        107,992    0
+  r395_plot                   0.37         88,748    0
+  r396                        1.84        105,988    0
+  r396_plot                   0.42         93,060    0
+  r397                        1.94        109,576    0
+  r397_plot                   0.38         87,176    0
+  r398                        3.05        109,660    0
+  r398_plot                   0.39         87,792    0
+  r399                       10.17        110,384    0
+  r399_plot                   0.40         88,732    0
+  r400                        3.31        110,356    0
+  r400_plot                   0.42         92,164    0
+  r401                        3.75        110,476    0
+  r401_plot                   0.42         88,028    0
+  r402                        4.50        131,292    0
+  r402_plot                   0.45         89,048    0
+  r403                        6.19        180,012    0
+  r403_plot                   0.40         85,720    0
+  r404                        8.07        268,628    0
+  r404_plot                   0.38         85,304    0
+  r405                        9.70        296,872    0
+  r405_plot                   0.36         82,968    0
+  audit                       7.45         88,244    0
+rounding                     79.38        297,168    0
+  r406                       10.47        297,072    0
+  r406_plot                   0.52         86,812    0
+  r407                       11.24        296,860    0
+  r407_plot                   0.41         86,536    0
+  r408                       16.71        296,424    0
+  r408_plot                   0.39         87,604    0
+  r409                       16.37        297,040    0
+  r409_plot                   0.35         84,128    0
+  r410                       17.09        297,168    0
+  r410_plot                   0.38         83,572    0
+recording                   102.56        297,328    0
+  r411                       17.89        296,692    0
+  r411_plot                   0.44         83,352    0
+  r412                       18.30        297,172    0
+  r412_plot                   0.36         83,428    0
+  r413                       19.73        297,316    0
+  r413_plot                   0.34         82,456    0
+  r414                       19.48        297,128    0
+  r414_plot                   0.31         80,812    0
+  r415                       19.84        297,328    0
+  r415_plot                   0.32         81,444    0
+starts                      245.59        297,308    0
+  r416                       28.37        296,656    0
+  r416_plot                   1.58         81,188    0
+  r417                       29.20        297,004    0
+  r417_plot                   1.35         82,500    0
+  r418                       30.20        296,872    0
+  r418_plot                   1.32         83,740    0
+  r419                       30.85        297,308    0
+  r419_plot                   1.33         82,560    0
+  r420                       32.19        297,172    0
+  r420_plot                   1.36         83,068    0
+intervals                    93.04        298,032    0
+  r421                       26.22        297,776    0
+  r421_plot                   0.54         86,020    0
+  r422                       29.04        297,816    0
+  r422_plot                   0.39         85,472    0
+  r423                       30.95        298,032    0
+  r423_plot                   0.37         84,184    0
+lag_sign                     47.00        298,780    0
+  r424                       41.18        298,780    0
+  r424_plot                   0.49         91,048    0
+exact_lag                    71.25        330,832    0
+  r425                       65.46        330,832    0
+  r425_plot                   0.50         87,972    0
+lag_arc                      85.54        334,164    0
+  r426                       79.71        334,164    0
+  r426_plot                   0.53         90,508    0
+lag_plan                    114.32        350,192    0
+  r427                      108.35        350,192    0
+  r427_plot                   0.52         87,996    0
+lag_joint                   127.10        360,212    0
+  r428                      121.33        360,212    0
+  r428_plot                   0.45         83,360    0
+lag_band                    137.37        376,404    0
+  r429                      131.27        376,404    0
+  r429_plot                   0.58         84,116    0
+lag_report                  141.46        395,336    0
+  r430                      135.15        395,336    0
+  r430_plot                   0.54         84,580    0
+lag_edges                   147.96        415,020    0
+  r431                      142.03        415,020    0
+  r431_plot                   0.54         86,160    0
+lag_steps                   152.20        428,316    0
+  r432                      146.27        428,316    0
+  r432_plot                   0.55         87,048    0
+lag_mismatch                156.82        427,144    0
+  r433                      150.47        427,144    0
+  r433_plot                   0.65         88,460    0
+lag_zero                    164.46        446,068    0
+  r434                      157.78        446,068    0
+  r434_plot                   0.78         95,784    0
+lag_sequence                175.62        485,632    0
+  r435                      169.03        485,632    0
+  r435_plot                   0.75         94,148    0
+lag_readings                212.13        565,104    0
+  r436                      205.28        565,104    0
+  r436_plot                   0.89        117,356    0
+lag_bias                    280.72        743,428    0
+  r437                      273.84        743,428    0
+  r437_plot                   0.91        132,392    0
+tests                       298.87      1,265,632    0
+  2056                      102.61      1,265,632    0
+  46                         26.63        207,820    0
+  54                         34.94        199,560    0
+  55                          4.53        138,572    0
+  52                          4.79        127,668    0
+  60                         18.69        156,300    0
+  64                         15.49        179,280    0
+  71                         38.38        187,936    0
+  65                          3.03        145,880    0
+  67                         11.71        149,604    0
+  76                          5.39        197,744    0
+  91                          9.37        216,528    0
+  105                        17.58        317,696    0
+bias_tests                   40.27        471,080    0
+  131                        34.97        471,080    0
+Total                      3949.40      1,265,656    0
+25 parts. 2 observed. Max clock difference 0.000033 s.
+2026-12-31T22:51:34.485076+00:00 to 2026-12-31T23:57:25.677984+00:00
+25 phases, 146 component timers, 659 identical products.
+Tests {'prerequisites': [2056, 46, 54, 55, 52, 60, 64, 71, 65, 67, 76, 91, 105], 'tests': [2056, 46, 54, 55, 52, 60, 64, 71, 65, 67, 76, 91, 105, 131], 'bias_tests': [131]} prerequisites 2862 targeted 2993
+Archive ('49702', '1575', '45')
+R375 and R376 {'r375': 7, 'r376': 6} direct tables {'r375': 798, 'r376': 268} rows. R405 18924 exact optima with primal and dual checks, including 11528 interior h.
+Tables {'assignments': 22705, 'bands': 4290, 'by_map': 63008, 'cases': 267, 'changes': 6853, 'comparison': 1873, 'constraints': 6253, 'corrections': 6361, 'extremes': 20962, 'fits': 7836, 'joint': 3467, 'motion': 4352, 'offsets': 10019, 'onsets': 46992, 'orders': 3738, 'pieces': 9498, 'positions': 23057, 'profiles': 850, 'ranges': 861, 'results': 32108, 'scopes': 88, 'steps': 646, 'summary': 4352, 'tiles': 1088, 'windows': 1978, 'witnesses': 771} rows 284273
+
+Interrupted R437 marks21 caller
+The first clean call started at 2027-01-01T00:50:32.855527Z. Observed
+outer status 143 around 00:50:50Z. No outer timing or end record. The
+observer trace stops inside a wait, with no delivery, return or
+exit record. The list of awaited signals does not establish receipt.
+The timeout and worker continued after the outer caller stopped.
+At 00:51:09Z both still had the original address limit and one
+thread each. The 420 s timeout was still in effect. Observed no
+tracer attached. The last stdout write was 00:51:22.719155224Z.
+By 00:51:29Z no process from that call remained. Empty stderr,
+unchanged cgroup memory counters, no sign of a resource refusal.
+No worker exit code, elapsed time, peak, cause or sender inferred.
+
+Preserved the six files of the interrupted call, two snapshots and
+a note locally. Started no further task workload until the worker
+had stopped. Rechecked owner, processes, branch tips, environment,
+boot, the archive, all 25 replay phases and the observer tests. A
+local inventory helper expected SIGCHLD where the wait list used
+CHLD. Retained its traceback (exit 1, 0.02 s, peak 14,816 KiB).
+Checked the raw bytes, then required the exact 94 bytes of the
+trace in a new helper. No scientific assertion changed. Used a
+fresh directory for the complete repeat under the same limits.
+Only the complete call enters the extended totals. The UTC span
+includes the interruption and checks.
+9 files preserved, SHA-256 of record afea8e0fffda4e0d4e7618dfa6e3f23d75d3dff1b458a34561d172143c61a256
+Verified all 68 earlier checks, timings, order and outputs.
+The 368 surviving bytes from the interrupted call agree with development.
+Repeated marks21 with the observer in 53.20 s at 253,500 KiB. All 368 output bytes matched both earlier files.
+
+Check                         seconds      KiB RSS exit
+preserve437                   0.12         15,036    0
+reverify437                   3.17         34,656    0
+redoenvironment437            0.13         28,392    0
+redoplot437                   0.27         50,440    0
+reviewphases437               0.70         28,920    0
+signalagain437                0.48         16,552    0
+repeatcheck437                0.09         14,764    0
+
+R437 extended checks
+lattice0                     12.80        173,568    0
+lattice1                     27.51        215,800    0
+lattice2                     30.57        229,236    0
+ranks0                       26.64        195,932    0
+ranks1                       22.99        192,956    0
+ranks2                       34.80        194,860    0
+ranks3                       38.57        194,328    0
+ranks4                       33.18        186,572    0
+ranks5                       38.48        159,288    0
+ranks6                       61.98        150,772    0
+ranks7                       34.65        182,560    0
+ranks8                       49.26        187,556    0
+ranks9                       28.86        193,204    0
+ranks10                      25.01        192,528    0
+ranks11                      33.10        189,304    0
+history0                     41.67        192,224    0
+history1                     42.88        186,016    0
+history2                     37.87        193,088    0
+history3                     43.28        164,344    0
+cross0                       41.47        131,488    0
+cross1                       33.79        168,228    0
+cross2                       45.50        169,264    0
+cross3                       51.23        145,296    0
+cross4                       47.94        167,236    0
+cross5                       37.13        164,784    0
+cross6                       41.22        156,016    0
+cross7                       38.16        149,752    0
+cross8                       39.36        165,224    0
+cross9                       34.78        127,260    0
+cross10                      44.56        146,320    0
+cross11                      46.60        137,488    0
+cross12                      28.49        170,756    0
+cross13                      34.79        179,812    0
+cross14                      33.61        179,068    0
+cross15                      32.56        175,724    0
+spacings0                    14.58        208,248    0
+spacings1                    18.27        209,664    0
+spacings2                    19.96        215,416    0
+spacings3                    20.01        215,112    0
+spacings4                    17.90        207,932    0
+spacings5                    18.71        219,436    0
+spacings6                    18.08        210,420    0
+spacings7                    17.14        210,220    0
+spacings8                    20.59        214,116    0
+spacings9                    19.75        209,936    0
+spacings10                   18.35        208,572    0
+spacings11                   18.86        218,648    0
+marks0                       69.99        227,912    0
+marks1                       52.79        253,080    0
+marks2                       99.59        312,816    0
+marks3                       68.08        296,028    0
+marks4                       66.60        264,812    0
+marks5                       59.49        232,044    0
+marks6                      102.45        276,644    0
+marks7                       77.04        298,172    0
+marks8                       64.82        231,100    0
+marks9                       54.21        212,180    0
+marks10                     104.63        269,760    0
+marks11                      60.93        300,704    0
+marks12                      59.34        266,492    0
+marks13                      53.68        254,588    0
+marks14                     106.99        313,492    0
+marks15                      78.82        284,708    0
+marks16                      70.75        229,512    0
+marks17                      54.77        250,628    0
+marks18                     106.65        270,048    0
+marks19                      66.77        294,104    0
+marks20                      59.41        265,828    0
+marks21                      53.20        253,500    0
+marks22                      95.77        312,504    0
+marks23                      63.75        303,132    0
+marks24                      62.65        266,892    0
+marks25                      53.64        253,948    0
+marks26                     104.03        313,568    0
+marks27                      65.08        302,464    0
+marks28                      61.01        266,068    0
+marks29                      52.20        254,476    0
+marks30                      99.65        312,044    0
+marks31                      67.03        301,888    0
+marks32                      60.30        266,112    0
+marks33                      51.05        252,656    0
+marks34                     100.11        302,540    0
+marks35                      63.68        303,008    0
+marks36                      58.44        265,972    0
+marks37                      50.60        254,372    0
+marks38                      94.51        314,432    0
+marks39                      63.88        303,968    0
+reader0                      37.90        246,768    0
+reader1                      34.36        244,452    0
+reader2                      33.01        244,420    0
+reader3                      41.07        246,896    0
+reader4                      49.42        250,304    0
+reader5                      38.59        247,640    0
+reader6                      33.97        245,100    0
+reader7                      34.38        247,388    0
+reader8                      34.90        246,556    0
+reader9                      37.30        248,244    0
+reader10                     44.24        250,700    0
+reader11                     41.79        248,024    0
+reader12                     51.68        252,556    0
+reader13                     57.53        254,080    0
+reader14                     55.49        253,076    0
+reader15                     48.54        251,436    0
+reader16                     41.49        249,000    0
+reader17                     48.06        254,352    0
+reader18                     47.26        251,452    0
+reader19                     40.73        244,896    0
+reader20                     44.52        249,180    0
+reader21                     37.13        244,932    0
+reader22                     38.90        246,296    0
+reader23                     34.84        243,308    0
+Total                      5382.97        314,432    0
+111 parts. 111 observed. Max clock difference 0.011631 s.
+2026-12-31T23:57:36.708389+00:00 to 2027-01-01T01:31:35.062211+00:00
+lattice {'positions': 124740, 'allowed': 18884, 'histories': 46656, 'probes': 793152, 'witnesses': 18157, 'excluded_paths': 0, 'open_max': 1597, 'limits': 279183, 'strict_limits': 35512, 'strict': 916, 'positive': 8543, 'different_order': 5898}
+ranks {'windows': 10804, 'directions': 97236, 'histories': 291708, 'feasible': 55005, 'disconnected': 1984, 'points': 17618, 'strict': 157, 'limits': 110010, 'witnesses': 55005, 'excluded_paths': 0, 'open_max': 992}
+history {'histories': 7884, 'repeats': 216, 'profiles': 11049, 'regions': 15768, 'strict': 449, 'positive': 2108, 'possible': 6593, 'witnesses': 19330, 'excluded_paths': 2844, 'open_max': 5968}
+cross {'histories': 61677, 'strict': 13966, 'positive': 38662, 'tiles': 326808, 'stages': 151217, 'cells': 416278, 'witnesses': 519704, 'excluded_paths': 67431, 'assignments': 519704, 'no_joint': 272, 'possible': 258647, 'different_union': 18927, 'extra_target': 17933, 'extra_history': 19655}
+spacings {'histories': 4096, 'tiles': 21716, 'stages': 12089, 'cells': 32300, 'different_union': 1499, 'extra_target': 1494, 'extra_history': 1854, 'observations': 12946, 'omitted': 1852, 'repeated': 41, 'displaced': 373, 'equal_cap': 201, 'free_cap': 1400, 'profiles': 10156, 'regions': 8192, 'bands': 41960, 'strict': 764, 'positive': 6923, 'witnesses': 52176, 'excluded_paths': 7270, 'assignments': 38855, 'no_joint': 0, 'possible': 17420, 'incompatible': 988, 'given': 6458, 'moving': 4216, 'open_max': 498, 'permutations_shared': 1771, 'different_limit_shared': 932, 'permutations_separate': 1771, 'different_limit_separate': 952}
+marks {'missing': 45440, 'exact_zeros': 35587, 'unresolved': 53121, 'at_bound': 72653, 'moving': 99786, 'exact': 26831, 'observations': 318075, 'witnesses': 611702, 'excluded_paths': 44063, 'tile_witnesses': 399652, 'extra_reports': 12888, 'no_joint': 0, 'excluded': 2805021, 'changed': 16, 'positive': 26452, 'constructed': 3132379, 'distinct': 134303, 'across_wrap': 16665, 'opposite': 117027, 'negative': 26452, 'extra_matches': 50471}
+reader {'headers': 157248, 'formulae': 526694, 'corrections': 444561, 'residuals': 2835762, 'assignments': 3004998, 'unequal': 359887, 'transitions': 1782387, 'nonzero': 746061, 'excluded': 217511, 'extremes': 553600, 'differences': 440770, 'positions': 503364, 'supports': 500112, 'calibrations': 2176, 'thresholds': 1792512, 'intervals': 505408, 'no_joint_list': 2612, 'no_joint_maxima': 1152, 'mixed': 53978, 'orders': 1484495, 'tiles': 675893, 'offsets': 566678, 'queries': 155072, 'no_signed_circulation_link': 22912, 'examples': 1328026, 'products': 181164, 'impossible_history': 66624, 'impossible_target': 11360}
+Every result agrees byte for byte with e437dev
+
+R437 reader checks
+Ran all 151 documented commands in guide order in development and
+again in the export. Checked exit zero, nonempty output, empty
+diagnostics and every byte of each pair. The second digest includes
+the exact command lines as described in REPLAY.md. Checked the
+printed results against raw signed paths, assignment and correction
+tests, absolute marks, signed products and eligible order lists.
+Used the arguments actually given, including custom histories and
+individual orders. Compared the two full sets of checker output.
+151 identical reader outputs, 1170881 bytes, no diagnostic, exit zero.
+Per-command sum 26.87 s, maximum 0.24 s, peak 30688 KiB.
+Output SHA-256 0f4f14d818da1374d0d192864077afcf696718f97906bf6a4101a63181437fa4
+Commands and output SHA-256 7642e943a85ff3814e4821200647f62d3d978696001f29f2f34ff19cbf54a6b4
+Verified every reader example. {'headers': 151, 'formulae': 541, 'corrections': 399, 'residuals': 2788, 'assignments': 3056, 'unequal': 280, 'transitions': 1922, 'nonzero': 742, 'excluded': 194, 'extremes': 546, 'differences': 496, 'thresholds': 1464, 'maxima_rows': 363, 'timeline_rows': 439, 'regions': 292, 'tiles': 575, 'offsets': 471, 'blocks': 302, 'commands': 151, 'products': 166, 'examples': 213, 'calibration_onsets': 54, 'positions': 230, 'supports': 264}
+
+Reconciliation of the two decision tables
+Compared all 1,873 cells against the 861 intervals and checked every
+boundary. Of 267 comparisons, 223 allow the target in both models
+for some bound. In 63 of them the least sufficient choice differs.
+Another 32 admit a new target with separate corrections at some
+bound. None of those 32 belongs to the 63.
+Check                         seconds      KiB RSS exit
+recount437                    0.05         15,072    0
+
+Scope
+Stopped at the shared correction comparison. No full historical
+suite, new sample, release, design, placement search, retuning,
+extra velocity error, noise simulation, outline fit, evolution,
+3D, pressure replay, solver change or qualification, hardware,
+FEM or historical allocation. No measured accuracy, probability,
+motion between checks or equipment tolerance inferred.
+See ../RING_LAG_BIAS.md and REPLAY.md for the two questions in water.
+
+Result SHA-256
+e34dc4b9e81413ce97cdf6409a2ed13e51130f3d321435cdcdea4cae217ef019  docs/physics-first/RING_LAG_BIAS.md
+05f7f50ae117790007a7fb39a7c3f29ed2d729e172e4901239d6b32c0e441155  docs/physics-first/r437/PLAN.md
+3c7cab1e7bc1d35a3313b74eed55dfea7b46c35bb94c02129f15e5d5ffe01c98  docs/physics-first/r437/REPLAY.md
+29978efa0b3e77a9972431ad7e6d0f360d3f87a9f9e51b9311f05488165b1ad6  docs/physics-first/r437/assignments.csv
+af78d6b5fcec7478d72762c92af30eb517542699787eff9d1428cd36e68cd9fa  docs/physics-first/r437/bands.csv
+1b0caa7d1764ca7f9c6afb285f4766b86a4af0036ec972b6147540a43f7a3cd8  docs/physics-first/r437/by_map.csv
+74e80e896c8b8409455348e0bb81217ea8784fc9975a70de441248651d8a5230  docs/physics-first/r437/cases.csv
+952ccbc5d462637bc31aef6b1c473b4d93de29d1e276b54389026efb65cac568  docs/physics-first/r437/changes.csv
+e80f165963a680a1eefc8df361f2065a7c78826dab4d77ca1e8fdee59d130658  docs/physics-first/r437/comparison.csv
+fe4da3e4cb2aebaa172a9b52e3e7e93c6862381512ed4bd0d5c1c401949f575f  docs/physics-first/r437/constraints.csv
+f8d0ed80aeee28331f7a5f51a56b5f18d0dccde4427c94da9d400162c77afca0  docs/physics-first/r437/corrections.csv
+d58889bd7bf729cd059a0853c426750866abca8e6296870085c1ea9cf565c9f5  docs/physics-first/r437/extremes.csv
+8e38160d1bbc6e4cb623a69adee0008b126cb4ee592d733ccb980c70158ce810  docs/physics-first/r437/fits.csv
+c018d688fcba0fd977a9083dad601b4a2db67f51771ad7076709f558da00f95f  docs/physics-first/r437/inputs.sha256
+d34d18315713c860cd0ab1e2c05c0cff369820b457adab5168155e4ebaf74bb5  docs/physics-first/r437/joint.csv
+7bd6c2b17570ccfda1633d9e93419765ad88702a1a67bd36d8469d5d34a9e4eb  docs/physics-first/r437/lag_bias.png
+86a687ff501ba812b492e1c5f40ff1ef8ed32149cdbfa68cd7aed064375a89da  docs/physics-first/r437/motion.csv
+378a320a16f6a0da851f4f9cd789dae4002da41c34bf9476cf59cd068f57d30c  docs/physics-first/r437/offsets.csv
+6d1099a72b889f26f55b39892cbb6272987334c4656a3a3b127ba96745530143  docs/physics-first/r437/onsets.csv
+1a9725b6c5a1e0b3d96d7af7a681eb5df1a6a509334ca37e7b3843a1aac4bddb  docs/physics-first/r437/orders.csv
+b83c6aefba4c0c22a403da7f12fc46af19144b0815ee7da3ab1be2f41bf12726  docs/physics-first/r437/pieces.csv
+dcb30b6fbddf5bdd146a55bcb3fd851106744fd7097ad186827f8282880c6fcf  docs/physics-first/r437/positions.csv
+9d87e93d84f7698ec4a50e24b4bf1acc9abd397ade8ff19ca94a2113de3077e3  docs/physics-first/r437/profiles.csv
+e25dfea663511aff9c78be81f2e76c78e2afa7a11d14793dc0235ac43e6c7a76  docs/physics-first/r437/ranges.csv
+bee6ae6f98b3acce3f62a13c16f3c495090be4431559c93e508e5511de258391  docs/physics-first/r437/replay.sh
+b2524e9ff0fcbd3a92173bfa6a4e3531c5565119393bd446dfd24c09914953e7  docs/physics-first/r437/results.csv
+8cd01ab665c7de0c33a6bb47df331974da6c08e67686621506ae566241ec7777  docs/physics-first/r437/scopes.csv
+9e92a6fb2f7d37489411cc400cd6400a9c0d5f49501eff1e30623d4d64e35606  docs/physics-first/r437/steps.csv
+37a56da5079aacc5f9d8a1f407f5b6a093613147762aeee6a1085917e622c658  docs/physics-first/r437/summary.csv
+0905bee10247197e2de646173ef50d0a3c6e4f7ed19a94b864b98b6e35ee2454  docs/physics-first/r437/tiles.csv
+63998a946b273fe2b4a7ab01d629f734b0dbab840e23092f3faa4a03f8e3e83d  docs/physics-first/r437/windows.csv
+13060d7252ffabb81e732ea102ed3d1f123e04c48d515ec9b095c5ab2b2a3638  docs/physics-first/r437/witnesses.csv
+32dc805a48788816ddfa61f5996a6ac5b3d4b349dcfbce8fd66718e7a61ce2a0  physics_first/plot_ring_lag_bias.py
+623cb854941fa8e2b0dabb36bd4bd626bb7ed513774da722bfc51831ca06b75e  physics_first/ring_lag_bias.py
+55710d685f06fef3f2cbffdcb6669340577437af2c62e7ccd07e224c1b745f64  physics_first/ring_lag_bias_audit.py
+20492c12ea79ac7d907aec21cde465dfdcbd36fef47a398dff29b910738b25a3  physics_first/ring_lag_bias_cases.py
+885f1209584eeea266defe630fb44704be29cd2229bdd4d68d6e52647f414e5f  physics_first/ring_lag_bias_check.py
+22474684e99fe9f0b0b5db2435bb614d742c133812560c15f857b23ec6564de1  physics_first/ring_lag_bias_inputs.py
+e9dd6a803442d63cd10c673fb2ddbc8570c5b09ae79e21ea368621e5c07e8f3b  physics_first/ring_lag_bias_query.py
+bba09e9e32b9805039edd31c2a1e40a56bdc18914b9e7c5e2970bd9c4c6817eb  tests/check_ring_lag_bias.py
+4e450948011df49728c760fe6a1f18a6a3f73823a14546b40e978808d2d502a6  tests/check_ring_lag_bias_examples.py
+2d16357328dc0d5294d6905c4906d6f7cb87e44d73cfa62fc740e9055df1d8e1  tests/ring_lag_bias_oracle.py
+4e8639f3adb6e80d134eb4a1adcf1e446fa6c133d8e4630c1be1b73fba5cff9d  tests/ring_lag_bias_reader.py
+7c466f4049b2526de8e1c51e20c4d80b26f88ecd7c76ff4fdd5ef91a5fd4b77b  tests/test_ring_lag_bias.py
+5534bef05f0925827b3f6313f5db824e1311a666b48ccc5cd2cc4b894818b554  tests/test_ring_lag_bias_archive.py
