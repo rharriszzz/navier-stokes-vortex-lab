@@ -1,10 +1,12 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · 28 December 2026 · Through [scientific R428](RING_LAG_JOINT.md)*
+*Project overview · [1 January 2027 highlights](WHAT_A_MAP_MISSES.md) · Detailed studies here through [scientific R428](RING_LAG_JOINT.md)*
 
-[Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Next calculation](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
+[Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Measurement goal](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
+
+**[What can a picture of a vortex miss?](WHAT_A_MAP_MISSES.md)** Even with exact averages over each measured square, we can miss water moving across an outline. [The 2026 literature](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/README.md) gives us another reason to track the circulation remaining in the core. Faster spin can accompany loss to the wake.
 
 ## What we have learned
 
@@ -36,7 +38,7 @@ I’d look for three results, in order.
 
 **How much harder would it be to shrink the radius severalfold?** In a [separate calculation for a straight vortex](README.md#dimensional-estimates), the stretching rate needed just to hold the radius of fastest swirl steady is about 0.05 per second at 10 mm, 0.56 at 3 mm and 5 at 1 mm. Holding a tenth of the radius takes [100 times the stretching rate](README.md#reference-b--what-stretching-would-have-to-supply) in that model. These are three hypothetical flows. We have yet to show a way to get from one to the next.
 
-Our [next calculation](#what-we-want-to-measure-next) tackles one measurement problem in the first test. Predicting how long the pair can tighten is a separate challenge. Our [rotating-water calculation](DISK_MASS_BALANCE.md) still misses an accuracy target for the rate of spin. We need to resolve that error and [check one ring in three dimensions](RING_EVOLUTION_DESIGN.md#qualification-before-a-pair-run) before trusting a prediction for two.
+Our [measurement study](#what-we-want-to-measure-next) tackles one measurement problem in the first test. Predicting how long the pair can tighten is a separate challenge. Our [rotating-water calculation](DISK_MASS_BALANCE.md) still misses an accuracy target for the rate of spin. We need to resolve that error and [check one ring in three dimensions](RING_EVOLUTION_DESIGN.md#qualification-before-a-pair-run) before trusting a prediction for two.
 
 ## What might go wrong first?
 
@@ -74,7 +76,7 @@ In the first case the sign alone and a reading with any positive error each leav
 
 The [recording rule](RING_LAG_JOINT.md#choosing-counts-for-another-interval) also tells when zero or one count suffices. For any positive offset bound, with both signed changes, a shift range from 0 to +0.2 µm needs no counts. A range from −0.2 to 0 µm needs only lower facing. These are limits on modeled records. They establish no accuracy for a camera in water.
 
-**Next we’ll ask what happens when the direction is uncertain near zero.** Which counts would still work if the calibration could report that the direction is unresolved? [Next calculation](../../SESSION_HANDOFF.md#next-task) · [Worked examples and figure](#when-do-we-need-both-measurements) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
+**What have we learned since?** [Uncertainty near zero](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/68fa8475d9508314918282a76acd44aecab5578f/docs/physics-first/RING_LAG_BAND.md) can leave a genuine ambiguity. [Which scale supplied each position](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/68fa8475d9508314918282a76acd44aecab5578f/docs/physics-first/RING_LAG_REFERENCE.md) can change the number of counts needed. Next we want to [bound what the squares themselves can miss](WHAT_A_MAP_MISSES.md#what-we-would-check-next). [Next task](../../SESSION_HANDOFF.md#next-task) · [Worked examples and figure](#when-do-we-need-both-measurements) · [Research milestone](../../PROJECT_DIRECTION.md#when-to-update-main)
 
 ## What would count as success?
 

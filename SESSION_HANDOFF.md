@@ -1,5 +1,9 @@
 # Current session handoff
 
+**R460 · 1 January 2027 · [Research highlights and next measurement](docs/physics-first/WHAT_A_MAP_MISSES.md).** This branch carries the summary. The [current handoff](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/SESSION_HANDOFF.md), [request log](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/REQUEST_LOG.md) and [active work instructions](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/AGENTS.md) are on `research/water-vortex-limits`. Keep daisy as owner. Use the research checkout for `Continue`.
+
+### Historical R439–R440 summary
+
 **R439–R440 · 28 December 2026 · Research highlights and future strategy** · [How far we have to go](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first) · [Next task](#next-task)
 
 The first proposed tank measurement is how much the partner slows spreading relative to a single ring of the same age. We have a 20 ms history for one simulated ring and initial rates for the pair. At 8 mm the partner changes the area rate by 10.16 mm²/s while the net shrinkage is only 1.38 mm²/s. The [two widths](docs/physics-first/RING_WIDTH.md) initially change in opposite directions. Reproducing the launch, establishing sustained contraction and finding a physical limit remain open.
@@ -3672,6 +3676,10 @@ and physical-work limits remain unchanged.
 
 ## Owner and checkout
 
+PC/WSL2 daisy retains ownership. See the [active checkout record](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/SESSION_HANDOFF.md#owner-and-checkout) before work. No transfer.
+
+### Historical R439–R440 checkout
+
 | Field | R439–R440 strategy and highlights · Scientific R428 |
 |---|---|
 | Owner | PC/WSL2 daisy, rharris, Linux x86_64. Mac released. No transfer. `released: no`. |
@@ -4306,6 +4314,10 @@ and physical-work limits remain unchanged.
 
 ## Current result and limits
 
+At the 9 mm gap, exact square averages can leave the flow across an outline uncertain. [The summary](docs/physics-first/WHAT_A_MAP_MISSES.md) distinguishes this question from the earlier calibration tests and from measuring the actual change of area.
+
+### Historical scientific R428 result
+
 [The sign and a bounded reading together](docs/physics-first/RING_LAG_JOINT.md) can rule out matches that each observation permits separately on the same drawing comparison. For the three Narrow comparisons with both signed circulation changes and s in [−0.35,−0.25] µm, if |λ| ≤ 0.25 µm, all four counts suffice through η = 0.025 µm. Above that radius all three can still match. For s in [−0.001,0.001] µm with |λ| ≤ 0.20 µm, two counts and the true sign work at every radius. Neither case establishes experimental precision. The [next task](#next-task) allows a distinct unresolved report near zero.
 
 [Choosing counts before reading the offset](docs/physics-first/RING_LAG_PLAN.md) requires ruling out a common reading for each comparison. At 0.8 µm spacing, any positive error gives the same minimum as the independent bound alone on each map and across all ten. At center shifts from −0.35 to −0.25 µm with true offset magnitude at most 0.25 µm, four counts and an exact offset separate all three Narrow comparisons with both signed changes. The sign alone and a finite reading with any positive error each allow all three. The [joint comparison](docs/physics-first/RING_LAG_JOINT.md) tested a reliable sign and a finite reading together.
@@ -4505,6 +4517,10 @@ write access. The tool sandbox denies `.git` writes, `ps`, unrestricted
 agent-side POV-Ray backtraces are unavailable.
 
 ## Next task
+
+Use the [research plan](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/SESSION_HANDOFF.md#next-task) on `research/water-vortex-limits`. The [1 January recommendation](docs/physics-first/WHAT_A_MAP_MISSES.md#what-we-would-check-next) is to bound the effect of motion within a 0.500 mm square at the existing 9 mm gap. The older direction comparison below is complete.
+
+### Historical task after scientific R428
 
 **What if the offset direction is unresolved near zero?** The [two worked examples](docs/physics-first/r428/REPLAY.md#worked-narrow-records) assume a reliable sign even when a finite reading crosses zero. Test a calibration that returns a distinct answer inside a known band. Determine which guarantees survive when we choose the reference counts before seeing either answer.
 

@@ -1,0 +1,25 @@
+# What can a picture of a vortex miss?
+
+*Water-vortex research highlights and next measurement · 1 January 2027*
+
+**Imagine drawing a loop around the spinning core of a ring.** We want to know how much water moves outward across that line in the picture. Suppose we turn the images into arrows, each representing the average velocity over a small square. Can we recover the answer if every arrow is exact?
+
+[![A central outward change flanked by inward changes. The full average is zero.](https://raw.githubusercontent.com/rharriszzz/navier-stokes-vortex-lab/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/loop-profile.svg)](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/LOOPS.md#the-two-measurements)
+
+*The loop passes through the central peak.* Faster outward motion there can be offset by slower motion on either side. The average arrow stays fixed. Water can also move through the plane of the picture.
+
+[Our construction](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/LOOPS.md#a-change-that-the-grid-misses) gives two smooth incompressible snapshots that agree on a finite grid of square averages, the circulation around the loop and even the whole map of vorticity perpendicular to the picture. The outward flows differ. We can make the change on the side facing the other ring and leave the far side alone. How large a change could actually occur in a tank remains open.
+
+## What we would check next
+
+In our [9 mm example](RING_GAP_WIDTH.md), the partner slows the initial spreading by **8.281 mm²/s**. The area still grows. We estimate the slowing by comparing outward flow on the two sides of one ring. In the [Lower placement with 0.500 mm squares](RING_VELOCITY.md#which-reading-leaves-the-least-room), the estimate falls short by **0.93448%**. After allowing four times the [numerical sensitivity](r379/REPLAY.md#why-the-cutoff-is-open), just **0.05817 percentage points** remain before the 1% limit. [Original figures](r379/summary.csv)
+
+**How much can the velocity vary within the squares before that margin is used up?** Keep the readings and both outlines fixed. Compare a [bound on the hidden motion](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/LOOPS.md#what-extra-evidence-could-settle-a-measurement) with an explicit example. The estimate from the arrows stays fixed. We are testing what it could miss in the line integrals, using the original slowing as a scale. The true slowing could also change. Establishing the actual change in the core’s area would require separate evidence.
+
+## What the recent research changes
+
+- **Producing the rings.** Repeat the gap, tilt, circulation, core profiles and wake at the same age after launch. The [December wall-control results](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) allow a signal that varies across a patch. A piston with one time trace has much less freedom. The papers give us no pump specification.
+- **Measuring them.** Check fine variations independently through the filled tank. Keep the source of each position reading. In [two calibration examples](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/68fa8475d9508314918282a76acd44aecab5578f/docs/physics-first/RING_LAG_REFERENCE.md), that choice can change the number of reference counts needed from one to four. Track how much circulation stays in the core. In an [idealized ring collision](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation), the core spins faster while losing circulation to the wake.
+- **Interpreting the mathematics.** [Two groups report breakdown from smooth, unforced motion](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/BREAKDOWN.md). Our review compares their claims and the available proof material. It establishes neither a verified singularity nor a launch we could reproduce in water.
+
+[Full review](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/README.md) · [3,143 records and coverage](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/SOURCES.md) · [Save the offline reader as HTML](https://raw.githubusercontent.com/rharriszzz/navier-stokes-vortex-lab/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/index.html) · [Illustrated overview](OVERVIEW.md) · [Research handoff](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/SESSION_HANDOFF.md#next-task)
