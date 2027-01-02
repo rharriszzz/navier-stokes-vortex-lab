@@ -2,6 +2,8 @@
 
 *Water-vortex research highlights and next measurement · 1 January 2027*
 
+**2 January update on the research branch.** [The comparison below is complete](RING_SQUARE_FLUX.md). At the 9 mm gap, a smooth difference below 0.898 µm/s on the measured patches can use up the smaller numerical margin. Whether it can occur in water remains open. [Figure](r439/square_flux.png) · [Next task](../../SESSION_HANDOFF.md#next-task)
+
 **Imagine drawing a loop around the spinning core of a ring.** We want to know how much water moves outward across that line in the picture. Suppose we turn the images into arrows, each representing the average velocity over a small square. Can we recover the answer if every arrow is exact?
 
 [![A central outward change flanked by inward changes. The full average is zero.](https://raw.githubusercontent.com/rharriszzz/navier-stokes-vortex-lab/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/loop-profile.svg)](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/c824bce052cf6a5b4375c8116d4111cd5dbeaa2d/docs/literature/2027-01-01/LOOPS.md#the-two-measurements)

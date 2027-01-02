@@ -4,7 +4,9 @@
 
 The [illustrated overview](docs/physics-first/OVERVIEW.md) explains [how far we are from doing this in water](docs/physics-first/OVERVIEW.md#how-far-are-we-from-doing-this-in-water) and [what might go wrong first](docs/physics-first/OVERVIEW.md#what-might-go-wrong-first). [Next task](SESSION_HANDOFF.md#next-task) · [Water experiment questions](#what-is-hardest-to-do-in-water)
 
-**R460 · 1 January 2027 UTC.** The [literature review](docs/literature/2027-01-01/README.md) and [comparison of wall controls](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) are complete for this search. Follow up on papers that could change the experiment. The [next task](SESSION_HANDOFF.md#next-task) asks how tightly the existing 0.500 mm square readings constrain flow across two known outlines at a 9 mm gap. Defer the independent-zero comparison.
+**R461 · 2 January 2027 UTC.** [Identical square averages](docs/physics-first/RING_SQUARE_FLUX.md) can hide enough flow to spend the remaining numerical margin on the 9 mm map. The [next task](SESSION_HANDOFF.md#next-task) asks what a second view resolving four smaller squares inside each original one could exclude. Keep the independent-zero comparison deferred.
+
+**R460 · 1 January 2027 UTC.** The [literature review](docs/literature/2027-01-01/README.md) and [comparison of wall controls](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) are complete for this search. Follow up on papers that could change the experiment. [Scientific R439](docs/physics-first/RING_SQUARE_FLUX.md) addresses the resulting question about unresolved motion.
 
 ## When to update main
 
@@ -27,6 +29,8 @@ Keep `research/water-vortex-limits` checked out for the [next task](SESSION_HAND
 The [planned step](SESSION_HANDOFF.md#historical-scientific-r428-task) combined one calculation, independent verification, a fresh replay, practical guidance and a review since the live main tip. A verified finding of no improvement also met the scientific criterion. A failed control, unresolved discrepancy or incomplete replay would leave the milestone open. The scope stopped at the joint observation on the 0.8 µm grid.
 
 ## Research record
+
+**Scientific R439 · 2 January 2027 UTC.** [How much outward flow can identical square averages hide?](docs/physics-first/RING_SQUARE_FLUX.md) At 9 mm, an independent spatial slope bound of 0.000776861 s⁻¹ on the difference between fields keeps the calibrated change inside the smaller margin. A wave allowed at 0.008540364 s⁻¹ can spend it. The actual partner effect could change. [Figure](docs/physics-first/r439/square_flux.png) · [Reader](docs/physics-first/r439/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R438 · 1 January 2027 UTC.** [Which scale located the endpoints?](docs/physics-first/RING_LAG_REFERENCE.md) In two modeled Narrow B examples the physical zero can follow exactly the same paths under either calibration. Keep positions and both signed changes in circulation. In the first example, reading the endpoints on the same scale as the zero reduces the minimum from four counts to one. In the second, an independently fixed physical interval reverses that result. [Figure](docs/physics-first/r438/lag_reference.png) · [Reader and thresholds](docs/physics-first/r438/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
@@ -367,6 +371,8 @@ R272 is historical and requires an explicit choice to resume. [Next task](SESSIO
 | Something else | Could timing, a lingering wake or the way we trace the core explain the result? | Would two independent ways of locating the core give the same answer on the same images? Add other candidates as they emerge. |
 
 ### What the evidence changes
+
+**2 January 2027 · Scientific R439 · What a finer view needs to distinguish.** Producing the flow still calls for repeatable gap, tilt, circulation, core profiles and wake at the same age after detachment. At 9 mm the [modeled area](docs/physics-first/RING_SENSITIVITY.md) starts growing at 0.499 mm²/s. For measurement, a [smooth wave](docs/physics-first/r439/REPLAY.md#a-wave-across-both-patches) with speed difference below 0.898 µm/s on the patches can change the calibrated line integrals by the remaining 0.05817 percentage points. Sliding a full-width window within the repeating region would keep averaging over a whole period. Check the averaging footprint and variation within each square through the filled tank, or justify a smoothing bound independently. The example gives no actual instrument accuracy or launch requirement.
 
 **1 January 2027 · R460 · What can the map miss?** To produce the flow, a fixed set of ports must balance flux at each instant. Neither [boundary theorem](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) gives the spatial detail, work and bandwidth needed from that equipment. Keep testing whether a detached state can repeat at the same age. To measure it, [identical square averages](docs/literature/2027-01-01/LOOPS.md) can hide a change in net outward flow even when the normal vorticity map and circulation agree. The [Lower full-square estimate](docs/physics-first/r379/summary.csv) at 9 mm leaves 0.05817 percentage points before the strict limit after numerical sensitivity. Compare that margin with the effect of unresolved motion on the two line integrals. Establishing an independent bound through water is a separate task. A hidden change to these integrals alone tells us neither the true area rate nor whether the experiment will fail.
 

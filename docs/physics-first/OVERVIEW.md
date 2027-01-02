@@ -1,12 +1,12 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · [1 January 2027 highlights](WHAT_A_MAP_MISSES.md) · Detailed studies through [scientific R438](RING_LAG_REFERENCE.md)*
+*Project overview · [What a picture can miss](WHAT_A_MAP_MISSES.md) · Detailed studies through [scientific R439](RING_SQUARE_FLUX.md) · [Next task](../../SESSION_HANDOFF.md#next-task)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Measurement goal](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
 A short pulse of water from a submerged nozzle can form a loop of spinning water, much like a smoke ring in air. Slice across the loop and you can see its **core**, the region where most of the rotation takes place. Viscosity spreads that rotation out. Stretching a length of the loop can pull it into a narrower core and make the water spin faster.
 
-**[What can a picture of a vortex miss?](../literature/2027-01-01/LOOPS.md)** Two flows can give the same average velocity on every square we measure and the same circulation around the core. Different amounts of water can still cross its outline. In the [Lower placement with full squares](RING_VELOCITY.md#which-reading-leaves-the-least-room), our estimate of the slowing falls short by 0.93448%. At a 9 mm gap that leaves [0.05817 percentage points](r379/summary.csv) before the 1% limit after allowing four times the numerical sensitivity. [Next we want to bound what the readings miss](../../SESSION_HANDOFF.md#next-task).
+**[What can a picture of a vortex miss?](RING_SQUARE_FLUX.md)** A wave can cancel in every square we measure while it carries water across a core’s outline. In the [9 mm example](RING_VELOCITY.md#which-reading-leaves-the-least-room), a speed difference below 0.898 µm/s on the measured patches can use up the remaining numerical margin. All 220 velocity averages and the circulation stay unchanged. We don’t know whether the tank allows such differences. [See the wave and the local example](r439/square_flux.png).
 
 **[The 2026 literature](../literature/2027-01-01/README.md) adds a warning about measuring a core.** In an idealized inviscid [ring collision](../literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) spin intensifies while the wake takes more of the circulation. Track how much of the original circulation remains in the section, including when its contour first stops closing. To produce the rings, check repeatability at the same age. [The new wall controls](../literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use) can vary over a whole patch. The papers leave the capabilities of a real port open.
 
@@ -62,6 +62,8 @@ For each test, record the last clear observation of tightening and the first sig
 ## What we want to measure next
 
 Can we estimate the slowing from **one map of water velocities**? We compare the sides of the ring facing toward and away from its partner. With [known outlines and ideal velocity readings](RING_MEAN_TRANSFER.md), a calibrated estimate came within 1% of the modeled slowing in all nine releases. In a real image, two people might draw the outlines differently.
+
+**Even on agreed outlines**, the [Lower placement with 0.500 mm squares](RING_SQUARE_FLUX.md#what-stays-fixed) leaves 0.05817 percentage points before the strict limit. An independent bound on how quickly the difference between possible fields varies could protect that margin. Sliding the same windows over a wave of exactly their width still averages away a full period. [Next we want to test a finer view](../../SESSION_HANDOFF.md#next-task) that resolves four smaller squares inside each one. This comparison keeps the old estimate fixed. The true slowing could also change.
 
 Imagine tracing the same outlines twice. In one pair of drawings both estimates come within 1% of the modeled slowing. In another, no one value of slowing could put both estimates within 1%. If these pairs can leave exactly the same saved measurements, we can’t tell them apart.
 

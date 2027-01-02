@@ -4,7 +4,7 @@
 
 Picture two rings of spinning water approaching each other, like smoke rings in air. Can one stretch the other enough to make its core tighten and spin faster?
 
-**1 January 2027 · [What can a picture of a vortex miss?](docs/physics-first/WHAT_A_MAP_MISSES.md)** [Two flows](docs/literature/2027-01-01/LOOPS.md) can give exactly the same average velocity in every measured square and the same circulation around a core, yet differ in how much water crosses its outline. [Next we want to bound the difference](SESSION_HANDOFF.md#next-task) for one existing 9 mm example.
+**2 January 2027 · [How much flow can identical readings hide?](docs/physics-first/RING_SQUARE_FLUX.md)** In one 9 mm example, a smooth velocity difference below **0.898 µm/s** on the measured patches can use up the remaining margin for outward flow. All 220 square averages, the rotation perpendicular to the image and the circulation stay the same. We don’t know whether this happens in water. [See the two examples](docs/physics-first/r439/square_flux.png) · [What a picture can miss](docs/physics-first/WHAT_A_MAP_MISSES.md) · [Next, test a finer view](SESSION_HANDOFF.md#next-task)
 
 **[What changed in Navier–Stokes research in 2026?](docs/literature/2027-01-01/README.md)** Two groups report singularities from smooth initial motion with no external force. For the tank, a [study of colliding rings](docs/literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) points to a different risk. A core can spin faster while losing circulation to its wake. [Read and search offline](docs/literature/2027-01-01/index.html) · [Which wall inputs do the proofs use?](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use)
 
@@ -44,6 +44,8 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R439 · 2 January 2027 UTC.** [How much outward flow can identical square averages hide?](docs/physics-first/RING_SQUARE_FLUX.md) At the 9 mm gap with 0.500 mm squares, an independent spatial slope bound of 0.000776861 s⁻¹ on the difference between possible fields protects the remaining 0.05817 percentage points. At 0.008540364 s⁻¹ a wave can use them up. The sharp limit is open. [Figure](docs/physics-first/r439/square_flux.png) · [Try a slope](docs/physics-first/r439/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R438 · 1 January 2027 UTC.** [Which scale located the endpoints?](docs/physics-first/RING_LAG_REFERENCE.md) In two modeled Narrow B examples the physical zero can follow exactly the same paths under either calibration. Keep positions and both signed changes in circulation. In the first example, reading the endpoints on the same scale as the zero reduces the minimum from four counts to one. In the second, an independently fixed physical interval reverses that result. [Figure](docs/physics-first/r438/lag_reference.png) · [Reader and thresholds](docs/physics-first/r438/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
