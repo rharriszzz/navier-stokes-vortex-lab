@@ -4,7 +4,9 @@
 
 Picture two rings of spinning water approaching each other, like smoke rings in air. Can one stretch the other enough to make its core tighten and spin faster?
 
-**2 January 2027 · [How much flow can identical readings hide?](docs/physics-first/RING_SQUARE_FLUX.md)** In one 9 mm example, a smooth velocity difference below **0.898 µm/s** on the measured patches can use up the remaining margin for outward flow. All 220 square averages, the rotation perpendicular to the image and the circulation stay the same. We don’t know whether this happens in water. [See the two examples](docs/physics-first/r439/square_flux.png) · [What a picture can miss](docs/physics-first/WHAT_A_MAP_MISSES.md) · [Next, test a finer view](SESSION_HANDOFF.md#next-task)
+**2 January 2027 · [What can four smaller squares reveal?](docs/physics-first/RING_FINE_VIEW.md)** A second view could protect the estimate of outward flow if the hidden velocity changes slowly enough across the image. At the larger of two assumed slopes, even exact agreement on all **880 smaller squares** leaves the question open. A shorter wave averages to zero in each square. [Figure](docs/physics-first/r440/fine_view.png) · [Try a bound](docs/physics-first/r440/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
+
+**2 January 2027 · [How much flow can identical readings hide?](docs/physics-first/RING_SQUARE_FLUX.md)** In one 9 mm example, a smooth velocity difference below **0.898 µm/s** on the measured patches can use up the remaining margin for outward flow. All 220 square averages, the rotation perpendicular to the image and the circulation stay the same. We don’t know whether this happens in water. [See the two examples](docs/physics-first/r439/square_flux.png) · [What a picture can miss](docs/physics-first/WHAT_A_MAP_MISSES.md) · [Finer view result](docs/physics-first/RING_FINE_VIEW.md)
 
 **[What changed in Navier–Stokes research in 2026?](docs/literature/2027-01-01/README.md)** Two groups report singularities from smooth initial motion with no external force. For the tank, a [study of colliding rings](docs/literature/2027-01-01/WATER.md#a-ring-that-gets-thinner-and-loses-circulation) points to a different risk. A core can spin faster while losing circulation to its wake. [Read and search offline](docs/literature/2027-01-01/index.html) · [Which wall inputs do the proofs use?](docs/literature/2027-01-01/WATER.md#which-wall-inputs-do-the-proofs-use)
 
@@ -44,6 +46,8 @@ That result depends on knowing the direction even for tiny offsets. If the instr
 
 <details>
 <summary>Browse the research notes and figures, newest first</summary>
+
+**Scientific R440 · 2 January 2027 UTC.** [Would a second view protect the outward flow estimate?](docs/physics-first/RING_FINE_VIEW.md) With the original 9 mm map fixed, a slope bound of 0.001 s⁻¹ on the difference between fields and a limit of 0.0814896 µm/s on each quarter mean protect both margins. At 0.009 s⁻¹ an example reaches the smaller margin at 0.48 µm/s even though the full wave is excluded. [Figure](docs/physics-first/r440/fine_view.png) · [Try a bound](docs/physics-first/r440/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 
 **Scientific R439 · 2 January 2027 UTC.** [How much outward flow can identical square averages hide?](docs/physics-first/RING_SQUARE_FLUX.md) At the 9 mm gap with 0.500 mm squares, an independent spatial slope bound of 0.000776861 s⁻¹ on the difference between possible fields protects the remaining 0.05817 percentage points. At 0.008540364 s⁻¹ a wave can use them up. The sharp limit is open. [Figure](docs/physics-first/r439/square_flux.png) · [Try a slope](docs/physics-first/r439/REPLAY.md#reader) · [Next task](SESSION_HANDOFF.md#next-task)
 

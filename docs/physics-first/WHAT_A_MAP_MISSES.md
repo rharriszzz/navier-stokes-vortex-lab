@@ -2,7 +2,9 @@
 
 *Water-vortex research highlights and next measurement · 1 January 2027*
 
-**2 January update on the research branch.** [The comparison below is complete](RING_SQUARE_FLUX.md). At the 9 mm gap, a smooth difference below 0.898 µm/s on the measured patches can use up the smaller numerical margin. Whether it can occur in water remains open. [Figure](r439/square_flux.png) · [Next task](../../SESSION_HANDOFF.md#next-task)
+**2 January update on the research branch.** [The comparison below is complete](RING_SQUARE_FLUX.md). At the 9 mm gap, a smooth difference below 0.898 µm/s on the measured patches can use up the smaller numerical margin. Whether it can occur in water remains open. [Figure](r439/square_flux.png)
+
+**Would four smaller averages help?** In the [second comparison](RING_FINE_VIEW.md) the known wave gives four nonzero arrows whose sum is zero. A shorter wave gives **four zero arrows** while water still moves across the line. With a tight independent limit on how quickly the hidden velocity changes, a finer view can protect the estimate. At the larger assumed slope even exact agreement leaves the answer open. [Illustration](r440/fine_view.png) · [Try the two limits](r440/REPLAY.md#reader) · [Next task](../../SESSION_HANDOFF.md#next-task)
 
 **Imagine drawing a loop around the spinning core of a ring.** We want to know how much water moves outward across that line in the picture. Suppose we turn the images into arrows, each representing the average velocity over a small square. Can we recover the answer if every arrow is exact?
 

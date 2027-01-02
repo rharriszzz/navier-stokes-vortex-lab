@@ -1,0 +1,623 @@
+Scientific R440 · Request R463 · 2 January 2027 UTC
+Would a second view protect the outward flow estimate?
+
+PC/WSL2 daisy, rharris, Linux x86_64. Same owner, Mac released.
+research/water-vortex-limits. Fast-forward-only synchronization at
+dde86d6416aaaf6b72e6d0b66fc5be81446eb9d4.
+Verified published start f9faf82355c7e9572046924ecc038ff84df34c2e.
+One bounded comparison. No one-use reservation or historical allocation.
+
+Local ext4 disk scratch, one numerical thread, 1,536 MiB address space,
+420 s per command and phase, sequential callers. Retained local raw logs,
+timer records, source hashes and incomplete evidence separately.
+Numerical Python 3.12.16, NumPy 2.5.5, SciPy 1.17.1. Plot Python
+3.14.4, NumPy 2.3.5, Matplotlib 3.10.7+dfsg1, Agg with PYTHONPATH
+unset. Standard-library checks and reader with -BS. Windows system
+request active on AC. Kept the same WSL boot. No cgroup memory
+events during recorded calls. Checked available memory, disk, clocks,
+owner, branch, upstream, stashes and active session. The largest
+spread among wall, monotonic and boot elapsed clocks in the table
+was 2,063 µs. No standby gap seen. See REPLAY.md for instructions.
+
+Prerequisites from the published start
+--------------------------------------
+Compared every tracked byte, executable flag and blob against the
+checkout and a fresh disk export. Bound the previous archive and
+rechecked it after the R438 phases, extended work and R439 replay.
+
+Prior entries 52990
+1672 inputs 1e21e3facf96a6596335e49f147979be22686c905a2600bd14d1fd7aba28d61e 29 results 5dcb1ff49d4eb730baeb07a40f2294090f4dc7c8b89406fba87036bcc1cdde32
+Plan 0644a804a903f4cd07f206fb2fb544043d7bd5fa7b70390e9a53f5445f4c0de1
+54691 entries 2547 data paths 2513 distinct hashes
+Plus 29 interruption hashes. 203 manifest sources
+Verified disk, export and Git f9faf82355c7e9572046924ecc038ff84df34c2e 5371 files. 2549 bound paths 2515 unique bound blobs
+14 tables 493 rows
+
+R438 ran 01:30:37–04:28:00 UTC, including independent checks.
+28 complete phases, 150 component timers, 687 identical products.
+2,993 prerequisite tests and 3,139 targeted tests, counting both
+passes. Matched the 13 direct tables, all 18,924 R405 primal and
+dual optima including 11,528 interior h, order identities and the
+R432 certificates. All 27 R438 tables, 262,226 rows and figure agree.
+Reconciled 45,760 selections with 3,344 R432 groups and actual order
+IDs. Retained the original per-command and per-phase limits.
+
+27 tables with 262226 rows
+150 clocks 687 products 6132 tests {'prerequisites': 2862, 'bias_prerequisites': 131, 'tests': 2862, 'bias_tests': 131, 'reference_tests': 146}
+2027-01-02T01:30:37.272509+00:00 2027-01-02T02:50:39.477739+00:00
+Calls 28 time 4529.43 peak 1264184 available 4855844 clock span 0.002063
+
+All 146 extended parts agree with the earlier results. Reassembled
+all eight tallies. The available-memory column in these two aggregate
+checks is in KiB. The clock spread is in seconds.
+
+lattice 13 counters
+ranks 13 counters
+history 10 counters
+cross 18 counters
+spacings 35 counters
+origins 7 counters
+marks 25 counters
+reader 26 counters
+2027-01-02T02:51:03.869726+00:00 2027-01-02T04:26:31.279579+00:00
+Calls 146 time 5477.45 peak 323008 available 2018904 clock span 0.000936
+
+The 175 earlier reader commands and 175 component timers completed.
+Combined GNU time of the components 60.27 s, largest RSS 30,808 KiB.
+Capture took 65.37 s, 104,288 KiB. Matched 1,278,002 output bytes,
+reparsed every answer and verified six originals while rejecting
+42 one-field changes to copies.
+
+Output SHA-256 128f200f7032c2c85bc21a2c797e7eb362dd021b1bd15f0ada852b66251ff086
+Commands and output SHA-256 650a35b67701a7950e295db40783cc46899a72fbc9a5896139e79b916dffa171
+Verified every reader example. {'headers': 175, 'exclusive': 48, 'calibration_onsets': 64, 'regions': 316, 'supports': 784, 'blocks': 350, 'formulae': 393, 'corrections': 859, 'residuals': 2880, 'endpoint_pairs': 3184, 'translated': 139, 'paths': 1214, 'extremes': 608, 'positions': 1234, 'commands': 175, 'differences': 558, 'thresholds': 1692, 'maxima_rows': 303, 'timeline_rows': 377, 'tiles': 555, 'offsets': 429, 'products': 100, 'examples': 167, 'unread': 304}
+
+Two incomplete outer calls during the R438 prerequisite
+-------------------------------------------------------
+All times UTC on 2 January 2027. Local time was Eastern on 1 January,
+five hours earlier. Both outer commands reported 143. The outer
+timers and stderr were empty with no final caller records. No missing
+elapsed time, peak RSS or worker exit code inferred. Verified the
+original evidence inventories again before closing. The original
+jobs continued writing. Gaps to the next start include checks and
+are not measurements of machine downtime.
+
+                      lag_report            marks31
+Original start        02:07:32.283718       03:56:08.863375
+Exit reported         02:08:22              03:57:09
+Last original write   02:09:55.493947       03:57:15.672028
+New start             02:10:30.375521       03:58:20.237482
+New completion        02:15:57.449094       03:59:30.468017
+Write to new start    34.882 s              64.565 s
+New GNU time          326.98 s              70.21 s
+New peak RSS          327,832 KiB           310,108 KiB
+
+1. lag_report. The caller was gone at 02:08:34.838. The timeout
+was reparented and the original worker was running then and at
+02:08:47.551. Its work kept writing for about 93.5 s after the
+report. The timeout pidfd indicated exit and the session had no
+process left by 02:09:55.500358. The original contains both hash
+checks, two successful component timers and 13 matching products.
+No signal trace of this caller. Inventory of 24 files, SHA-256
+6a85b01dd40a8dcb12f060c5a050648759ebecb0dac8b792d878c6192933e417
+
+2. marks31. Separate local caller trace ends in SIGKILL at
+03:57:08.895486, 60.032 s after the recorded start. The sender
+is unknown. The outer command's 143 does not establish the signal
+taken by each process. The timeout trace ends in a signal wait.
+The original output was last modified 6.777 s after the traced
+kill. No task process observed at 03:57:26 or 03:57:39. All 473
+bytes match the successful result. Twenty-five of the preceding
+97 complete extended calls had run longer than 60 s. This observation
+does not establish a fixed 60 s timeout. Inventory of eight files,
+SHA-256
+e9d62a36210186ebfc39c325ffb9250498c37bd99bb78974ecc66064ed89e7f8
+
+Inspected timers, workers, source, environment, host, live Git tips,
+ownership, capacity and original clocks before each fresh call.
+Repeated seven observer tests and verified the original archive
+and prior outputs, first 16 phases, then all 28 phases and first
+97 extended parts. Used the optional signal observer on selected
+commands. After lag_report, added local signal-only traces on the
+caller for later phases and extended parts, with no tracing of
+scientific payloads by that added observer. Checked disposable
+normal exit, explicit status 143, self-TERM and nesting. Preserved
+ordinary limits throughout. No change to system logging or power
+settings. See ../../workflow/REPLAY_SIGNALS.md.
+
+System records
+--------------
+Checked the Windows logs with explicit UTC SystemTime filters.
+An initial date-object query of the longer windows missed events.
+Used direct XML filters to resolve the discrepancy. System and
+Application have no entries from 02:05:30 to 02:10:31 or from
+03:54:00 to 03:58:20. During the subsequent first repeat, System
+records IsolatedUserMode 5 at 02:14:23 and WindowsUpdateClient 44
+at 02:15:36. Application records AppModel-State 4 at 02:15:33.
+All three are informational. System and Application were quiet
+during the second repeat through 04:00:00.
+
+Hyper-V VmSwitch warnings 285 recur during successful work too.
+Nearest warnings precede the two interruptions by 24.2 and 45.7 s.
+Windows Security, Diagnostics-Performance and the Hyper-V Compute
+and Worker administrative channels denied access. WSL's system
+journal has three systemd entries in 02:05:30–02:16:00 and six
+wsl-pro-service entries in 03:54:00–04:00:00, with no recorded
+sleep, reboot or memory kill. From each original start through the
+fresh completion, wall and monotonic elapsed times agree to within
+0.00045 s. Ten-minute swap-out samples covering the reports averaged
+0.91 and 2.94 pages/s. The next sample after the first averaged
+717.11 pages/s. They cannot locate a stall at one second. Neither
+the logs nor the trace identifies a sender or a common cause.
+
+R439 before new science
+-----------------------
+Replay took 28.79 s and 163,548 KiB. Matched 14 tables, 493 rows and
+the figure. Repeated 175 earlier and 50 new tests. Independently
+checked 104 crossings, 108 arcs, 12 integrals and the 220 addresses.
+Rechecked both interpreters and every R439 reader case. On copies
+rejected 33 altered files and ten changes of scientific values.
+
+175                  3.03   163,548    0
+r439                10.52   114,564    0
+r439_plot            0.72    89,764    0
+50                   6.03   105,096    0
+independent          2.53    14,372    0
+slope_0              0.02    14,732    0
+slope_0.00075        0.02    14,864    0
+slope_0.001          0.02    14,884    0
+slope_0.009          0.02    14,904    0
+slope_0.29           0.02    14,880    0
+All 15 products and 10 inner exit records matched.
+All five reader outputs, generator log, empty plotting log and 50-digit checks match R461 records.
+Full archive before and after agrees.
+
+R440 calculation and checks
+----------------------------
+Bound PLAN.md and inputs.sha256 at 04:34 UTC after the two earlier
+stages. Verified code before use. Saved the first complete products
+separately. Hand-inspected both plot versions. Compared the final
+plot, generated numbers and independent output against fresh export
+results. Counts and contact probes from the successful rebuild
+
+Recovered two signed outlines, both origins, 220 means and all R439 charges.
+facing checked both origins, bounds and waves.
+far checked both origins, bounds and waves.
+lower minus guarded 8.1489606311e-05 8.1489606823e-05
+lower minus central 8.1511638861e-05 8.1511639374e-05
+lower plus guarded 8.1489648464e-05 8.1489648977e-05
+wide amplitude sign for positive J 1 full η at .009 0.0004958393819097421 contact slope 0.008540364
+narrow amplitude sign for positive J -1 full η at .009 0.0 contact slope 0.082667421
+arcs 1284
+support 8
+derivatives 20
+refinements 52
+enclosures 124
+costs 124
+sides 62
+nodes 13
+cutoffs 3
+comparison 28
+means 880
+waves 2
+contacts 4
+examples 12
+
+The independent standard-library check uses 50 digits and the
+original binary inputs. Convergence and interval checks both passed.
+
+facing peak arcs 327 switches 274 max_rule_change=1.0483e-20 max_central_change=9.5176e-13
+far peak arcs 315 switches 262 max_rule_change=8.9698e-21 max_central_change=2.0912e-13
+facing line arcs 327 switches 274 max_rule_change=1.4552e-20 max_central_change=9.5672e-13
+far line arcs 315 switches 262 max_rule_change=5.1387e-21 max_central_change=2.0543e-13
+Verified 208 edges, 1072 switches, 1284 arcs, 124 integrals and 880 pairs of means.
+
+Development corrections, separate from the incomplete calls
+-----------------------------------------------------------
+Each of the following exited 1, before accepting results. Kept the
+outputs and timings. No tolerance, scientific or resource gate changed.
+
+first440 required exact equality of the minimum of all upper tangents
+with the single rounded upper endpoint at a node. A nearby tangent
+can tighten it. Check containment of the central value and both
+endpoints in the correct order. Check both origins independently.
+
+second440 made a two-by-two array by adding a length-two vector to
+a two-by-one vector for the child means. Inserted the required column
+axis and verified 440 children per side separately before rebuilding.
+
+archive440c assumed bit-identical upper endpoints at saturation for
+two independent enclosures of the same coarse integral. The new
+upper endpoint is 1.248e-9 mm² tighter before multiplying by a L.
+Check overlap and the exact minimum. Both guarded results, examples
+and classifications agree. The independent checks pass.
+
+pilotcontrol, a separate scratch mutation check after a successful
+replay, still referenced an unused path from an earlier helper.
+It stopped before testing any copies. Removed the unused assignment,
+bound the corrected helper and verified all 34 changes on copies.
+
+First R440 disk replay
+----------------------
+Export bf3d56ab1274f96aa002465d7ebe8fc2a1ec9fc2 in a private temporary
+index based on the published start. All tracked bytes and modes and
+both sets of input hashes compared before and after. The replay
+used 72.08 s and 127,856 KiB. Each result row is label, seconds,
+peak KiB and status. The 54 new tests include independent rejection
+of 16 altered scientific values and changes to five reader tables.
+
+Prior entries 54691
+1702 inputs 89339965900f8bf14a5e5624e4bc31ad04dbeb5af3a9ea1b8a6f7037a9304fce 30 results 210e1988146cf7c53ddbafb679594ec6ae0bc679364dd9855c3b7a9de630dfc9
+Plan 2fb054af8fa4441bb89b07c40670e1a9091face810677c8aa1fbb60a19cebd37
+56423 entries 2578 data paths 2544 distinct hashes
+Plus 29 interruption hashes. 205 manifest sources
+Verified disk, export and Git bf3d56ab1274f96aa002465d7ebe8fc2a1ec9fc2 5402 files. 2580 bound paths 2546 unique bound blobs
+14 tables 2616 rows
+
+50                  6.54   105,308 0
+r440               23.16   127,856 0
+r440_plot           0.96    98,436 0
+54                 13.57   103,192 0
+independent        21.28    16,948 0
+original            0.03    16,728 0
+exact               0.02    16,724 0
+near                0.02    16,708 0
+between             0.03    16,736 0
+past                0.02    16,732 0
+loose               0.02    16,748 0
+known               0.03    16,600 0
+zero                0.03    16,724 0
+below               0.03    16,840 0
+above               0.03    16,852 0
+reduced             0.02    16,808 0
+full                0.02    16,700 0
+Verified all 15 products and 17 component timers. The 12 reader answers agree with both interpreters. Rejected 7 invalid cases.
+Combined reader bytes SHA-256 50bfe6517f4ebfeebccf08c7e3de19b93ba8cea34fd78dd95ce8cc3c454fd147
+Generator log, decimal check and empty plot log agree. Verified complete archive before and after.
+
+Verified 30 results and four earlier inputs and rejected all 34 single-bit changes.
+
+No full historical suite, experiment, new launch, calibration study,
+search, retuning, noise simulation, fitting, evolution, solver change,
+hardware, FEM or historical allocation. The second view is hypothetical.
+
+Clock record
+------------
+The table covers calls through the system-log cross-check, including
+the two successfully repeated timings and four development failures.
+Missing outer timers were excluded and described above. UTC on
+2 January 2027. Start and end truncated to seconds. GNU seconds,
+peak RSS in KiB, status, monotonic seconds and largest clock spread
+in microseconds. Aggregate SHA-256 of sorted local timer inventories
+389b55cebcd1ea88fd54f645ab87f28f672bfcccd91735f38cf951a7ae050782
+
+Caller                   Start    End      Seconds   Peak KiB Exit Monotonic    µs
+export                   01:29:40 01:29:42    1.66    173,500   0    1.670497     1
+before439                01:29:42 01:29:44    1.91    122,076   0    1.919768     1
+before438                01:29:44 01:29:45    1.23    122,132   0    1.239616     1
+oldparts                 01:29:45 01:29:45    0.07     15,044   0    0.079671     0
+signals                  01:29:45 01:29:46    0.48     16,552   0    0.487796     0
+numerical                01:30:14 01:30:14    0.10     28,544   0    0.105857     0
+plot                     01:30:14 01:30:15    0.26     51,032   0    0.262904     1
+base_prerequisites       01:30:37 01:35:30  293.29  1,264,184   0  293.298258    21
+base_bias_prerequisites  01:35:30 01:36:10   40.01    471,348   0   40.016399     1
+base_maps                01:36:10 01:37:54  103.90    105,452   0  103.909168    15
+base_traces              01:37:54 01:42:39  284.04    122,084   0  284.083879    34
+base_comparisons         01:42:39 01:46:31  231.88    170,136   0  231.891706    28
+base_response            01:46:31 01:48:54  143.60    296,480   0  143.609068    18
+first6                   01:49:17 01:49:17    0.14     26,896   0    0.146662     1
+base_rounding            01:49:21 01:50:36   75.58    297,144   0   75.590596    25
+base_recording           01:50:36 01:52:17  100.45    297,328   0  100.459107     0
+base_starts              01:52:17 01:56:22  244.83    297,524   0  244.863235    31
+base_intervals           01:56:22 01:57:54   91.55    298,280   0   91.561852     7
+base_lag_sign            01:57:54 01:58:41   47.56    298,436   0   47.569863     1
+base_exact_lag           01:58:41 01:59:53   71.93    330,996   0   71.935306     2
+base_lag_arc             01:59:53 02:01:17   83.19    352,152   0   83.195265     1
+base_lag_plan            02:01:17 02:03:07  110.19    352,696   0  110.195731    25
+base_lag_joint           02:03:07 02:05:15  127.57    361,204   0  127.579136    18
+base_lag_band            02:05:15 02:07:32  136.73    376,324   0  136.741193    28
+incident17_archive       02:10:21 02:10:25    3.07    122,112   0    3.075658     0
+incident17_numeric       02:10:25 02:10:25    0.07     28,780   0    0.072009     0
+incident17_plot          02:10:25 02:10:25    0.12     51,124   0    0.128244     0
+incident17_signals       02:10:25 02:10:25    0.49     16,252   0    0.500220     0
+incident17_audit         02:10:25 02:10:26    0.31     26,920   0    0.316311     0
+base_lag_report          02:10:30 02:15:57  326.98    327,832   0  327.077480   458
+observe_test             02:16:07 02:16:07    0.19      9,900   0    0.193748     1
+trace_smoke              02:16:18 02:16:18    0.04      8,968   0    0.082383     0
+first17                  02:16:19 02:16:20    1.23     26,448   0    1.242836     0
+base_lag_edges           02:16:35 02:19:22  166.66    355,200   0  166.740634   495
+base_lag_steps           02:19:23 02:22:19  176.09    369,328   0  176.132527   325
+base_lag_mismatch        02:22:19 02:25:16  176.70    403,692   0  176.734113  2063
+base_lag_zero            02:25:17 02:28:32  195.25    446,772   0  195.285500   236
+base_lag_sequence        02:28:32 02:31:59  206.69    457,504   0  206.727967   254
+base_lag_readings        02:31:59 02:36:22  262.38    534,000   0  262.426524   509
+first23                  02:36:38 02:36:39    0.48     27,004   0    0.489303     1
+base_lag_bias            02:36:44 02:42:29  345.33    732,548   0  345.833574   354
+base_lag_reference       02:42:31 02:43:48   77.01    344,236   0   77.108171   632
+base_tests               02:43:48 02:49:22  333.77  1,051,660   0  333.816064   249
+base_bias_tests          02:49:23 02:50:03   40.69    470,788   0   40.704055     2
+base_reference_tests     02:50:03 02:50:39   35.58    568,592   0   35.594194     4
+phases438                02:50:53 02:50:53    0.51     29,084   0    0.521618     0
+reconcile438             02:50:53 02:50:54    0.73     90,204   0    0.736529     1
+afterphases438           02:50:54 02:50:57    2.49    122,064   0    2.500182     1
+ext_lattice0             02:51:03 02:51:21   17.55    183,892   0   17.578186     2
+ext_lattice1             02:51:21 02:52:05   43.50    191,812   0   43.558448   238
+ext_lattice2             02:52:05 02:52:52   47.15    218,676   0   47.226154   337
+ext_lattice3             02:52:53 02:53:12   18.72    150,612   0   18.786840   337
+ext_lattice4             02:53:12 02:53:48   35.74    193,540   0   35.810397   258
+ext_lattice5             02:53:49 02:54:28   39.44    211,044   0   39.501592   536
+ext_ranks0               02:54:29 02:54:57   28.34    191,240   0   28.395054   291
+ext_ranks1               02:54:58 02:55:21   23.37    186,104   0   23.418420    24
+ext_ranks2               02:55:22 02:55:47   25.37    155,616   0   25.434931   290
+ext_ranks3               02:55:48 02:56:10   22.49    179,872   0   22.559383   351
+ext_ranks4               02:56:11 02:56:37   25.89    194,436   0   25.919755     2
+ext_ranks5               02:56:37 02:56:58   21.03    187,828   0   21.056032     2
+ext_ranks6               02:56:58 02:57:21   22.33    187,564   0   22.358950     2
+ext_ranks7               02:57:21 02:57:42   21.35    182,628   0   21.398816     7
+ext_ranks8               02:57:43 02:58:08   25.71    190,524   0   25.737153     8
+ext_ranks9               02:58:09 02:58:32   22.91    184,972   0   22.941551     8
+ext_ranks10              02:58:32 02:58:56   24.10    185,588   0   24.132586     6
+ext_ranks11              02:58:57 02:59:18   21.46    180,000   0   21.486790     7
+ext_ranks12              02:59:18 02:59:43   24.39    184,996   0   24.423416     5
+ext_ranks13              02:59:43 03:00:06   23.15    181,360   0   23.182309     6
+ext_ranks14              03:00:07 03:00:31   24.05    188,000   0   24.086378    26
+ext_ranks15              03:00:31 03:00:54   23.06    186,440   0   23.104763    25
+ext_history0             03:00:54 03:01:14   19.88    205,344   0   19.913767     9
+ext_history1             03:01:15 03:01:34   19.75    208,016   0   19.795047     6
+ext_history2             03:01:35 03:01:53   18.47    206,276   0   18.496832     5
+ext_history3             03:01:53 03:02:10   16.99    202,824   0   17.019834     5
+ext_history4             03:02:10 03:02:28   17.82    206,924   0   17.847560     8
+ext_history5             03:02:28 03:02:47   18.19    206,404   0   18.212866     1
+ext_history6             03:02:47 03:03:05   17.77    203,756   0   17.793012    11
+ext_history7             03:03:05 03:03:23   18.08    207,636   0   18.105701     0
+extfirst30               03:03:38 03:03:38    0.07     14,824   0    0.074460     0
+ext_cross0               03:03:43 03:04:10   27.90    186,232   0   27.933836     2
+ext_cross1               03:04:11 03:04:35   24.06    184,360   0   24.099077     1
+ext_cross2               03:04:35 03:05:04   29.43    186,660   0   29.457442     1
+ext_cross3               03:05:05 03:05:33   28.69    187,604   0   28.721182     1
+ext_cross4               03:05:33 03:06:05   31.22    191,744   0   31.246221     2
+ext_cross5               03:06:05 03:06:28   23.09    185,268   0   23.114891     0
+ext_cross6               03:06:28 03:06:56   27.77    181,472   0   27.788681    12
+ext_cross7               03:06:56 03:07:30   33.68    189,128   0   33.709194     1
+ext_cross8               03:07:30 03:08:00   30.22    191,364   0   30.253518     6
+ext_cross9               03:08:00 03:08:24   23.72    182,208   0   23.745921     4
+ext_cross10              03:08:24 03:08:56   31.59    186,888   0   31.618622    48
+ext_cross11              03:08:56 03:09:30   34.01    192,964   0   34.049877     1
+ext_cross12              03:09:31 03:09:52   21.82    180,252   0   21.843474     1
+ext_cross13              03:09:53 03:10:19   26.61    193,736   0   26.635570     1
+ext_cross14              03:10:19 03:10:46   26.50    192,388   0   26.524087     1
+ext_cross15              03:10:46 03:11:11   24.82    188,232   0   24.839095     2
+ext_spacings0            03:11:11 03:11:25   13.61    236,068   0   13.636343     2
+ext_spacings1            03:11:25 03:11:37   12.47    231,812   0   12.494673     2
+ext_spacings2            03:11:38 03:11:50   12.66    235,364   0   12.686847     1
+ext_spacings3            03:11:50 03:12:04   13.78    236,468   0   13.808739     1
+ext_spacings4            03:12:04 03:12:17   12.64    234,088   0   12.668245     1
+ext_spacings5            03:12:17 03:12:30   13.04    239,132   0   13.070471     1
+ext_spacings6            03:12:30 03:12:43   12.56    236,240   0   12.583883     0
+ext_spacings7            03:12:43 03:12:55   12.24    235,940   0   12.259052     0
+ext_spacings8            03:12:56 03:13:08   12.13    234,828   0   12.151741     1
+ext_spacings9            03:13:08 03:13:21   13.04    237,096   0   13.067803     1
+ext_spacings10           03:13:21 03:13:33   12.08    231,584   0   12.100339     2
+ext_spacings11           03:13:33 03:13:46   12.84    237,116   0   12.867460     0
+ext_spacings12           03:13:46 03:13:58   11.73    232,992   0   11.758850     0
+ext_spacings13           03:13:58 03:14:11   12.30    234,076   0   12.323846     1
+ext_spacings14           03:14:11 03:14:26   15.23    235,812   0   15.261956     7
+ext_spacings15           03:14:26 03:14:38   11.61    224,944   0   11.636928     1
+ext_origins0             03:14:38 03:14:53   14.76    215,132   0   14.785354     1
+ext_origins1             03:14:53 03:15:08   14.65    213,372   0   14.672168     1
+ext_origins2             03:15:08 03:15:24   15.78    218,956   0   15.797254     0
+ext_origins3             03:15:24 03:15:40   15.58    218,404   0   15.599191     0
+extfirst66               03:15:53 03:15:53    0.13     15,296   0    0.135690     0
+ext_marks0               03:15:58 03:17:06   67.57    275,028   0   67.593704     0
+ext_marks1               03:17:06 03:18:02   56.39    262,108   0   56.420703     1
+ext_marks2               03:18:02 03:19:45  103.05    317,512   0  103.077202     1
+ext_marks3               03:19:46 03:20:52   66.26    308,068   0   66.287239     8
+ext_marks4               03:20:52 03:21:58   65.82    275,208   0   65.854129     2
+ext_marks5               03:21:58 03:22:56   58.10    261,732   0   58.126812     6
+ext_marks6               03:22:56 03:24:47  110.86    323,008   0  110.888300    15
+ext_marks7               03:24:48 03:26:14   86.64    311,152   0   86.670916    39
+ext_marks8               03:26:14 03:27:19   64.89    275,308   0   64.923798    12
+ext_marks9               03:27:20 03:28:15   55.17    262,336   0   55.199255     2
+ext_marks10              03:28:15 03:30:04  108.87    321,804   0  108.889390     2
+ext_marks11              03:30:04 03:31:21   76.87    308,336   0   76.895324    14
+ext_marks12              03:31:21 03:32:34   72.57    274,648   0   72.631383   936
+ext_marks13              03:32:34 03:33:35   60.57    261,708   0   60.613306     1
+ext_marks14              03:33:35 03:35:28  112.48    318,428   0  112.511313    36
+ext_marks15              03:35:28 03:36:48   80.13    284,520   0   80.200911   466
+ext_marks16              03:36:49 03:37:58   68.95    236,648   0   69.021071   321
+ext_marks17              03:37:58 03:38:53   54.66    260,476   0   54.701743     2
+ext_marks18              03:38:53 03:40:41  107.62    321,712   0  107.643847    27
+ext_marks19              03:40:41 03:41:47   66.51    309,336   0   66.542438    12
+extfirst86               03:42:01 03:42:01    0.19     14,996   0    0.195433     1
+ext_marks20              03:42:05 03:43:08   62.94    274,404   0   62.960570     2
+ext_marks21              03:43:08 03:44:12   63.53    260,492   0   63.560678    21
+ext_marks22              03:44:12 03:46:02  109.27    308,008   0  109.325987    27
+ext_marks23              03:46:02 03:47:18   75.72    306,520   0   75.763056    15
+ext_marks24              03:47:18 03:48:27   68.91    271,788   0   68.943879     6
+ext_marks25              03:48:27 03:49:22   54.20    262,512   0   54.228261     2
+ext_marks26              03:49:22 03:51:10  108.53    322,100   0  108.559899    35
+ext_marks27              03:51:11 03:52:19   68.64    310,288   0   68.673028    13
+ext_marks28              03:52:19 03:53:24   64.40    274,644   0   64.430206     8
+ext_marks29              03:53:24 03:54:19   55.25    261,796   0   55.285043    24
+ext_marks30              03:54:20 03:56:08  108.60    322,856   0  108.619925     1
+incident98_archive       03:58:09 03:58:13    3.66    122,112   0    3.666159     0
+incident98_numeric       03:58:13 03:58:13    0.14     28,208   0    0.140982     0
+incident98_plot          03:58:13 03:58:13    0.23     50,884   0    0.239107     0
+incident98_signals       03:58:13 03:58:14    0.48     16,476   0    0.484214     0
+incident98_audit         03:58:14 03:58:14    0.90     29,036   0    0.901381     0
+incident98parts          03:58:15 03:58:15    0.20     15,432   0    0.210784     1
+ext_marks31              03:58:20 03:59:30   70.21    310,108   0   70.230573     2
+ext_marks32              03:59:30 04:00:34   63.44    274,268   0   63.461308     0
+ext_marks33              04:00:34 04:01:29   54.90    261,728   0   54.928655     7
+ext_marks34              04:01:29 04:03:16  107.31    322,296   0  107.334607     1
+ext_marks35              04:03:16 04:04:26   69.21    311,208   0   69.231729     2
+ext_marks36              04:04:26 04:05:29   63.58    274,936   0   63.604671     1
+ext_marks37              04:05:29 04:06:24   54.99    262,356   0   55.009702     1
+ext_marks38              04:06:25 04:08:09  104.67    321,792   0  104.689587     1
+ext_marks39              04:08:09 04:09:19   69.49    313,164   0   69.513624     1
+extfirst106              04:09:26 04:09:27    0.06     15,240   0    0.063633     0
+trace_second             04:09:39 04:09:39    0.03      9,004   0    0.052638     0
+ext_reader0              04:09:45 04:10:15   30.82    123,100   0   30.845196     0
+ext_reader1              04:10:16 04:10:41   24.98    120,836   0   25.004006     2
+ext_reader2              04:10:41 04:11:11   29.92    122,228   0   29.938779     5
+ext_reader3              04:11:11 04:11:39   27.89    121,732   0   27.908700     0
+ext_reader4              04:11:39 04:12:04   25.20    121,664   0   25.226892     1
+ext_reader5              04:12:04 04:12:30   25.61    121,720   0   25.631527     1
+ext_reader6              04:12:30 04:12:55   24.58    121,476   0   24.603538     1
+ext_reader7              04:12:55 04:13:20   24.95    121,012   0   24.969231     2
+ext_reader8              04:13:20 04:13:46   25.47    121,608   0   25.491451     0
+ext_reader9              04:13:46 04:14:07   20.70    121,524   0   20.728252     1
+ext_reader10             04:14:07 04:14:28   20.84    121,556   0   20.858720     1
+ext_reader11             04:14:28 04:14:45   17.26    118,376   0   17.280095     1
+ext_reader12             04:14:45 04:15:14   28.89    122,300   0   28.914771     1
+ext_reader13             04:15:14 04:15:40   25.95    120,428   0   25.987865     0
+ext_reader14             04:15:41 04:16:06   25.44    120,616   0   25.467652     8
+ext_reader15             04:16:06 04:16:28   21.46    120,340   0   21.483104     0
+ext_reader16             04:16:28 04:16:49   21.37    120,684   0   21.394443     0
+ext_reader17             04:16:49 04:17:17   27.79    123,204   0   27.809782     1
+ext_reader18             04:17:17 04:17:43   25.71    124,576   0   25.735917     1
+ext_reader19             04:17:43 04:18:02   19.12    118,404   0   19.141697     0
+ext_reader20             04:18:03 04:18:31   28.26    120,168   0   28.285477     7
+ext_reader21             04:18:31 04:19:01   29.46    121,228   0   29.490800     1
+ext_reader22             04:19:01 04:19:27   25.83    122,036   0   25.857687     1
+ext_reader23             04:19:27 04:19:47   20.51    119,104   0   20.533104     1
+ext_reader24             04:19:48 04:20:06   18.28    116,692   0   18.308777     1
+ext_reader25             04:20:06 04:20:29   22.62    119,368   0   22.646496     0
+ext_reader26             04:20:29 04:20:55   26.21    120,636   0   26.233619     0
+ext_reader27             04:20:55 04:21:27   31.29    121,212   0   31.320410     1
+ext_reader28             04:21:27 04:22:06   38.89    125,896   0   38.919266     1
+ext_reader29             04:22:06 04:22:39   33.04    120,812   0   33.059494     1
+ext_reader30             04:22:39 04:23:13   33.72    122,128   0   33.740801     1
+ext_reader31             04:23:13 04:23:33   19.16    115,744   0   19.183374     1
+ext_reader32             04:23:33 04:23:52   18.98    117,460   0   19.006704     0
+ext_reader33             04:23:52 04:24:10   18.12    117,452   0   18.146635     0
+ext_reader34             04:24:10 04:24:30   19.72    118,352   0   19.741396     1
+ext_reader35             04:24:30 04:24:52   21.54    117,292   0   21.563829     1
+ext_reader36             04:24:52 04:25:19   27.43    121,812   0   27.455848     0
+ext_reader37             04:25:20 04:25:42   22.49    119,488   0   22.509406     1
+ext_reader38             04:25:42 04:26:07   24.70    121,272   0   24.718301     1
+ext_reader39             04:26:07 04:26:31   23.57    119,676   0   23.592740     0
+parts438                 04:26:48 04:26:49    0.08     15,480   0    0.088582     0
+reader438                04:26:49 04:27:54   65.37    104,288   0   65.391123     2
+compare438               04:27:54 04:27:54    0.02     15,248   0    0.032320     1
+parse438                 04:27:54 04:27:56    2.17    104,548   0    2.179319     0
+negative438              04:27:57 04:27:57    0.68     92,052   0    0.691994     1
+afterparts438            04:27:57 04:28:00    2.84    122,036   0    2.852112     0
+before_base              04:28:05 04:28:06    0.72    122,116   0    0.724455     1
+replay_base              04:28:06 04:28:35   28.79    163,548   0   28.796954     1
+after_base               04:28:35 04:28:36    0.83    122,140   0    0.843037     1
+verify439                04:28:36 04:28:36    0.02     14,300   0    0.032742     1
+control439               04:28:36 04:28:40    3.64     18,304   0    3.649577     1
+second0                  04:28:40 04:28:40    0.03     20,328   0    0.035258     0
+second0.00075            04:28:40 04:28:40    0.03     20,356   0    0.035741     1
+second0.001              04:28:40 04:28:40    0.03     20,436   0    0.035308     1
+second0.009              04:28:40 04:28:41    0.03     20,324   0    0.035528     0
+second0.29               04:28:41 04:28:41    0.03     20,308   0    0.036609     1
+second439                04:28:41 04:28:44    3.20     16,644   0    3.210732     0
+all439                   04:28:44 04:28:45    0.84    122,104   0    0.844993     0
+bind440                  04:34:00 04:34:02    1.58     24,084   0    1.592831     1
+propose                  04:39:27 04:39:31    4.19    127,304   0    4.200053     1
+walk                     04:40:53 04:40:57    4.17    127,976   0    4.177818     1
+controls                 04:43:00 04:43:24   23.53    127,892   0   23.535381     4
+first440                 04:44:51 04:45:14   22.94    127,480   1   22.952915     0
+second440                04:45:29 04:45:53   23.99    127,980   1   23.994949     1
+means440                 04:46:01 04:46:03    2.40     97,820   0    2.403510     1
+third440                 04:46:07 04:46:30   22.94    127,332   0   22.948416     0
+decimal440               04:47:20 04:47:41   20.60     16,968   0   20.604578     1
+query440                 04:48:22 04:48:22    0.03     15,984   0    0.034284     0
+plot440                  04:49:56 04:49:57    0.99     98,388   0    1.002735     0
+plot2_440                04:50:20 04:50:21    0.57     98,016   0    0.579306     1
+unit440                  04:51:41 04:51:42    1.44    103,092   0    1.452264     0
+archive440a              04:53:22 04:53:22    0.34     34,688   0    0.350435     0
+archive440b              04:54:15 04:54:15    0.39     34,740   0    0.400184     0
+archive440c              04:55:15 04:55:16    0.52     35,240   1    0.528601     0
+cap440                   04:55:37 04:55:37    0.02     16,180   0    0.031353     0
+archive440d              04:56:14 04:56:26   12.17     38,652   0   12.175842     0
+describe440              04:57:42 04:57:42    0.02     12,928   0    0.027727     0
+pilothash                05:02:23 05:02:23    0.01     13,624   0    0.025382     1
+pilotexport              05:02:23 05:02:27    4.14    210,096   0    4.145686     1
+pilotbefore              05:02:27 05:02:28    0.73    122,008   0    0.740587     0
+pilotreplay              05:02:36 05:03:49   72.08    127,856   0   72.091318     1
+pilotafter               05:03:49 05:03:49    0.83    121,892   0    0.843878     0
+pilotverify              05:04:05 05:04:06    0.93     20,836   0    0.938800     0
+pilotcontrol             05:04:06 05:04:06    0.02     15,020   1    0.026003     1
+pilotcontrol2            05:04:14 05:04:14    0.17     15,772   0    0.176554     0
+events440                05:05:12 05:05:14    2.23     36,056   0    2.234592     1
+evtutc440                05:05:45 05:05:46    1.51      7,900   0    1.519275     1
+evtxml440                05:06:10 05:06:12    2.31      7,772   0    2.313381     0
+
+Second R440 disk replay
+-----------------------
+Recreated the temporary index at the published start, included the
+updated status pages and handoff and exported a new directory.
+Tree 7e047e65189221c2919aa335f95b693b1b18346f.
+The 30 result hashes agree with the first export. Verified all
+5,402 files and executable flags against the checkout and tree
+before and after the replay, plus the 56,423 archive entries and
+29 separate R374 interruption hashes. Independent output and the
+12 reader cases match the first replay. Raw timer records retained.
+
+2027-01-02T05:12:02.621514Z through 05:13:13.119925Z
+GNU 70.49 s, peak 127,844 KiB, exit 0, monotonic 70.498418 s.
+
+50                  6.34   104,852 0
+r440               23.20   127,844 0
+r440_plot           0.97    98,460 0
+54                 13.37   103,012 0
+independent        20.33    17,036 0
+original            0.02    16,732 0
+exact               0.02    16,728 0
+near                0.02    16,704 0
+between             0.02    16,624 0
+past                0.02    16,756 0
+loose               0.03    16,688 0
+known               0.02    16,412 0
+zero                0.02    16,708 0
+below               0.02    16,656 0
+above               0.02    16,568 0
+reduced             0.03    16,732 0
+full                0.02    16,708 0
+Verified all 15 products and 17 component timers. The 12 reader answers agree with both interpreters. Rejected 7 invalid cases.
+Combined reader bytes SHA-256 50bfe6517f4ebfeebccf08c7e3de19b93ba8cea34fd78dd95ce8cc3c454fd147
+Generator log, decimal check and empty plot log agree. Verified complete archive before and after.
+
+Verified 30 results and four earlier inputs and rejected all 34 single-bit changes.
+Checked 173 new local links to 74 unique destinations including headings
+Original R440 assignment unchanged. One next task. Parsed all new Python files.
+
+The resource record itself is outside the 30-file result list
+to allow recording checks without a recursive hash. The replay
+checks the listed files. The delivery also checks the Git tree
+and the separate request and ownership log additions.
+
+Result SHA-256
+7e180976bc7300775a33772855d1ff9c90be2af574ef5f78c51b52682c894c4c  docs/physics-first/RING_FINE_VIEW.md
+2fb054af8fa4441bb89b07c40670e1a9091face810677c8aa1fbb60a19cebd37  docs/physics-first/r440/PLAN.md
+cc74cec8898126783a7d0624798887d4f32045d5e7c5c0ef74273d2c49ac109b  docs/physics-first/r440/REPLAY.md
+70a3ed436e2ea69846ed2a5b59be74ff0d0398acfa6965ac4d0441065f5b4e7d  docs/physics-first/r440/arcs.csv
+d8d3c7fab7accfeeb3054f26cef5175abd4569461798446ab5b633f1a4212223  docs/physics-first/r440/comparison.csv
+a18060030ef08324ad2b0a6cd502a0423480cac4905980ed1115903663c65755  docs/physics-first/r440/contacts.csv
+bc779f8415259918129b9e550137e9da3f80e017098b06d18677fc459376e717  docs/physics-first/r440/costs.csv
+0053f8f72396da2dd4587e2a8d694bd03c4685d272fc411c45b3cc3a5af6f348  docs/physics-first/r440/cutoffs.csv
+af0ca339e8791f84531244d973eac2de89010e6b675661c1e1f9122632e40fcb  docs/physics-first/r440/derivatives.csv
+ed3ada77fd13c77ce82ed4d71c5044e7b45ee8739ad7076dbcfd8e789d6029d6  docs/physics-first/r440/enclosures.csv
+07a2a4c1a45abc549ebe879c2892457d2e172757be381f119651faf031fbb613  docs/physics-first/r440/examples.csv
+0048ce7e7c9aabf0c4dc2529a8f884673705e9361f60eff7dfeb4ffede17e538  docs/physics-first/r440/fine_view.png
+89339965900f8bf14a5e5624e4bc31ad04dbeb5af3a9ea1b8a6f7037a9304fce  docs/physics-first/r440/inputs.sha256
+dc926c75bf913358ff59fe335aaad6e2ba18d51d1dc341329b1c102d1b2db72d  docs/physics-first/r440/means.csv
+f84afee0a054411419af18682e24074427c0b62e802a13c30aff5dcd3462c127  docs/physics-first/r440/nodes.csv
+61f86515cdbbec0141c21b5433eb5867957df53a3c39f29906909526aa8bc782  docs/physics-first/r440/refinements.csv
+4f668b9fa2f1e93339b77da08ca788df7bfc05e2beba37018698da17dfe318af  docs/physics-first/r440/replay.sh
+a46e91291903976d9e458a3ed7badc861edfaf6a43fc4d91b4126184566f5e03  docs/physics-first/r440/sides.csv
+747c3b5e4649214a7bc84cbc4df3a40aeb3ad33e481bdec94b72ec8fc0243738  docs/physics-first/r440/support.csv
+1c36987830d7f7059079c186a139f53ebf3ea86c1545b7623f34a3a3299b7290  docs/physics-first/r440/waves.csv
+ad132a02164af8a2e789aa3acca724e391212c40208a8eacb92cb1cebfcf1b1e  physics_first/plot_ring_fine_view.py
+17150e44f6294eed33a893e4fee08ff28c020010363200d1711902c401d88e20  physics_first/ring_fine_geometry.py
+2f2b57ba8c063577ac77719427548b03f1f95dea49c4052ff2c439f4d21f92ea  physics_first/ring_fine_interval.py
+a34e57058dd14a5ccdf6c5ff3e6c3cf48ef4fb05a7c56cf95d2abf1ed8b42994  physics_first/ring_fine_rules.py
+21bd161ec0725e7f2d01b36fadf58ed8c98500162fe9215198283e98e5f4933e  physics_first/ring_fine_view_check.py
+c18f5a18bd128e4feb7dbc9790fc72f66ee7cf00e3ac26425f11848f83915e7d  physics_first/ring_fine_view_query.py
+9040da07ca40eda94d6918e9c46c08dbc677381acf759e9e38cf66f3d2d94712  physics_first/ring_fine_wave.py
+6265881eb9ef4d2d90c58f15f814614a381772c00e9791fa8b25d2b0547228b0  tests/check_ring_fine_view.py
+d12d336a5f853e7c6e1407463189a8b6a9c52dadd17382b5722e95bd86e75531  tests/test_ring_fine_view.py
+fa0e4a83b1e73f9db8f76801ad0010560579b473cf46e8aacf122dc8a2ec0e15  tests/test_ring_fine_view_archive.py

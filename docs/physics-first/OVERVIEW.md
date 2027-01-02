@@ -1,6 +1,6 @@
 # Can one vortex ring make another tighten?
 
-*Project overview · [What a picture can miss](WHAT_A_MAP_MISSES.md) · Detailed studies through [scientific R439](RING_SQUARE_FLUX.md) · [Next task](../../SESSION_HANDOFF.md#next-task)*
+*Project overview · [What a picture can miss](WHAT_A_MAP_MISSES.md) · Detailed studies through [scientific R440](RING_FINE_VIEW.md) · [Next task](../../SESSION_HANDOFF.md#next-task)*
 
 [Results so far](#what-we-have-learned) · [How far we have to go](#how-far-are-we-from-doing-this-in-water) · [What might go wrong first](#what-might-go-wrong-first) · [Measurement goal](#what-we-want-to-measure-next) · [Long-term goals](#what-would-count-as-success) · [Illustrated studies](#the-same-ring-gave-us-two-answers)
 
@@ -63,7 +63,9 @@ For each test, record the last clear observation of tightening and the first sig
 
 Can we estimate the slowing from **one map of water velocities**? We compare the sides of the ring facing toward and away from its partner. With [known outlines and ideal velocity readings](RING_MEAN_TRANSFER.md), a calibrated estimate came within 1% of the modeled slowing in all nine releases. In a real image, two people might draw the outlines differently.
 
-**Even on agreed outlines**, the [Lower placement with 0.500 mm squares](RING_SQUARE_FLUX.md#what-stays-fixed) leaves 0.05817 percentage points before the strict limit. An independent bound on how quickly the difference between possible fields varies could protect that margin. Sliding the same windows over a wave of exactly their width still averages away a full period. [Next we want to test a finer view](../../SESSION_HANDOFF.md#next-task) that resolves four smaller squares inside each one. This comparison keeps the old estimate fixed. The true slowing could also change.
+**Even on agreed outlines**, the [Lower placement with 0.500 mm squares](RING_SQUARE_FLUX.md#what-stays-fixed) leaves 0.05817 percentage points before the strict limit. An independent bound on how quickly the difference between possible fields varies could protect that margin. Sliding the same windows over a wave of exactly their width still averages away a full period. The true slowing could also change.
+
+**What if a second view resolves quarters?** Keep the original estimate. Suppose two possible velocity fields agree on all 220 original vector averages. With [four smaller squares per reading](RING_FINE_VIEW.md), exact agreement on all 880 new averages cuts the upper bound on hidden outward flow roughly in half. We still need an independent limit on how quickly the velocity difference varies. At a spatial slope of at most 0.001 s⁻¹, a difference of at most 0.0814896 µm/s in every finer mean protects the remaining margin. At 0.009 s⁻¹ even exact agreement leaves the question open. One shorter wave disappears within **every quarter**. [See both waves](r440/fine_view.png) · [Next, check variation along each axis](../../SESSION_HANDOFF.md#next-task)
 
 Imagine tracing the same outlines twice. In one pair of drawings both estimates come within 1% of the modeled slowing. In another, no one value of slowing could put both estimates within 1%. If these pairs can leave exactly the same saved measurements, we can’t tell them apart.
 
